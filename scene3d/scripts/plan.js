@@ -239,7 +239,8 @@ async function story(topic, area, recent, recentFile, trends) {
   if (raw.length < 4) throw new Error('Groq returned no usable story');
 
   // Fact-check keeps the sentence count, so the corrected lines map back onto the beats by index.
-  const check = await groq(CHECK_PROMPT(raw.map((b) => b.text)), 0.1, 2500);
+  const check = await groq(CHECK_PROMPT(raw.map((b) => b.text)) +
+    '\nThe character is Kit, a fox: refer to Kit by name only, never "he", "his", "him", "she" or "her".', 0.1, 2500);
   const fixed = Array.isArray(check.script) && check.script.length === raw.length ? check.script : null;
   if (Array.isArray(check.script) && !fixed) console.error('[plan] fact-check changed the sentence count; keeping the original lines');
   const issues = Array.isArray(check.issues) ? check.issues : [];
