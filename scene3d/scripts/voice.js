@@ -16,12 +16,16 @@ async function main() {
   const voDir = path.join(root, 'output', id, 'vo');
   fs.mkdirSync(voDir, { recursive: true });
 
-  // The Edge TTS socket sometimes closes mid-stream; retry with a fresh connection.
+  // The Edge TTS socket sometimes closes mid-stream (often on GitHub runners, and more for some
+  // voices); retry with a fresh connection, then fall back to other voices.
+  const FALLBACK = ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-BrianMultilingualNeural', 'en-US-AriaNeural'];
+  const voices = [content.voice, content.voice, ...FALLBACK.filter((v) => v !== content.voice)];
   let audioFilePath, words;
-  for (let attempt = 1; attempt <= 4; attempt++) {
+  for (let attempt = 1; attempt <= voices.length; attempt++) {
+    const voice = voices[attempt - 1];
     try {
       const tts = new MsEdgeTTS();
-      await tts.setMetadata(content.voice, OUTPUT_FORMAT.WEBM_24KHZ_16BIT_MONO_OPUS, {
+      await tts.setMetadata(voice, OUTPUT_FORMAT.WEBM_24KHZ_16BIT_MONO_OPUS, {
         wordBoundaryEnabled: true,
         sentenceBoundaryEnabled: true,
       });
@@ -34,10 +38,11 @@ async function main() {
       words = meta.Metadata.filter((m) => m.Type === 'WordBoundary');
       if (!words.length) throw new Error('TTS returned no word timings; captions would be empty');
       audioFilePath = out.audioFilePath;
+      if (voice !== content.voice) console.log(`[voice] used fallback voice ${voice}`);
       break;
     } catch (e) {
-      console.error(`[voice] attempt ${attempt} failed: ${e.message}`);
-      if (attempt === 4) throw e;
+      console.error(`[voice] attempt ${attempt} (${voice}) failed: ${e.message}`);
+      if (attempt === voices.length) throw e;
       await new Promise((r) => setTimeout(r, 3000 * attempt));
     }
   }

@@ -14,9 +14,10 @@ const MODEL = process.env.KATANA_MODEL || 'openai/gpt-oss-120b';
 const BACKGROUNDS = ['tunnel', 'nebula', 'deep_ocean', 'circuit', 'horizon'];
 const MIDGROUNDS = ['cells', 'bubbles', 'shards', 'rocks', 'hexgrid', 'particles'];
 const HEROES = ['bacterium', 'virus', 'planet', 'atom', 'crystal', 'dna'];
-const VOICES = ['en-US-ChristopherNeural', 'en-US-AndrewMultilingualNeural', 'en-US-EmmaMultilingualNeural', 'en-US-BrianMultilingualNeural'];
+// AndrewMultilingual drops the TTS stream on GitHub runners far more than the others, so it's not in the rotation.
+const VOICES = ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-EmmaMultilingualNeural', 'en-US-BrianMultilingualNeural'];
 
-const PLAN_PROMPT = (topic, area, recent) => `You are the writer and art director of a 15-20 second vertical science/curiosity short.
+const PLAN_PROMPT = (topic, area, recent, usedVisuals) => `You are the writer and art director of a 15-20 second vertical science/curiosity short.
 ${topic ? `Topic: ${topic}` : `Pick ONE surprising, well-established topic in the area: ${area}. Avoid: ${recent || 'none'}.`}
 
 SCRIPT rules:
@@ -34,8 +35,9 @@ VISUAL rules: build a 2.5D scene from these parts ONLY:
 - hero (one big foreground object): one of ${JSON.stringify(HEROES)}
 - palette: 5 hex colours "bgDark","bgGlow","mid","hero","accent". Dark backgrounds, a hero colour
   that contrasts strongly with "mid", vivid but not neon-everything.
-Pick the parts that best fit the topic (e.g. space -> nebula + rocks + planet; tech -> circuit +
-hexgrid + crystal; biology -> tunnel + cells + bacterium/virus/dna; ocean -> deep_ocean + bubbles).
+Pick parts that suit the topic's mood; they are stylised, so be creative rather than literal (a
+history topic can use horizon + particles + crystal, a tech topic can use nebula + shards + atom).
+${usedVisuals.length ? `These combinations were used recently; choose a DIFFERENT background/midground/hero combination: ${usedVisuals.join(', ')}` : ''}
 
 Reply with JSON only:
 {"title": "under 60 chars", "topic": "...", "script": ["sentence", "..."], "passCueWord": "...",
@@ -103,7 +105,10 @@ async function main() {
   const recentFile = path.join(ROOT, 'content', '.recent.json');
   const recent = fs.existsSync(recentFile) ? JSON.parse(fs.readFileSync(recentFile, 'utf8')) : [];
 
-  const plan = await groq(PLAN_PROMPT(topic, area, recent.slice(-20).join('; ')), 0.9);
+  const visFile = path.join(ROOT, 'content', '.recent-visuals.json');
+  const usedVisuals = fs.existsSync(visFile) ? JSON.parse(fs.readFileSync(visFile, 'utf8')) : [];
+
+  const plan = await groq(PLAN_PROMPT(topic, area, recent.slice(-20).join('; '), usedVisuals.slice(-8)), 0.9);
   if (!Array.isArray(plan.script) || plan.script.length < 2) throw new Error('Groq returned no usable script');
 
   const check = await groq(CHECK_PROMPT(plan.script), 0.1);
@@ -121,9 +126,18 @@ async function main() {
     hero: HEROES.includes(v.hero) ? v.hero : 'crystal',
     count: v.count, palette: v.palette,
   };
+  // Groq still repeats itself sometimes: if this exact combo was used recently, vary it ourselves.
+  const combo = () => `${visual.background}/${visual.midground}/${visual.hero}`;
+  const pick = (list, not) => { const opts = list.filter((x) => x !== not); return opts[Math.floor(Math.random() * opts.length)]; };
+  for (let tries = 0; usedVisuals.slice(-8).includes(combo()) && tries < 10; tries++) {
+    visual.midground = pick(MIDGROUNDS, visual.midground);
+    visual.hero = pick(HEROES, visual.hero);
+  }
   const cueOk = plan.passCueWord && plan.script.join(' ').toLowerCase().includes(String(plan.passCueWord).toLowerCase());
   const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
-  const id = `${slug(plan.title || plan.topic || topic || area)}-${stamp}`;
+  const baseId = `${slug(plan.title || plan.topic || topic || area)}-${stamp}`;
+  let id = baseId;
+  for (let k = 2; fs.existsSync(path.join(ROOT, 'content', `${id}.json`)); k++) id = `${baseId}-${k}`;
   const content = {
     id, scene: 'engine.html', title: String(plan.title || '').slice(0, 90), topic: plan.topic || topic,
     voice: VOICES[Math.floor(Math.random() * VOICES.length)], rate: '+4%', pitch: '+0Hz',
@@ -132,6 +146,7 @@ async function main() {
   };
   fs.writeFileSync(path.join(ROOT, 'content', `${id}.json`), JSON.stringify(content, null, 2));
   fs.writeFileSync(recentFile, JSON.stringify([...recent, content.title].slice(-60)));
+  fs.writeFileSync(visFile, JSON.stringify([...usedVisuals, combo()].slice(-20)));
   console.log(`[plan] ${id}: "${content.title}"  visual=${visual.background}/${visual.midground}/${visual.hero}`);
   console.log(`[plan] script: ${content.script.join(' ')}`);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\n`);
