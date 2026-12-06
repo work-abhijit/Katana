@@ -110,8 +110,14 @@ scene.add(camera);
 
 // ============================================================== Phase 2: staging
 // Strict depth: background z=-20, midground z=-5, hero z=2.
-const bgMesh = new THREE.Mesh(new THREE.PlaneGeometry(40, 70), new THREE.MeshBasicMaterial({ map: tex(bgCanvas), fog: false }));
+// The background is lit (emissive keeps its painted look) so the hero's shadow reaches z=-20 too.
+const bgTex = tex(bgCanvas);
+const bgMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(40, 70),
+  new THREE.MeshLambertMaterial({ map: bgTex, emissiveMap: bgTex, emissive: 0xffffff, emissiveIntensity: 0.62 })
+);
 bgMesh.position.set(0, 0, -20);
+bgMesh.receiveShadow = true;
 scene.add(bgMesh);
 
 const cellMesh = new THREE.Mesh(
@@ -125,11 +131,13 @@ cellMesh.position.set(0.5, 0, -5);
 cellMesh.receiveShadow = true;
 scene.add(cellMesh);
 
+// Hero sits left of the camera path: the dolly slips past its right edge (checked by __checkDepth).
+const HERO_X = -1.7, HERO_W = 4.0, HERO_H = 6.0;
 const bacMesh = new THREE.Mesh(
-  new THREE.PlaneGeometry(4.6, 6.9),
+  new THREE.PlaneGeometry(HERO_W, HERO_H),
   new THREE.MeshStandardMaterial({ map: tex(bacCanvas), roughness: 0.55, metalness: 0.05, alphaTest: 0.5, side: THREE.DoubleSide })
 );
-bacMesh.position.set(-1.2, 0.4, 2);
+bacMesh.position.set(HERO_X, 0.4, 2);
 bacMesh.castShadow = true;
 scene.add(bacMesh);
 
@@ -151,7 +159,8 @@ const spores = (() => {
 })();
 
 // ===================================================== Phase 3: lights/shaders
-scene.add(new THREE.HemisphereLight(new THREE.Color(P.bgGlow), 0x05060f, 0.30));
+scene.add(new THREE.AmbientLight(0xffffff, 0.12));                                 // base visibility
+scene.add(new THREE.HemisphereLight(new THREE.Color(P.bgGlow), 0x05060f, 0.26));   // palette tint
 const rim = new THREE.PointLight(new THREE.Color(P.hero), 14, 14, 2);
 rim.position.set(-3, 3, 5);
 scene.add(rim);
@@ -159,7 +168,7 @@ scene.add(rim);
 const spot = new THREE.SpotLight(0xffe2c0, 680, 0, 0.5, 0.65, 2);
 spot.castShadow = true;
 spot.shadow.mapSize.set(2048, 2048);
-spot.shadow.camera.near = 4; spot.shadow.camera.far = 40;
+spot.shadow.camera.near = 4; spot.shadow.camera.far = 50; // reaches the z=-20 background
 spot.shadow.bias = -0.0004; spot.shadow.radius = 5;
 spot.target = bacMesh;
 scene.add(spot);
@@ -242,27 +251,45 @@ function drawCaption(t) {
 }
 
 // ============================================= Phase 4: shot director (camera)
+// One continuous dolly-in, never reversing. Every stage eases in and out (zero velocity at its
+// ends), so the motion starts slow, accelerates and settles with no linear segments:
+//   A  critically damped spring 14 -> 8.5   the hero grows to fill the frame
+//   B  smoothstep creep        8.5 -> 6.8   slow push while the story builds
+//   C  smootherstep pass       6.8 -> 0.6   slips past the hero's right edge in the last ~1.5 s
+// The camera is yawed toward the hero (it sits left of the path) until stage C swings it straight.
+// The pass is timed from the end of the video, so the glowing midground carries the final beat.
+const smooth = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * (3 - 2 * u); };
+const smoother = (u) => { u = Math.min(1, Math.max(0, u)); return u * u * u * (u * (u * 6 - 15) + 10); };
+const critSpring = (t, w) => (t <= 0 ? 0 : 1 - Math.exp(-w * t) * (1 + w * t)); // no overshoot
+// Sparse midgrounds (rocks, shards, particles) leave an empty frame after a full pass, so for those
+// the camera stops just short of the hero and holds it on the frame edge instead.
+const HOLD_EDGE = ['rocks', 'shards', 'particles'].includes(painted.visual.midground);
+const Z_START = 14, Z_A = 8.5, Z_B = 6.8, Z_END = HOLD_EDGE ? 4.6 : 0.6, X_PAN = 0.8;
+const AIM_END = HOLD_EDGE ? -3.0 : null;   // null = straighten out toward the midground
+const T_C0 = Math.max(3.5, DURATION - 3.8), T_C1 = DURATION - 0.2;   // stage C window
+const T_B0 = Math.min(3.0, T_C0 * 0.5);
+
 function cameraAt(t, override) {
-  const s1 = spring(t - 0.15, 0.85, 1.0);          // approach: bacterium fills the frame
-  const s2 = spring(t - T_PASS, 0.80, 0.85);       // push past it, toward the human cells
-  const sx = spring(t - T_PASS, 0.82, 0.75);       // lateral drift so we slip beside it
-  // closing beat: pull back and swing left so the hero re-enters frame for the payoff line
-  const T_BACK = T_PASS + Math.max(3.0, (DURATION - T_PASS) * 0.6);
-  const s3 = T_BACK < DURATION - 1.2 ? spring(t - T_BACK, 0.9, 1.1) : 0;
-  let z = lerp(14, 7, s1) + (0.6 - 7) * s2 - 0.04 * Math.max(0, Math.min(t, T_BACK) - T_PASS - 3) + 7.0 * s3;
-  let x = 2.0 * sx - 1.7 * s3;
-  let y = 0.25 * s2 + Math.sin(t * 0.7) * 0.05;
+  const a = critSpring(t - 0.15, 1.15);
+  const b = smooth((t - T_B0) / (T_C0 - T_B0));
+  const c = smoother((t - T_C0) / (T_C1 - T_C0));
+  let z = Z_START - (Z_START - Z_A) * a - (Z_A - Z_B) * b - (Z_B - Z_END) * c;
+  let x = X_PAN * smoother(t / (DURATION * 0.8));                    // very slight right pan
+  let y = 0.1 + 0.15 * c + Math.sin(t * 0.7) * 0.04;
   if (override) { if (override.x !== undefined) x = override.x; if (override.z !== undefined) z = override.z; }
   camera.position.set(x, y, z);
-  camera.lookAt(x * 0.35 - 0.5 * s2, 0.1, -8);
-  camera.rotation.z = 0.035 * Math.sin(t * 0.45);   // slow handheld roll
+  // keep the hero framed (~10 deg yaw toward it), then straighten out as we slip past it
+  // Stage C: yaw further toward the hero so it stays in frame until the pass, then swing to the midground.
+  const aimX = -3.0 - 3.5 * smooth(c / 0.45);
+  camera.lookAt(lerp(aimX, AIM_END ?? x * 0.6, smooth((c - 0.55) / 0.45)), 0.1, -8);
+  camera.rotation.z = 0.025 * Math.sin(t * 0.45);   // slow handheld roll
 }
 
-// ================================================================ frame draw
-window.renderAt = function (t, override) {
+// All scene motion for time t (pure function of t), without drawing.
+function updateAt(t, override) {
   // alive-feel animation (all pure functions of t)
   bacMesh.position.y = 0.4 + Math.sin(t * 1.3) * 0.12;
-  bacMesh.rotation.z = 0.08 + Math.sin(t * 0.9) * 0.05;
+  bacMesh.rotation.z = 0.04 + Math.sin(t * 0.9) * 0.03;
   bacMesh.rotation.y = Math.sin(t * 0.6) * 0.12;
   const breathe = 1 + Math.sin(t * 2.1) * 0.012; bacMesh.scale.set(breathe, breathe, 1);
   cellMesh.rotation.z = Math.sin(t * 0.25) * 0.035;
@@ -282,6 +309,43 @@ window.renderAt = function (t, override) {
   spores.pts.geometry.attributes.position.needsUpdate = true;
 
   cameraAt(t, override);
+}
+
+// Depth / clipping check over every frame (run by `render.js --test`). Returns failures, empty = pass.
+//  - layers keep strict z order with no overlap: background < midground < hero
+//  - the camera never enters the hero: whenever it is within near-plane distance of the hero's
+//    depth range, it must be clear of the hero's x/y extent
+//  - the camera stays in front of the midground and stays monotonic (pure push-in, never backs up)
+window.__checkDepth = function () {
+  const fails = [], NEAR = camera.near + 0.15, box = new THREE.Box3();
+  const zr = (m) => { box.setFromObject(m); return [box.min.z, box.max.z]; };
+  let prevZ = Infinity, minGap = Infinity, passT = null;
+  const total = Math.ceil(DURATION * FPS);
+  for (let i = 0; i <= total; i++) {
+    const t = i / FPS;
+    updateAt(t);
+    scene.updateMatrixWorld(true);
+    const [bg0, bg1] = zr(bgMesh), [md0, md1] = zr(cellMesh);
+    box.setFromObject(bacMesh); const hb = box.clone();
+    if (!(bg1 < md0 && md1 < hb.min.z)) fails.push(`t=${t.toFixed(2)} layers overlap in z (bg ${bg1.toFixed(2)}, mid ${md0.toFixed(2)}..${md1.toFixed(2)}, hero ${hb.min.z.toFixed(2)})`);
+    const p = camera.position;
+    if (p.z > prevZ + 1e-6) fails.push(`t=${t.toFixed(2)} camera moved backwards (${prevZ.toFixed(3)} -> ${p.z.toFixed(3)})`);
+    prevZ = p.z;
+    if (p.z < md1 + NEAR) fails.push(`t=${t.toFixed(2)} camera reached the midground (z=${p.z.toFixed(2)})`);
+    if (passT === null && p.z < hb.min.z) passT = t;
+    if (p.z > hb.min.z - NEAR && p.z < hb.max.z + NEAR) {
+      const gap = Math.max(p.x - hb.max.x, hb.min.x - p.x, p.y - hb.max.y, hb.min.y - p.y);
+      minGap = Math.min(minGap, gap);
+      if (gap < NEAR) fails.push(`t=${t.toFixed(2)} camera clips the hero (gap ${gap.toFixed(3)})`);
+    }
+  }
+  return { fails: fails.slice(0, 20), failCount: fails.length, frames: total + 1, duration: DURATION,
+           heroPassAt: passT, beforeEnd: passT === null ? null : DURATION - passT, minClearance: minGap };
+};
+
+// ================================================================ frame draw
+window.renderAt = function (t, override) {
+  updateAt(t, override);
   drawCaption(t);
   grain.uniforms.uTime.value = Math.floor(t * 12); // grain refreshes at 12 fps
   composer.render();

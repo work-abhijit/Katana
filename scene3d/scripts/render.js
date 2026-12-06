@@ -78,10 +78,22 @@ async function testFrames(page) {
   fs.mkdirSync(path.join(dir, 'assets'), { recursive: true });
   const assets = await page.evaluate(() => window.__assets || {});
   for (const [k, v] of Object.entries(assets)) fs.writeFileSync(path.join(dir, 'assets', `${k}.png`), Buffer.from(v.split(',')[1], 'base64'));
-  const D = durationFromMetadata(); // shots scale with the video, so short scripts still get an end frame
-  const r = (f) => Number((D * f).toFixed(2));
+  // Depth / clipping check over every frame first: a failing layout should never reach render.
+  const report = await page.evaluate(() => window.__checkDepth ? window.__checkDepth() : null);
+  if (report) {
+    fs.writeFileSync(path.join(dir, 'depth-check.json'), JSON.stringify(report, null, 2));
+    const pass = report.heroPassAt == null ? 'camera holds the hero on the frame edge (no pass)'
+      : `hero passed at ${report.heroPassAt.toFixed(2)}s (${report.beforeEnd.toFixed(2)}s before the end), ` +
+        `min clearance ${report.minClearance.toFixed(3)}`;
+    console.log(`[test] depth check: ${report.frames} frames, ${report.failCount || 0} failures, ${pass}`);
+    if (report.failCount) throw new Error(`Depth check failed (${report.failCount}):\n  ${report.fails.join('\n  ')}`);
+  }
+
+  const D = durationFromMetadata(); // shots scale with the video; the hero pass sits in the last ~2 s
+  const at = (s) => Number(Math.max(0.6, s).toFixed(2));
   const shots = [
-    ['t01_start', 0.6], ['t02_approach', r(0.2)], ['t03_pass', r(0.45)], ['t04_late', r(0.7)], ['t05_end', r(0.96)],
+    ['t01_start', 0.6], ['t02_approach', at(D * 0.25)], ['t03_mid', at(D * 0.55)],
+    ['t04_before_pass', at(D - 2.6)], ['t05_passing', at(D - 1.4)], ['t06_end', at(D - 0.25)],
     ['parallax_camX-1', 5.0, { x: -1.0, z: 8 }], ['parallax_camX+1', 5.0, { x: 1.0, z: 8 }],
   ];
   for (const [name, t, ov] of shots) {

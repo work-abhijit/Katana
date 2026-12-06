@@ -11,25 +11,17 @@ and give a topic, or an area for Groq to pick topics from. Each video is split i
 jobs. Download `bundle-1` (1.zip with every MP4 plus its .txt) from the run page. Details are in
 [Scene3D](#scene3d-cinematic-25d-renders-threejs) below.
 
-## Legacy 2D renderer (local only)
+## Posting (YouTube)
 
-The Python package `katana/` is the earlier flat 2D renderer. It no longer has a workflow but still runs locally.
-Its YouTube upload code (`katana/youtube.py`) is kept for wiring up posting later.
-
-Requirements: Python 3.10+, FFmpeg on your PATH.
+`katana/youtube.py` uploads a finished MP4 as a Short. It isn't wired into the workflow yet.
+It reads the YouTube secrets from the environment and takes the title and script from the `.txt`
+next to the MP4. Uploads are **private** unless you pass `--privacy`.
 
 ```bash
 pip install -r requirements.txt
-export GROQ_API_KEY=...        # optional; a built-in sample script is used without it
-python -m katana run           # render only, writes output/katana_*.mp4
-python -m katana run --area tech
-python -m katana run --publish # also upload to YouTube
+python -m katana.youtube output/<id>/<id>.mp4 --tags science,space            # private
+python -m katana.youtube output/<id>/<id>.mp4 --privacy public
 ```
-
-## Visuals
-
-- With `PIXABAY_API_KEY` set, each scene is cut from a matching stock clip.
-- Without it, Katana generates animated colour backgrounds with a slow zoom and a fresh palette every cut.
 
 ## Secrets
 
@@ -55,6 +47,13 @@ Keep to four to five posts a day. Label AI-generated content as the platforms re
 (background z=-20, midground z=-5, foreground z=2) for real parallax, a sweeping spotlight with
 shadows, bloom and film grain, and a spring-eased camera push-in. Captions are word-synced
 to the voiceover and drawn after post-processing so they stay crisp.
+
+The camera only pushes in, never backs up, with a slight 0.8-unit pan to the right. It slips past
+the foreground hero in the last ~1.3 s, so the midground carries the final beat. Sparse
+midgrounds (rocks, shards, particles) would leave an empty last frame, so there the camera stops
+short and holds the hero on the frame edge. Every `--test` run first checks each frame for depth
+problems (`test/depth-check.json`): layers out of z order, the camera clipping the hero or
+reaching the midground, or the camera moving backwards. Any failure stops the render.
 
 Each scene is driven by a content file (`scene3d/content/<id>.json`: script, voice, title and
 a `visual` spec). **Any topic works:** `scripts/plan.js` asks Groq to write the script, fact-check
