@@ -1,14 +1,20 @@
 # Katana
 
-Katana writes, voices, renders and posts short vertical videos on a schedule, with no one at the keyboard.
+Katana writes, voices and renders short vertical videos with no one at the keyboard.
 
 ```
-Groq (script) -> edge-tts (voice + word timings) -> visuals -> FFmpeg (captions, mix) -> YouTube Shorts
+Groq (script + visual kit) -> edge TTS (voice + word timings) -> Three.js 2.5D scene -> FFmpeg -> MP4
 ```
 
-State is kept in `state.json` so topics don't repeat. A GitHub Actions workflow runs it four times a day.
+**One workflow:** Actions -> *Katana (3D videos)* -> Run workflow. Choose how many videos (1-10),
+and give a topic, or an area for Groq to pick topics from. Each video is split into parallel render
+jobs. Download `bundle-1` (1.zip with every MP4 plus its .txt) from the run page. Details are in
+[Scene3D](#scene3d-cinematic-25d-renders-threejs) below.
 
-## Run it locally
+## Legacy 2D renderer (local only)
+
+The Python package `katana/` is the earlier flat 2D renderer. It no longer has a workflow but still runs locally.
+Its YouTube upload code (`katana/youtube.py`) is kept for wiring up posting later.
 
 Requirements: Python 3.10+, FFmpeg on your PATH.
 
@@ -25,17 +31,12 @@ python -m katana run --publish # also upload to YouTube
 - With `PIXABAY_API_KEY` set, each scene is cut from a matching stock clip.
 - Without it, Katana generates animated colour backgrounds with a slow zoom and a fresh palette every cut.
 
-## Automating it on GitHub
-
-Add these repository secrets (Settings -> Secrets and variables -> Actions):
+## Secrets
 
 | Secret | Needed for |
 |---|---|
-| `GROQ_API_KEY` | AI-written scripts |
-| `PIXABAY_API_KEY` | stock footage (optional) |
-| `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | YouTube uploads |
-
-Scheduled runs publish. To test, open Actions -> Katana -> Run workflow and leave "publish" off: the video is attached to the run as a downloadable artifact and nothing is posted.
+| `GROQ_API_KEY` | AI-written scripts and visual kits (required by the workflow) |
+| `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | YouTube uploads (later) |
 
 ### YouTube setup notes
 
@@ -68,12 +69,16 @@ it in a second pass, and act as art director, picking a kit from the catalogue i
 
 plus a 5-colour palette. Anything outside the catalogue falls back safely.
 
-**On GitHub:** Actions -> *Scene3D (2.5D render)* -> Run workflow. Type a **topic** (e.g. "why
-octopuses have three hearts"), or leave it blank and pick an **area** to let Groq choose. You can
-also fill in **content** to render an existing file such as `bacteria`, which skips Groq. This needs the
-`GROQ_API_KEY` repository secret. Frames are split across parallel jobs and stitched at the end. Download:
-- `scene3d-test-frames` - test frames, a parallax pair and the generated assets
-- `scene3d-video` - the final MP4 plus a .txt with title, script and source
+**On GitHub:** Actions -> *Katana (3D videos)* -> Run workflow.
+- **count**: 1-10 videos, each with a different Groq topic from the chosen **area**.
+- **topic**: one video on exactly that topic (e.g. "why octopuses have three hearts").
+- **content**: re-render an existing file such as `bacteria`, which skips Groq.
+
+This needs the `GROQ_API_KEY` repository secret. Each video's frames are split across parallel jobs
+and stitched at the end. Download:
+- `bundle-1` - **1.zip** with every video of the run (kept for posting later)
+- `scene3d-video-<id>` - one video: the MP4, a .txt with title, script and source, and its content JSON
+- `scene3d-test-<id>` - test frames, a parallax pair and the generated assets
 
 **Locally:**
 ```bash
