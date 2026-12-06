@@ -51,7 +51,7 @@ history topic can use horizon + particles + crystal, a tech topic can use nebula
 ${usedVisuals.length ? `These combinations were used recently; choose a DIFFERENT background/midground/hero combination: ${usedVisuals.join(', ')}` : ''}
 
 Reply with JSON only:
-{"title": "under 60 chars", "topic": "...", "script": ["sentence", "..."], "passCueWord": "...",
+{"title": "under 60 chars", "topic": "...",${trends ? ' "trend": "the trend you picked",' : ''} "script": ["sentence", "..."], "passCueWord": "...",
  "source": "the well-known source or body of evidence for the main claim",
  "visual": {"background": "...", "midground": "...", "hero": "...", "count": 14-30,
             "palette": {"bgDark": "#......", "bgGlow": "#......", "mid": "#......", "hero": "#......", "accent": "#......"}}}`;
