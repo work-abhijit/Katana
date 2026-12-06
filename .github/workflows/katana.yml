@@ -1,0 +1,70 @@
+name: Katana
+
+on:
+  schedule:
+    # 04:00, 08:30, 12:30, 16:30 UTC (about 09:30, 14:00, 18:00, 22:00 IST)
+    - cron: "0 4 * * *"
+    - cron: "30 8 * * *"
+    - cron: "30 12 * * *"
+    - cron: "30 16 * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Upload to YouTube after rendering"
+        type: boolean
+        default: false
+
+concurrency:
+  group: katana
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  make-and-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install FFmpeg and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation
+          pip install -r requirements.txt
+
+      - name: Render (and post, on schedule or when asked)
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.publish }}" = "true" ]; then
+            python -m katana run --publish
+          else
+            python -m katana run
+          fi
+
+      - name: Keep the rendered video when nothing was posted
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish != true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: katana-video
+          path: output/*.mp4
+          retention-days: 3
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "katana-bot"
+          git config user.email "katana-bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "chore: update run state" && git pull --rebase -q && git push)
