@@ -42,11 +42,11 @@ def _extract_json(text: str) -> dict:
     return json.loads(text, strict=False)
 
 
-def write(cfg: Settings, area: str, recent: list[str]) -> dict:
+def write(cfg: Settings, area: str, recent: list[str], angle: str | None = None) -> dict:
     if not cfg.groq_key:
         print("[script] no GROQ_API_KEY, using built-in sample")
         return dict(FALLBACK)
-    prompt = PROMPT.format(area=area, angle=random.choice(TOPIC_AREAS[area]),
+    prompt = PROMPT.format(area=area, angle=angle or random.choice(TOPIC_AREAS[area]),
                            recent=", ".join(recent[-20:]) or "none")
     for attempt in (1, 2, 3):
         try:
