@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>39 Trillion Bacteria - 2.5D</title>
+<style>
+  * { margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "../node_modules/three/build/three.module.js",
+  "three/addons/": "../node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const W = 1080, H = 1920, FPS = 30;
+
+// ------------------------------------------------------------------ helpers
+function rng(seed) { let s = seed; return () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+function makeCanvas(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
+const lerp = (a, b, t) => a + (b - a) * t;
+
+// Closed-form damped spring step response: 0 -> 1, deterministic per frame.
+function spring(t, zeta = 0.8, omega = 1.0) {
+  if (t <= 0) return 0;
+  const wd = omega * Math.sqrt(1 - zeta * zeta);
+  return 1 - Math.exp(-zeta * omega * t) * (Math.cos(wd * t) + (zeta * omega / wd) * Math.sin(wd * t));
+}
+
+// ------------------------------------------------------------ voice timings
+const CONTENT_ID = new URLSearchParams(location.search).get('id') || 'bacteria';
+const content = await (await fetch(`../content/${CONTENT_ID}.json`)).json();
+const meta = await (await fetch(`../output/${CONTENT_ID}/vo/metadata.json`)).json();
+const words = meta.Metadata.filter((m) => m.Type === 'WordBoundary').map((m) => ({
+  t: m.Data.Offset / 1e7,
+  end: (m.Data.Offset + m.Data.Duration) / 1e7,
+  text: m.Data.text.Text,
+}));
+const sentenceStarts = meta.Metadata.filter((m) => m.Type === 'SentenceBoundary').map((m) => m.Data.Offset / 1e7);
+const DURATION = words[words.length - 1].end + 0.9;
+window.__duration = DURATION;
+const cue = (content.passCueWord || '').toLowerCase();
+const cueWord = cue ? words.find((w) => w.text.toLowerCase().startsWith(cue)) : null;
+const T_PASS = cueWord ? cueWord.t : DURATION * 0.25; // camera passes the bacterium on the cue word
+
+// Caption cards: at most 3 words, never spanning two sentences.
+const sentenceOf = (t) => sentenceStarts.filter((s) => s <= t + 0.05).length; // 50 ms tolerance: sentence and first-word offsets differ slightly
+const chunks = [];
+let cur = [];
+words.forEach((w, i) => {
+  if (cur.length && (cur.length === 3 || sentenceOf(w.t) !== sentenceOf(cur[0].t))) { chunks.push(cur); cur = []; }
+  cur.push(w);
+  if (i === words.length - 1) chunks.push(cur);
+});
+chunks.forEach((c, i) => {
+  c.start = c[0].t;
+  c.end = i + 1 < chunks.length ? chunks[i + 1][0].t : c[c.length - 1].end + 0.6;
+  c.words = c.slice();
+});
+
+// ================================================================== ASSETS
+// Phase 1: three 2D image assets drawn procedurally (no external image service).
+
+function paintBackground() {
+  const w = 1024, h = 2048, c = makeCanvas(w, h), g = c.getContext('2d'), r = rng(11);
+  const bg = g.createRadialGradient(512, 980, 30, 512, 980, 1150);
+  bg.addColorStop(0, '#010208'); bg.addColorStop(0.28, '#070a1c'); bg.addColorStop(0.6, '#150a2e'); bg.addColorStop(1, '#2a0c3a');
+  g.fillStyle = bg; g.fillRect(0, 0, w, h);
+  // organic tunnel walls: irregular concentric rings
+  for (let i = 0; i < 16; i++) {
+    const base = 120 + i * 62, pts = 72;
+    g.beginPath();
+    for (let k = 0; k <= pts; k++) {
+      const a = (k / pts) * Math.PI * 2;
+      const rad = base * (1 + 0.07 * Math.sin(a * 3 + i * 1.7) + 0.04 * Math.sin(a * 7 + i) + 0.02 * r());
+      const x = 512 + Math.cos(a) * rad * 0.95, y = 980 + Math.sin(a) * rad * 1.28;
+      k ? g.lineTo(x, y) : g.moveTo(x, y);
+    }
+    g.closePath();
+    g.strokeStyle = `rgba(${140 + i * 4}, ${40 + i * 3}, ${170 - i * 3}, ${0.05 + i * 0.012})`;
+    g.lineWidth = 6 + i * 1.5; g.shadowColor = 'rgba(150,60,200,0.7)'; g.shadowBlur = 30; g.stroke();
+  }
+  g.shadowBlur = 0;
+  // veins
+  for (let i = 0; i < 26; i++) {
+    const a = r() * Math.PI * 2, sx = 512 + Math.cos(a) * 1100, sy = 980 + Math.sin(a) * 1400;
+    g.beginPath(); g.moveTo(sx, sy);
+    g.bezierCurveTo(lerp(sx, 512, 0.35) + (r() - 0.5) * 300, lerp(sy, 980, 0.35) + (r() - 0.5) * 300,
+                    lerp(sx, 512, 0.7) + (r() - 0.5) * 200, lerp(sy, 980, 0.7) + (r() - 0.5) * 200,
+                    512 + (r() - 0.5) * 120, 980 + (r() - 0.5) * 160);
+    g.strokeStyle = `rgba(255, ${50 + r() * 40}, ${100 + r() * 60}, ${0.10 + r() * 0.12})`;
+    g.lineWidth = 3 + r() * 9; g.lineCap = 'round'; g.shadowColor = 'rgba(255,60,120,0.6)'; g.shadowBlur = 18; g.stroke();
+  }
+  g.shadowBlur = 0;
+  // drifting spores
+  for (let i = 0; i < 260; i++) {
+    const x = r() * w, y = r() * h, rad = 1.5 + r() * 5;
+    const gr = g.createRadialGradient(x, y, 0, x, y, rad * 4);
+    const col = r() > 0.5 ? '80,230,255' : '255,90,170';
+    gr.addColorStop(0, `rgba(${col},0.9)`); gr.addColorStop(1, `rgba(${col},0)`);
+    g.fillStyle = gr; g.beginPath(); g.arc(x, y, rad * 4, 0, Math.PI * 2); g.fill();
+  }
+  return c;
+}
+
+function paintCells() {
+  const S = 2048, c = makeCanvas(S, S), g = c.getContext('2d'), r = rng(77);
+  const placed = [];
+  for (let n = 0; n < 400 && placed.length < 26; n++) {
+    const rad = 80 + r() * 150, x = rad + r() * (S - 2 * rad), y = rad + r() * (S - 2 * rad);
+    if (placed.every((p) => Math.hypot(p.x - x, p.y - y) > (p.rad + rad) * 1.05)) placed.push({ x, y, rad });
+  }
+  for (const { x, y, rad } of placed) {
+    const glow = g.createRadialGradient(x, y, rad * 0.8, x, y, rad * 1.7);
+    glow.addColorStop(0, 'rgba(0,170,255,0.20)'); glow.addColorStop(1, 'rgba(0,170,255,0)');
+    g.fillStyle = glow; g.beginPath(); g.arc(x, y, rad * 1.7, 0, Math.PI * 2); g.fill();
+    const body = g.createRadialGradient(x - rad * 0.2, y - rad * 0.2, rad * 0.1, x, y, rad);
+    body.addColorStop(0, 'rgba(20,90,200,0.75)'); body.addColorStop(1, 'rgba(50,190,255,0.55)');
+    g.fillStyle = body; g.beginPath(); g.arc(x, y, rad, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = 'rgba(190,250,255,1)'; g.lineWidth = 12; g.shadowColor = '#3ec8ff'; g.shadowBlur = 44; g.stroke();
+    g.shadowBlur = 0;
+    const nx = x + (r() - 0.5) * rad * 0.35, ny = y + (r() - 0.5) * rad * 0.35, nr = rad * (0.30 + r() * 0.1);
+    const nuc = g.createRadialGradient(nx, ny, 0, nx, ny, nr * 1.6);
+    nuc.addColorStop(0, 'rgba(210,248,255,0.95)'); nuc.addColorStop(0.5, 'rgba(120,210,255,0.6)'); nuc.addColorStop(1, 'rgba(60,150,255,0)');
+    g.fillStyle = nuc; g.beginPath(); g.arc(nx, ny, nr * 1.6, 0, Math.PI * 2); g.fill();
+    for (let k = 0; k < 9; k++) {
+      const a = r() * Math.PI * 2, d = rad * (0.45 + r() * 0.4);
+      g.fillStyle = 'rgba(190,240,255,0.7)'; g.beginPath(); g.arc(x + Math.cos(a) * d, y + Math.sin(a) * d, 4 + r() * 6, 0, Math.PI * 2); g.fill();
+    }
+  }
+  return c;
+}
+
+function capsulePoint(s, L, rr) {
+  const half = L / 2, arc = Math.PI * rr, P = 2 * L + 2 * arc;
+  s = ((s % P) + P) % P;
+  if (s < L) return { x: -half + s, y: -rr, nx: 0, ny: -1 };
+  s -= L;
+  if (s < arc) { const a = -Math.PI / 2 + s / rr; return { x: half + Math.cos(a) * rr, y: Math.sin(a) * rr, nx: Math.cos(a), ny: Math.sin(a) }; }
+  s -= arc;
+  if (s < L) return { x: half - s, y: rr, nx: 0, ny: 1 };
+  s -= L;
+  const a = Math.PI / 2 + s / rr;
+  return { x: -half + Math.cos(a) * rr, y: Math.sin(a) * rr, nx: Math.cos(a), ny: Math.sin(a) };
+}
+
+function paintBacterium() {
+  const w = 1024, h = 1536, c = makeCanvas(w, h), g = c.getContext('2d'), r = rng(303);
+  const L = 480, R = 170, half = L / 2;
+  g.translate(512, 768); g.rotate(-1.28);
+  const bodyPath = () => { g.beginPath(); g.arc(half, 0, R, -Math.PI / 2, Math.PI / 2); g.arc(-half, 0, R, Math.PI / 2, Math.PI * 1.5); g.closePath(); };
+
+  // flagella (behind the body)
+  g.lineCap = 'round';
+  for (let k = 0; k < 3; k++) {
+    const y0 = (k - 1) * 55, phase = k * 1.7;
+    for (let u = 0; u < 1; u += 0.01) {
+      const x0 = -half - R * 0.85 - u * 330, y1 = y0 + Math.sin(u * 9 + phase) * 48 * u;
+      const x1 = -half - R * 0.85 - (u + 0.01) * 330, y2 = y0 + Math.sin((u + 0.01) * 9 + phase) * 48 * (u + 0.01);
+      g.strokeStyle = `rgba(255,${120 + u * 60},40,${0.95 - u * 0.4})`; g.lineWidth = 15 - u * 11;
+      g.beginPath(); g.moveTo(x0, y1); g.lineTo(x1, y2); g.stroke();
+    }
+  }
+  // pili: dense short spikes + a few large horns
+  const P = 2 * L + 2 * Math.PI * R;
+  const spike = (s, len, base, col) => {
+    const p = capsulePoint(s, L, R), tx = -p.ny, ty = p.nx;
+    g.fillStyle = col; g.beginPath();
+    g.moveTo(p.x - tx * base - p.nx * 6, p.y - ty * base - p.ny * 6);
+    g.lineTo(p.x + p.nx * len, p.y + p.ny * len);
+    g.lineTo(p.x + tx * base - p.nx * 6, p.y + ty * base - p.ny * 6);
+    g.closePath(); g.fill();
+  };
+  for (let i = 0; i < 170; i++) spike(r() * P, 28 + r() * 62, 6 + r() * 5, '#8a2a00');
+  for (let i = 0; i < 12; i++) spike((i / 12) * P + r() * 40, 120 + r() * 50, 15, '#5e1800');
+
+  // body
+  g.save(); bodyPath(); g.clip();
+  const gr = g.createLinearGradient(0, -R, 0, R);
+  gr.addColorStop(0, '#5a1000'); gr.addColorStop(0.2, '#c43c00'); gr.addColorStop(0.42, '#ff8e22'); gr.addColorStop(0.7, '#d9540a'); gr.addColorStop(1, '#4d0f00');
+  g.fillStyle = gr; g.fillRect(-half - R, -R, L + 2 * R, 2 * R);
+  for (let i = 0; i < 46; i++) {
+    const x = (r() - 0.5) * (L + R), y = (r() - 0.5) * 2 * R, rad = 14 + r() * 38;
+    const bl = g.createRadialGradient(x, y, 0, x, y, rad);
+    bl.addColorStop(0, r() > 0.5 ? 'rgba(90,20,0,0.45)' : 'rgba(255,170,60,0.35)'); bl.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = bl; g.beginPath(); g.arc(x, y, rad, 0, Math.PI * 2); g.fill();
+  }
+  for (let i = 0; i < 1600; i++) {
+    g.fillStyle = r() > 0.5 ? 'rgba(70,14,0,0.35)' : 'rgba(255,190,90,0.30)';
+    g.beginPath(); g.arc((r() - 0.5) * (L + 2 * R), (r() - 0.5) * 2 * R, 1.5 + r() * 3.5, 0, Math.PI * 2); g.fill();
+  }
+  // nucleoid tangle
+  g.strokeStyle = 'rgba(120,28,0,0.55)'; g.lineWidth = 7;
+  for (let k = 0; k < 6; k++) {
+    g.beginPath();
+    for (let u = 0; u <= 1; u += 0.02) {
+      const x = -half * 0.6 + u * half * 1.2, y = Math.sin(u * 14 + k) * R * 0.45 + (k - 3) * 14;
+      u ? g.lineTo(x, y) : g.moveTo(x, y);
+    }
+    g.stroke();
+  }
+  const hl = g.createRadialGradient(-half * 0.2, -R * 0.55, 5, -half * 0.2, -R * 0.55, R * 1.2);
+  hl.addColorStop(0, 'rgba(255,240,200,0.55)'); hl.addColorStop(1, 'rgba(255,240,200,0)');
+  g.fillStyle = hl; g.fillRect(-half - R, -R, L + 2 * R, 2 * R);
+  g.restore();
+  bodyPath(); g.strokeStyle = '#2a0800'; g.lineWidth = 16; g.stroke();
+  bodyPath(); g.strokeStyle = 'rgba(255,205,130,0.55)'; g.lineWidth = 5; g.stroke();
+
+  // menacing slit eyes near the leading cap
+  for (const ey of [-62, 62]) {
+    g.save(); g.translate(half + 20, ey); g.rotate(ey < 0 ? 0.5 : -0.5);
+    g.shadowColor = '#ffd23a'; g.shadowBlur = 26;
+    g.fillStyle = '#ffe36a'; g.beginPath(); g.moveTo(-48, 0); g.lineTo(0, -15); g.lineTo(48, 0); g.lineTo(0, 11); g.closePath(); g.fill();
+    g.shadowBlur = 0; g.strokeStyle = '#2a0800'; g.lineWidth = 7; g.stroke();
+    g.fillStyle = '#1a0500'; g.beginPath(); g.ellipse(6, -1, 7, 11, 0, 0, Math.PI * 2); g.fill();
+    g.restore();
+  }
+  return c;
+}
+
+const bgCanvas = paintBackground(), cellCanvas = paintCells(), bacCanvas = paintBacterium();
+window.__assets = { background: bgCanvas.toDataURL('image/png'), cells: cellCanvas.toDataURL('image/png'), bacterium: bacCanvas.toDataURL('image/png') };
+
+function tex(canvas) {
+  const t = new THREE.CanvasTexture(canvas);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter;
+  return t;
+}
+
+// ================================================================ RENDERER
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+} catch (e) {
+  window.__error = 'WebGL unavailable: ' + e.message;
+  throw e;
+}
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; // applied once, in OutputPass
+renderer.toneMappingExposure = 0.85;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFShadowMap;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x02030a);
+const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 120);
+scene.add(camera);
+
+// ============================================================== Phase 2: staging
+// Strict depth: background z=-20, human cells z=-5, orange bacterium z=2.
+const bgMesh = new THREE.Mesh(new THREE.PlaneGeometry(40, 70), new THREE.MeshBasicMaterial({ map: tex(bgCanvas), fog: false }));
+bgMesh.position.set(0, 0, -20);
+scene.add(bgMesh);
+
+const cellMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(22, 22),
+  new THREE.MeshStandardMaterial({
+    map: tex(cellCanvas), emissiveMap: tex(cellCanvas), emissive: 0xffffff, emissiveIntensity: 0.36,
+    roughness: 0.9, metalness: 0, transparent: true, alphaTest: 0.02, depthWrite: false,
+  })
+);
+cellMesh.position.set(0.5, 0, -5);
+cellMesh.receiveShadow = true;
+scene.add(cellMesh);
+
+const bacMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(4.6, 6.9),
+  new THREE.MeshStandardMaterial({ map: tex(bacCanvas), roughness: 0.55, metalness: 0.05, alphaTest: 0.5, side: THREE.DoubleSide })
+);
+bacMesh.position.set(-1.2, 0.4, 2);
+bacMesh.castShadow = true;
+scene.add(bacMesh);
+
+// 3D floating spores for extra parallax layers between z=-15 and z=9
+const spores = (() => {
+  const r = rng(5), n = 320, pos = new Float32Array(n * 3), base = new Float32Array(n * 3), ph = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    base[i * 3] = (r() - 0.5) * 16; base[i * 3 + 1] = (r() - 0.5) * 24; base[i * 3 + 2] = -15 + r() * 24; ph[i] = r() * 6.28;
+  }
+  pos.set(base);
+  const dot = makeCanvas(64, 64), dg = dot.getContext('2d');
+  const grd = dg.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grd.addColorStop(0, 'rgba(255,255,255,1)'); grd.addColorStop(1, 'rgba(255,255,255,0)');
+  dg.fillStyle = grd; dg.fillRect(0, 0, 64, 64);
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.16, map: new THREE.CanvasTexture(dot), color: 0x66e0ff, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true }));
+  scene.add(pts);
+  return { pts, base, ph, n };
+})();
+
+// ===================================================== Phase 3: lights/shaders
+scene.add(new THREE.HemisphereLight(0x3a2a7a, 0x05060f, 0.30));
+const rim = new THREE.PointLight(0xff7a1a, 14, 14, 2);
+rim.position.set(-3, 3, 5);
+scene.add(rim);
+
+const spot = new THREE.SpotLight(0xffe2c0, 680, 0, 0.5, 0.65, 2);
+spot.castShadow = true;
+spot.shadow.mapSize.set(2048, 2048);
+spot.shadow.camera.near = 4; spot.shadow.camera.far = 40;
+spot.shadow.bias = -0.0004; spot.shadow.radius = 5;
+spot.target = bacMesh;
+scene.add(spot);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.42, 0.5, 0.75));
+const grain = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uAmount: { value: 0.035 }, uVig: { value: 0.35 } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+  fragmentShader: `
+    uniform sampler2D tDiffuse; uniform float uTime, uAmount, uVig; varying vec2 vUv;
+    float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uTime*0.37) * 43758.5453); }
+    void main(){
+      vec4 c = texture2D(tDiffuse, vUv);
+      float n = hash(floor(vUv * vec2(540.0, 960.0))) - 0.5; // 2px grain: film look, far smaller files
+      c.rgb += n * uAmount;
+      float d = distance(vUv, vec2(0.5)); c.rgb *= 1.0 - uVig * smoothstep(0.35, 0.85, d);
+      gl_FragColor = c;
+    }`,
+});
+composer.addPass(grain);
+composer.addPass(new OutputPass());
+
+// ============================================ captions on a transparent plane
+const capCanvas = makeCanvas(1080, 420), capCtx = capCanvas.getContext('2d');
+const capTex = new THREE.CanvasTexture(capCanvas); capTex.colorSpace = THREE.SRGBColorSpace;
+const capMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(1.5, 1.5 * 420 / 1080),
+  new THREE.MeshBasicMaterial({ map: capTex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false })
+);
+capMesh.renderOrder = 999;
+capMesh.position.set(0, -0.78, -4);
+// Overlay scene: its own camera at the origin, so the caption plane stays in front of the
+// push-in camera at all times, and it is drawn after bloom/grain so text never gets a glow halo.
+const capScene = new THREE.Scene();
+const capCam = new THREE.PerspectiveCamera(40, W / H, 0.1, 20);
+capScene.add(capCam);
+capCam.add(capMesh);
+
+function drawCaption(t) {
+  const ctx = capCtx, MAXW = 980, FONT = (px) => `900 ${px}px "Arial Black", Arial, sans-serif`;
+  ctx.clearRect(0, 0, 1080, 420);
+  const chunk = chunks.find((c) => t >= c.start && t <= c.end);
+  if (!chunk) { capTex.needsUpdate = true; return; }
+  const label = chunk.words.map((w) => w.text.toUpperCase());
+  const widthOf = (idx, px) => { ctx.font = FONT(px); return idx.reduce((s, k) => s + ctx.measureText(label[k]).width, 0) + ctx.measureText(' ').width * (idx.length - 1); };
+  const all = label.map((_, k) => k);
+  // one line if it fits at >= 84px, otherwise two balanced lines
+  let lines = [all], size = 128;
+  while (widthOf(all, size) > MAXW && size > 84) size -= 4;
+  if (widthOf(all, size) > MAXW && label.length > 1) {
+    let best = 1, bestDiff = Infinity;
+    for (let k = 1; k < label.length; k++) {
+      const d = Math.abs(widthOf(all.slice(0, k), 100) - widthOf(all.slice(k), 100));
+      if (d < bestDiff) { bestDiff = d; best = k; }
+    }
+    lines = [all.slice(0, best), all.slice(best)];
+    size = 120;
+    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 48) size -= 4;
+  }
+  ctx.font = FONT(size); ctx.textBaseline = 'middle'; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  const gap = ctx.measureText(' ').width, lineH = size * 1.12;
+  lines.forEach((idxs, li) => {
+    const y = 210 + (li - (lines.length - 1) / 2) * lineH;
+    let x = (1080 - widthOf(idxs, size)) / 2;
+    ctx.font = FONT(size);
+    for (const k of idxs) {
+      const w = chunk.words[k], wd = ctx.measureText(label[k]).width;
+      const active = t >= w.t && t <= w.end + 0.08;
+      const pop = active ? 1 + 0.08 * Math.max(0, 1 - (t - w.t) / 0.12) : 1;
+      ctx.save(); ctx.translate(x + wd / 2, y); ctx.scale(pop, pop);
+      ctx.lineWidth = size * 0.17; ctx.strokeStyle = '#05030a'; ctx.strokeText(label[k], 0, 0);
+      ctx.fillStyle = active ? '#ffd23f' : '#f2f2f2'; ctx.fillText(label[k], 0, 0);
+      ctx.restore();
+      x += wd + gap;
+    }
+  });
+  capTex.needsUpdate = true;
+}
+
+// ============================================= Phase 4: shot director (camera)
+function cameraAt(t, override) {
+  const s1 = spring(t - 0.15, 0.85, 1.0);          // approach: bacterium fills the frame
+  const s2 = spring(t - T_PASS, 0.80, 0.85);       // push past it, toward the human cells
+  const sx = spring(t - T_PASS, 0.82, 0.75);       // lateral drift so we slip beside it
+  let z = lerp(14, 7, s1) + (0.6 - 7) * s2 - 0.04 * Math.max(0, t - T_PASS - 3);
+  let x = 2.0 * sx;
+  let y = 0.25 * s2 + Math.sin(t * 0.7) * 0.05;
+  if (override) { if (override.x !== undefined) x = override.x; if (override.z !== undefined) z = override.z; }
+  camera.position.set(x, y, z);
+  camera.lookAt(x * 0.35 - 0.5 * s2, 0.1, -8);
+  camera.rotation.z = 0.035 * Math.sin(t * 0.45);   // slow handheld roll
+}
+
+// ================================================================ frame draw
+window.renderAt = function (t, override) {
+  // alive-feel animation (all pure functions of t)
+  bacMesh.position.y = 0.4 + Math.sin(t * 1.3) * 0.12;
+  bacMesh.rotation.z = 0.08 + Math.sin(t * 0.9) * 0.05;
+  bacMesh.rotation.y = Math.sin(t * 0.6) * 0.12;
+  const breathe = 1 + Math.sin(t * 2.1) * 0.012; bacMesh.scale.set(breathe, breathe, 1);
+  cellMesh.rotation.z = Math.sin(t * 0.25) * 0.035;
+  cellMesh.position.x = 0.5 + Math.sin(t * 0.3) * 0.25;
+
+  // spotlight sweeps across the bacterium so its shadow slides over the cells
+  spot.position.set(Math.sin(t * 0.55) * 6.5, 6.5, 13);
+  spot.target.updateMatrixWorld();
+
+  const arr = spores.pts.geometry.attributes.position.array;
+  for (let i = 0; i < spores.n; i++) {
+    arr[i * 3] = spores.base[i * 3] + Math.sin(t * 0.4 + spores.ph[i]) * 0.5;
+    arr[i * 3 + 1] = spores.base[i * 3 + 1] + Math.sin(t * 0.3 + spores.ph[i] * 1.7) * 0.7 + t * 0.12;
+    if (arr[i * 3 + 1] > 12) arr[i * 3 + 1] -= 24;
+    arr[i * 3 + 2] = spores.base[i * 3 + 2];
+  }
+  spores.pts.geometry.attributes.position.needsUpdate = true;
+
+  cameraAt(t, override);
+  drawCaption(t);
+  grain.uniforms.uTime.value = Math.floor(t * 12); // grain refreshes at 12 fps
+  composer.render();
+  renderer.autoClear = false;
+  renderer.clearDepth();
+  renderer.render(capScene, capCam);
+  renderer.autoClear = true;
+};
+window.renderFrame = (i) => window.renderAt(i / FPS);
+window.__ready = true;
+</script>
+</body>
+</html>

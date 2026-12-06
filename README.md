@@ -47,3 +47,26 @@ Scheduled runs publish. To test, open Actions -> Katana -> Run workflow and leav
 ## Limits
 
 Keep to four to five posts a day. Label AI-generated content as the platforms require.
+
+## Scene3D: cinematic 2.5D renders (Three.js)
+
+`scene3d/` renders a physical 3D scene: three image layers on planes at different depths
+(background z=-20, midground z=-5, foreground z=2) for real parallax, a sweeping spotlight with
+shadows, bloom and film grain, and a spring-eased camera push-in. Captions are word-synced
+to the voiceover and drawn after post-processing so they stay crisp.
+
+Each scene is driven by a content file (`scene3d/content/<id>.json`: script, voice, title).
+
+**On GitHub:** Actions -> *Scene3D (2.5D render)* -> Run workflow (content `bacteria`, chunks `6`).
+Frames are split across parallel jobs and stitched at the end. Download:
+- `scene3d-test-frames` - test frames, a parallax pair and the generated assets
+- `scene3d-video` - the final MP4 plus a .txt with title, script and source
+
+**Locally:**
+```bash
+cd scene3d && npm ci
+node scripts/voice.js --content bacteria
+SCENE_CHROME_CHANNEL=chrome node scripts/render.js --content bacteria --test   # check frames first
+SCENE_CHROME_CHANNEL=chrome node scripts/render.js --content bacteria          # all frames
+node scripts/render.js --content bacteria --encode                              # -> output/bacteria/bacteria.mp4
+```

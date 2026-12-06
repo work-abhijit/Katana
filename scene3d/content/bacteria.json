@@ -1,0 +1,17 @@
+{
+  "id": "bacteria",
+  "scene": "bacteria.html",
+  "title": "You are outnumbered by bacteria",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "passCueWord": "own",
+  "source": "Sender, Fuchs & Milo (2016), PLOS Biology: ~3.8-3.9e13 bacteria vs ~3.0e13 human cells for a 70 kg reference man. Verify before posting.",
+  "script": [
+    "Your body carries about thirty-nine trillion bacteria.",
+    "Your own cells? Only about thirty trillion.",
+    "So you're technically outnumbered, by roughly one point three to one.",
+    "Most of them live in your gut, and they're not invaders.",
+    "They help you digest food and train your immune system."
+  ]
+}

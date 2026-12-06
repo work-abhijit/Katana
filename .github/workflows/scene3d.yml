@@ -1,0 +1,152 @@
+name: Scene3D (2.5D render)
+
+# Renders a Three.js 2.5D scene (scene3d/) on GitHub's machines. Every frame is a pure
+# function of time, so the frames are split across parallel jobs and stitched at the end.
+on:
+  workflow_dispatch:
+    inputs:
+      content:
+        description: "Content file in scene3d/content, without .json"
+        type: string
+        default: bacteria
+      chunks:
+        description: "Parallel render jobs (1-10)"
+        type: number
+        default: 6
+
+permissions:
+  contents: read
+
+env:
+  CONTENT: ${{ inputs.content }}
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      slots: ${{ steps.plan.outputs.slots }}
+      chunks: ${{ steps.plan.outputs.chunks }}
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate inputs and plan chunks
+        id: plan
+        run: |
+          [[ "$CONTENT" =~ ^[a-z0-9_-]+$ ]] || { echo "Invalid content name"; exit 1; }
+          [ -f "content/$CONTENT.json" ] || { echo "content/$CONTENT.json not found"; exit 1; }
+          n="${{ inputs.chunks }}"; [ -z "$n" ] && n=6
+          [ "$n" -lt 1 ] && n=1; [ "$n" -gt 10 ] && n=10
+          echo "chunks=$n" >> "$GITHUB_OUTPUT"
+          echo "slots=$(seq 0 $((n-1)) | jq -cs .)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - name: Voiceover + word timings
+        run: node scripts/voice.js --content "$CONTENT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-vo
+          path: scene3d/output/${{ inputs.content }}/vo
+          retention-days: 1
+
+  test:
+    needs: voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: scene3d-vo
+          path: scene3d/output/${{ inputs.content }}/vo
+      - name: Headless test frames (timeline + parallax pair + assets)
+        run: node scripts/render.js --content "$CONTENT" --test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-test-frames
+          path: scene3d/output/${{ inputs.content }}/test
+          retention-days: 7
+
+  render:
+    needs: voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: true
+      matrix:
+        chunk: ${{ fromJSON(needs.voice.outputs.slots) }}
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: scene3d-vo
+          path: scene3d/output/${{ inputs.content }}/vo
+      - name: Render frame chunk ${{ matrix.chunk }}
+        run: node scripts/render.js --content "$CONTENT" --chunk ${{ matrix.chunk }} --chunks ${{ needs.voice.outputs.chunks }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-frames-${{ matrix.chunk }}
+          path: scene3d/output/${{ inputs.content }}/frames
+          retention-days: 1
+
+  encode:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: scene3d-vo
+          path: scene3d/output/${{ inputs.content }}/vo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: scene3d-frames-*
+          path: scene3d/output/${{ inputs.content }}/frames
+          merge-multiple: true
+      - name: Stitch frames + voice into MP4
+        run: node scripts/render.js --content "$CONTENT" --encode
+      # The MP4 and its .txt (title, script, source) are kept for later posting.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-video
+          path: |
+            scene3d/output/${{ inputs.content }}/${{ inputs.content }}.mp4
+            scene3d/output/${{ inputs.content }}/${{ inputs.content }}.txt
+          if-no-files-found: error
+          retention-days: 7
