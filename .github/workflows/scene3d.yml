@@ -41,7 +41,7 @@ permissions:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40   # 10 videos on Groq's free tier (8000 tokens/min) take a few minutes of waiting
     outputs:
       ids: ${{ steps.pick.outputs.ids }}
       slots: ${{ steps.chunks.outputs.slots }}
@@ -90,10 +90,14 @@ jobs:
               [ -n "$new" ] && ids+=("$(basename "$new" .json)")
             done
           fi
-          [ ${#ids[@]} -gt 0 ] || { echo "No video could be planned"; exit 1; }
-          for id in "${ids[@]}"; do node scripts/voice.js --content "$id"; done
-          echo "ids=$(printf '%s\n' "${ids[@]}" | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
-          echo "Planned: ${ids[*]}"
+          # A video whose voiceover still fails after retries is dropped; the rest carry on.
+          ok=()
+          for id in "${ids[@]}"; do
+            if node scripts/voice.js --content "$id"; then ok+=("$id"); else echo "::warning::voiceover failed, skipping $id"; fi
+          done
+          [ ${#ok[@]} -gt 0 ] || { echo "No video could be planned"; exit 1; }
+          echo "ids=$(printf '%s\n' "${ok[@]}" | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+          echo "Planned ${#ok[@]} video(s): ${ok[*]}"
       # Carries each content JSON (script + visual spec) and its voiceover to the later jobs.
       - uses: actions/upload-artifact@v4
         with:

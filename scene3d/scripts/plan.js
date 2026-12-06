@@ -45,32 +45,55 @@ Reply with JSON only:
 
 const CHECK_PROMPT = (script) => `Fact-check this short video script. Flag any claim that is false, exaggerated,
 disputed, or a number that is wrong or not well established. Then return a corrected script that keeps the same
-structure (same number of sentences, similar length), removing or softening anything doubtful.
+structure (same number of sentences), removing or softening anything doubtful. Removing a doubtful
+detail is better than adding qualifiers. Keep it 40-55 words total, short punchy spoken sentences,
+the first sentence still a hook of at most 10 words, numbers spelled as words.
 
 SCRIPT:
 ${script.map((s, i) => `${i + 1}. ${s}`).join('\n')}
 
 Reply with JSON only: {"issues": ["..."], "script": ["sentence", "..."]}`;
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Free Groq tier: 8000 tokens/minute. Keep reasoning short, and on 429 wait as long as Groq asks.
+let extras = { reasoning_effort: 'low', response_format: { type: 'json_object' }, max_completion_tokens: 1500 };
 async function groq(prompt, temperature) {
   const key = process.env.GROQ_API_KEY;
   if (!key) throw new Error('GROQ_API_KEY is not set');
-  for (let attempt = 1; attempt <= 3; attempt++) {
+  const ATTEMPTS = 6;
+  for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
+    let wait = 5000 * attempt;
     try {
       const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
         method: 'POST',
         headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: MODEL, temperature, messages: [{ role: 'user', content: prompt }] }),
+        body: JSON.stringify({ model: MODEL, temperature, ...extras, messages: [{ role: 'user', content: prompt }] }),
       });
-      if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
+      if (!res.ok) {
+        const body = await res.text();
+        if (res.status === 429) {
+          const hinted = Number(res.headers.get('retry-after')) * 1000 || Number((body.match(/try again in ([\d.]+)s/) || [])[1]) * 1000;
+          wait = Math.min(65000, (hinted || 20000) + 1500);
+        } else if (res.status === 400 && Object.keys(extras).length) {
+          console.error('[plan] Groq rejected optional parameters; retrying without them');
+          extras = {}; wait = 0;
+        }
+        throw new Error(`HTTP ${res.status}: ${body.slice(0, 160)}`);
+      }
       const text = (await res.json()).choices[0].message.content.trim().replace(/^```(?:json)?|```$/gm, '').trim();
       return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
     } catch (e) {
       console.error(`[plan] Groq attempt ${attempt} failed: ${e.message}`);
-      if (attempt === 3) throw e;
+      if (attempt === ATTEMPTS) throw e;
+      if (wait) { console.error(`[plan] waiting ${(wait / 1000).toFixed(0)}s`); await sleep(wait); }
     }
   }
 }
+
+// Unicode dashes/quotes from the model -> plain text that TTS and the caption font handle well.
+const clean = (s) => String(s).replace(/\s*[–—]\s*/g, ', ').replace(/[‐-‒−]/g, '-')
+  .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'scene';
 
@@ -85,6 +108,8 @@ async function main() {
 
   const check = await groq(CHECK_PROMPT(plan.script), 0.1);
   if (Array.isArray(check.script) && check.script.length >= 2) plan.script = check.script;
+  plan.script = plan.script.map(clean).filter(Boolean);
+  plan.title = clean(plan.title || '');
   const issues = Array.isArray(check.issues) ? check.issues : [];
   console.log(`[plan] fact-check: ${issues.length ? issues.join(' | ') : 'no issues raised'}`);
 
