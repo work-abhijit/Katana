@@ -3,6 +3,7 @@
 //
 //   GROQ_API_KEY=... node scripts/plan.js --topic "why octopuses have three hearts"
 //   GROQ_API_KEY=... node scripts/plan.js --area space        # Groq picks a topic in that area
+//   GROQ_API_KEY=... node scripts/plan.js --area trending     # a science angle on a Google trend
 const fs = require('fs');
 const path = require('path');
 
@@ -17,8 +18,18 @@ const HEROES = ['bacterium', 'virus', 'planet', 'atom', 'crystal', 'dna'];
 // AndrewMultilingual drops the TTS stream on GitHub runners far more than the others, so it's not in the rotation.
 const VOICES = ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-EmmaMultilingualNeural', 'en-US-BrianMultilingualNeural'];
 
-const PLAN_PROMPT = (topic, area, recent, usedVisuals) => `You are the writer and art director of a 15-20 second vertical science/curiosity short.
-${topic ? `Topic: ${topic}` : `Pick ONE surprising, well-established topic in the area: ${area}. Avoid: ${recent || 'none'}.`}
+const TREND_RULES = (trends, recent) => `Today's trending searches (with a news headline each):
+${trends}
+Pick the ONE trend that leads most naturally to a surprising, well-established science or
+curiosity fact (the science behind the weather, a sport, a machine, an animal, a place...).
+Never pick politics, crime, deaths, disasters, private people, celebrity gossip or medical advice.
+The script must not report the news itself (it may be wrong or change); open with the trend as
+the hook, then explain the evergreen fact behind it. Avoid: ${recent || 'none'}.
+Add "trend": the exact trend you picked.`;
+
+const PLAN_PROMPT = (topic, area, recent, usedVisuals, trends) => `You are the writer and art director of a 15-20 second vertical science/curiosity short.
+${topic ? `Topic: ${topic}` : trends ? TREND_RULES(trends, recent)
+    : `Pick ONE surprising, well-established topic in the area: ${area}. Avoid: ${recent || 'none'}.`}
 
 SCRIPT rules:
 - 4 or 5 short sentences, 40-55 words total. Spoken, contractions, no emojis.
@@ -57,6 +68,27 @@ ${script.map((s, i) => `${i + 1}. ${s}`).join('\n')}
 Reply with JSON only: {"issues": ["..."], "script": ["sentence", "..."]}`;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Google Trends daily RSS (no key). Returns "- trend: headline" lines, or '' if it can't be read.
+async function fetchTrends(geo) {
+  try {
+    const res = await fetch(`https://trends.google.com/trending/rss?geo=${encodeURIComponent(geo)}`,
+      { signal: AbortSignal.timeout(15000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const xml = await res.text();
+    const unesc = (s) => s.replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"');
+    const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => {
+      const title = (it.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
+      const news = (it.match(/<ht:news_item_title>([^<]*)<\/ht:news_item_title>/) || [])[1] || '';
+      return title && `- ${unesc(title)}${news ? `: ${unesc(news)}` : ''}`;
+    }).filter(Boolean).slice(0, 20);
+    console.log(`[plan] ${items.length} trends from Google Trends (${geo})`);
+    return items.join('\n');
+  } catch (e) {
+    console.error(`[plan] could not read Google Trends (${e.message}); falling back to a science topic`);
+    return '';
+  }
+}
 
 // Free Groq tier: 8000 tokens/minute. Keep reasoning short, and on 429 wait as long as Groq asks.
 let extras = { reasoning_effort: 'low', response_format: { type: 'json_object' }, max_completion_tokens: 1500 };
@@ -108,7 +140,10 @@ async function main() {
   const visFile = path.join(ROOT, 'content', '.recent-visuals.json');
   const usedVisuals = fs.existsSync(visFile) ? JSON.parse(fs.readFileSync(visFile, 'utf8')) : [];
 
-  const plan = await groq(PLAN_PROMPT(topic, area, recent.slice(-20).join('; '), usedVisuals.slice(-8)), 0.9);
+  const trends = !topic && area === 'trending' ? await fetchTrends(process.env.KATANA_TRENDS_GEO || 'US') : '';
+  const plan = await groq(PLAN_PROMPT(topic, area === 'trending' && !trends ? 'science' : area,
+    recent.slice(-20).join('; '), usedVisuals.slice(-8), trends), 0.9);
+  if (plan.trend) console.log(`[plan] trend picked: ${plan.trend}`);
   if (!Array.isArray(plan.script) || plan.script.length < 2) throw new Error('Groq returned no usable script');
 
   const check = await groq(CHECK_PROMPT(plan.script), 0.1);
@@ -142,7 +177,7 @@ async function main() {
     id, scene: 'engine.html', title: String(plan.title || '').slice(0, 90), topic: plan.topic || topic,
     voice: VOICES[Math.floor(Math.random() * VOICES.length)], rate: '+4%', pitch: '+0Hz',
     passCueWord: cueOk ? plan.passCueWord : '', seed: Math.floor(Math.random() * 1e6),
-    source: plan.source || '', factCheckIssues: issues, script: plan.script, visual,
+    source: plan.source || '', trend: plan.trend || '', factCheckIssues: issues, script: plan.script, visual,
   };
   fs.writeFileSync(path.join(ROOT, 'content', `${id}.json`), JSON.stringify(content, null, 2));
   fs.writeFileSync(recentFile, JSON.stringify([...recent, content.title].slice(-60)));

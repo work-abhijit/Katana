@@ -22,10 +22,10 @@ on:
         type: string
         default: ""
       area:
-        description: "Area Groq picks topics from when the topic is blank"
+        description: "Area Groq picks topics from when the topic is blank (trending = today's Google Trends)"
         type: choice
         default: science
-        options: [science, space, human body, animals, ocean, technology, history, physics, psychology, earth]
+        options: [trending, science, space, human body, animals, ocean, technology, history, physics, psychology, earth]
       content:
         description: "Optional: render an existing scene3d/content file instead (e.g. bacteria). Skips Groq."
         type: string
