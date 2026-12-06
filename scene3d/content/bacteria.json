@@ -1,6 +1,6 @@
 {
   "id": "bacteria",
-  "scene": "bacteria.html",
+  "scene": "engine.html",
   "title": "You are outnumbered by bacteria",
   "voice": "en-US-ChristopherNeural",
   "rate": "+4%",
@@ -13,5 +13,18 @@
     "So you're technically outnumbered, by roughly one point three to one.",
     "Most of them live in your gut, and they're not invaders.",
     "They help you digest food and train your immune system."
-  ]
+  ],
+  "visual": {
+    "background": "tunnel",
+    "midground": "cells",
+    "hero": "bacterium",
+    "count": 26,
+    "palette": {
+      "bgDark": "#150a2e",
+      "bgGlow": "#2a0c3a",
+      "mid": "#3ec8ff",
+      "hero": "#ff8a1e",
+      "accent": "#ff3c78"
+    }
+  }
 }

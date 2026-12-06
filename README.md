@@ -55,16 +55,30 @@ Keep to four to five posts a day. Label AI-generated content as the platforms re
 shadows, bloom and film grain, and a spring-eased camera push-in. Captions are word-synced
 to the voiceover and drawn after post-processing so they stay crisp.
 
-Each scene is driven by a content file (`scene3d/content/<id>.json`: script, voice, title).
+Each scene is driven by a content file (`scene3d/content/<id>.json`: script, voice, title and
+a `visual` spec). **Any topic works:** `scripts/plan.js` asks Groq to write the script, fact-check
+it in a second pass, and act as art director, picking a kit from the catalogue in
+`scenes/painters.js` that the procedural painters then draw:
 
-**On GitHub:** Actions -> *Scene3D (2.5D render)* -> Run workflow (content `bacteria`, chunks `6`).
-Frames are split across parallel jobs and stitched at the end. Download:
+| layer | options |
+|---|---|
+| background | tunnel, nebula, deep_ocean, circuit, horizon |
+| midground | cells, bubbles, shards, rocks, hexgrid, particles |
+| hero | bacterium, virus, planet, atom, crystal, dna |
+
+plus a 5-colour palette. Anything outside the catalogue falls back safely.
+
+**On GitHub:** Actions -> *Scene3D (2.5D render)* -> Run workflow. Type a **topic** (e.g. "why
+octopuses have three hearts"), or leave it blank and pick an **area** to let Groq choose. You can
+also fill in **content** to render an existing file such as `bacteria`, which skips Groq. This needs the
+`GROQ_API_KEY` repository secret. Frames are split across parallel jobs and stitched at the end. Download:
 - `scene3d-test-frames` - test frames, a parallax pair and the generated assets
 - `scene3d-video` - the final MP4 plus a .txt with title, script and source
 
 **Locally:**
 ```bash
 cd scene3d && npm ci
+GROQ_API_KEY=... node scripts/plan.js --topic "why octopuses have three hearts"   # -> content/<id>.json
 node scripts/voice.js --content bacteria
 SCENE_CHROME_CHANNEL=chrome node scripts/render.js --content bacteria --test   # check frames first
 SCENE_CHROME_CHANNEL=chrome node scripts/render.js --content bacteria          # all frames

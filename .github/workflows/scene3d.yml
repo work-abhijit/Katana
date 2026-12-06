@@ -1,14 +1,26 @@
 name: Scene3D (2.5D render)
 
-# Renders a Three.js 2.5D scene (scene3d/) on GitHub's machines. Every frame is a pure
-# function of time, so the frames are split across parallel jobs and stitched at the end.
+# Renders a Three.js 2.5D short on GitHub's machines.
+#  1. plan:   Groq writes the script + picks the visual kit for any topic (or use an existing content file)
+#  2. voice:  edge TTS voiceover + word timings
+#  3. render: every frame is a pure function of time, so frames are split across parallel jobs
+#  4. encode: stitch frames + voice into the MP4
 on:
   workflow_dispatch:
     inputs:
-      content:
-        description: "Content file in scene3d/content, without .json"
+      topic:
+        description: "Topic for Groq to write about (blank = Groq picks one in the area below)"
         type: string
-        default: bacteria
+        default: ""
+      area:
+        description: "Area Groq picks a topic from when the topic is blank"
+        type: choice
+        default: science
+        options: [science, space, human body, animals, ocean, technology, history, physics, psychology, earth]
+      content:
+        description: "Optional: render an existing scene3d/content file instead (e.g. bacteria). Skips Groq."
+        type: string
+        default: ""
       chunks:
         description: "Parallel render jobs (1-10)"
         type: number
@@ -17,26 +29,22 @@ on:
 permissions:
   contents: read
 
-env:
-  CONTENT: ${{ inputs.content }}
-
 jobs:
   voice:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
-      slots: ${{ steps.plan.outputs.slots }}
-      chunks: ${{ steps.plan.outputs.chunks }}
+      id: ${{ steps.pick.outputs.id }}
+      slots: ${{ steps.chunks.outputs.slots }}
+      chunks: ${{ steps.chunks.outputs.chunks }}
     defaults:
       run:
         working-directory: scene3d
     steps:
       - uses: actions/checkout@v4
-      - name: Validate inputs and plan chunks
-        id: plan
+      - name: Plan chunks
+        id: chunks
         run: |
-          [[ "$CONTENT" =~ ^[a-z0-9_-]+$ ]] || { echo "Invalid content name"; exit 1; }
-          [ -f "content/$CONTENT.json" ] || { echo "content/$CONTENT.json not found"; exit 1; }
           n="${{ inputs.chunks }}"; [ -z "$n" ] && n=6
           [ "$n" -lt 1 ] && n=1; [ "$n" -gt 10 ] && n=10
           echo "chunks=$n" >> "$GITHUB_OUTPUT"
@@ -47,18 +55,40 @@ jobs:
           cache: npm
           cache-dependency-path: scene3d/package-lock.json
       - run: npm ci --no-audit --no-fund
+      - name: Script + visual (Groq art director, or existing content file)
+        id: pick
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          IN_CONTENT: ${{ inputs.content }}
+          IN_TOPIC: ${{ inputs.topic }}
+          IN_AREA: ${{ inputs.area }}
+        run: |
+          if [ -n "$IN_CONTENT" ]; then
+            [[ "$IN_CONTENT" =~ ^[a-z0-9_-]+$ ]] || { echo "Invalid content name"; exit 1; }
+            [ -f "content/$IN_CONTENT.json" ] || { echo "content/$IN_CONTENT.json not found"; exit 1; }
+            echo "id=$IN_CONTENT" >> "$GITHUB_OUTPUT"
+          else
+            [ -n "$GROQ_API_KEY" ] || { echo "GROQ_API_KEY secret is missing"; exit 1; }
+            if [ -n "$IN_TOPIC" ]; then node scripts/plan.js --topic "$IN_TOPIC"
+            else node scripts/plan.js --area "${IN_AREA:-science}"; fi
+          fi
       - name: Voiceover + word timings
-        run: node scripts/voice.js --content "$CONTENT"
+        run: node scripts/voice.js --content "${{ steps.pick.outputs.id }}"
+      # Carries the content JSON (script + visual spec) and the voiceover to the later jobs.
       - uses: actions/upload-artifact@v4
         with:
           name: scene3d-vo
-          path: scene3d/output/${{ inputs.content }}/vo
+          path: |
+            scene3d/content/${{ steps.pick.outputs.id }}.json
+            scene3d/output/${{ steps.pick.outputs.id }}/vo
           retention-days: 1
 
   test:
     needs: voice
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      CONTENT: ${{ needs.voice.outputs.id }}
     defaults:
       run:
         working-directory: scene3d
@@ -74,19 +104,21 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: scene3d-vo
-          path: scene3d/output/${{ inputs.content }}/vo
+          path: scene3d
       - name: Headless test frames (timeline + parallax pair + assets)
         run: node scripts/render.js --content "$CONTENT" --test
       - uses: actions/upload-artifact@v4
         with:
           name: scene3d-test-frames
-          path: scene3d/output/${{ inputs.content }}/test
+          path: scene3d/output/${{ needs.voice.outputs.id }}/test
           retention-days: 7
 
   render:
     needs: voice
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      CONTENT: ${{ needs.voice.outputs.id }}
     strategy:
       fail-fast: true
       matrix:
@@ -106,19 +138,21 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: scene3d-vo
-          path: scene3d/output/${{ inputs.content }}/vo
+          path: scene3d
       - name: Render frame chunk ${{ matrix.chunk }}
         run: node scripts/render.js --content "$CONTENT" --chunk ${{ matrix.chunk }} --chunks ${{ needs.voice.outputs.chunks }}
       - uses: actions/upload-artifact@v4
         with:
           name: scene3d-frames-${{ matrix.chunk }}
-          path: scene3d/output/${{ inputs.content }}/frames
+          path: scene3d/output/${{ needs.voice.outputs.id }}/frames
           retention-days: 1
 
   encode:
-    needs: render
+    needs: [voice, render]
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      CONTENT: ${{ needs.voice.outputs.id }}
     defaults:
       run:
         working-directory: scene3d
@@ -133,11 +167,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: scene3d-vo
-          path: scene3d/output/${{ inputs.content }}/vo
+          path: scene3d
       - uses: actions/download-artifact@v4
         with:
           pattern: scene3d-frames-*
-          path: scene3d/output/${{ inputs.content }}/frames
+          path: scene3d/output/${{ needs.voice.outputs.id }}/frames
           merge-multiple: true
       - name: Stitch frames + voice into MP4
         run: node scripts/render.js --content "$CONTENT" --encode
@@ -146,7 +180,8 @@ jobs:
         with:
           name: scene3d-video
           path: |
-            scene3d/output/${{ inputs.content }}/${{ inputs.content }}.mp4
-            scene3d/output/${{ inputs.content }}/${{ inputs.content }}.txt
+            scene3d/output/${{ needs.voice.outputs.id }}/${{ needs.voice.outputs.id }}.mp4
+            scene3d/output/${{ needs.voice.outputs.id }}/${{ needs.voice.outputs.id }}.txt
+            scene3d/content/${{ needs.voice.outputs.id }}.json
           if-no-files-found: error
           retention-days: 7

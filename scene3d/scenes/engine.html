@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<title>39 Trillion Bacteria - 2.5D</title>
+<title>Katana 2.5D engine</title>
 <style>
   * { margin: 0; padding: 0; }
   html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
@@ -23,12 +23,11 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { paintAll, rng, makeCanvas } from './painters.js';
 
 const W = 1080, H = 1920, FPS = 30;
 
 // ------------------------------------------------------------------ helpers
-function rng(seed) { let s = seed; return () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
-function makeCanvas(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
 const lerp = (a, b, t) => a + (b - a) * t;
 
 // Closed-form damped spring step response: 0 -> 1, deterministic per frame.
@@ -70,167 +69,17 @@ chunks.forEach((c, i) => {
 });
 
 // ================================================================== ASSETS
-// Phase 1: three 2D image assets drawn procedurally (no external image service).
-
-function paintBackground() {
-  const w = 1024, h = 2048, c = makeCanvas(w, h), g = c.getContext('2d'), r = rng(11);
-  const bg = g.createRadialGradient(512, 980, 30, 512, 980, 1150);
-  bg.addColorStop(0, '#010208'); bg.addColorStop(0.28, '#070a1c'); bg.addColorStop(0.6, '#150a2e'); bg.addColorStop(1, '#2a0c3a');
-  g.fillStyle = bg; g.fillRect(0, 0, w, h);
-  // organic tunnel walls: irregular concentric rings
-  for (let i = 0; i < 16; i++) {
-    const base = 120 + i * 62, pts = 72;
-    g.beginPath();
-    for (let k = 0; k <= pts; k++) {
-      const a = (k / pts) * Math.PI * 2;
-      const rad = base * (1 + 0.07 * Math.sin(a * 3 + i * 1.7) + 0.04 * Math.sin(a * 7 + i) + 0.02 * r());
-      const x = 512 + Math.cos(a) * rad * 0.95, y = 980 + Math.sin(a) * rad * 1.28;
-      k ? g.lineTo(x, y) : g.moveTo(x, y);
-    }
-    g.closePath();
-    g.strokeStyle = `rgba(${140 + i * 4}, ${40 + i * 3}, ${170 - i * 3}, ${0.05 + i * 0.012})`;
-    g.lineWidth = 6 + i * 1.5; g.shadowColor = 'rgba(150,60,200,0.7)'; g.shadowBlur = 30; g.stroke();
-  }
-  g.shadowBlur = 0;
-  // veins
-  for (let i = 0; i < 26; i++) {
-    const a = r() * Math.PI * 2, sx = 512 + Math.cos(a) * 1100, sy = 980 + Math.sin(a) * 1400;
-    g.beginPath(); g.moveTo(sx, sy);
-    g.bezierCurveTo(lerp(sx, 512, 0.35) + (r() - 0.5) * 300, lerp(sy, 980, 0.35) + (r() - 0.5) * 300,
-                    lerp(sx, 512, 0.7) + (r() - 0.5) * 200, lerp(sy, 980, 0.7) + (r() - 0.5) * 200,
-                    512 + (r() - 0.5) * 120, 980 + (r() - 0.5) * 160);
-    g.strokeStyle = `rgba(255, ${50 + r() * 40}, ${100 + r() * 60}, ${0.10 + r() * 0.12})`;
-    g.lineWidth = 3 + r() * 9; g.lineCap = 'round'; g.shadowColor = 'rgba(255,60,120,0.6)'; g.shadowBlur = 18; g.stroke();
-  }
-  g.shadowBlur = 0;
-  // drifting spores
-  for (let i = 0; i < 260; i++) {
-    const x = r() * w, y = r() * h, rad = 1.5 + r() * 5;
-    const gr = g.createRadialGradient(x, y, 0, x, y, rad * 4);
-    const col = r() > 0.5 ? '80,230,255' : '255,90,170';
-    gr.addColorStop(0, `rgba(${col},0.9)`); gr.addColorStop(1, `rgba(${col},0)`);
-    g.fillStyle = gr; g.beginPath(); g.arc(x, y, rad * 4, 0, Math.PI * 2); g.fill();
-  }
-  return c;
-}
-
-function paintCells() {
-  const S = 2048, c = makeCanvas(S, S), g = c.getContext('2d'), r = rng(77);
-  const placed = [];
-  for (let n = 0; n < 400 && placed.length < 26; n++) {
-    const rad = 80 + r() * 150, x = rad + r() * (S - 2 * rad), y = rad + r() * (S - 2 * rad);
-    if (placed.every((p) => Math.hypot(p.x - x, p.y - y) > (p.rad + rad) * 1.05)) placed.push({ x, y, rad });
-  }
-  for (const { x, y, rad } of placed) {
-    const glow = g.createRadialGradient(x, y, rad * 0.8, x, y, rad * 1.7);
-    glow.addColorStop(0, 'rgba(0,170,255,0.20)'); glow.addColorStop(1, 'rgba(0,170,255,0)');
-    g.fillStyle = glow; g.beginPath(); g.arc(x, y, rad * 1.7, 0, Math.PI * 2); g.fill();
-    const body = g.createRadialGradient(x - rad * 0.2, y - rad * 0.2, rad * 0.1, x, y, rad);
-    body.addColorStop(0, 'rgba(20,90,200,0.75)'); body.addColorStop(1, 'rgba(50,190,255,0.55)');
-    g.fillStyle = body; g.beginPath(); g.arc(x, y, rad, 0, Math.PI * 2); g.fill();
-    g.strokeStyle = 'rgba(190,250,255,1)'; g.lineWidth = 12; g.shadowColor = '#3ec8ff'; g.shadowBlur = 44; g.stroke();
-    g.shadowBlur = 0;
-    const nx = x + (r() - 0.5) * rad * 0.35, ny = y + (r() - 0.5) * rad * 0.35, nr = rad * (0.30 + r() * 0.1);
-    const nuc = g.createRadialGradient(nx, ny, 0, nx, ny, nr * 1.6);
-    nuc.addColorStop(0, 'rgba(210,248,255,0.95)'); nuc.addColorStop(0.5, 'rgba(120,210,255,0.6)'); nuc.addColorStop(1, 'rgba(60,150,255,0)');
-    g.fillStyle = nuc; g.beginPath(); g.arc(nx, ny, nr * 1.6, 0, Math.PI * 2); g.fill();
-    for (let k = 0; k < 9; k++) {
-      const a = r() * Math.PI * 2, d = rad * (0.45 + r() * 0.4);
-      g.fillStyle = 'rgba(190,240,255,0.7)'; g.beginPath(); g.arc(x + Math.cos(a) * d, y + Math.sin(a) * d, 4 + r() * 6, 0, Math.PI * 2); g.fill();
-    }
-  }
-  return c;
-}
-
-function capsulePoint(s, L, rr) {
-  const half = L / 2, arc = Math.PI * rr, P = 2 * L + 2 * arc;
-  s = ((s % P) + P) % P;
-  if (s < L) return { x: -half + s, y: -rr, nx: 0, ny: -1 };
-  s -= L;
-  if (s < arc) { const a = -Math.PI / 2 + s / rr; return { x: half + Math.cos(a) * rr, y: Math.sin(a) * rr, nx: Math.cos(a), ny: Math.sin(a) }; }
-  s -= arc;
-  if (s < L) return { x: half - s, y: rr, nx: 0, ny: 1 };
-  s -= L;
-  const a = Math.PI / 2 + s / rr;
-  return { x: -half + Math.cos(a) * rr, y: Math.sin(a) * rr, nx: Math.cos(a), ny: Math.sin(a) };
-}
-
-function paintBacterium() {
-  const w = 1024, h = 1536, c = makeCanvas(w, h), g = c.getContext('2d'), r = rng(303);
-  const L = 480, R = 170, half = L / 2;
-  g.translate(512, 768); g.rotate(-1.28);
-  const bodyPath = () => { g.beginPath(); g.arc(half, 0, R, -Math.PI / 2, Math.PI / 2); g.arc(-half, 0, R, Math.PI / 2, Math.PI * 1.5); g.closePath(); };
-
-  // flagella (behind the body)
-  g.lineCap = 'round';
-  for (let k = 0; k < 3; k++) {
-    const y0 = (k - 1) * 55, phase = k * 1.7;
-    for (let u = 0; u < 1; u += 0.01) {
-      const x0 = -half - R * 0.85 - u * 330, y1 = y0 + Math.sin(u * 9 + phase) * 48 * u;
-      const x1 = -half - R * 0.85 - (u + 0.01) * 330, y2 = y0 + Math.sin((u + 0.01) * 9 + phase) * 48 * (u + 0.01);
-      g.strokeStyle = `rgba(255,${120 + u * 60},40,${0.95 - u * 0.4})`; g.lineWidth = 15 - u * 11;
-      g.beginPath(); g.moveTo(x0, y1); g.lineTo(x1, y2); g.stroke();
-    }
-  }
-  // pili: dense short spikes + a few large horns
-  const P = 2 * L + 2 * Math.PI * R;
-  const spike = (s, len, base, col) => {
-    const p = capsulePoint(s, L, R), tx = -p.ny, ty = p.nx;
-    g.fillStyle = col; g.beginPath();
-    g.moveTo(p.x - tx * base - p.nx * 6, p.y - ty * base - p.ny * 6);
-    g.lineTo(p.x + p.nx * len, p.y + p.ny * len);
-    g.lineTo(p.x + tx * base - p.nx * 6, p.y + ty * base - p.ny * 6);
-    g.closePath(); g.fill();
-  };
-  for (let i = 0; i < 170; i++) spike(r() * P, 28 + r() * 62, 6 + r() * 5, '#8a2a00');
-  for (let i = 0; i < 12; i++) spike((i / 12) * P + r() * 40, 120 + r() * 50, 15, '#5e1800');
-
-  // body
-  g.save(); bodyPath(); g.clip();
-  const gr = g.createLinearGradient(0, -R, 0, R);
-  gr.addColorStop(0, '#5a1000'); gr.addColorStop(0.2, '#c43c00'); gr.addColorStop(0.42, '#ff8e22'); gr.addColorStop(0.7, '#d9540a'); gr.addColorStop(1, '#4d0f00');
-  g.fillStyle = gr; g.fillRect(-half - R, -R, L + 2 * R, 2 * R);
-  for (let i = 0; i < 46; i++) {
-    const x = (r() - 0.5) * (L + R), y = (r() - 0.5) * 2 * R, rad = 14 + r() * 38;
-    const bl = g.createRadialGradient(x, y, 0, x, y, rad);
-    bl.addColorStop(0, r() > 0.5 ? 'rgba(90,20,0,0.45)' : 'rgba(255,170,60,0.35)'); bl.addColorStop(1, 'rgba(0,0,0,0)');
-    g.fillStyle = bl; g.beginPath(); g.arc(x, y, rad, 0, Math.PI * 2); g.fill();
-  }
-  for (let i = 0; i < 1600; i++) {
-    g.fillStyle = r() > 0.5 ? 'rgba(70,14,0,0.35)' : 'rgba(255,190,90,0.30)';
-    g.beginPath(); g.arc((r() - 0.5) * (L + 2 * R), (r() - 0.5) * 2 * R, 1.5 + r() * 3.5, 0, Math.PI * 2); g.fill();
-  }
-  // nucleoid tangle
-  g.strokeStyle = 'rgba(120,28,0,0.55)'; g.lineWidth = 7;
-  for (let k = 0; k < 6; k++) {
-    g.beginPath();
-    for (let u = 0; u <= 1; u += 0.02) {
-      const x = -half * 0.6 + u * half * 1.2, y = Math.sin(u * 14 + k) * R * 0.45 + (k - 3) * 14;
-      u ? g.lineTo(x, y) : g.moveTo(x, y);
-    }
-    g.stroke();
-  }
-  const hl = g.createRadialGradient(-half * 0.2, -R * 0.55, 5, -half * 0.2, -R * 0.55, R * 1.2);
-  hl.addColorStop(0, 'rgba(255,240,200,0.55)'); hl.addColorStop(1, 'rgba(255,240,200,0)');
-  g.fillStyle = hl; g.fillRect(-half - R, -R, L + 2 * R, 2 * R);
-  g.restore();
-  bodyPath(); g.strokeStyle = '#2a0800'; g.lineWidth = 16; g.stroke();
-  bodyPath(); g.strokeStyle = 'rgba(255,205,130,0.55)'; g.lineWidth = 5; g.stroke();
-
-  // menacing slit eyes near the leading cap
-  for (const ey of [-62, 62]) {
-    g.save(); g.translate(half + 20, ey); g.rotate(ey < 0 ? 0.5 : -0.5);
-    g.shadowColor = '#ffd23a'; g.shadowBlur = 26;
-    g.fillStyle = '#ffe36a'; g.beginPath(); g.moveTo(-48, 0); g.lineTo(0, -15); g.lineTo(48, 0); g.lineTo(0, 11); g.closePath(); g.fill();
-    g.shadowBlur = 0; g.strokeStyle = '#2a0800'; g.lineWidth = 7; g.stroke();
-    g.fillStyle = '#1a0500'; g.beginPath(); g.ellipse(6, -1, 7, 11, 0, 0, Math.PI * 2); g.fill();
-    g.restore();
-  }
-  return c;
-}
-
-const bgCanvas = paintBackground(), cellCanvas = paintCells(), bacCanvas = paintBacterium();
-window.__assets = { background: bgCanvas.toDataURL('image/png'), cells: cellCanvas.toDataURL('image/png'), bacterium: bacCanvas.toDataURL('image/png') };
+// Phase 1: three 2D layers drawn procedurally from the content's visual spec
+// (background / midground / hero + palette), usually chosen by Groq. See painters.js.
+const painted = paintAll(content.visual, Number(content.seed) || 1);
+const P = painted.visual.palette;
+const bgCanvas = painted.background, cellCanvas = painted.midground, bacCanvas = painted.hero;
+window.__visual = painted.visual;
+window.__assets = {
+  background: bgCanvas.toDataURL('image/png'),
+  midground: cellCanvas.toDataURL('image/png'),
+  hero: bacCanvas.toDataURL('image/png'),
+};
 
 function tex(canvas) {
   const t = new THREE.CanvasTexture(canvas);
@@ -260,7 +109,7 @@ const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 120);
 scene.add(camera);
 
 // ============================================================== Phase 2: staging
-// Strict depth: background z=-20, human cells z=-5, orange bacterium z=2.
+// Strict depth: background z=-20, midground z=-5, hero z=2.
 const bgMesh = new THREE.Mesh(new THREE.PlaneGeometry(40, 70), new THREE.MeshBasicMaterial({ map: tex(bgCanvas), fog: false }));
 bgMesh.position.set(0, 0, -20);
 scene.add(bgMesh);
@@ -296,14 +145,14 @@ const spores = (() => {
   grd.addColorStop(0, 'rgba(255,255,255,1)'); grd.addColorStop(1, 'rgba(255,255,255,0)');
   dg.fillStyle = grd; dg.fillRect(0, 0, 64, 64);
   const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  const pts = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.16, map: new THREE.CanvasTexture(dot), color: 0x66e0ff, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true }));
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.16, map: new THREE.CanvasTexture(dot), color: new THREE.Color(P.mid), transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true }));
   scene.add(pts);
   return { pts, base, ph, n };
 })();
 
 // ===================================================== Phase 3: lights/shaders
-scene.add(new THREE.HemisphereLight(0x3a2a7a, 0x05060f, 0.30));
-const rim = new THREE.PointLight(0xff7a1a, 14, 14, 2);
+scene.add(new THREE.HemisphereLight(new THREE.Color(P.bgGlow), 0x05060f, 0.30));
+const rim = new THREE.PointLight(new THREE.Color(P.hero), 14, 14, 2);
 rim.position.set(-3, 3, 5);
 scene.add(rim);
 
@@ -397,8 +246,11 @@ function cameraAt(t, override) {
   const s1 = spring(t - 0.15, 0.85, 1.0);          // approach: bacterium fills the frame
   const s2 = spring(t - T_PASS, 0.80, 0.85);       // push past it, toward the human cells
   const sx = spring(t - T_PASS, 0.82, 0.75);       // lateral drift so we slip beside it
-  let z = lerp(14, 7, s1) + (0.6 - 7) * s2 - 0.04 * Math.max(0, t - T_PASS - 3);
-  let x = 2.0 * sx;
+  // closing beat: pull back and swing left so the hero re-enters frame for the payoff line
+  const T_BACK = T_PASS + Math.max(3.0, (DURATION - T_PASS) * 0.6);
+  const s3 = T_BACK < DURATION - 1.2 ? spring(t - T_BACK, 0.9, 1.1) : 0;
+  let z = lerp(14, 7, s1) + (0.6 - 7) * s2 - 0.04 * Math.max(0, Math.min(t, T_BACK) - T_PASS - 3) + 7.0 * s3;
+  let x = 2.0 * sx - 1.7 * s3;
   let y = 0.25 * s2 + Math.sin(t * 0.7) * 0.05;
   if (override) { if (override.x !== undefined) x = override.x; if (override.z !== undefined) z = override.z; }
   camera.position.set(x, y, z);
