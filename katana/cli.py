@@ -35,7 +35,8 @@ def main(argv: list[str] | None = None) -> int:
 
     content = scriptwriter.write(cfg, area, st["titles"], angle=angle)
     print(f"[katana] title: {content['title']}")
-    video = cfg.out_dir / f"katana_{area}_{datetime.now():%Y%m%d_%H%M%S}.mp4"
+    slot_tag = f"_s{args.slot:02d}" if args.slot is not None else ""
+    video = cfg.out_dir / f"katana_{area}{slot_tag}_{datetime.now():%Y%m%d_%H%M%S}.mp4"
     render.make_video(cfg, content, area, video)
     video.with_suffix(".txt").write_text(
         f"TITLE: {content['title']}\n\nDESCRIPTION: {content['description']}\n\n"
