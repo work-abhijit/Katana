@@ -6,10 +6,43 @@ Katana writes, voices and renders short vertical videos with no one at the keybo
 Groq (script + visual kit) -> edge TTS (voice + word timings) -> Three.js 2.5D scene -> FFmpeg -> MP4
 ```
 
-**One workflow:** Actions -> *Katana (3D videos)* -> Run workflow. Choose how many videos (1-10),
-and give a topic, or an area for Groq to pick topics from. Each video is split into parallel render
-jobs. Download `bundle-1` (1.zip with every MP4 plus its .txt) from the run page. Details are in
-[Scene3D](#scene3d-cinematic-25d-renders-threejs) below.
+**One workflow:** Actions -> *Katana (3D videos)* -> Run workflow. Pick a **format**, choose how
+many videos (1-10), and give a topic, or an area for Groq to pick topics from (`trending` uses
+today's Google Trends). Each video is split into parallel render jobs. Download `bundle-1` (1.zip
+with every MP4 plus its .txt) from the run page.
+
+| format | what it makes |
+|---|---|
+| `story` (default) | 30-40 s. Kit, Katana's fox mascot, acts out an everyday "Why...?" question beat by beat. See [Story format](#story-format-kit-the-fox). |
+| `fact` | 15-20 s cinematic science short. See [Scene3D](#scene3d-cinematic-25d-renders-threejs). |
+
+## Story format: Kit the fox
+
+`scenes/story.html` stages a short story with Kit, a curious cartoon fox with a teal scarf
+(`scenes/character.js`, drawn in code, 7 expressions: neutral, happy, surprised, worried, angry,
+thinking, smug, plus blinks). Groq writes 7-9 sentences in a fixed shape: a "Why...?" hook, Kit
+meeting the situation, the obvious explanation, the twist, the real reason with an example, and a
+callback payoff. A second pass fact-checks the lines.
+
+Each sentence is one **beat**, and Groq stages each beat from fixed catalogues
+(`scenes/story-sets.js`):
+
+| per beat | options |
+|---|---|
+| setting | street, store, railway, kitchen, park, lab |
+| expression | the 7 above |
+| prop (pops up beside Kit) | ticket, coins, car, train, phone, lightbulb, clock, question, chart, globe, or none |
+| shot | wide, medium, close (never the same twice in a row) |
+
+Beats change on hard cuts timed to the voice's sentence boundaries. Inside a beat the camera eases
+in slowly. Kit hops and squashes on each new expression, breathes and blinks, and casts a real
+shadow on the floor. Each setting is three layers: back wall or sky at z=-20, props on the floor at
+z=-6, and a floor plane. The `--test` check covers every frame: z order, the camera never moving
+backwards within a beat, the camera keeping clear of Kit and above the floor, and Kit's head and
+any prop staying in frame. Test frames are one per beat.
+
+`content/kit-chips.json` is a hand-written example ("Why are chip bags half air?") that you can
+re-render with **content** = `kit-chips`.
 
 ## Posting (YouTube)
 
@@ -83,6 +116,7 @@ and stitched at the end. Download:
 ```bash
 cd scene3d && npm ci
 GROQ_API_KEY=... node scripts/plan.js --topic "why octopuses have three hearts"   # -> content/<id>.json
+GROQ_API_KEY=... node scripts/plan.js --format story --area trending              # a Kit story
 node scripts/voice.js --content bacteria
 SCENE_CHROME_CHANNEL=chrome node scripts/render.js --content bacteria --test   # check frames first
 SCENE_CHROME_CHANNEL=chrome node scripts/render.js --content bacteria          # all frames

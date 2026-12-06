@@ -1,0 +1,32 @@
+{
+  "id": "kit-chips",
+  "scene": "story.html",
+  "format": "story",
+  "title": "Why are chip bags half air? #shorts",
+  "topic": "why chip bags are full of air",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+6%",
+  "pitch": "-2Hz",
+  "seed": 4,
+  "source": "Snack makers flush bags with nitrogen to slow oxidation and cushion the contents (food packaging practice known as modified atmosphere packaging).",
+  "script": [
+    "Why do chip bags come half full of air?",
+    "Kit grabs a big, puffy bag of chips at the store.",
+    "At home, Kit rips it open, and the chips barely fill half the bag.",
+    "A total rip-off, right? That's what most people think.",
+    "But that's not ordinary air. It's almost pure nitrogen.",
+    "Normal air has oxygen, and oxygen makes the oil in chips taste stale fast.",
+    "Nitrogen keeps them crunchy, and the puffy cushion stops them turning into crumbs on the truck.",
+    "So the air isn't a scam. It's the reason Kit's chips still crunch."
+  ],
+  "beats": [
+    { "setting": "store",   "expression": "surprised", "prop": "question",  "shot": "close" },
+    { "setting": "store",   "expression": "happy",     "prop": "coins",     "shot": "medium" },
+    { "setting": "kitchen", "expression": "angry",     "prop": null,        "shot": "wide" },
+    { "setting": "kitchen", "expression": "smug",      "prop": null,        "shot": "close" },
+    { "setting": "lab",     "expression": "surprised", "prop": "lightbulb", "shot": "medium" },
+    { "setting": "lab",     "expression": "thinking",  "prop": "clock",     "shot": "close" },
+    { "setting": "street",  "expression": "worried",   "prop": "car",       "shot": "wide" },
+    { "setting": "kitchen", "expression": "happy",     "prop": null,        "shot": "medium" }
+  ]
+}

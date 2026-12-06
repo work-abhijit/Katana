@@ -1,7 +1,8 @@
 name: Katana (3D videos)
 
 # The one Katana workflow. Renders Three.js 2.5D shorts on GitHub's machines:
-#  1. plan:   Groq writes each script + picks its visual kit (or use an existing content file),
+#  1. plan:   Groq writes each script + stages it (story: Kit the fox acts it out beat by beat;
+#             fact: a 2.5D science kit), or use an existing content file,
 #             then edge TTS makes the voiceover + word timings
 #  2. render: every frame is a pure function of time, so each video is split into parallel chunks
 #  3. encode: stitch frames + voice into one MP4 per video
@@ -13,6 +14,11 @@ on:
   #   - cron: "0 4 * * *"     # 09:30 IST
   workflow_dispatch:
     inputs:
+      format:
+        description: "story = Kit the fox acts out a Why...? story (30-40 s); fact = 2.5D science short (15-20 s)"
+        type: choice
+        default: story
+        options: [story, fact]
       count:
         description: "How many videos (1-10). Ignored when a topic or content file is given."
         type: number
@@ -24,8 +30,8 @@ on:
       area:
         description: "Area Groq picks topics from when the topic is blank (trending = today's Google Trends)"
         type: choice
-        default: science
-        options: [trending, science, space, human body, animals, ocean, technology, history, physics, psychology, earth]
+        default: trending
+        options: [trending, everyday life, money, food, science, space, human body, animals, ocean, technology, history, physics, psychology, earth]
       content:
         description: "Optional: render an existing scene3d/content file instead (e.g. bacteria). Skips Groq."
         type: string
@@ -33,7 +39,7 @@ on:
       chunks:
         description: "Parallel render jobs per video (1-10)"
         type: number
-        default: 6
+        default: 8
 
 permissions:
   contents: read
@@ -54,7 +60,7 @@ jobs:
       - name: Plan chunks
         id: chunks
         run: |
-          n="${{ inputs.chunks }}"; [ -z "$n" ] && n=6
+          n="${{ inputs.chunks }}"; [ -z "$n" ] && n=8
           [ "$n" -lt 1 ] && n=1; [ "$n" -gt 10 ] && n=10
           echo "chunks=$n" >> "$GITHUB_OUTPUT"
           echo "slots=$(seq 0 $((n-1)) | jq -cs .)" >> "$GITHUB_OUTPUT"
@@ -72,6 +78,7 @@ jobs:
           IN_CONTENT: ${{ inputs.content }}
           IN_TOPIC: ${{ inputs.topic }}
           IN_AREA: ${{ inputs.area }}
+          IN_FORMAT: ${{ inputs.format }}
         run: |
           ids=()
           if [ -n "$IN_CONTENT" ]; then
@@ -84,8 +91,8 @@ jobs:
             [ "$n" -lt 1 ] && n=1; [ "$n" -gt 10 ] && n=10
             for i in $(seq 1 "$n"); do
               before=$(ls content/*.json)
-              if [ -n "$IN_TOPIC" ]; then GITHUB_OUTPUT= node scripts/plan.js --topic "$IN_TOPIC" || continue
-              else GITHUB_OUTPUT= node scripts/plan.js --area "${IN_AREA:-science}" || continue; fi
+              if [ -n "$IN_TOPIC" ]; then GITHUB_OUTPUT= node scripts/plan.js --format "${IN_FORMAT:-story}" --topic "$IN_TOPIC" || continue
+              else GITHUB_OUTPUT= node scripts/plan.js --format "${IN_FORMAT:-story}" --area "${IN_AREA:-trending}" || continue; fi
               new=$(comm -13 <(echo "$before") <(ls content/*.json) | head -1)
               [ -n "$new" ] && ids+=("$(basename "$new" .json)")
             done

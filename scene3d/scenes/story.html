@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Katana story scene</title>
+<style>
+  * { margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "../node_modules/three/build/three.module.js",
+  "three/addons/": "../node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<script type="module">
+// Story format: Kit the fox acts out a short "Why...?" story. The script is split into beats
+// (one sentence each); every beat picks a setting, an expression, an optional prop and a shot.
+// Beats change on hard cuts; inside a beat the camera eases in slowly. Kit stands on a real
+// floor plane and casts a shadow on it; settings are three layers at different depths.
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { rng, makeCanvas } from './painters.js';
+import { paintKit, EXPRESSIONS } from './character.js';
+import { SETTINGS, PROP_NAMES, paintSetting, paintProp } from './story-sets.js';
+
+const W = 1080, H = 1920, FPS = 30;
+const lerp = (a, b, t) => a + (b - a) * t;
+const clamp01 = (u) => Math.min(1, Math.max(0, u));
+const smooth = (u) => { u = clamp01(u); return u * u * (3 - 2 * u); };
+
+// ------------------------------------------------------------ voice timings
+const CONTENT_ID = new URLSearchParams(location.search).get('id') || 'kit-demo';
+const content = await (await fetch(`../content/${CONTENT_ID}.json`)).json();
+const meta = await (await fetch(`../output/${CONTENT_ID}/vo/metadata.json`)).json();
+const words = meta.Metadata.filter((m) => m.Type === 'WordBoundary').map((m) => ({
+  t: m.Data.Offset / 1e7, end: (m.Data.Offset + m.Data.Duration) / 1e7, text: m.Data.text.Text,
+}));
+const sentenceStarts = meta.Metadata.filter((m) => m.Type === 'SentenceBoundary').map((m) => m.Data.Offset / 1e7);
+const DURATION = words[words.length - 1].end + 0.9;   // must match durationFromMetadata in render.js
+window.__duration = DURATION;
+
+// ------------------------------------------------------------------- beats
+const SHOTS = ['wide', 'medium', 'close'];
+const pick = (v, list, def) => (list.includes(v) ? v : def);
+const rawBeats = Array.isArray(content.beats) && content.beats.length
+  ? content.beats : content.script.map((text) => ({ text }));
+const beats = rawBeats.map((b, i) => ({
+  text: String(b.text || content.script[i] || ''),
+  setting: pick(b.setting, Object.keys(SETTINGS), 'street'),
+  expression: pick(b.expression, EXPRESSIONS, 'neutral'),
+  prop: pick(b.prop, PROP_NAMES, null),
+  shot: pick(b.shot, SHOTS, i === 0 ? 'close' : 'medium'),
+}));
+// never the same shot twice in a row: a cut must read as a cut
+for (let i = 1; i < beats.length; i++) {
+  if (beats[i].shot === beats[i - 1].shot) beats[i].shot = { wide: 'medium', medium: beats[i - 1].shot === 'medium' && i % 2 ? 'wide' : 'close', close: 'medium' }[beats[i].shot];
+}
+// Beat start times: TTS sentence boundaries when they line up with the beats, else word counts.
+const countWords = (s) => s.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+if (sentenceStarts.length === beats.length) {
+  beats.forEach((b, i) => { b.start = i === 0 ? 0 : sentenceStarts[i]; });
+} else {
+  const total = beats.reduce((s, b) => s + countWords(b.text), 0) || 1;
+  let acc = 0;
+  beats.forEach((b, i) => {
+    const idx = Math.min(words.length - 1, Math.round((acc / total) * words.length));
+    b.start = i === 0 ? 0 : words[idx].t; acc += countWords(b.text);
+  });
+}
+beats.forEach((b, i) => { b.end = i + 1 < beats.length ? beats[i + 1].start : DURATION + 0.01; b.side = i % 2 ? -1 : 1; });
+const beatAt = (t) => { let k = 0; for (let i = 0; i < beats.length; i++) if (t >= beats[i].start - 1e-6) k = i; return k; };
+window.__beats = beats.map(({ text, setting, expression, prop, shot, start, end }) => ({ text, setting, expression, prop, shot, start, end }));
+
+// Captions: at most 3 words, never spanning two sentences (same rules as the engine scene).
+const sentenceOf = (t) => sentenceStarts.filter((s) => s <= t + 0.05).length;
+const chunks = []; let cur = [];
+words.forEach((w, i) => {
+  if (cur.length && (cur.length === 3 || sentenceOf(w.t) !== sentenceOf(cur[0].t))) { chunks.push(cur); cur = []; }
+  cur.push(w); if (i === words.length - 1) chunks.push(cur);
+});
+chunks.forEach((c, i) => { c.start = c[0].t; c.end = i + 1 < chunks.length ? chunks[i + 1][0].t : c[c.length - 1].end + 0.6; c.words = c.slice(); });
+
+// ================================================================== ASSETS
+function tex(canvas, repeat) {
+  const t = new THREE.CanvasTexture(canvas);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.minFilter = THREE.LinearMipmapLinearFilter;
+  if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(repeat[0], repeat[1]); }
+  return t;
+}
+const SEED = Number(content.seed) || 1;
+const kitTex = {};
+for (const e of EXPRESSIONS) { kitTex[e] = tex(paintKit(e)); kitTex[e + ':blink'] = tex(paintKit(e, { blink: true })); }
+const usedSettings = [...new Set(beats.map((b) => b.setting))];
+const usedProps = [...new Set(beats.map((b) => b.prop).filter(Boolean))];
+const painted = Object.fromEntries(usedSettings.map((n) => [n, paintSetting(n, SEED)]));
+window.__assets = Object.fromEntries([
+  ...usedSettings.flatMap((n) => [[`${n}_bg`, painted[n].bg.toDataURL('image/png')], [`${n}_mid`, painted[n].mid.toDataURL('image/png')]]),
+  ['kit_' + beats[0].expression, paintKit(beats[0].expression).toDataURL('image/png')],
+]);
+
+// ================================================================ RENDERER
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); }
+catch (e) { window.__error = 'WebGL unavailable: ' + e.message; throw e; }
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+renderer.toneMapping = THREE.NeutralToneMapping;   // keeps the flat cartoon colours true
+renderer.toneMappingExposure = 1.0;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x9fd0f0);
+const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 150);
+scene.add(camera);
+
+// ================================================================ staging
+// Depth: background z=-20, midground props z=-6, Kit z=2 (props float just in front, z=2.4).
+// Everything stands on the floor at y=-3.
+const FLOOR_Y = -3, BG_Z = -20, MID_Z = -6, KIT_Z = 2, PROP_Z = 2.4;
+const BG_W = 36, BG_H = 24, MID_W = 26, MID_H = 26 * 1200 / 2048;
+const FLOOR_REPEAT = { railway: [5, 4], park: [5, 4] };
+const sets = {};
+for (const n of usedSettings) {
+  const p = painted[n], grp = new THREE.Group();
+  const bg = new THREE.Mesh(new THREE.PlaneGeometry(BG_W, BG_H), new THREE.MeshBasicMaterial({ map: tex(p.bg) }));
+  bg.position.set(0, FLOOR_Y + BG_H / 2 - 0.4, BG_Z);
+  const midTex = tex(p.mid);
+  const mid = new THREE.Mesh(new THREE.PlaneGeometry(MID_W, MID_H), new THREE.MeshLambertMaterial({
+    map: midTex, emissiveMap: midTex, emissive: 0xffffff, emissiveIntensity: 0.55, transparent: true, alphaTest: 0.02, depthWrite: false }));
+  mid.position.set(0, FLOOR_Y + MID_H / 2 - 0.05, MID_Z);
+  mid.receiveShadow = true;
+  const floorTex = tex(p.floor, FLOOR_REPEAT[n] || [6, 5]);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(60, 50), new THREE.MeshLambertMaterial({
+    map: floorTex, emissiveMap: floorTex, emissive: 0xffffff, emissiveIntensity: 0.5 }));
+  floor.rotation.x = -Math.PI / 2; floor.position.set(0, FLOOR_Y, -5);
+  floor.receiveShadow = true;
+  grp.add(bg, mid, floor); grp.visible = false; scene.add(grp);
+  sets[n] = { grp, bg, mid, floor, light: p.light };
+}
+
+// Kit: a 4x6 cut-out with its origin at the feet, so squash and stretch keep the feet planted.
+const KIT_W = 4, KIT_H = 6;
+const kitGeo = new THREE.PlaneGeometry(KIT_W, KIT_H); kitGeo.translate(0, KIT_H / 2, 0);
+const kitMat = new THREE.MeshLambertMaterial({ map: kitTex.neutral, emissiveMap: kitTex.neutral, emissive: 0xffffff, emissiveIntensity: 0.42, alphaTest: 0.5, side: THREE.DoubleSide });
+const kit = new THREE.Mesh(kitGeo, kitMat);
+kit.position.set(0, FLOOR_Y, KIT_Z); kit.castShadow = true; scene.add(kit);
+const HEAD = new THREE.Vector3(0, FLOOR_Y + KIT_H * (1 - 410 / 960), KIT_Z);   // head centre (canvas 320,410)
+
+const propTex = Object.fromEntries(usedProps.map((n) => [n, tex(paintProp(n))]));
+const propMat = new THREE.MeshLambertMaterial({ emissive: 0xffffff, emissiveIntensity: 0.45, alphaTest: 0.5, side: THREE.DoubleSide });
+const prop = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), propMat);
+prop.castShadow = true; prop.visible = false; scene.add(prop);
+
+// ================================================================ lights
+const amb = new THREE.AmbientLight(0xffffff, 0.5);
+const hemi = new THREE.HemisphereLight(0xbfe3ff, 0x8a7a66, 0.4);
+const sun = new THREE.DirectionalLight(0xfff1d6, 1.6);
+sun.position.set(6, 9, 11); sun.target.position.set(0, FLOOR_Y, 0);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 0.5, far: 50 });
+sun.shadow.bias = -0.0005; sun.shadow.radius = 4;
+scene.add(amb, hemi, sun, sun.target);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.07, 0.4, 0.95);
+composer.addPass(bloom);
+const grain = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uAmount: { value: 0.022 }, uVig: { value: 0.22 }, uFlash: { value: 0 } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+  fragmentShader: `
+    uniform sampler2D tDiffuse; uniform float uTime, uAmount, uVig, uFlash; varying vec2 vUv;
+    float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uTime*0.37) * 43758.5453); }
+    void main(){
+      vec4 c = texture2D(tDiffuse, vUv);
+      c.rgb += (hash(floor(vUv * vec2(540.0, 960.0))) - 0.5) * uAmount;
+      float d = distance(vUv, vec2(0.5)); c.rgb *= 1.0 - uVig * smoothstep(0.4, 0.9, d);
+      c.rgb = mix(c.rgb, vec3(1.0), uFlash);
+      gl_FragColor = c;
+    }`,
+});
+composer.addPass(grain);
+composer.addPass(new OutputPass());
+
+// ============================================ captions (overlay, drawn after post)
+const capCanvas = makeCanvas(1080, 420), capCtx = capCanvas.getContext('2d');
+const capTex = new THREE.CanvasTexture(capCanvas); capTex.colorSpace = THREE.SRGBColorSpace;
+const capMesh = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5 * 420 / 1080),
+  new THREE.MeshBasicMaterial({ map: capTex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false }));
+capMesh.position.set(0, -0.6, -4);
+const capScene = new THREE.Scene(), capCam = new THREE.PerspectiveCamera(40, W / H, 0.1, 20);
+capScene.add(capCam); capCam.add(capMesh);
+
+function drawCaption(t) {
+  const ctx = capCtx, MAXW = 980, FONT = (px) => `900 ${px}px "Arial Black", Arial, sans-serif`;
+  ctx.clearRect(0, 0, 1080, 420);
+  const chunk = chunks.find((c) => t >= c.start && t <= c.end);
+  if (!chunk) { capTex.needsUpdate = true; return; }
+  const label = chunk.words.map((w) => w.text.toUpperCase());
+  const widthOf = (idx, px) => { ctx.font = FONT(px); return idx.reduce((s, k) => s + ctx.measureText(label[k]).width, 0) + ctx.measureText(' ').width * (idx.length - 1); };
+  const all = label.map((_, k) => k);
+  let lines = [all], size = 128;
+  while (widthOf(all, size) > MAXW && size > 84) size -= 4;
+  if (widthOf(all, size) > MAXW && label.length > 1) {
+    let best = 1, bestDiff = Infinity;
+    for (let k = 1; k < label.length; k++) { const d = Math.abs(widthOf(all.slice(0, k), 100) - widthOf(all.slice(k), 100)); if (d < bestDiff) { bestDiff = d; best = k; } }
+    lines = [all.slice(0, best), all.slice(best)]; size = 120;
+    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 48) size -= 4;
+  }
+  ctx.font = FONT(size); ctx.textBaseline = 'middle'; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  const gap = ctx.measureText(' ').width, lineH = size * 1.12;
+  lines.forEach((idxs, li) => {
+    const y = 210 + (li - (lines.length - 1) / 2) * lineH;
+    let x = (1080 - widthOf(idxs, size)) / 2;
+    ctx.font = FONT(size);
+    for (const k of idxs) {
+      const w = chunk.words[k], wd = ctx.measureText(label[k]).width;
+      const active = t >= w.t && t <= w.end + 0.08;
+      const pop = active ? 1 + 0.08 * Math.max(0, 1 - (t - w.t) / 0.12) : 1;
+      ctx.save(); ctx.translate(x + wd / 2, y); ctx.scale(pop, pop);
+      ctx.lineWidth = size * 0.18; ctx.strokeStyle = '#140a06'; ctx.strokeText(label[k], 0, 0);
+      ctx.fillStyle = active ? '#ffd23f' : '#ffffff'; ctx.fillText(label[k], 0, 0);
+      ctx.restore();
+      x += wd + gap;
+    }
+  });
+  capTex.needsUpdate = true;
+}
+
+// ============================================================ shot director
+// Each shot: camera start/end (a slow push-in over the beat) and where a prop floats.
+// x values are mirrored by the beat's side, so consecutive beats alternate their composition.
+const SHOT = {
+  wide:   { cam: [0.4, 1.0, 21.0], camEnd: [0.5, 0.95, 19.6], look: [0.4, -0.6], prop: [2.3, 1.9, 1.8] },
+  medium: { cam: [0.5, 0.9, 15.0], camEnd: [0.55, 0.88, 14.0], look: [0.5, -0.2], prop: [1.75, 1.8, 1.4] },
+  close:  { cam: [0.4, 0.95, 10.6], camEnd: [0.4, 0.95, 9.8], look: [0.4, 0.45], prop: [1.25, 1.9, 1.0] },
+};
+function shotCam(b, u) {
+  const s = SHOT[b.shot], side = b.side, k = smooth(u);
+  const camX = (b.shot === 'close' && !b.prop ? 0 : 1) * side;   // centre close-ups with nothing beside Kit
+  return {
+    x: lerp(s.cam[0], s.camEnd[0], k) * camX, y: lerp(s.cam[1], s.camEnd[1], k), z: lerp(s.cam[2], s.camEnd[2], k),
+    lx: s.look[0] * camX, ly: s.look[1],
+  };
+}
+
+const blinkR = rng(SEED * 31 + 7), blinks = [];
+for (let tb = 1.2 + blinkR() * 1.5; tb < DURATION; tb += 2.4 + blinkR() * 2.2) blinks.push(tb);
+const isBlink = (t) => blinks.some((b) => t >= b && t < b + 0.13);
+
+let shownSet = null;
+function updateAt(t, override) {
+  const bi = beatAt(t), b = beats[bi], tb = t - b.start, len = Math.max(0.5, b.end - b.start);
+  const changed = bi === 0 || beats[bi - 1].expression !== b.expression;
+
+  // setting + its lighting (switched on the cut)
+  if (shownSet !== b.setting) {
+    for (const n in sets) sets[n].grp.visible = n === b.setting;
+    const L = sets[b.setting].light;
+    sun.color.setHex(L.sun); sun.intensity = 1.6 * L.sunI / 3.2;
+    hemi.color.setHex(L.sky); hemi.groundColor.setHex(L.ground);
+    amb.intensity = 0.3 + L.amb * 0.4;
+    bloom.strength = L.bloom * 0.4;   // just a hint of glow on lamps and screens
+    shownSet = b.setting;
+  }
+
+  // Kit: expression, blink, pop on each new beat (hop + squash/stretch), idle breathing and sway
+  const key = b.expression + (b.expression !== 'happy' && isBlink(t) ? ':blink' : '');
+  if (kitMat.map !== kitTex[key]) { kitMat.map = kitTex[key]; kitMat.emissiveMap = kitTex[key]; kitMat.needsUpdate = true; }
+  const popAmp = changed ? 0.13 : 0.06;
+  const stretch = popAmp * Math.exp(-tb * 6) * Math.cos(tb * 17);
+  const breathe = 0.012 * Math.sin(t * 2.4);
+  const sy = 1 + stretch + breathe, sx = 1 - 0.55 * stretch - 0.4 * breathe;
+  kit.scale.set(sx, sy, 1);
+  const hop = changed && tb < 0.34 ? 0.32 * Math.sin(Math.PI * tb / 0.34) : 0;
+  kit.position.set(0.05 * Math.sin(t * 0.8), FLOOR_Y + hop, KIT_Z);
+  kit.rotation.z = 0.025 * Math.sin(t * 1.3) + (b.expression === 'thinking' ? 0.04 : 0);
+
+  // prop: springs in on the beat, bobs gently
+  if (b.prop) {
+    const [px, py, ps] = SHOT[b.shot].prop;
+    const grow = tb <= 0 ? 0 : 1 - Math.exp(-tb * 9) * Math.cos(tb * 13);
+    if (propMat.map !== propTex[b.prop]) { propMat.map = propTex[b.prop]; propMat.emissiveMap = propTex[b.prop]; propMat.needsUpdate = true; }
+    prop.visible = true;
+    prop.scale.setScalar(Math.max(0.001, ps * grow));
+    prop.position.set(px * b.side, py + 0.08 * Math.sin(t * 2.2), PROP_Z);
+    prop.rotation.z = 0.1 * Math.sin(t * 1.6) - 0.08 * b.side;
+  } else prop.visible = false;
+
+  // camera: hard cut at the beat start, then a slow eased push-in
+  const c = shotCam(b, tb / len);
+  const shake = Math.exp(-tb * 8) * 0.05 * Math.sin(tb * 40);   // tiny settle after the cut
+  let x = c.x + shake, z = c.z, y = c.y;
+  if (override) { if (override.x !== undefined) x = override.x; if (override.z !== undefined) z = override.z; }
+  camera.position.set(x, y, z);
+  camera.lookAt(c.lx, c.ly, 0);
+  camera.rotation.z += 0.008 * Math.sin(t * 0.5);
+  grain.uniforms.uFlash.value = bi > 0 ? 0.35 * Math.max(0, 1 - tb / 0.08) : 0;   // 2-frame flash sells the cut
+}
+
+// Depth / framing check over every frame (run by `render.js --test`). Empty fails = pass.
+//  - layers keep strict z order: background < midground < Kit < prop
+//  - the camera stays in front of Kit and the prop, above the floor, and within a beat only pushes in
+//  - Kit's feet never sink below the floor, and Kit's head (and any prop) stays inside the frame
+window.__checkDepth = function () {
+  const fails = [], NEAR = camera.near + 0.15, box = new THREE.Box3(), v = new THREE.Vector3();
+  let prevZ = Infinity, prevBeat = -1, minFront = Infinity;
+  const total = Math.ceil(DURATION * FPS);
+  for (let i = 0; i <= total; i++) {
+    const t = i / FPS, bi = beatAt(t);
+    updateAt(t); scene.updateMatrixWorld(true); camera.updateMatrixWorld(true);
+    const S = sets[beats[bi].setting];
+    box.setFromObject(S.bg); const bgZ = box.max.z;
+    box.setFromObject(S.mid); const midZ0 = box.min.z, midZ1 = box.max.z;
+    box.setFromObject(kit); const kb = box.clone();
+    const ft = t.toFixed(2);
+    if (!(bgZ < midZ0 && midZ1 < kb.min.z)) fails.push(`t=${ft} layers overlap in z`);
+    if (prop.visible) { box.setFromObject(prop); if (box.min.z <= kb.max.z - 1e-6) fails.push(`t=${ft} prop is not in front of Kit`); }
+    const p = camera.position;
+    if (bi !== prevBeat) prevZ = Infinity;
+    if (p.z > prevZ + 1e-6) fails.push(`t=${ft} camera moved backwards inside beat ${bi + 1}`);
+    prevZ = p.z; prevBeat = bi;
+    const front = p.z - Math.max(kb.max.z, prop.visible ? PROP_Z : -Infinity);
+    minFront = Math.min(minFront, front);
+    if (front < NEAR + 1) fails.push(`t=${ft} camera too close to Kit (${front.toFixed(2)})`);
+    if (p.y < FLOOR_Y + 0.5) fails.push(`t=${ft} camera at floor level`);
+    if (kit.position.y < FLOOR_Y - 1e-6) fails.push(`t=${ft} Kit sinks into the floor`);
+    v.copy(HEAD); v.y = kit.position.y + (HEAD.y - FLOOR_Y) * kit.scale.y; v.project(camera);
+    if (Math.abs(v.x) > 0.75 || v.y > 0.85 || v.y < -0.5) fails.push(`t=${ft} Kit's head leaves the frame (${v.x.toFixed(2)}, ${v.y.toFixed(2)})`);
+    if (prop.visible && prop.scale.x > 0.5) {
+      for (const [dx, dy] of [[-0.5, -0.5], [0.5, 0.5], [-0.5, 0.5], [0.5, -0.5]]) {
+        v.set(dx, dy, 0).applyMatrix4(prop.matrixWorld).project(camera);
+        if (Math.abs(v.x) > 1.02 || Math.abs(v.y) > 1.02) { fails.push(`t=${ft} prop leaves the frame (beat ${bi + 1}, ${v.x.toFixed(2)}, ${v.y.toFixed(2)})`); break; }
+      }
+    }
+  }
+  return { fails: fails.slice(0, 20), failCount: fails.length, frames: total + 1, duration: DURATION,
+           beats: beats.length, minCameraGap: minFront,
+           summary: `${beats.length} beats, ${usedSettings.length} settings (${usedSettings.join(', ')}), camera never closer than ${minFront.toFixed(2)} to Kit` };
+};
+
+// One test frame per beat, a little after its cut (shows the pop settling and the prop).
+window.__testShots = beats.map((b, i) => ({
+  name: `b${String(i + 1).padStart(2, '0')}_${b.shot}_${b.setting}_${b.expression}`,
+  t: Number(Math.min(b.end - 0.05, b.start + Math.max(0.6, (b.end - b.start) * 0.4)).toFixed(2)),
+})).map((s) => (isBlink(s.t) ? { ...s, t: Number((s.t + 0.2).toFixed(2)) } : s));   // skip mid-blink frames
+
+// ================================================================ frame draw
+window.renderAt = function (t, override) {
+  updateAt(t, override);
+  drawCaption(t);
+  grain.uniforms.uTime.value = Math.floor(t * 12);
+  composer.render();
+  renderer.autoClear = false; renderer.clearDepth(); renderer.render(capScene, capCam); renderer.autoClear = true;
+};
+window.renderFrame = (i) => window.renderAt(i / FPS);
+window.__ready = true;
+</script>
+</body>
+</html>
