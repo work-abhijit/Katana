@@ -12,7 +12,7 @@ permissions:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     outputs:
       total: ${{ steps.calc.outputs.total }}
       chunks: ${{ steps.calc.outputs.chunks }}
@@ -33,14 +33,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install FFmpeg and numpy
+      - name: Ensure FFmpeg and numpy
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
           pip install --quiet numpy
 
-      - name: Install studio dependencies
-        run: npm ci --no-audit --no-fund
+      - name: Install Edge TTS (lightweight for plan)
+        run: npm install --no-save --no-package-lock msedge-tts@2.1.1
 
       - name: Generate Edge TTS voiceover & word timings
         run: node scripts/generate_eiffel_voice.mjs
@@ -86,16 +87,19 @@ jobs:
           cache: npm
           cache-dependency-path: studio/package-lock.json
 
-      - name: Install Chromium system libraries
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libxshmfence1
-          sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2
+      - name: Install studio dependencies
+        run: npm ci --no-audit --no-fund
 
-      - name: Install studio dependencies & Remotion browser
+      - name: Ensure browser only if system Chrome is missing
         run: |
-          npm ci --no-audit --no-fund
-          npx remotion browser ensure
+          if [ ! -x /usr/bin/google-chrome ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libxshmfence1
+            sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2
+            npx remotion browser ensure
+          else
+            echo "Using pre-installed /usr/bin/google-chrome"
+          fi
 
       - uses: actions/download-artifact@v4
         with:
@@ -125,10 +129,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Install FFmpeg
+      - name: Ensure FFmpeg
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
 
       - uses: actions/download-artifact@v4
         with:

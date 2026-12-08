@@ -1,4 +1,5 @@
 // Usage: node scripts/render_eiffel_chunk.mjs <startFrame> <endFrame> <outputMp4>
+import fs from "node:fs";
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
@@ -7,6 +8,7 @@ const [aStr, bStr, outPath] = process.argv.slice(2);
 const startFrame = Number(aStr);
 const endFrame = Number(bStr);
 
+const browserExecutable = fs.existsSync("/usr/bin/google-chrome") ? "/usr/bin/google-chrome" : undefined;
 const inputProps = { post: { msaa: 0, dpr: 0.75 } };
 const chromiumOptions = {
   gl: "swangle",
@@ -26,6 +28,7 @@ const composition = await selectComposition({
   serveUrl,
   id: "EiffelShort",
   inputProps,
+  browserExecutable,
   chromiumOptions,
 });
 
@@ -40,6 +43,7 @@ await renderMedia({
   inputProps,
   concurrency: 2,
   timeoutInMilliseconds: 180000,
+  browserExecutable,
   chromiumOptions,
   onBrowserLog: (l) => {
     if (l.type === "error") console.error(`[browser:${l.type}]`, l.text.slice(0, 300));
