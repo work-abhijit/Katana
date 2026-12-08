@@ -1,0 +1,137 @@
+{
+  "id": "20_10_rupee_coin_security",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why a Rs 10 Coin Is Harder to Counterfeit Than a Rs 500 Note",
+  "youtubeTitle": "Why Rs 10 Coin Is Harder to Fake Than Rs 500 Note",
+  "instagramCaption": "Sikkas ko copy karna itna mushkil kyun hai? Batao comments mein! 🪙👇",
+  "hashtags": [
+    "#IndianTech",
+    "#MoneyFacts",
+    "#DidYouKnow",
+    "#ShortsIndia",
+    "#TechExplainer",
+    "#ReelsIndia",
+    "#EverydayIndianTech",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndianTech",
+    "MoneyFacts",
+    "DidYouKnow",
+    "ShortsIndia",
+    "TechExplainer",
+    "ReelsIndia",
+    "EverydayIndianTech",
+    "HindiFacts"
+  ],
+  "topic": "Counterfeiting Rs 10 coins",
+  "corePremise": "Bi-metallic construction, precise weight tolerances, and expensive minting machinery make fake Rs 10 coins unprofitable to produce.",
+  "hook": "Paanch sau ka note nakli banana asaan hai, par dus rupaye ka sikka nahi!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 670554,
+  "source": "Reserve Bank of India currency and coin manufacturing specifications",
+  "trend": "",
+  "factCheckIssues": [
+    "Claiming that counterfeiters cannot make 10-rupee coins is false, as counterfeit 10-rupee coins have frequently been seized by police.",
+    "The claim that the manufacturing cost of a counterfeit coin exceeds its face value makes economic sense in theory, but criminals often produce counterfeit currency in bulk to lower unit costs, making this generalization disputed or exaggerated."
+  ],
+  "script": [
+    "Paanch sau ka note nakli banana asaan hai, par dus rupaye ka sikka mushkil hota hai.",
+    "Sunne mein ajeeb lagta hai, kyunki sikka toh bas ek chhota sa metal tukda hai.",
+    "Lekin Kit janta hai ki asli khel iski bi-metallic body ke andar chupa hai.",
+    "Ismein do alag alag metals ko ekdam perfect pressure se press kiya jata hai.",
+    "Bahari ring alag metal ki hoti hai aur beech ka circular part ekdum alag.",
+    "Aisi precision wali machine sirf government mints ke paas hi hoti hai.",
+    "Agar koi scammer aisi machine black market mein khareedne jaye bhi...",
+    "Toh jitna kharcha aayega, usse zyada value ka toh sikka bhi nahi hai.",
+    "Matlab ek dus rupaye ke sikke ko copy karne ka cost, dus rupaye se zyada padta hai.",
+    "Business ke hisaab se yeh nakli kaam poora ghate ka sauda ban jata hai.",
+    "Toh aapne aakhri baar kab dhyan se dekha tha ki aapke paas kaunsa sikka hai?"
+  ],
+  "beats": [
+    {
+      "text": "Paanch sau ka note nakli banana asaan hai, par dus rupaye ka sikka mushkil hota hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Sunne mein ajeeb lagta hai, kyunki sikka toh bas ek chhota sa metal tukda hai.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Lekin Kit janta hai ki asli khel iski bi-metallic body ke andar chupa hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Ismein do alag alag metals ko ekdam perfect pressure se press kiya jata hai.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Bahari ring alag metal ki hoti hai aur beech ka circular part ekdum alag.",
+      "setting": "store",
+      "expression": "happy",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Aisi precision wali machine sirf government mints ke paas hi hoti hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Agar koi scammer aisi machine black market mein khareedne jaye bhi...",
+      "setting": "night",
+      "expression": "worried",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Toh jitna kharcha aayega, usse zyada value ka toh sikka bhi nahi hai.",
+      "setting": "store",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Matlab ek dus rupaye ke sikke ko copy karne ka cost, dus rupaye se zyada padta hai.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Business ke hisaab se yeh nakli kaam poora ghate ka sauda ban jata hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Toh aapne aakhri baar kab dhyan se dekha tha ki aapke paas kaunsa sikka hai?",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

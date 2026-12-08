@@ -1,0 +1,129 @@
+{
+  "id": "44_reels_dopamine_fatigue",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why 1 Hour of Reels Makes You More Tired Than 1 Hour of Work",
+  "youtubeTitle": "Why Reels Tire You More Than Work",
+  "instagramCaption": "Scroll karne ke baad bhi thak jaate ho kya? Iska dark reason ye hai. 👇 Comment karo! #DopamineDetox #ReelsIndia",
+  "hashtags": [
+    "#DopamineDetox",
+    "#DarkPsychology",
+    "#ReelsIndia",
+    "#BrainFog",
+    "#ProductivityTips",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DopamineDetox",
+    "DarkPsychology",
+    "ReelsIndia",
+    "BrainFog",
+    "ProductivityTips",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Dopamine Crash From Short Videos",
+  "corePremise": "Rapid-fire dopamine spikes from short-form videos crash your baseline motivation, leaving your brain foggy and exhausted.",
+  "hook": "Ek ghante ki coding se dimaag itna nahi thakta jitna ek ghante ke reels scroll karne se hota hai.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 547213,
+  "source": "Neuroscience research on intermittent variable rewards and dopamine baseline depletion.",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5: Dopamine baseline dropping dramatically from scrolling is scientifically exaggerated or not well established.",
+    "Sentence 7: Doom scrolling draining core energy reserves is an overstatement and not a scientifically precise claim."
+  ],
+  "script": [
+    "Ek ghante ki coding se dimaag itna nahi thakta jitna ek ghante ke reels scroll karne se hota hai.",
+    "Kit yahan attention economy ka ek important sach reveal karne wala hai.",
+    "Jab aap har teen second mein ek naya video dekhte hain, toh dimaag ko lagataar chote dopamine hits milte hain.",
+    "Yeh wahi reward mechanism hai jo casino ki slot machines mein use hota hai.",
+    "Problem ye hai ki continuous scrolling ke baad dimaag ko sudden lack of stimulation mehsoos hoti hai.",
+    "Is sudden shift ki wajah se aapko extreme mental fatigue aur zero motivation mehsoos hoti hai.",
+    "Asal mehnat physical energy leti hai, par doom scrolling aapke focus aur attention span ko drain kar deti hai.",
+    "Aapka brain confuse ho jaata hai ki bina kuch kaam kiye itni thakaan kyun hai.",
+    "Kit puchta hai, aaj kitne ghante doom scrolling ki?",
+    "Comments mein sach batao, ya fir ye reel dobara dekhne lag gaye ho?"
+  ],
+  "beats": [
+    {
+      "text": "Ek ghante ki coding se dimaag itna nahi thakta jitna ek ghante ke reels scroll karne se hota hai.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Kit yahan attention economy ka ek important sach reveal karne wala hai.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Jab aap har teen second mein ek naya video dekhte hain, toh dimaag ko lagataar chote dopamine hits milte hain.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Yeh wahi reward mechanism hai jo casino ki slot machines mein use hota hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Problem ye hai ki continuous scrolling ke baad dimaag ko sudden lack of stimulation mehsoos hoti hai.",
+      "setting": "night",
+      "expression": "worried",
+      "prop": "phone",
+      "shot": "wide"
+    },
+    {
+      "text": "Is sudden shift ki wajah se aapko extreme mental fatigue aur zero motivation mehsoos hoti hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "Asal mehnat physical energy leti hai, par doom scrolling aapke focus aur attention span ko drain kar deti hai.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Aapka brain confuse ho jaata hai ki bina kuch kaam kiye itni thakaan kyun hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit puchta hai, aaj kitne ghante doom scrolling ki?",
+      "setting": "night",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Comments mein sach batao, ya fir ye reel dobara dekhne lag gaye ho?",
+      "setting": "night",
+      "expression": "smug",
+      "prop": "phone",
+      "shot": "close"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

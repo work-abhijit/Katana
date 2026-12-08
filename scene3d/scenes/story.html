@@ -193,35 +193,37 @@ composer.addPass(grain);
 composer.addPass(new OutputPass());
 
 // ============================================ captions (overlay, drawn after post)
-const capCanvas = makeCanvas(1080, 420), capCtx = capCanvas.getContext('2d');
+// Safe zone: keep captions centered inside <=720px width (clear of right 15% UI buttons)
+// and positioned at y=-0.30 (plane bottom at ~29.7% from screen bottom, clear of bottom 20% UI).
+const capCanvas = makeCanvas(720, 420), capCtx = capCanvas.getContext('2d');
 const capTex = new THREE.CanvasTexture(capCanvas); capTex.colorSpace = THREE.SRGBColorSpace;
-const capMesh = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5 * 420 / 1080),
+const capMesh = new THREE.Mesh(new THREE.PlaneGeometry(1.09, 1.09 * 420 / 720),
   new THREE.MeshBasicMaterial({ map: capTex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false }));
-capMesh.position.set(0, -0.6, -4);
+capMesh.position.set(0, -0.50, -4);
 const capScene = new THREE.Scene(), capCam = new THREE.PerspectiveCamera(40, W / H, 0.1, 20);
 capScene.add(capCam); capCam.add(capMesh);
 
 function drawCaption(t) {
-  const ctx = capCtx, MAXW = 980, FONT = (px) => `900 ${px}px "Arial Black", Arial, sans-serif`;
-  ctx.clearRect(0, 0, 1080, 420);
+  const ctx = capCtx, MAXW = 680, FONT = (px) => `900 ${px}px "Arial Black", "Nirmala UI", "Noto Sans Devanagari", Arial, sans-serif`;
+  ctx.clearRect(0, 0, 720, 420);
   const chunk = chunks.find((c) => t >= c.start && t <= c.end);
   if (!chunk) { capTex.needsUpdate = true; return; }
   const label = chunk.words.map((w) => w.text.toUpperCase());
   const widthOf = (idx, px) => { ctx.font = FONT(px); return idx.reduce((s, k) => s + ctx.measureText(label[k]).width, 0) + ctx.measureText(' ').width * (idx.length - 1); };
   const all = label.map((_, k) => k);
-  let lines = [all], size = 128;
-  while (widthOf(all, size) > MAXW && size > 84) size -= 4;
+  let lines = [all], size = 96;
+  while (widthOf(all, size) > MAXW && size > 64) size -= 4;
   if (widthOf(all, size) > MAXW && label.length > 1) {
     let best = 1, bestDiff = Infinity;
-    for (let k = 1; k < label.length; k++) { const d = Math.abs(widthOf(all.slice(0, k), 100) - widthOf(all.slice(k), 100)); if (d < bestDiff) { bestDiff = d; best = k; } }
-    lines = [all.slice(0, best), all.slice(best)]; size = 120;
-    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 48) size -= 4;
+    for (let k = 1; k < label.length; k++) { const d = Math.abs(widthOf(all.slice(0, k), 80) - widthOf(all.slice(k), 80)); if (d < bestDiff) { bestDiff = d; best = k; } }
+    lines = [all.slice(0, best), all.slice(best)]; size = 88;
+    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 40) size -= 4;
   }
   ctx.font = FONT(size); ctx.textBaseline = 'middle'; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
   const gap = ctx.measureText(' ').width, lineH = size * 1.12;
   lines.forEach((idxs, li) => {
     const y = 210 + (li - (lines.length - 1) / 2) * lineH;
-    let x = (1080 - widthOf(idxs, size)) / 2;
+    let x = (720 - widthOf(idxs, size)) / 2;
     ctx.font = FONT(size);
     for (const k of idxs) {
       const w = chunk.words[k], wd = ctx.measureText(label[k]).width;
@@ -343,6 +345,14 @@ window.__checkDepth = function () {
         if (Math.abs(v.x) > 1.02 || Math.abs(v.y) > 1.02) { fails.push(`t=${ft} prop leaves the frame (beat ${bi + 1}, ${v.x.toFixed(2)}, ${v.y.toFixed(2)})`); break; }
       }
     }
+  }
+  // Safe-zone check for captions (must clear bottom 20% and right 15% UI overlays)
+  capCam.updateMatrixWorld(true); capMesh.updateMatrixWorld(true);
+  const cb = new THREE.Box3().setFromObject(capMesh);
+  for (const [cx, cy] of [[cb.min.x, cb.min.y], [cb.max.x, cb.max.y]]) {
+    v.set(cx, cy, cb.min.z).project(capCam);
+    if (cy === cb.min.y && v.y < -0.60) fails.push(`captions overlap bottom 20% safe zone (ndc y=${v.y.toFixed(2)})`);
+    if (cx === cb.max.x && v.x > 0.70) fails.push(`captions overlap right 15% safe zone (ndc x=${v.x.toFixed(2)})`);
   }
   return { fails: fails.slice(0, 20), failCount: fails.length, frames: total + 1, duration: DURATION,
            beats: beats.length, minCameraGap: minFront,

@@ -1,0 +1,124 @@
+{
+  "id": "32_india_single_timezone",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "How India's Single Time Zone Costs Northeast India Millions",
+  "youtubeTitle": "Why One Time Zone Is Costing Northeast India Millions",
+  "instagramCaption": "Kit explains why India needs two time zones! 🕒 What do you think? Drop your thoughts below! 👇",
+  "hashtags": [
+    "#IndiaTime",
+    "#NortheastIndia",
+    "#Geopolitics",
+    "#IndianGeography",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndiaTime",
+    "NortheastIndia",
+    "Geopolitics",
+    "IndianGeography",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "India Single Time Zone",
+  "corePremise": "Because sunrise and sunset happen nearly 2 hours earlier in the Northeast, following IST wastes daylight and spikes evening electricity bills.",
+  "hook": "Aapka watch time bilkul sahi hai, par India ka time zone galat hai.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 950596,
+  "source": "CSIR-National Physical Laboratory research on Indian Standard Time",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: Claim that India's time zone is \"wrong\" is an opinion, not a proven fact.",
+    "Sentence 2: Stating sunrise is always at 4 am in Assam is inaccurate; sunrise varies seasonally.",
+    "Sentence 4: Saying people in Assam and Arunachal \"cannot benefit\" from daylight is an overstatement.",
+    "Sentence 5: Asserting it gets dark at 6 pm everywhere is not true year‑round.",
+    "Sentence 6: Linking early darkness directly to a large rise in electricity bills is not established."
+  ],
+  "script": [
+    "India ka ek hi time zone sabko confuse karta hai.",
+    "Kit Assam mein khade hain, jahan subah ka sunrise aksar 4-5 baje ke beech hota hai.",
+    "Official IST poore desh mein UTC+5:30 par chalti hai.",
+    "Isse Assam aur Arunachal ke logon ko kabhi-kabhi din ki roshni se poora fayda milna mushkil ho jata hai.",
+    "Kuch din shaam 6 baje tak andhera ho jata hai, especially winter mein.",
+    "Isse ghar aur office ki lighting ki zaroorat badh sakti hai, jo bijli ka bill prabhavit kar sakti hai.",
+    "Scientists aur policy experts kai saalon se alag time zone ki sujhav de rahe hain.",
+    "Lekin sarkar abhi tak sirf IST hi istemal kar rahi hai.",
+    "Kya do time zones se desh ko fayda ho sakta hai?"
+  ],
+  "beats": [
+    {
+      "text": "India ka ek hi time zone sabko confuse karta hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Kit Assam mein khade hain, jahan subah ka sunrise aksar 4-5 baje ke beech hota hai.",
+      "setting": "park",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Official IST poore desh mein UTC+5:30 par chalti hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Isse Assam aur Arunachal ke logon ko kabhi-kabhi din ki roshni se poora fayda milna mushkil ho jata hai.",
+      "setting": "street",
+      "expression": "worried",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kuch din shaam 6 baje tak andhera ho jata hai, especially winter mein.",
+      "setting": "night",
+      "expression": "worried",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Isse ghar aur office ki lighting ki zaroorat badh sakti hai, jo bijli ka bill prabhavit kar sakti hai.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Scientists aur policy experts kai saalon se alag time zone ki sujhav de rahe hain.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Lekin sarkar abhi tak sirf IST hi istemal kar rahi hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Kya do time zones se desh ko fayda ho sakta hai?",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

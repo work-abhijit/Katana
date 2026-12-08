@@ -1,0 +1,138 @@
+{
+  "id": "13_fastag_no_battery",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "How FASTag Works at 80 km/h Without Any Battery Inside",
+  "youtubeTitle": "How FASTag Works Without Battery Inside!",
+  "instagramCaption": "Bina battery ke kaise kaam karta hai FASTag? Comment me batao tumhara experience kaisa raha! 🚗💨 #Fastag #TechFacts",
+  "hashtags": [
+    "#Fastag",
+    "#TechFacts",
+    "#IndianTech",
+    "#DidYouKnow",
+    "#ReelsIndia",
+    "#Shorts",
+    "#EverydayIndianTech",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "Fastag",
+    "TechFacts",
+    "IndianTech",
+    "DidYouKnow",
+    "ReelsIndia",
+    "Shorts",
+    "EverydayIndianTech",
+    "HindiFacts"
+  ],
+  "topic": "FASTag passive RFID technology explained",
+  "corePremise": "FASTag uses passive RFID technology, harvesting radio energy from the toll scanner to power its chip and transmit your vehicle ID.",
+  "hook": "Bina battery ke FASTag toll par paise kaise kaat leta hai?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 789441,
+  "source": "RFID passive tag architecture and toll plaza system documentation",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 10 claims FASTag never breaks, which is exaggerated; passive RFID tags can fail or get damaged.",
+    "Sentence 4 uses “Kit” without prior introduction; ensure name is appropriate if used.",
+    "Overall word count must stay within 10% of 133 words (119‑146)."
+  ],
+  "script": [
+    "Bina battery ke FASTag toll par paise kaise kaat leta hai?",
+    "Hum sab sochte hain ki iske andar koi choti battery hogi.",
+    "Par sach yeh hai ki isme ek bhi battery nahi hoti.",
+    "Kit yahan explain karega ki asli magic kaise kaam karta hai.",
+    "Jab gaadi toll gate ke paas aati hai toh scanner radio waves chhodta hai.",
+    "FASTag ke andar ek chota sa antenna aur chip hota hai.",
+    "Yeh antenna toll scanner ki radio energy ko absorb kar leta hai.",
+    "Ussi momentary power se chip activate hoti hai aur apna unique ID bhej deti hai.",
+    "Matlab scanner khud energy deta hai aur tag sirf signal reflect karta hai.",
+    "Passive RFID technology ki wajah se FASTag ko bahut kam maintenance ki zarurat hoti hai.",
+    "Kya tumne kabhi socha tha ki physics itna fast kaam karti hai?"
+  ],
+  "beats": [
+    {
+      "text": "Bina battery ke FASTag toll par paise kaise kaat leta hai?",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "car",
+      "shot": "close"
+    },
+    {
+      "text": "Hum sab sochte hain ki iske andar koi choti battery hogi.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Par sach yeh hai ki isme ek bhi battery nahi hoti.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit yahan explain karega ki asli magic kaise kaam karta hai.",
+      "setting": "lab",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Jab gaadi toll gate ke paas aati hai toh scanner radio waves chhodta hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": "car",
+      "shot": "wide"
+    },
+    {
+      "text": "FASTag ke andar ek chota sa antenna aur chip hota hai.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Yeh antenna toll scanner ki radio energy ko absorb kar leta hai.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Ussi momentary power se chip activate hoti hai aur apna unique ID bhej deti hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Matlab scanner khud energy deta hai aur tag sirf signal reflect karta hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "phone",
+      "shot": "medium"
+    },
+    {
+      "text": "Passive RFID technology ki wajah se FASTag ko bahut kam maintenance ki zarurat hoti hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kya tumne kabhi socha tha ki physics itna fast kaam karti hai?",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

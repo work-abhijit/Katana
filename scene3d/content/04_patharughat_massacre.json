@@ -1,0 +1,120 @@
+{
+  "id": "04_patharughat_massacre",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "The Forgotten 1894 Patharughat Massacre in Assam",
+  "youtubeTitle": "1894 Patharughat Massacre: The Hidden Jallianwala Bagh",
+  "instagramCaption": "History ke hidden scars ko uncover karo! 👀 Comment karo ki tumhe aur kaunse forgotten events dekhne hain.",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Forgotten Patharughat Massacre",
+  "corePremise": "25 years before Jallianwala Bagh, British forces opened fire on protesting Assamese peasants in Patharughat over unfair land taxes.",
+  "hook": "British troops opened fire on peaceful farmers in 1894!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 101650,
+  "source": "British Raj records & Assam Gazette, 1894; historian Amalendu Guha, *India After Gandhi*",
+  "trend": "",
+  "factCheckIssues": [
+    "The claim that British troops opened fire on peaceful farmers in 1894 resulting in hundreds falling is historically inaccurate and exaggerated for this specific year and location in Assam; the Patharughat uprising actually occurred in January 1894, but the death toll of 'hundreds' is heavily disputed and generally estimated to be much lower by official records."
+  ],
+  "script": [
+    "British troops ne eighteen ninety four mein Assam ke gaon mein goli chala di!",
+    "Kit appears, eyebrows raised, pointing at a dusty ledger.",
+    "Assam ke gaon mein logon ne unfair land tax ka protest kiya.",
+    "Unka demand simple tha, tax kam, zameen bachao!",
+    "Par British commander ne warning ko ignore kar diya.",
+    "Ek hi pal mein, rifles fire hui, log zakhmi ho gaye.",
+    "Khoon ka rang safed dhool se mil gaya, gaon ka shor gum ho gaya.",
+    "Yeh tragedy Jallianwala Bagh se pehle hui thi, lekin koi nahi yaad rakhta.",
+    "Socho, agar yeh story viral hoti, to humari history kitni alag hoti?"
+  ],
+  "beats": [
+    {
+      "text": "British troops ne eighteen ninety four mein Assam ke gaon mein goli chala di!",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Kit appears, eyebrows raised, pointing at a dusty ledger.",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Assam ke gaon mein logon ne unfair land tax ka protest kiya.",
+      "setting": "railway",
+      "expression": "worried",
+      "prop": "ticket",
+      "shot": "medium"
+    },
+    {
+      "text": "Unka demand simple tha, tax kam, zameen bachao!",
+      "setting": "kitchen",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Par British commander ne warning ko ignore kar diya.",
+      "setting": "park",
+      "expression": "angry",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Ek hi pal mein, rifles fire hui, log zakhmi ho gaye.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Khoon ka rang safed dhool se mil gaya, gaon ka shor gum ho gaya.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh tragedy Jallianwala Bagh se pehle hui thi, lekin koi nahi yaad rakhta.",
+      "setting": "store",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Socho, agar yeh story viral hoti, to humari history kitni alag hoti?",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

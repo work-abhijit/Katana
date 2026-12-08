@@ -1,0 +1,124 @@
+{
+  "id": "41_spotlight_effect_weddings",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "The Log Kya Kahenge Bias: The Spotlight Effect Explained",
+  "youtubeTitle": "Why We Waste Lakhs On Indian Weddings | Spotlight Effect",
+  "instagramCaption": "Log kya kahenge trap se bahar aao! 👇 What's the most expensive show-off you've seen? #DarkPsychology #IndianWeddings #LogKyaKahenge",
+  "hashtags": [
+    "#DarkPsychology",
+    "#IndianWeddings",
+    "#SpotlightEffect",
+    "#PsychologyFacts",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "IndianWeddings",
+    "SpotlightEffect",
+    "PsychologyFacts",
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "The Spotlight Effect Dark Psychology",
+  "corePremise": "The Spotlight Effect tricks people into thinking everyone notices their choices, driving massive overspending on weddings and status symbols.",
+  "hook": "Log kya kahenge? Is dar ne aapko zindagi mein kitna kharch karwaya hai?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 341283,
+  "source": "Psychological research by Thomas Gilovich on the Spotlight Effect",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2: specific claim of \"bees lakh extra\" spent on a wedding is not substantiated and likely exaggerated.",
+    "Sentence 3: calling the spotlight effect a part of \"dark psychology\" mislabels the well‑known cognitive bias.",
+    "Sentence 4: wording that \"har koi sirf hum par dhyan de raha hai\" overstates the spotlight effect; it is about overestimating attention, not exclusive focus.",
+    "Sentence 5: saying everyone will laugh if catering or lehenga is bad is an exaggerated generalisation.",
+    "Sentence 6: stating \"kisi ke paas aapke liye waqt hi nahi hai\" is an absolute claim that is not supported."
+  ],
+  "script": [
+    "Log kya kahenge? Is dar ne aapko zindagi mein kitna kharch karwaya hai?",
+    "Kit dekh raha hai ki aap apni shaadi mein kaafi extra kharcha kar rahe ho.",
+    "Yeh koi shauk nahi, isse spotlight effect kehte hain, ek jaankari bias.",
+    "Hamare dimaag ki ek galat soch hai ki log humein zyada notice karte hain.",
+    "Aapko lagta hai ki catering ya lehenga kharab hua toh sab hasenge.",
+    "Lekin sach yeh hai ki aksar logon ke paas aapke liye waqt kam hota hai.",
+    "Sab apni hi life ki tension mein busy hain, bas aapko lagta hai ki aap center stage par ho.",
+    "Jab aap is spotlight se bahar nikalte ho, tab aap apne asli sapno ke liye paise bachate ho.",
+    "Toh agli baar dikhave ke liye kharch karne se pehle socho, kya sach mein koi dekh raha hai?"
+  ],
+  "beats": [
+    {
+      "text": "Log kya kahenge? Is dar ne aapko zindagi mein kitna kharch karwaya hai?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Kit dekh raha hai ki aap apni shaadi mein kaafi extra kharcha kar rahe ho.",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh koi shauk nahi, isse spotlight effect kehte hain, ek jaankari bias.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Hamare dimaag ki ek galat soch hai ki log humein zyada notice karte hain.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Aapko lagta hai ki catering ya lehenga kharab hua toh sab hasenge.",
+      "setting": "store",
+      "expression": "worried",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Lekin sach yeh hai ki aksar logon ke paas aapke liye waqt kam hota hai.",
+      "setting": "night",
+      "expression": "smug",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "Sab apni hi life ki tension mein busy hain, bas aapko lagta hai ki aap center stage par ho.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Jab aap is spotlight se bahar nikalte ho, tab aap apne asli sapno ke liye paise bachate ho.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Toh agli baar dikhave ke liye kharch karne se pehle socho, kya sach mein koi dekh raha hai?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

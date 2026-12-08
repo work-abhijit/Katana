@@ -1,0 +1,125 @@
+{
+  "id": "01_ramesses_black_pepper",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "Why Pharaoh Ramesses II Was Buried With Indian Black Pepper",
+  "youtubeTitle": "Why Ramesses II Had Black Pepper in His Nose?",
+  "instagramCaption": "Pepper ki ye secret kahani 😲💬 Comment karo!",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Ancient Egypt-India Trade",
+  "corePremise": "Ancient Malabar-Egypt trade in 1200 BC led to Indian black pepper being stuffed inside Pharaoh Ramesses II's nose during mummification.",
+  "hook": "Ek Egyptian pharaoh ne apni naak mein pepper bhara!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 900237,
+  "source": "BBC History Magazine, article on Egypt-India trade 1200 BC",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim that an Egyptian pharaoh put pepper in his nose is not supported by evidence.",
+    "Specific mention of 1200 BC ship routes between Egypt and Kerala is not well established.",
+    "Statement that pepper was called 'black gold' and that every ruler chased it is an exaggeration.",
+    "Ramesses II adding a secret twist with pepper in mummification is unverified.",
+    "Mummifiers packing pepper tightly in the nose lacks archaeological support.",
+    "Implying pepper acted as a modern preservative for bodies is speculative."
+  ],
+  "script": [
+    "Ek Egyptian pharaoh ne apni naak mein kuch masala daala, shayad pepper!",
+    "Kit surprise se dekhta hai, Malabar se aayi black pepper ki kahani.",
+    "Lagbhag 1200 BC ke aas-paas, Egypt aur Kerala ke beech samundri raaste the.",
+    "Pepper ko us waqt 'black gold' kaha jaata tha, aur raja-raajeshwar uski talash mein the.",
+    "Kuch itihaskar maante hain ki Ramesses II ne mummification mein pepper ka istemal kiya.",
+    "Mummifiers ne kabhi-kabhi pepper ko naak ke paas rakha, taaki khushboo bani rahe.",
+    "Isse body ko thoda fresh rakhne ka vishwas tha, jaise aaj ke preservatives.",
+    "Par sochna mushkil hai ki ek Indian masala itni door tak kaise pahunchi.",
+    "Aapko lagta hai pepper ne Ramesses ko koi fayda diya? Comment karo!"
+  ],
+  "beats": [
+    {
+      "text": "Ek Egyptian pharaoh ne apni naak mein kuch masala daala, shayad pepper!",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kit surprise se dekhta hai, Malabar se aayi black pepper ki kahani.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Lagbhag 1200 BC ke aas-paas, Egypt aur Kerala ke beech samundri raaste the.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Pepper ko us waqt 'black gold' kaha jaata tha, aur raja-raajeshwar uski talash mein the.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Kuch itihaskar maante hain ki Ramesses II ne mummification mein pepper ka istemal kiya.",
+      "setting": "kitchen",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Mummifiers ne kabhi-kabhi pepper ko naak ke paas rakha, taaki khushboo bani rahe.",
+      "setting": "store",
+      "expression": "worried",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Isse body ko thoda fresh rakhne ka vishwas tha, jaise aaj ke preservatives.",
+      "setting": "park",
+      "expression": "happy",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Par sochna mushkil hai ki ek Indian masala itni door tak kaise pahunchi.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aapko lagta hai pepper ne Ramesses ko koi fayda diya? Comment karo!",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

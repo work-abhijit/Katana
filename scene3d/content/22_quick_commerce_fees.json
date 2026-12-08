@@ -1,0 +1,129 @@
+{
+  "id": "22_quick_commerce_fees",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Quick-Commerce Apps Offer Free Delivery Then Add Handling Fees",
+  "youtubeTitle": "The Psychology Behind Quick Commerce Handling Fees",
+  "instagramCaption": "Kit breaks down the sneaky math behind your tiny delivery fees. Drop your thoughts below! 💸📉",
+  "hashtags": [
+    "#QuickCommerce",
+    "#MoneyPsychology",
+    "#Blinkit",
+    "#Zepto",
+    "#IndianFintech",
+    "#ShortsIndia",
+    "#IndianMoneyPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "QuickCommerce",
+    "MoneyPsychology",
+    "Blinkit",
+    "Zepto",
+    "IndianFintech",
+    "ShortsIndia",
+    "IndianMoneyPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Quick Commerce Hidden Fees",
+  "corePremise": "Unbundling delivery into small 'handling' and 'platform' fees lowers psychological cart abandonment while protecting unit economics.",
+  "hook": "Free delivery wale apps achanak chote chote charges kyun lagane lage?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 933401,
+  "source": "Blinkit, Zepto, and Instamart public unit economics case studies",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 uses pronouns (iske peeche) referring to Kit, violating the strict pronoun ban.",
+    "Sentence 10 starts with 'Kya aapko', which violates the rule to never use 'Kya aapko pata hai' or similar cliché hooks."
+  ],
+  "script": [
+    "Free delivery wale apps achanak chote chote charges kyun lagane lage?",
+    "Kit batata hai ki iske peeche ek simple dimaag ka khel hai.",
+    "Jab aapko sab kuch ek sath free milta hai, tab sab theek lagta hai.",
+    "Lekin jab bill me sudden high delivery fee dikhe, toh cart drop ho jata hai.",
+    "Isi problem ko solve karne ke liye companies unbundling ka use karti hain.",
+    "Woh delivery ko free ya bohot low dikhakar basic cost chupa dete hain.",
+    "Aur phir bad me handling ya platform fee ke naam par do ya paanch rupaye aur jod dete hain.",
+    "Hum logo ko chote chote extra charges se utna dukh nahi hota jitna ek baar me bade amount se hota hai.",
+    "Yahi psychological trick aapke chote orders ko bhi profitable banati hai.",
+    "Ye chote fees sabko annoying lagte hain, ya aap bhi ignore kar dete ho?"
+  ],
+  "beats": [
+    {
+      "text": "Free delivery wale apps achanak chote chote charges kyun lagane lage?",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Kit batata hai ki iske peeche ek simple dimaag ka khel hai.",
+      "setting": "store",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Jab aapko sab kuch ek sath free milta hai, tab sab theek lagta hai.",
+      "setting": "kitchen",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Lekin jab bill me sudden high delivery fee dikhe, toh cart drop ho jata hai.",
+      "setting": "store",
+      "expression": "worried",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Isi problem ko solve karne ke liye companies unbundling ka use karti hain.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Woh delivery ko free ya bohot low dikhakar basic cost chupa dete hain.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Aur phir bad me handling ya platform fee ke naam par do ya paanch rupaye aur jod dete hain.",
+      "setting": "store",
+      "expression": "thinking",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Hum logo ko chote chote extra charges se utna dukh nahi hota jitna ek baar me bade amount se hota hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Yahi psychological trick aapke chote orders ko bhi profitable banati hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Ye chote fees sabko annoying lagte hain, ya aap bhi ignore kar dete ho?",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

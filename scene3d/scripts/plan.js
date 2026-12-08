@@ -1,33 +1,67 @@
-// Groq as art director: writes the script AND the visual spec for any topic, then a second
-// Groq pass fact-checks the script. Output: content/<id>.json (consumed by voice.js / render.js).
+// Groq / Gemini as scriptwriter & art director: writes the script, visual spec, and platform
+// upload metadata for any topic, then runs a second fact-check/polish pass.
 //
 //   GROQ_API_KEY=... node scripts/plan.js --topic "why octopuses have three hearts"
-//   GROQ_API_KEY=... node scripts/plan.js --area space        # Groq picks a topic in that area
-//   GROQ_API_KEY=... node scripts/plan.js --area trending     # a science angle on a Google trend
-//   GROQ_API_KEY=... node scripts/plan.js --format story --area trending   # Kit the fox acts it out
+//   GROQ_API_KEY=... node scripts/plan.js --format story --area trending
+//   GEMINI_API_KEY=... node scripts/plan.js --preset indian-reel --niche "Indian history" --lang hinglish
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
+
+function loadDotEnv() {
+  for (const envPath of [path.join(ROOT, '.env'), path.join(ROOT, '..', '.env')]) {
+    if (!fs.existsSync(envPath)) continue;
+    for (const line of fs.readFileSync(envPath, 'utf8').split(/\r?\n/)) {
+      const m = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)\s*$/);
+      if (!m || process.env[m[1]]) continue;
+      let val = m[2].trim();
+      if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) val = val.slice(1, -1);
+      process.env[m[1]] = val;
+    }
+  }
+}
+loadDotEnv();
 const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i > -1 ? process.argv[i + 1] : d; };
 const MODEL = process.env.KATANA_MODEL || 'openai/gpt-oss-120b';
+const GEMINI_MODEL = process.env.KATANA_GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 // Must match the catalogue in scenes/painters.js
 const BACKGROUNDS = ['tunnel', 'nebula', 'deep_ocean', 'circuit', 'horizon'];
 const MIDGROUNDS = ['cells', 'bubbles', 'shards', 'rocks', 'hexgrid', 'particles'];
 const HEROES = ['bacterium', 'virus', 'planet', 'atom', 'crystal', 'dna'];
-// AndrewMultilingual drops the TTS stream on GitHub runners far more than the others, so it's not in the rotation.
-const VOICES = ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-EmmaMultilingualNeural', 'en-US-BrianMultilingualNeural'];
+
+// Voice pools by language (AndrewMultilingual drops the TTS stream on GitHub runners more often).
+const VOICES_BY_LANG = {
+  en: ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-EmmaMultilingualNeural', 'en-US-BrianMultilingualNeural'],
+  hinglish: ['en-IN-PrabhatNeural', 'en-IN-NeerjaNeural'],
+  hi: ['hi-IN-MadhurNeural', 'hi-IN-SwaraNeural'],
+};
 
 // Story format: must match scenes/story-sets.js and scenes/character.js
 const SETTINGS = {
-  street: 'city sidewalk with shops and buildings', store: 'supermarket aisle and checkout',
-  railway: 'countryside railway track with a little train', kitchen: 'home kitchen with stove and fridge',
-  park: 'park with trees and a bench', lab: 'science classroom with chalkboard and flasks',
+  street: 'city sidewalk with shops and buildings',
+  store: 'supermarket aisle and checkout',
+  railway: 'countryside railway track with a little train',
+  kitchen: 'home kitchen with stove and fridge',
+  park: 'park with trees and a bench',
+  lab: 'science classroom with chalkboard and flasks',
+  fort: 'sandstone heritage fort with arches and torches (great for history and mythology)',
+  night: 'dramatic dark night skyline and glowing screen (great for dark psychology and mystery)',
+  studio: 'modern dark studio with glowing display charts (great for tech facts and explainers)',
 };
 const EXPRESSIONS = ['neutral', 'happy', 'surprised', 'worried', 'angry', 'thinking', 'smug'];
 const PROPS = ['ticket', 'coins', 'car', 'train', 'phone', 'lightbulb', 'clock', 'question', 'chart', 'globe'];
 const SHOTS = ['wide', 'medium', 'close'];
+
+const BANNED_OPENERS = [
+  /^did you know/i,
+  /^kya aapko pata/i,
+  /^kya aap jaante/i,
+  /^have you ever wondered/i,
+  /^in today'?s video/i,
+  /^aaj hum baat/i,
+];
 
 const TREND_RULES = (trends, recent) => `Today's trending searches (with a news headline each):
 ${trends}
@@ -38,13 +72,24 @@ The script must not report the news itself (it may be wrong or change); open wit
 the hook, then explain the evergreen fact behind it. Avoid: ${recent || 'none'}.
 Add "trend": the exact trend you picked.`;
 
-const PLAN_PROMPT = (topic, area, recent, usedVisuals, trends) => `You are the writer and art director of a 15-20 second vertical science/curiosity short.
+const LANG_RULES = {
+  en: 'Write in punchy, natural spoken English. Contractions allowed, no emojis in narration.',
+  hinglish: `Write in conversational Hinglish (everyday Hindi + English words written cleanly in Roman/Latin script only — NO Devanagari script).
+Example tone: "Duniya ka sabse bada empire sirf ek galati se khatam hua, aur kisi ne notice tak nahi kiya."
+Keep sentences crisp, fast-paced, and culturally relatable to an Indian Gen-Z/millennial audience. No emojis in narration.`,
+  hi: `Write in conversational, modern spoken Hindi (Devanagari script) that sounds natural for Indian YouTube Shorts/Reels.
+Keep vocabulary punchy and relatable (everyday Hindi, avoiding overly stiff textbook Sanskritized words). No emojis in narration.`,
+};
+
+const PLAN_PROMPT = (topic, area, recent, usedVisuals, trends, niche, lang) => `You are the writer and art director of a 15-20 second vertical science/curiosity short.
 ${topic ? `Topic: ${topic}` : trends ? TREND_RULES(trends, recent)
-    : `Pick ONE surprising, well-established topic in the area: ${area}. Avoid: ${recent || 'none'}.`}
+    : `Pick ONE surprising, well-established topic in ${niche ? `niche "${niche}"` : `area: ${area}`}. Avoid: ${recent || 'none'}.`}
+
+LANGUAGE: ${LANG_RULES[lang] || LANG_RULES.en}
 
 SCRIPT rules:
-- 4 or 5 short sentences, 40-55 words total. Spoken, contractions, no emojis.
-- Sentence 1 is the hook (max 10 words) with the single most surprising fact.
+- 4 or 5 short sentences, 40-55 words total. Spoken, no emojis.
+- Sentence 1 is the hook (max 10 words) with a pattern interrupt or curiosity gap. NEVER start with "Did you know".
 - Only state facts that are well established and widely documented. No invented statistics.
   Round numbers honestly ("about", "roughly"). If unsure of a number, leave it out.
 - Spell numbers as words so text-to-speech reads them correctly.
@@ -57,13 +102,16 @@ VISUAL rules: build a 2.5D scene from these parts ONLY:
 - hero (one big foreground object): one of ${JSON.stringify(HEROES)}
 - palette: 5 hex colours "bgDark","bgGlow","mid","hero","accent". Dark backgrounds, a hero colour
   that contrasts strongly with "mid", vivid but not neon-everything.
-Pick parts that suit the topic's mood; they are stylised, so be creative rather than literal (a
-history topic can use horizon + particles + crystal, a tech topic can use nebula + shards + atom).
 ${usedVisuals.length ? `These combinations were used recently; choose a DIFFERENT background/midground/hero combination: ${usedVisuals.join(', ')}` : ''}
 
 Reply with JSON only:
-{"title": "under 60 chars", "topic": "...",${trends ? ' "trend": "the trend you picked",' : ''} "script": ["sentence", "..."], "passCueWord": "...",
+{"title": "under 60 chars", "topic": "...", "corePremise": "one sentence summary of the unique premise",${trends ? ' "trend": "the trend you picked",' : ''}
+ "script": ["sentence", "..."], "passCueWord": "...",
  "source": "the well-known source or body of evidence for the main claim",
+ "youtubeTitle": "click-worthy YouTube Shorts title under 60 chars",
+ "instagramCaption": "punchy Reels caption under 150 chars with engagement hook",
+ "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5", "#Tag6"],
+ "tags": ["tag1", "tag2", "tag3", "tag4", "tag5"],
  "visual": {"background": "...", "midground": "...", "hero": "...", "count": 14-30,
             "palette": {"bgDark": "#......", "bgGlow": "#......", "mid": "#......", "hero": "#......", "accent": "#......"}}}`;
 
@@ -93,15 +141,54 @@ For each sentence choose how it is staged:
 - "shot": one of ${JSON.stringify(SHOTS)}; never the same shot twice in a row. Start close on the hook.
 
 Reply with JSON only:
-{"title": "under 60 chars, a question", "topic": "...",${trends ? ' "trend": "the trend you picked",' : ''}
+{"title": "under 60 chars, a question", "topic": "...", "corePremise": "one sentence premise",${trends ? ' "trend": "the trend you picked",' : ''}
  "source": "the well-known source or body of evidence for the main claim",
+ "youtubeTitle": "click-worthy YouTube Shorts title under 60 chars",
+ "instagramCaption": "punchy Reels caption under 150 chars",
+ "hashtags": ["#Shorts", "#DidYouKnow", "#ScienceFacts", "#Curiosity", "#Explainer"],
+ "tags": ["shorts", "science", "explainer", "facts"],
  "beats": [{"text": "sentence", "setting": "...", "expression": "...", "prop": "..." or null, "shot": "..."}]}`;
 
-const CHECK_PROMPT = (script) => `Fact-check this short video script. Flag any claim that is false, exaggerated,
-disputed, or a number that is wrong or not well established. Then return a corrected script that keeps the same
-structure (same number of sentences, each sentence keeping its role), removing or softening anything doubtful.
+const INDIAN_REEL_PROMPT = (niche, lang, topic, recent, trends) => `You write high-retention 35-55 second vertical shorts (Instagram Reels & YouTube Shorts) tailored for an Indian audience, hosted by Kit (an expressive animated fox guide).
+Niche: ${niche || 'Indian history & curious facts'}
+Language & Tone: ${LANG_RULES[lang] || LANG_RULES.hinglish}
+${topic ? `Specific Topic: ${topic}` : trends ? TREND_RULES(trends, recent)
+    : `Pick ONE fresh, lesser-known, genuinely surprising premise in "${niche || 'Indian history'}".
+DEDUPLICATION RULE: Strictly avoid these already-used premises/titles and cliché overused viral tropes:
+${recent || 'none'}`}
+
+RETENTION & STRUCTURE RULES (CRITICAL — 9 to 11 beats, 100-130 words total, target 40-50 seconds spoken):
+1. Beat 1 (0-3s Hook, max 10 words): Pattern interrupt or sharp curiosity gap! NEVER open with "Did you know", "Kya aapko pata hai", "Have you ever wondered", or "Aaj hum baat karenge".
+2. Beats 2-9 (Body): Fast-paced storytelling where every beat is 1 short punchy sentence (~3-5 seconds each) with escalating tension or surprising contrast. Mention Kit naturally or let Kit react visually on screen (if mentioning Kit, always call Kit "Kit", never "he/she/it").
+3. Last Beat (Ending): Strong payoff + natural engagement trigger (a debate question for comments or a subtle loop back to the hook).
+- Strictly well-established facts only. No fabricated numbers; round honestly. Spell numbers clearly for TTS.
+- No emojis, hashtags, or stage directions inside beat "text".
+
+VISUAL STAGING (scene/visual change every 3-5 seconds via beats):
+- "setting": pick from ${JSON.stringify(SETTINGS)} (use keys only; match the niche — e.g. "fort" for Indian history/mythology, "night" for dark psychology, "studio" for tech facts, "street"/"railway"/"store"/"lab"/"park"/"kitchen" for everyday scenes). Vary settings/shots so visuals change dynamically.
+- "expression": one of ${JSON.stringify(EXPRESSIONS)} matching the beat's emotion.
+- "prop": one of ${JSON.stringify(PROPS)} or null (use props on 4-6 beats).
+- "shot": one of ${JSON.stringify(SHOTS)}; NEVER the same shot twice in a row. Start "close" on Beat 1.
+
+Reply with JSON only:
+{
+  "title": "short internal title under 60 chars",
+  "topic": "short topic label (3-6 words)",
+  "corePremise": "unique 1-sentence core premise for deduplication tracking",
+  "hook": "exact Beat 1 opening sentence",
+  "source": "credible historical/scientific/documented source",
+  "youtubeTitle": "click-worthy YouTube Shorts title under 60 chars",
+  "instagramCaption": "punchy Reels caption with 1-2 emojis + comment CTA (under 160 chars)",
+  "hashtags": ["#SpecificTopicTag", "#NicheIndia", "#ReelsIndia", "#YouTubeShorts", "#HindiFacts", "#India"],
+  "tags": ["youtube", "tags", "for", "niche"],
+  "beats": [{"text": "sentence", "setting": "...", "expression": "...", "prop": "..." or null, "shot": "..."}]
+}`;
+
+const CHECK_PROMPT = (script, extraRule = '') => `Fact-check and tighten this short video script. Flag any claim that is false, exaggerated,
+disputed, or a number that is wrong or not well established. Then return a corrected script that keeps the EXACT
+same number of sentences (each sentence keeping its role), removing or softening anything doubtful.
 Removing a doubtful detail is better than adding qualifiers. Keep the length (${words(script)} words, within 10%),
-short punchy spoken sentences, the first sentence still the hook, numbers spelled as words.
+short punchy spoken sentences, the first sentence still a sharp hook (NEVER "Did you know" or "Kya aapko pata hai"), numbers readable for TTS.${extraRule ? '\n' + extraRule : ''}
 
 SCRIPT:
 ${script.map((s, i) => `${i + 1}. ${s}`).join('\n')}
@@ -111,7 +198,52 @@ Reply with JSON only: {"issues": ["..."], "script": ["sentence", "..."]}`;
 const words = (script) => script.join(' ').split(/\s+/).filter(Boolean).length;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Google Trends daily RSS (no key). Returns "- trend: headline" lines, or '' if it can't be read.
+// Read already-used titles/premises from .recent.json and/or tracker.csv.
+function loadAvoidList(recentFile, avoidFile) {
+  const items = [];
+  if (recentFile && fs.existsSync(recentFile)) {
+    try { items.push(...JSON.parse(fs.readFileSync(recentFile, 'utf8'))); } catch {}
+  }
+  if (avoidFile && fs.existsSync(avoidFile)) {
+    const ext = path.extname(avoidFile).toLowerCase();
+    const raw = fs.readFileSync(avoidFile, 'utf8');
+    if (ext === '.json') {
+      try {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) items.push(...parsed);
+        else items.push(...Object.keys(parsed));
+      } catch {}
+    } else if (ext === '.csv') {
+      const lines = raw.split(/\r?\n/).slice(1).filter(Boolean);
+      for (const ln of lines) {
+        const cols = parseCsvRow(ln);
+        if (cols[1]) items.push(cols[1]);
+        if (cols[2]) items.push(cols[2]);
+      }
+    }
+  }
+  return [...new Set(items.map((s) => String(s).trim()).filter(Boolean))];
+}
+
+function parseCsvRow(line) {
+  const out = [];
+  let cur = '', inQ = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQ && line[i + 1] === '"') { cur += '"'; i++; }
+      else inQ = !inQ;
+    } else if (ch === ',' && !inQ) {
+      out.push(cur); cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur);
+  return out;
+}
+
+// Google Trends daily RSS (no key). Returns "- trend: headline" lines, or '' if unreadable.
 async function fetchTrends(geo) {
   try {
     const res = await fetch(`https://trends.google.com/trending/rss?geo=${encodeURIComponent(geo)}`,
@@ -127,33 +259,39 @@ async function fetchTrends(geo) {
     console.log(`[plan] ${items.length} trends from Google Trends (${geo})`);
     return items.join('\n');
   } catch (e) {
-    console.error(`[plan] could not read Google Trends (${e.message}); falling back to a science topic`);
+    console.error(`[plan] could not read Google Trends (${e.message}); falling back to curated topic`);
     return '';
   }
 }
 
-// Free Groq tier: 8000 tokens/minute. Keep reasoning short, and on 429 wait as long as Groq asks.
-let extras = { reasoning_effort: 'low', response_format: { type: 'json_object' }, max_completion_tokens: 1500 };
-async function groq(prompt, temperature, maxTokens = 1500) {
+let groqExtras = { reasoning_effort: 'low', response_format: { type: 'json_object' }, max_completion_tokens: 1800 };
+
+async function callGroq(prompt, temperature, maxTokens = 1800, maxAttempts = 6) {
   const key = process.env.GROQ_API_KEY;
   if (!key) throw new Error('GROQ_API_KEY is not set');
-  const ATTEMPTS = 6;
-  for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     let wait = 5000 * attempt;
     try {
       const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
         method: 'POST',
+        signal: AbortSignal.timeout(45000),
         headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: MODEL, temperature, ...extras, ...(extras.max_completion_tokens ? { max_completion_tokens: maxTokens } : {}), messages: [{ role: 'user', content: prompt }] }),
+        body: JSON.stringify({
+          model: MODEL,
+          temperature,
+          ...groqExtras,
+          ...(groqExtras.max_completion_tokens ? { max_completion_tokens: maxTokens } : {}),
+          messages: [{ role: 'user', content: prompt }],
+        }),
       });
       if (!res.ok) {
         const body = await res.text();
         if (res.status === 429) {
           const hinted = Number(res.headers.get('retry-after')) * 1000 || Number((body.match(/try again in ([\d.]+)s/) || [])[1]) * 1000;
           wait = Math.min(65000, (hinted || 20000) + 1500);
-        } else if (res.status === 400 && Object.keys(extras).length) {
+        } else if (res.status === 400 && Object.keys(groqExtras).length) {
           console.error('[plan] Groq rejected optional parameters; retrying without them');
-          extras = {}; wait = 0;
+          groqExtras = {}; wait = 0;
         }
         throw new Error(`HTTP ${res.status}: ${body.slice(0, 160)}`);
       }
@@ -161,9 +299,73 @@ async function groq(prompt, temperature, maxTokens = 1500) {
       return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
     } catch (e) {
       console.error(`[plan] Groq attempt ${attempt} failed: ${e.message}`);
-      if (attempt === ATTEMPTS) throw e;
+      if (attempt === maxAttempts) throw e;
       if (wait) { console.error(`[plan] waiting ${(wait / 1000).toFixed(0)}s`); await sleep(wait); }
     }
+  }
+}
+
+async function callGemini(prompt, temperature, maxTokens = 2500) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error('GEMINI_API_KEY is not set');
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(key)}`;
+  const ATTEMPTS = 4;
+  for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
+    let wait = 4000 * attempt;
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        signal: AbortSignal.timeout(45000),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            temperature,
+            maxOutputTokens: maxTokens,
+            responseMimeType: 'application/json',
+          },
+        }),
+      });
+      if (!res.ok) {
+        const body = await res.text();
+        if (res.status === 404) throw Object.assign(new Error(`Gemini HTTP 404: ${body.slice(0, 160)}`), { noRetry: true });
+        if (res.status === 429 || res.status >= 500) wait = Math.min(45000, 5000 * attempt);
+        throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 160)}`);
+      }
+      const payload = await res.json();
+      const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      const text = rawText.trim().replace(/^```(?:json)?|```$/gm, '').trim();
+      return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
+    } catch (e) {
+      console.error(`[plan] Gemini attempt ${attempt} failed: ${e.message}`);
+      if (e.noRetry || attempt === ATTEMPTS) throw e;
+      await sleep(wait);
+    }
+  }
+}
+
+function resolveProvider(preferred = 'auto') {
+  if (preferred === 'groq') return 'groq';
+  if (preferred === 'gemini') return 'gemini';
+  if (process.env.GROQ_API_KEY) return 'groq';
+  if (process.env.GEMINI_API_KEY) return 'gemini';
+  throw new Error('Set GROQ_API_KEY or GEMINI_API_KEY in environment');
+}
+
+async function llm(prompt, temperature, maxTokens, provider = 'auto') {
+  const p = resolveProvider(provider);
+  const hasBackup = provider === 'auto' && process.env.GROQ_API_KEY && process.env.GEMINI_API_KEY;
+  try {
+    return await (p === 'gemini'
+      ? callGemini(prompt, temperature, maxTokens)
+      : callGroq(prompt, temperature, maxTokens, hasBackup ? 1 : 6));
+  } catch (err) {
+    if (hasBackup) {
+      const alt = p === 'gemini' ? 'groq' : 'gemini';
+      console.warn(`[plan] ${p} failed (${err.message}); failing over to ${alt}`);
+      return alt === 'gemini' ? callGemini(prompt, temperature, maxTokens) : callGroq(prompt, temperature, maxTokens, 3);
+    }
+    throw err;
   }
 }
 
@@ -173,103 +375,213 @@ const clean = (s) => String(s).replace(/\s*[–—]\s*/g, ', ').replace(/[‐-�
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'scene';
 
-async function main() {
-  const topic = arg('topic', '');
-  const area = arg('area', 'science');
-  const format = arg('format', 'fact') === 'story' ? 'story' : 'fact';
-  const recentFile = path.join(ROOT, 'content', '.recent.json');
-  const recent = fs.existsSync(recentFile) ? JSON.parse(fs.readFileSync(recentFile, 'utf8')) : [];
+const PLACEHOLDER_TAGS = new Set(['#5to8', '#targeted', '#indianniche', '#hashtags', '#tag1', '#tag2', '#tag3', '#tag4', '#tag5', '#tag6', '#specifictopictag', '#nicheindia']);
 
-  const visFile = path.join(ROOT, 'content', '.recent-visuals.json');
+function normalizeHashtags(rawTags, niche, lang) {
+  const cleaned = (Array.isArray(rawTags) ? rawTags : [])
+    .map((t) => String(t).trim().replace(/\s+/g, ''))
+    .filter(Boolean)
+    .map((t) => (t.startsWith('#') ? t : `#${t}`))
+    .filter((t) => !PLACEHOLDER_TAGS.has(t.toLowerCase()));
+  const nicheTag = niche ? `#${niche.replace(/[^a-zA-Z0-9]/g, '')}` : '#FactsIndia';
+  const defaults = [
+    nicheTag,
+    lang === 'hinglish' || lang === 'hi' ? '#HindiFacts' : '#Shorts',
+    '#IndianFacts',
+    '#ReelsIndia',
+    '#YouTubeShorts',
+    '#InstagramReels',
+    '#India',
+    '#ViralShorts',
+  ];
+  const merged = [...new Set([...cleaned, ...defaults])].filter((t) => t.length > 1);
+  return merged.slice(0, 8);
+}
+
+function pickVoice(lang) {
+  const pool = VOICES_BY_LANG[lang] || VOICES_BY_LANG.en;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+async function planContent(opts = {}) {
+  const topic = opts.topic || '';
+  const area = opts.area || 'science';
+  const niche = opts.niche || '';
+  const lang = ['en', 'hi', 'hinglish'].includes(opts.lang) ? opts.lang : 'en';
+  const preset = opts.preset || (niche ? 'indian-reel' : 'default');
+  const format = preset === 'indian-reel' ? 'story' : (opts.format === 'story' ? 'story' : 'fact');
+  const provider = opts.provider || 'auto';
+  const contentDir = opts.contentDir || path.join(ROOT, 'content');
+  fs.mkdirSync(contentDir, { recursive: true });
+
+  const recentFile = path.join(contentDir, '.recent.json');
+  const recentLocal = fs.existsSync(recentFile) ? JSON.parse(fs.readFileSync(recentFile, 'utf8')) : [];
+  const avoidList = loadAvoidList(recentFile, opts.avoidFile);
+  const recentStr = avoidList.slice(-30).join('; ');
+
+  const visFile = path.join(contentDir, '.recent-visuals.json');
   const usedVisuals = fs.existsSync(visFile) ? JSON.parse(fs.readFileSync(visFile, 'utf8')) : [];
 
-  const trends = !topic && area === 'trending' ? await fetchTrends(process.env.KATANA_TRENDS_GEO || 'US') : '';
-  if (format === 'story') return story(topic, area === 'trending' && !trends ? 'everyday life' : area, recent, recentFile, trends);
-  const plan = await groq(PLAN_PROMPT(topic, area === 'trending' && !trends ? 'science' : area,
-    recent.slice(-20).join('; '), usedVisuals.slice(-8), trends), 0.9);
-  if (plan.trend) console.log(`[plan] trend picked: ${plan.trend}`);
-  if (!Array.isArray(plan.script) || plan.script.length < 2) throw new Error('Groq returned no usable script');
+  const defaultGeo = (lang === 'hinglish' || lang === 'hi') ? 'IN' : 'US';
+  const trends = !topic && area === 'trending' ? await fetchTrends(process.env.KATANA_TRENDS_GEO || defaultGeo) : '';
 
-  const check = await groq(CHECK_PROMPT(plan.script), 0.1);
+  if (format === 'story') {
+    const prompt = preset === 'indian-reel'
+      ? INDIAN_REEL_PROMPT(niche, lang, topic, recentStr, trends)
+      : STORY_PROMPT(topic, area === 'trending' && !trends ? 'everyday life' : area, recentStr, trends);
+
+    const plan = await llm(prompt, 0.9, 3000, provider);
+    if (plan.trend) console.log(`[plan] trend picked: ${plan.trend}`);
+    const raw = (Array.isArray(plan.beats) ? plan.beats : []).filter((b) => b && String(b.text || '').trim());
+    if (raw.length < 4) throw new Error('LLM returned no usable story beats');
+
+    const extraRule = [
+      'Always refer to Kit by name only if mentioned, never "he", "his", "him", "she" or "her".',
+      lang === 'hinglish' ? 'Keep every line in natural Roman-script Hinglish (NO Devanagari).' : '',
+      lang === 'hi' ? 'Keep every line in Devanagari Hindi.' : '',
+    ].filter(Boolean).join(' ');
+
+    const check = await llm(CHECK_PROMPT(raw.map((b) => b.text), extraRule), 0.1, 2500, provider);
+    const fixed = Array.isArray(check.script) && check.script.length === raw.length ? check.script : null;
+    if (Array.isArray(check.script) && !fixed) console.error('[plan] fact-check changed sentence count; keeping original lines');
+    const issues = Array.isArray(check.issues) ? check.issues : [];
+    console.log(`[plan] fact-check: ${issues.length ? issues.join(' | ') : 'no issues raised'}`);
+
+    const one = (v, list, def) => (list.includes(v) ? v : def);
+    const beats = raw.map((b, i) => ({
+      text: clean(fixed ? fixed[i] : b.text),
+      setting: one(b.setting, Object.keys(SETTINGS), niche && /history|myth/i.test(niche) ? 'fort' : 'studio'),
+      expression: one(b.expression, EXPRESSIONS, 'neutral'),
+      prop: one(b.prop, PROPS, null),
+      shot: one(b.shot, SHOTS, i === 0 ? 'close' : 'medium'),
+    })).filter((b) => b.text);
+
+    if (preset === 'indian-reel' && beats.length && BANNED_OPENERS.some((rx) => rx.test(beats[0].text))) {
+      console.warn('[plan] warning: beat 1 matched discouraged generic opener:', beats[0].text);
+    }
+
+    const title = clean(plan.title || plan.youtubeTitle || '');
+    const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
+    const baseId = opts.forcedId || `${slug(title || plan.topic || topic || area)}-${stamp}`;
+    let id = baseId;
+    if (!opts.forcedId) {
+      for (let k = 2; fs.existsSync(path.join(contentDir, `${id}.json`)); k++) id = `${baseId}-${k}`;
+    }
+
+    const hashtags = normalizeHashtags(plan.hashtags, niche, lang);
+    const content = {
+      id,
+      scene: 'story.html',
+      format: 'story',
+      preset,
+      niche: niche || area,
+      lang,
+      title: title.slice(0, 90),
+      youtubeTitle: clean(plan.youtubeTitle || title).slice(0, 95),
+      instagramCaption: clean(plan.instagramCaption || `${title} — comment your thoughts!`),
+      hashtags,
+      tags: Array.isArray(plan.tags) && plan.tags.length ? plan.tags.slice(0, 15) : hashtags.map((h) => h.slice(1)),
+      topic: plan.topic || topic || title,
+      corePremise: clean(plan.corePremise || plan.topic || title),
+      hook: clean(plan.hook || beats[0]?.text || ''),
+      voice: pickVoice(lang),
+      rate: preset === 'indian-reel' ? '+8%' : '+6%',
+      pitch: '+0Hz',
+      seed: Math.floor(Math.random() * 1e6),
+      source: plan.source || '',
+      trend: plan.trend || '',
+      factCheckIssues: issues,
+      script: beats.map((b) => b.text),
+      beats,
+    };
+    fs.writeFileSync(path.join(contentDir, `${id}.json`), JSON.stringify(content, null, 2));
+    fs.writeFileSync(recentFile, JSON.stringify([...recentLocal, content.corePremise || content.title].slice(-120)));
+    console.log(`[plan] ${id}: "${content.title}"  ${beats.length} beats, ${words(content.script)} words, lang=${lang}, settings=${[...new Set(beats.map((b) => b.setting))].join('/')}`);
+    if (process.env.GITHUB_OUTPUT && !opts.skipGithubOutput) fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\n`);
+    return content;
+  }
+
+  // Fact / 2.5D engine format
+  const plan = await llm(PLAN_PROMPT(topic, area === 'trending' && !trends ? 'science' : area,
+    recentStr, usedVisuals.slice(-8), trends, niche, lang), 0.9, 1800, provider);
+  if (plan.trend) console.log(`[plan] trend picked: ${plan.trend}`);
+  if (!Array.isArray(plan.script) || plan.script.length < 2) throw new Error('LLM returned no usable script');
+
+  const check = await llm(CHECK_PROMPT(plan.script), 0.1, 1800, provider);
   if (Array.isArray(check.script) && check.script.length >= 2) plan.script = check.script;
   plan.script = plan.script.map(clean).filter(Boolean);
-  plan.title = clean(plan.title || '');
+  plan.title = clean(plan.title || plan.youtubeTitle || '');
   const issues = Array.isArray(check.issues) ? check.issues : [];
   console.log(`[plan] fact-check: ${issues.length ? issues.join(' | ') : 'no issues raised'}`);
 
-  // Guard against anything outside the catalogue (painters.js also falls back safely).
   const v = plan.visual || {};
   const visual = {
     background: BACKGROUNDS.includes(v.background) ? v.background : 'nebula',
     midground: MIDGROUNDS.includes(v.midground) ? v.midground : 'particles',
     hero: HEROES.includes(v.hero) ? v.hero : 'crystal',
-    count: v.count, palette: v.palette,
+    count: v.count,
+    palette: v.palette,
   };
-  // Groq still repeats itself sometimes: if this exact combo was used recently, vary it ourselves.
   const combo = () => `${visual.background}/${visual.midground}/${visual.hero}`;
-  const pick = (list, not) => { const opts = list.filter((x) => x !== not); return opts[Math.floor(Math.random() * opts.length)]; };
+  const pickDiff = (list, not) => { const opts = list.filter((x) => x !== not); return opts[Math.floor(Math.random() * opts.length)]; };
   for (let tries = 0; usedVisuals.slice(-8).includes(combo()) && tries < 10; tries++) {
-    visual.midground = pick(MIDGROUNDS, visual.midground);
-    visual.hero = pick(HEROES, visual.hero);
+    visual.midground = pickDiff(MIDGROUNDS, visual.midground);
+    visual.hero = pickDiff(HEROES, visual.hero);
   }
   const cueOk = plan.passCueWord && plan.script.join(' ').toLowerCase().includes(String(plan.passCueWord).toLowerCase());
   const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
-  const baseId = `${slug(plan.title || plan.topic || topic || area)}-${stamp}`;
+  const baseId = opts.forcedId || `${slug(plan.title || plan.topic || topic || area)}-${stamp}`;
   let id = baseId;
-  for (let k = 2; fs.existsSync(path.join(ROOT, 'content', `${id}.json`)); k++) id = `${baseId}-${k}`;
+  if (!opts.forcedId) {
+    for (let k = 2; fs.existsSync(path.join(contentDir, `${id}.json`)); k++) id = `${baseId}-${k}`;
+  }
+  const hashtags = normalizeHashtags(plan.hashtags, niche, lang);
   const content = {
-    id, scene: 'engine.html', title: String(plan.title || '').slice(0, 90), topic: plan.topic || topic,
-    voice: VOICES[Math.floor(Math.random() * VOICES.length)], rate: '+4%', pitch: '+0Hz',
-    passCueWord: cueOk ? plan.passCueWord : '', seed: Math.floor(Math.random() * 1e6),
-    source: plan.source || '', trend: plan.trend || '', factCheckIssues: issues, script: plan.script, visual,
+    id,
+    scene: 'engine.html',
+    format: 'fact',
+    preset,
+    niche: niche || area,
+    lang,
+    title: String(plan.title || '').slice(0, 90),
+    youtubeTitle: clean(plan.youtubeTitle || plan.title).slice(0, 95),
+    instagramCaption: clean(plan.instagramCaption || `${plan.title} — save & share!`),
+    hashtags,
+    tags: Array.isArray(plan.tags) && plan.tags.length ? plan.tags.slice(0, 15) : hashtags.map((h) => h.slice(1)),
+    topic: plan.topic || topic || plan.title,
+    corePremise: clean(plan.corePremise || plan.topic || plan.title),
+    hook: clean(plan.script[0] || ''),
+    voice: pickVoice(lang),
+    rate: '+4%',
+    pitch: '+0Hz',
+    passCueWord: cueOk ? plan.passCueWord : '',
+    seed: Math.floor(Math.random() * 1e6),
+    source: plan.source || '',
+    trend: plan.trend || '',
+    factCheckIssues: issues,
+    script: plan.script,
+    visual,
   };
-  fs.writeFileSync(path.join(ROOT, 'content', `${id}.json`), JSON.stringify(content, null, 2));
-  fs.writeFileSync(recentFile, JSON.stringify([...recent, content.title].slice(-60)));
+  fs.writeFileSync(path.join(contentDir, `${id}.json`), JSON.stringify(content, null, 2));
+  fs.writeFileSync(recentFile, JSON.stringify([...recentLocal, content.corePremise || content.title].slice(-120)));
   fs.writeFileSync(visFile, JSON.stringify([...usedVisuals, combo()].slice(-20)));
   console.log(`[plan] ${id}: "${content.title}"  visual=${visual.background}/${visual.midground}/${visual.hero}`);
-  console.log(`[plan] script: ${content.script.join(' ')}`);
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\n`);
+  if (process.env.GITHUB_OUTPUT && !opts.skipGithubOutput) fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\n`);
+  return content;
 }
 
-// Story format: Kit acts the script out, one beat per sentence (scenes/story.html).
-async function story(topic, area, recent, recentFile, trends) {
-  const plan = await groq(STORY_PROMPT(topic, area, recent.slice(-20).join('; '), trends), 0.9, 3000);
-  if (plan.trend) console.log(`[plan] trend picked: ${plan.trend}`);
-  const raw = (Array.isArray(plan.beats) ? plan.beats : []).filter((b) => b && String(b.text || '').trim());
-  if (raw.length < 4) throw new Error('Groq returned no usable story');
-
-  // Fact-check keeps the sentence count, so the corrected lines map back onto the beats by index.
-  const check = await groq(CHECK_PROMPT(raw.map((b) => b.text)) +
-    '\nThe character is Kit, a fox: refer to Kit by name only, never "he", "his", "him", "she" or "her".', 0.1, 2500);
-  const fixed = Array.isArray(check.script) && check.script.length === raw.length ? check.script : null;
-  if (Array.isArray(check.script) && !fixed) console.error('[plan] fact-check changed the sentence count; keeping the original lines');
-  const issues = Array.isArray(check.issues) ? check.issues : [];
-  console.log(`[plan] fact-check: ${issues.length ? issues.join(' | ') : 'no issues raised'}`);
-
-  const one = (v, list, def) => (list.includes(v) ? v : def);
-  const beats = raw.map((b, i) => ({
-    text: clean(fixed ? fixed[i] : b.text),
-    setting: one(b.setting, Object.keys(SETTINGS), 'street'),
-    expression: one(b.expression, EXPRESSIONS, 'neutral'),
-    prop: one(b.prop, PROPS, null),
-    shot: one(b.shot, SHOTS, i === 0 ? 'close' : 'medium'),
-  })).filter((b) => b.text);
-  const title = clean(plan.title || '');
-  const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
-  const baseId = `${slug(title || plan.topic || topic || area)}-${stamp}`;
-  let id = baseId;
-  for (let k = 2; fs.existsSync(path.join(ROOT, 'content', `${id}.json`)); k++) id = `${baseId}-${k}`;
-  const content = {
-    id, scene: 'story.html', format: 'story', title: title.slice(0, 90), topic: plan.topic || topic,
-    voice: VOICES[Math.floor(Math.random() * VOICES.length)], rate: '+6%', pitch: '+0Hz',
-    seed: Math.floor(Math.random() * 1e6), source: plan.source || '', trend: plan.trend || '',
-    factCheckIssues: issues, script: beats.map((b) => b.text), beats,
-  };
-  fs.writeFileSync(path.join(ROOT, 'content', `${id}.json`), JSON.stringify(content, null, 2));
-  fs.writeFileSync(recentFile, JSON.stringify([...recent, content.title].slice(-60)));
-  console.log(`[plan] ${id}: "${content.title}"  ${beats.length} beats, ${words(content.script)} words, settings ${[...new Set(beats.map((b) => b.setting))].join('/')}`);
-  beats.forEach((b, i) => console.log(`[plan]  ${i + 1}. [${b.setting} ${b.expression} ${b.prop || '-'} ${b.shot}] ${b.text}`));
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\n`);
+if (require.main === module) {
+  planContent({
+    topic: arg('topic', ''),
+    area: arg('area', 'science'),
+    niche: arg('niche', ''),
+    lang: arg('lang', 'en'),
+    preset: arg('preset', ''),
+    format: arg('format', 'fact'),
+    provider: arg('provider', 'auto'),
+    avoidFile: arg('avoid-file', ''),
+    forcedId: arg('id', ''),
+  }).catch((e) => { console.error(e); process.exit(1); });
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+module.exports = { planContent, loadAvoidList, parseCsvRow, normalizeHashtags, slug, BANNED_OPENERS, loadDotEnv };

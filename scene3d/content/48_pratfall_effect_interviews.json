@@ -1,0 +1,123 @@
+{
+  "id": "48_pratfall_effect_interviews",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "The Pratfall Effect: Why a Small Mistake Makes You More Likeable",
+  "youtubeTitle": "Why Mistakes Make You More Likeable #shorts",
+  "instagramCaption": "Perfection is boring. Be human. 🦊👇 What is your biggest daily blunder?",
+  "hashtags": [
+    "#DarkPsychology",
+    "#PratfallEffect",
+    "#PsychologyFacts",
+    "#HumanBehavior",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "PratfallEffect",
+    "PsychologyFacts",
+    "HumanBehavior",
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Why Small Mistakes Make You Likeable",
+  "corePremise": "Competent people who make a minor, relatable blunder appear more human and trustworthy than someone who seems robotic and flawless.",
+  "hook": "Perfect log sabko fake lagte hain.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 222929,
+  "source": "Psychological studies on the Pratfall Effect by Elliot Aronson",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: overgeneralizes that perfect people seem fake to everyone.",
+    "Sentence 3: claims people feel insecure because of flawless behavior, which is not well‑established.",
+    "Sentence 5: asserts everyone feels relief that Kit is human, which is exaggerated.",
+    "Sentence 8: states the mistake makes a person more trustworthy; research mainly shows increased likability, not necessarily trust."
+  ],
+  "script": [
+    "Jab koi perfect lagta hai, log usse alag mehsoos karte hain.",
+    "Agar aap office mein hamesha flawless behave karte ho.",
+    "Log aapke flawless behavior se thoda insecure ho sakte hain.",
+    "Lekin jab Kit se coffee cup gir jata hai.",
+    "Sabko lagta hai ki Kit bhi insaan hai.",
+    "Isse kehte hain Pratfall Effect.",
+    "Jab koi competent insaan choti si galti karta hai.",
+    "Isse unki likeability aur trust badh sakti hai.",
+    "Toh kya aap apni galtiyaan chupate ho ya accept karte ho?"
+  ],
+  "beats": [
+    {
+      "text": "Jab koi perfect lagta hai, log usse alag mehsoos karte hain.",
+      "setting": "night",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Agar aap office mein hamesha flawless behave karte ho.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Log aapke flawless behavior se thoda insecure ho sakte hain.",
+      "setting": "studio",
+      "expression": "worried",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Lekin jab Kit se coffee cup gir jata hai.",
+      "setting": "kitchen",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Sabko lagta hai ki Kit bhi insaan hai.",
+      "setting": "kitchen",
+      "expression": "happy",
+      "prop": "phone",
+      "shot": "medium"
+    },
+    {
+      "text": "Isse kehte hain Pratfall Effect.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Jab koi competent insaan choti si galti karta hai.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Isse unki likeability aur trust badh sakti hai.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Toh kya aap apni galtiyaan chupate ho ya accept karte ho?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "wide"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

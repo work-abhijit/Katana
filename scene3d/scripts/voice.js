@@ -9,17 +9,22 @@ const arg = (name, def) => {
   return i > -1 ? process.argv[i + 1] : def;
 };
 
-async function main() {
-  const root = path.join(__dirname, '..');
-  const id = arg('content', 'bacteria');
+const FALLBACK_BY_LANG = {
+  en: ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-BrianMultilingualNeural', 'en-US-AriaNeural'],
+  hinglish: ['en-IN-PrabhatNeural', 'en-IN-NeerjaNeural', 'en-US-ChristopherNeural'],
+  hi: ['hi-IN-MadhurNeural', 'hi-IN-SwaraNeural'],
+};
+
+async function synthesizeVoice(id, rootDir) {
+  const root = rootDir || path.join(__dirname, '..');
   const content = JSON.parse(fs.readFileSync(path.join(root, 'content', `${id}.json`), 'utf8'));
   const voDir = path.join(root, 'output', id, 'vo');
   fs.mkdirSync(voDir, { recursive: true });
 
-  // The Edge TTS socket sometimes closes mid-stream (often on GitHub runners, and more for some
-  // voices); retry with a fresh connection, then fall back to other voices.
-  const FALLBACK = ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-BrianMultilingualNeural', 'en-US-AriaNeural'];
-  const voices = [content.voice, content.voice, ...FALLBACK.filter((v) => v !== content.voice)];
+  const lang = content.lang || (String(content.voice || '').startsWith('hi-IN') ? 'hi' : String(content.voice || '').startsWith('en-IN') ? 'hinglish' : 'en');
+  const fallback = FALLBACK_BY_LANG[lang] || FALLBACK_BY_LANG.en;
+  const voices = [content.voice, content.voice, ...fallback.filter((v) => v !== content.voice)];
+
   let audioFilePath, words;
   for (let attempt = 1; attempt <= voices.length; attempt++) {
     const voice = voices[attempt - 1];
@@ -47,8 +52,15 @@ async function main() {
     }
   }
   const last = words[words.length - 1].Data;
-  console.log(`[voice] ${words.length} words, ${((last.Offset + last.Duration) / 1e7).toFixed(2)}s`);
+  const duration = (last.Offset + last.Duration) / 1e7;
+  console.log(`[voice] ${words.length} words, ${duration.toFixed(2)}s`);
   console.log('[voice] audio:', audioFilePath);
+  return { audioFilePath, wordsCount: words.length, duration };
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (require.main === module) {
+  const id = arg('content', 'bacteria');
+  synthesizeVoice(id).catch((e) => { console.error(e); process.exit(1); });
+}
+
+module.exports = { synthesizeVoice, FALLBACK_BY_LANG };

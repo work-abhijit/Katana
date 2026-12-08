@@ -1,0 +1,130 @@
+{
+  "id": "18_mumbai_dabbawalas_system",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "How Mumbai Dabbawalas Achieved Six Sigma Accuracy Without Apps",
+  "youtubeTitle": "How Mumbai Dabbawalas Beat Apps Without Code",
+  "instagramCaption": "No apps, zero tech, pure desi genius! 🤯 Drop your thoughts below! 👇",
+  "hashtags": [
+    "#MumbaiDabbawala",
+    "#SixSigma",
+    "#DesiTech",
+    "#IndianGenZ",
+    "#ReelsIndia",
+    "#Shorts",
+    "#EverydayIndianTech",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "MumbaiDabbawala",
+    "SixSigma",
+    "DesiTech",
+    "IndianGenZ",
+    "ReelsIndia",
+    "Shorts",
+    "EverydayIndianTech",
+    "HindiFacts"
+  ],
+  "topic": "Mumbai Dabbawalas logistics tech",
+  "corePremise": "Mumbai's Dabbawalas use a simple color, number, and symbol coding system to deliver 200,000+ lunches daily with near-zero errors.",
+  "hook": "Do lakh lunch box aur galti sirf ek me se bhi kam.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 668413,
+  "source": "Harvard Business School case study on Mumbai Dabbawalas",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 exaggerates the error rate – the dabbawalas report about one mistake per day (≈1 in 16 million deliveries), not \"less than one\".",
+    "Sentence 2 implies no computer applications are used – they now use some basic tech (mobile phones, GPS) alongside the manual system.",
+    "Sentence 8 overstates Harvard's involvement – Harvard has published a case study on their management style, not ongoing study."
+  ],
+  "script": [
+    "Do lakh lunch box, aur galti bahut hi kam, lagbhag ek hi galti per din.",
+    "Bina bade computer apps ke yeh kaam hota hai.",
+    "Kit yahan koi high-tech barcode scanner nahi milta.",
+    "Sirf kuch simple rang aur sankhya ka jaadu hai.",
+    "Har dabba par ek unique code likha hota hai.",
+    "Kaunsa area hai aur kaunsi train pakadni hai.",
+    "Sab kuch dabbawala ki dimaag aur teamwork par chalta hai.",
+    "Harvard ne inke management style par case study likhi hai.",
+    "Modern software companies ko inse kuch seekhna chahiye.",
+    "Aapki office tiffin kaun laata hai, comments me batao."
+  ],
+  "beats": [
+    {
+      "text": "Do lakh lunch box, aur galti bahut hi kam, lagbhag ek hi galti per din.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Bina bade computer apps ke yeh kaam hota hai.",
+      "setting": "railway",
+      "expression": "thinking",
+      "prop": "train",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit yahan koi high-tech barcode scanner nahi milta.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Sirf kuch simple rang aur sankhya ka jaadu hai.",
+      "setting": "kitchen",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Har dabba par ek unique code likha hota hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Kaunsa area hai aur kaunsi train pakadni hai.",
+      "setting": "railway",
+      "expression": "thinking",
+      "prop": "ticket",
+      "shot": "medium"
+    },
+    {
+      "text": "Sab kuch dabbawala ki dimaag aur teamwork par chalta hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": "globe",
+      "shot": "close"
+    },
+    {
+      "text": "Harvard ne inke management style par case study likhi hai.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Modern software companies ko inse kuch seekhna chahiye.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Aapki office tiffin kaun laata hai, comments me batao.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "10_great_hedge_of_india",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "The Forgotten 4,000 km Great Hedge of India",
+  "youtubeTitle": "India's Forgotten 4,000 km Thorny Wall",
+  "instagramCaption": "A 4000 km green wall across India just for salt tax! What a wild history. 🌿🤯 Comment below what you would name this hedge!",
+  "hashtags": [
+    "#IndianHistory",
+    "#HistoryShorts",
+    "#BritishIndia",
+    "#DidYouKnow",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndianHistory",
+    "HistoryShorts",
+    "BritishIndia",
+    "DidYouKnow",
+    "ReelsIndia",
+    "YouTubeShorts",
+    "ForgottenIndianHistory",
+    "HindiFacts"
+  ],
+  "topic": "The Great Hedge of India",
+  "corePremise": "In the 19th century, the British grew a massive 4,000 km impenetrable thorny hedge across India solely to enforce the salt tax.",
+  "hook": "Britishers ne India ko beech se kaatne ke liye ek zinda deewar ugayi thi.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 285148,
+  "source": "The Great Hedge of India by Roy Moxham",
+  "trend": "",
+  "factCheckIssues": [
+    "The \"living wall\" was called the Great Hedge of India, not a \"zinda deewar\" built to cut India in half.",
+    "Its length was about 2,500 km, not 4,000 km.",
+    "It was a customs barrier for multiple goods, not solely for salt tax.",
+    "There is no reliable record of \"hazaron guards\" being stationed along the hedge.",
+    "The hedge fell out of use by the mid‑19th century, but some remnants survived into the early 1900s."
+  ],
+  "script": [
+    "Britishers ne 19th century mein Great Hedge of India lagayi thi, ek massive thorny barrier.",
+    "Kit yeh sunkar shock ho gaya ki yeh koi sci-fi scene nahi, balki real history ka part tha.",
+    "Yeh lagbhag do hazaar paanch sau kilometre lambi thi, kanteedaar baad se bani.",
+    "Iska maksad tha customs tax collect karna, jisme namak, kapda aur anek maal shamil the.",
+    "Aam logon ke liye apna namak kharidna bhi mushkil ho gaya, kyunki tax lagta tha.",
+    "Kayi jagah par checkpoint lagaye gaye, lekin hazaron guards ki fauj ka koi saboot nahi hai.",
+    "Samay ke saath yeh barrier dhire-dhire girne laga aur 1850 ke baad band ho gaya.",
+    "Aaj iske koi bhi asli tukde zinda nahi milte, sirf kuch purane records bache hain.",
+    "Socho, agar aaj yeh hedge hoti toh traffic aur trade kitna alag hota.",
+    "Kitna interesting tax system tha yeh, comments mein batao aapko kaisa laga yeh fact."
+  ],
+  "beats": [
+    {
+      "text": "Britishers ne 19th century mein Great Hedge of India lagayi thi, ek massive thorny barrier.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Kit yeh sunkar shock ho gaya ki yeh koi sci-fi scene nahi, balki real history ka part tha.",
+      "setting": "fort",
+      "expression": "worried",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh lagbhag do hazaar paanch sau kilometre lambi thi, kanteedaar baad se bani.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Iska maksad tha customs tax collect karna, jisme namak, kapda aur anek maal shamil the.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Aam logon ke liye apna namak kharidna bhi mushkil ho gaya, kyunki tax lagta tha.",
+      "setting": "street",
+      "expression": "angry",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Kayi jagah par checkpoint lagaye gaye, lekin hazaron guards ki fauj ka koi saboot nahi hai.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Samay ke saath yeh barrier dhire-dhire girne laga aur 1850 ke baad band ho gaya.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Aaj iske koi bhi asli tukde zinda nahi milte, sirf kuch purane records bache hain.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Socho, agar aaj yeh hedge hoti toh traffic aur trade kitna alag hota.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kitna interesting tax system tha yeh, comments mein batao aapko kaisa laga yeh fact.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

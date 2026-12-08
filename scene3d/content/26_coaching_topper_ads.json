@@ -1,0 +1,129 @@
+{
+  "id": "26_coaching_topper_ads",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Coaching Institutes Print Toppers' Faces Everywhere",
+  "youtubeTitle": "How Coaching Institutes Share The Same Topper! 🤯",
+  "instagramCaption": "Kya aap bhi in marketing traps mein faste ho? Let me know in the comments! 👇🧠 #CoachingScam #Toppers",
+  "hashtags": [
+    "#CoachingScam",
+    "#IndianEducation",
+    "#MoneyMindset",
+    "#BusinessFacts",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianMoneyPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "CoachingScam",
+    "IndianEducation",
+    "MoneyMindset",
+    "BusinessFacts",
+    "ReelsIndia",
+    "Shorts",
+    "IndianMoneyPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Coaching Institute Topper Scam",
+  "corePremise": "Mock test and distance-learning enrollment clauses allow multiple institutes to legally claim the exact same AIR-1 topper in ads.",
+  "hook": "Ek hi baccha saare coaching ads mein AIR one kaise ban jata hai?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 743366,
+  "source": "Documented CCPA guidelines and coaching advertisement disclosures",
+  "trend": "",
+  "factCheckIssues": [
+    "Claiming institutes universally lie is an exaggeration, though misleading advertising is widespread.",
+    "Saying a topper gave just one mock test is specific and potentially unverified for all cases."
+  ],
+  "script": [
+    "Ek hi baccha saare coaching ads mein AIR one kaise ban jata hai?",
+    "Result wale din newspaper kholo aur har jagah same chehra dikhega.",
+    "Kya ye saare institutes galat claims kar rahe hain?",
+    "Asli khel chhupa hota hai un chote terms and conditions mein.",
+    "Kit explain karega ki ye dhandha kaise kaam karta hai.",
+    "Topper ne shayad ek mock test bhi distance se diya hoga.",
+    "Bas usi ek chote clause se har institute legal claim thok deta hai.",
+    "Student padhta kisi aur ke paas hai aur credit sab le lete hain.",
+    "Marketing ke is chakravyuh mein hum sab kaise bewakoof bante hain.",
+    "Agle din jab ad dekhoge to kya tum inpe abhi bhi bharosa karoge?"
+  ],
+  "beats": [
+    {
+      "text": "Ek hi baccha saare coaching ads mein AIR one kaise ban jata hai?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Result wale din newspaper kholo aur har jagah same chehra dikhega.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Kya ye saare institutes galat claims kar rahe hain?",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Asli khel chhupa hota hai un chote terms and conditions mein.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit explain karega ki ye dhandha kaise kaam karta hai.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Topper ne shayad ek mock test bhi distance se diya hoga.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Bas usi ek chote clause se har institute legal claim thok deta hai.",
+      "setting": "lab",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Student padhta kisi aur ke paas hai aur credit sab le lete hain.",
+      "setting": "night",
+      "expression": "angry",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Marketing ke is chakravyuh mein hum sab kaise bewakoof bante hain.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Agle din jab ad dekhoge to kya tum inpe abhi bhi bharosa karoge?",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

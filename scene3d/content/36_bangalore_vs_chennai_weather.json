@@ -1,0 +1,129 @@
+{
+  "id": "36_bangalore_vs_chennai_weather",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Bangalore Is Much Cooler Than Chennai at the Same Latitude",
+  "youtubeTitle": "Why Bangalore Is Way Cooler Than Chennai! 🧊",
+  "instagramCaption": "Blame the altitude, not just the vibe! 🥶 Drop your favorite weather city in the comments! #BangaloreVsChennai #IndianGeography #WeatherFacts",
+  "hashtags": [
+    "#BangaloreVsChennai",
+    "#IndianGeography",
+    "#WeatherFacts",
+    "#ReelsIndia",
+    "#ShortsIndia",
+    "#Geographytiktok",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "BangaloreVsChennai",
+    "IndianGeography",
+    "WeatherFacts",
+    "ReelsIndia",
+    "ShortsIndia",
+    "Geographytiktok",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Why Bangalore Is Cooler Than Chennai",
+  "corePremise": "Bangalore sits at ~900 meters above sea level on the Deccan Plateau, dropping its temperature significantly compared to sea-level Chennai.",
+  "hook": "Chennai aur Bangalore ka latitude exact same hai.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 569085,
+  "source": "Survey of India geographical elevation data and meteorological department records.",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: Claim that Chennai and Bangalore have exactly the same latitude is inaccurate; their latitudes are close but not identical.",
+    "Sentence 3: Suggests a light jacket is always needed in Bangalore, which is a generalisation."
+  ],
+  "script": [
+    "Chennai aur Bangalore ka latitude bahut kareeb hai.",
+    "Phir bhi Chennai mein paseena chhoot jata hai.",
+    "Bangalore mein thandi hawa ke kaaran light jacket pad sakti hai.",
+    "Kit explain karega ki aakhir aisa kyun hota hai.",
+    "Chennai ekdam samundar ke level par baitha hai.",
+    "Wahin Bangalore Deccan Plateau par hai.",
+    "Matlab Bangalore lagbhag nau sau meter upar hai.",
+    "Physics ka simple rule hai, altitude badhega toh...",
+    "Temperature apne aap drop ho jayega.",
+    "Ab aap batao tumko coastal garmi pasand hai ya Bangalore ki thand."
+  ],
+  "beats": [
+    {
+      "text": "Chennai aur Bangalore ka latitude bahut kareeb hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "globe",
+      "shot": "close"
+    },
+    {
+      "text": "Phir bhi Chennai mein paseena chhoot jata hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Bangalore mein thandi hawa ke kaaran light jacket pad sakti hai.",
+      "setting": "park",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit explain karega ki aakhir aisa kyun hota hai.",
+      "setting": "lab",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Chennai ekdam samundar ke level par baitha hai.",
+      "setting": "railway",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Wahin Bangalore Deccan Plateau par hai.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Matlab Bangalore lagbhag nau sau meter upar hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Physics ka simple rule hai, altitude badhega toh...",
+      "setting": "lab",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Temperature apne aap drop ho jayega.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Ab aap batao tumko coastal garmi pasand hai ya Bangalore ki thand.",
+      "setting": "park",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

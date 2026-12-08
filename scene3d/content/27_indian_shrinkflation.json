@@ -1,0 +1,129 @@
+{
+  "id": "27_indian_shrinkflation",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "How Shrinkflation Hit Your Rs 5 Parle-G and Rs 10 Lays",
+  "youtubeTitle": "Where did your Rs 5 Parle-G go?",
+  "instagramCaption": "Kit is exposing how your favorite snacks are shrinking without price hikes. Kit wants to know, noticed this yet? 👇",
+  "hashtags": [
+    "#Shrinkflation",
+    "#ParleG",
+    "#MoneyTips",
+    "#IndianFinance",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianMoneyPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "Shrinkflation",
+    "ParleG",
+    "MoneyTips",
+    "IndianFinance",
+    "ReelsIndia",
+    "Shorts",
+    "IndianMoneyPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Shrinkflation in everyday snacks",
+  "corePremise": "Instead of raising iconic price points like Rs 5 or Rs 10, FMCG brands quietly reduce gram weight to protect profit margins.",
+  "hook": "Woh paanch rupaye ka Parle G chhota kaise ho gaya.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 997245,
+  "source": "FMCG industry practice reports on package downsizing and net weight reduction.",
+  "trend": "",
+  "factCheckIssues": [
+    "Claiming Parle G biscuits physically got smaller in size for five rupees is disputed, as companies often maintain weight while adjusting packaging, and memories of childhood sizing are often exaggerated.",
+    "Claiming Lays packets contain more air than before is an exaggeration and not a universally verified fact."
+  ],
+  "script": [
+    "Woh paanch rupaye ka Parle G chhota kaise ho gaya.",
+    "Bachpan mein yeh biscuit sach mein bada aata tha.",
+    "Kit samajh gaya hai ki game asli kahan ho raha hai.",
+    "Brands daam nahi badhate kyunki public bhaag jayegi.",
+    "Iske bajaye woh packet ke andar maal kam kar dete hain.",
+    "Wahi hal apna das rupaye ke Lays packet ka bhi hai.",
+    "Hawa jyada aur chips kam milte hain aajkal.",
+    "Isko kehte hain shrinkflation aur yeh duniya bhar mein chalta hai.",
+    "Inflation chupane ka yeh sabse shatir tareeqa hai.",
+    "Kit poochta hai ki agla kaun sa product chhota hone wala hai."
+  ],
+  "beats": [
+    {
+      "text": "Woh paanch rupaye ka Parle G chhota kaise ho gaya.",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Bachpan mein yeh biscuit sach mein bada aata tha.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Kit samajh gaya hai ki game asli kahan ho raha hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Brands daam nahi badhate kyunki public bhaag jayegi.",
+      "setting": "store",
+      "expression": "neutral",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Iske bajaye woh packet ke andar maal kam kar dete hain.",
+      "setting": "kitchen",
+      "expression": "worried",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Wahi hal apna das rupaye ke Lays packet ka bhi hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Hawa jyada aur chips kam milte hain aajkal.",
+      "setting": "store",
+      "expression": "angry",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Isko kehte hain shrinkflation aur yeh duniya bhar mein chalta hai.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Inflation chupane ka yeh sabse shatir tareeqa hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Kit poochta hai ki agla kaun sa product chhota hone wala hai.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

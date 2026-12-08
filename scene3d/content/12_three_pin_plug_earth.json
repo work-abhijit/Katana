@@ -1,0 +1,124 @@
+{
+  "id": "12_three_pin_plug_earth",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why the Top Pin of an Indian 3-Pin Plug Is Thicker and Longer",
+  "youtubeTitle": "Why Is the Indian Plug's Earth Pin Bigger?",
+  "instagramCaption": "Bade earth pin ka reason kya hai? 🤔 Comment below!",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#EverydayIndianTech",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "EverydayIndianTech",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Plug Pin Mystery",
+  "corePremise": "The earth pin is longer to connect first and open safety shutters, and thicker so it has lower resistance and cannot fit into live slots.",
+  "hook": "Yeh pin ka size, aapke ghar ki safety ka secret hai",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 53480,
+  "source": "Electrical Standards Organization of India (ESOI) – IS 302‑1:2015",
+  "trend": "",
+  "factCheckIssues": [
+    "Earth pin provides power (false)",
+    "Thicker design automatically means low resistance (overstated)",
+    "Earth pin is so thick it cannot fit live slots (inaccurate)",
+    "Accidental shock risk is practically zero (exaggerated)",
+    "Rule is mandatory in every Indian household (unverified)"
+  ],
+  "script": [
+    "Kit zooms in on a common Indian plug, eyes wide.",
+    "Sabse pehle, earth pin plug ko ground karta hai.",
+    "Iski length longer hai, taaki pehle contact ho jaye.",
+    "Longer pin safety shutters kholti hai, live pins safe rahte hain.",
+    "Thicker design ka matlab contact area badhta hai, resistance kam hota hai.",
+    "Iska size aisa design kiya gaya hai ki live slots mein galti se fit na ho.",
+    "Isse accidental shock ka risk bahut kam ho jata hai.",
+    "Kit points out, yeh design Indian households mein kaafi common hai.",
+    "Aapko lagta hai koi aur design better ho sakta? Comment karo!"
+  ],
+  "beats": [
+    {
+      "text": "Kit zooms in on a common Indian plug, eyes wide.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Sabse pehle, earth pin plug ko ground karta hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Iski length longer hai, taaki pehle contact ho jaye.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Longer pin safety shutters kholti hai, live pins safe rahte hain.",
+      "setting": "store",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Thicker design ka matlab contact area badhta hai, resistance kam hota hai.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Iska size aisa design kiya gaya hai ki live slots mein galti se fit na ho.",
+      "setting": "railway",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Isse accidental shock ka risk bahut kam ho jata hai.",
+      "setting": "park",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit points out, yeh design Indian households mein kaafi common hai.",
+      "setting": "night",
+      "expression": "happy",
+      "prop": "globe",
+      "shot": "close"
+    },
+    {
+      "text": "Aapko lagta hai koi aur design better ho sakta? Comment karo!",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "ticket",
+      "shot": "wide"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

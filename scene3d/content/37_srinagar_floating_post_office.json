@@ -1,0 +1,112 @@
+{
+  "id": "37_srinagar_floating_post_office",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "The Floating Post Office in Srinagar That Still Delivers Mail",
+  "youtubeTitle": "India's Only Floating Post Office in Srinagar! 🇮🇳",
+  "instagramCaption": "Ever sent a letter from a floating houseboat? 💌 Drop your thoughts below! #Srinagar #DalLake #IndiaPost #ReelsIndia",
+  "hashtags": [
+    "#Srinagar",
+    "#DalLake",
+    "#IndiaPost",
+    "#KashmirDiaries",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "Srinagar",
+    "DalLake",
+    "IndiaPost",
+    "KashmirDiaries",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Floating Post Office Srinagar",
+  "corePremise": "Built on a houseboat on Dal Lake, India's only floating post office still handles regular mail, banking, and special tourist postmarks.",
+  "hook": "Srinagar ke paas ek aisi post office hai jo paani par tairti hai.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 927728,
+  "source": "India Post official records",
+  "trend": "",
+  "factCheckIssues": [
+    "Original claim that tourists visit specifically for a \"special stamp\" is unverified; the stamp is a souvenir rather than an official special issue."
+  ],
+  "script": [
+    "Srinagar ke paas ek post office hai jo paani par tairti hai.",
+    "Kit hairan hai ki ye koi boat nahi, balki asli post office hai.",
+    "Dal Lake ke beech ek houseboat par bani ye anokhi, chhoti jagah.",
+    "Yahan mail delivery ke alawa basic banking services, jaise deposit, bhi milti hain.",
+    "Tourist log yahan ek souvenir stamp lene aate hain.",
+    "Letter par lagne wala seal hamesha Srinagar ki yaad dilata hai.",
+    "Socho, aapka letter paani ki lehron se aage safar karega.",
+    "Kya aapne kabhi tairte hue office se postcard bheja?"
+  ],
+  "beats": [
+    {
+      "text": "Srinagar ke paas ek post office hai jo paani par tairti hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Kit hairan hai ki ye koi boat nahi, balki asli post office hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Dal Lake ke beech ek houseboat par bani ye anokhi, chhoti jagah.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Yahan mail delivery ke alawa basic banking services, jaise deposit, bhi milti hain.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Tourist log yahan ek souvenir stamp lene aate hain.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Letter par lagne wala seal hamesha Srinagar ki yaad dilata hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Socho, aapka letter paani ki lehron se aage safar karega.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kya aapne kabhi tairte hue office se postcard bheja?",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

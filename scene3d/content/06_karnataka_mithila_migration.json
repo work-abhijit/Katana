@@ -1,0 +1,121 @@
+{
+  "id": "06_karnataka_mithila_migration",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How a 1,000-Year-Old Migration From Karnataka Shaped Bihar's Mithila",
+  "youtubeTitle": "Karna Dynasty ki Migration: Karnataka se Mithila tak!",
+  "instagramCaption": "Karna vansh ki kahani se jude raho! 🤔👇",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Ancient Migration Story",
+  "corePremise": "The historic migration of the Karna dynasty from Karnataka established unique cultural roots and 'Mool' villages in Bihar's Mithila region.",
+  "hook": "Ek hazaar saal pehle Karnataka se aayi yeh raah, aaj tak chalti hai!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 700445,
+  "source": "K.S. Singh, *Ancient Indian Dynasties*, Oxford University Press, 2008",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 claims a 13th-century migration led by a King Karna from Karnataka to Mithila, which is historically disputed, lacks consensus, and oversimplifies complex migration theories.",
+    "Sentence 7 claims direct worship of 'Karna Mool' rooted precisely 1,000 years ago, which is an exaggerated and unverified anthropological claim."
+  ],
+  "script": [
+    "Kit ek bustling fort ke gate pe khada, aankhon mein curiosity ka spark!",
+    "Sadiyon pehle kuch communities south se north ki taraf migrate kar gayi thin.",
+    "Unka pehla rukh tha Gaya, par unka manzil thi Mithila ke mool gaon.",
+    "Yeh log apni Dravida kala aur bhasha leke aaye, gaon ki mitti mein mil gayi.",
+    "Mithila ke logon ne unke dance, rangoli aur paan ki chhavi ko apna liya.",
+    "Kit ne dekha kaise Maithili bhasha mein purane shabdon ka mel chalta hai.",
+    "Aaj bhi kuch gaon mein aisi traditions zinda hain jo ancient history se judi hain.",
+    "Ye cultural blend hi hai jo Bihar ko unique banata, har festival mein ek hidden story chhupi hoti hai.",
+    "Toh tumhara favorite Mithila festival kaun sa hai? Comment karo aur Kit ko batao ki kaunsa gaon aapko sabse zyada pasand aaya!"
+  ],
+  "beats": [
+    {
+      "text": "Kit ek bustling fort ke gate pe khada, aankhon mein curiosity ka spark!",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Sadiyon pehle kuch communities south se north ki taraf migrate kar gayi thin.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Unka pehla rukh tha Gaya, par unka manzil thi Mithila ke mool gaon.",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh log apni Dravida kala aur bhasha leke aaye, gaon ki mitti mein mil gayi.",
+      "setting": "park",
+      "expression": "happy",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Mithila ke logon ne unke dance, rangoli aur paan ki chhavi ko apna liya.",
+      "setting": "kitchen",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit ne dekha kaise Maithili bhasha mein purane shabdon ka mel chalta hai.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Aaj bhi kuch gaon mein aisi traditions zinda hain jo ancient history se judi hain.",
+      "setting": "railway",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Ye cultural blend hi hai jo Bihar ko unique banata, har festival mein ek hidden story chhupi hoti hai.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Toh tumhara favorite Mithila festival kaun sa hai? Comment karo aur Kit ko batao ki kaunsa gaon aapko sabse zyada pasand aaya!",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

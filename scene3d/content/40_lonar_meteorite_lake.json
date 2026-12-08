@@ -1,0 +1,122 @@
+{
+  "id": "40_lonar_meteorite_lake",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Lonar Lake: The 50,000-Year-Old Meteorite Crater in Maharashtra",
+  "youtubeTitle": "The 50,000-Year-Old Pink Crater Lake in India",
+  "instagramCaption": "Yeh lake achanak pink kyun ho jaati hai? Tell me your theory in the comments! 🌸✨",
+  "hashtags": [
+    "#LonarLake",
+    "#Maharashtra",
+    "#IndianGeography",
+    "#ScienceFacts",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "LonarLake",
+    "Maharashtra",
+    "IndianGeography",
+    "ScienceFacts",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Lonar Lake Maharashtra Meteorite Crater",
+  "corePremise": "Lonar Lake was formed by a hyper-velocity meteorite impact on basalt rock, creating a rare saline-alkaline ecosystem that even turns pink.",
+  "hook": "Maharashtra ke beech mein aasmaan se aisi aafat giri thi jo aaj bhi pink rang badalti hai.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 561864,
+  "source": "Geological Survey of India and NASA scientific studies on Lonar impact crater",
+  "trend": "",
+  "factCheckIssues": [
+    "The claim that the water suddenly turns bright pink is exaggerated; the pink hue is occasional and usually faint.",
+    "Calling the saline‑alkaline ecosystem \"rare\" overstates its uniqueness; similar lakes exist in several parts of the world.",
+    "The rhetorical question about a \"space secret signal\" is speculative and not a factual statement."
+  ],
+  "script": [
+    "Maharashtra ke beech aasmaan se aati ek aafat ne aaj tak pink rang ka raaz chhoda hai.",
+    "Lagbhag pachaas hazaar saal pehle, ek tezi se aane wali meteor ne yahan seedha impact kiya.",
+    "Basalt ki parat par itna zor ka blast hua ki ek bowl-jaise crater ka roop liya.",
+    "Kit yahin khade ho kar is prachin bhugolik chamatkar ko samajhne ki koshish kar rahe hain.",
+    "Iska paani na to aam hai, na hi seedha fresh water jaisa.",
+    "Yeh ek saline-alkaline ecosystem hai jo duniya ke kuch hi sthano par milta hai.",
+    "Kabhi-kabhi paani mein halka pink rang dikhai deta hai, lekin hamesha nahi.",
+    "Haloarchaea jaise halophilic microbes aur adhik namak is rang ke liye zimmedar hote hain.",
+    "Toh kya yeh koi anokha space signal hai ya sirf prakritik vigyan ka khel?"
+  ],
+  "beats": [
+    {
+      "text": "Maharashtra ke beech aasmaan se aati ek aafat ne aaj tak pink rang ka raaz chhoda hai.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Lagbhag pachaas hazaar saal pehle, ek tezi se aane wali meteor ne yahan seedha impact kiya.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Basalt ki parat par itna zor ka blast hua ki ek bowl-jaise crater ka roop liya.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Kit yahin khade ho kar is prachin bhugolik chamatkar ko samajhne ki koshish kar rahe hain.",
+      "setting": "park",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Iska paani na to aam hai, na hi seedha fresh water jaisa.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh ek saline-alkaline ecosystem hai jo duniya ke kuch hi sthano par milta hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Kabhi-kabhi paani mein halka pink rang dikhai deta hai, lekin hamesha nahi.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Haloarchaea jaise halophilic microbes aur adhik namak is rang ke liye zimmedar hote hain.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Toh kya yeh koi anokha space signal hai ya sirf prakritik vigyan ka khel?",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

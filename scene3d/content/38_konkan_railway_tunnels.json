@@ -1,0 +1,130 @@
+{
+  "id": "38_konkan_railway_tunnels",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why the Konkan Railway Needed 91 Tunnels Through Hard Rock",
+  "youtubeTitle": "India's Toughest Train Route: 91 Tunnels Challenge",
+  "instagramCaption": "Kit breaks down the insane engineering behind Konkan Railway! 🚂⛰️ Drop your thoughts in the comments!",
+  "hashtags": [
+    "#KonkanRailway",
+    "#IndianRailways",
+    "#EngineeringMarvel",
+    "#WeirdGeography",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "KonkanRailway",
+    "IndianRailways",
+    "EngineeringMarvel",
+    "WeirdGeography",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Konkan Railway Western Ghats",
+  "corePremise": "Cutting through the rugged Western Ghats required 91 tunnels and 2,000+ bridges, making it one of India's toughest engineering feats.",
+  "hook": "Western Ghats ke pahad train ke raste me diwaar ban kar khade the.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 502993,
+  "source": "Konkan Railway Corporation Limited historical archives and engineering reports",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5 states an exact number of tunnels (91) which may not be precisely accurate for this specific route and context.",
+    "Sentence 6 mentions over two thousand bridges, which is a massive exaggeration for the Konkan Railway mountain section.",
+    "Sentence 10 starts with a cliché engagement question format."
+  ],
+  "script": [
+    "Western Ghats ke pahad train ke raste me diwaar ban kar khade the.",
+    "Engineers ke paas sirf ek hi option tha, in bade pahado ko beech se cheer dena.",
+    "Kit yahan pahunch kar souch me pad gaya ki yahan patri kaise bichi hogi.",
+    "Ye rasta seedha nahi tha kyunki raste me khari chattane aur geeli mitti thi.",
+    "Yahan train ke raste ke liye kai lambi tunnels banane padi.",
+    "Sath hi kai bade bridges bhi pahado ke beech khade karne pade.",
+    "Kaam itna khatarnak tha ki kai jagah workers ko jaan bhi deni padi.",
+    "Lekin saalo ki mehnat ke baad yeh impossible project poora ho gaya.",
+    "Aaj Mumbai se Goa ka safar isiliye itna smooth ho paaya hai.",
+    "Is shandar train route ka anubhav kaisa laga, comments me batao."
+  ],
+  "beats": [
+    {
+      "text": "Western Ghats ke pahad train ke raste me diwaar ban kar khade the.",
+      "setting": "railway",
+      "expression": "surprised",
+      "prop": "train",
+      "shot": "close"
+    },
+    {
+      "text": "Engineers ke paas sirf ek hi option tha, in bade pahado ko beech se cheer dena.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Kit yahan pahunch kar souch me pad gaya ki yahan patri kaise bichi hogi.",
+      "setting": "railway",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Ye rasta seedha nahi tha kyunki raste me khari chattane aur geeli mitti thi.",
+      "setting": "studio",
+      "expression": "worried",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Yahan train ke raste ke liye kai lambi tunnels banane padi.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Sath hi kai bade bridges bhi pahado ke beech khade karne pade.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "train",
+      "shot": "wide"
+    },
+    {
+      "text": "Kaam itna khatarnak tha ki kai jagah workers ko jaan bhi deni padi.",
+      "setting": "railway",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Lekin saalo ki mehnat ke baad yeh impossible project poora ho gaya.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Aaj Mumbai se Goa ka safar isiliye itna smooth ho paaya hai.",
+      "setting": "railway",
+      "expression": "smug",
+      "prop": "ticket",
+      "shot": "wide"
+    },
+    {
+      "text": "Is shandar train route ka anubhav kaisa laga, comments me batao.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

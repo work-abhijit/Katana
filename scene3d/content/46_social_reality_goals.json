@@ -1,0 +1,130 @@
+{
+  "id": "46_social_reality_goals",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why Telling Friends Your Goals Makes You Less Likely to Finish Them",
+  "youtubeTitle": "Why Sharing Goals Ruins Them 🛑",
+  "instagramCaption": "Kit is exposing a harsh dark psychology truth today. Do you tell your friends your goals? Drop a comment below! 🤫📉",
+  "hashtags": [
+    "#DarkPsychology",
+    "#GoalSetting",
+    "#MindTricks",
+    "#KitTheFox",
+    "#ReelsIndia",
+    "#ShortsIndia",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "GoalSetting",
+    "MindTricks",
+    "KitTheFox",
+    "ReelsIndia",
+    "ShortsIndia",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Social Reality Effect Psychology",
+  "corePremise": "The Social Reality effect gives your brain premature praise when you announce a goal, reducing the actual drive to do the hard work.",
+  "hook": "Apne dosto ko naya goal bata ke lagta hai ki aapne kuch jeet liya.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 765772,
+  "source": "Peter Gollwitzer's research on the Social Reality Effect",
+  "trend": "",
+  "factCheckIssues": [
+    "Dark psychology is a pseudoscientific term and not a recognized academic field supporting this specific effect.",
+    "Social reality effect is not a scientifically established psychological term for this phenomenon (psychologists usually refer to this as premature self-disclosure or the substitution effect).",
+    "Attributing this specific psychological mechanism to 'Kit' is vague and unsubstantiated without context."
+  ],
+  "script": [
+    "Apne dosto ko naya goal bata ke lagta hai ki aapne kuch jeet liya.",
+    "Lekin psychology kehti hai ki ye bas ek illusion hai.",
+    "Jab aap bolte ho ki main UPSC crack karunga ya business shuru karunga.",
+    "Toh aapke friends aapko wahawahi dete hain.",
+    "Experts explain karte hain ki dimaag isko asli safalta maan leta hai.",
+    "Isko kehte hain premature goal disclosure.",
+    "Aapka brain soctaa hai ki kaam toh waise hi ho gaya.",
+    "Isliye asli mehnat karne ki bhookh khatam ho jati hai.",
+    "Result? Wo bada goal kabhi complete nahi hota.",
+    "Agli baar koi bada plan ho, toh kya aap chup rahoge ya sabko bataoge?"
+  ],
+  "beats": [
+    {
+      "text": "Apne dosto ko naya goal bata ke lagta hai ki aapne kuch jeet liya.",
+      "setting": "night",
+      "expression": "smug",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Lekin psychology kehti hai ki ye bas ek illusion hai.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Jab aap bolte ho ki main UPSC crack karunga ya business shuru karunga.",
+      "setting": "lab",
+      "expression": "happy",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Toh aapke friends aapko wahawahi dete hain.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Experts explain karte hain ki dimaag isko asli safalta maan leta hai.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Isko kehte hain premature goal disclosure.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Aapka brain soctaa hai ki kaam toh waise hi ho gaya.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Isliye asli mehnat karne ki bhookh khatam ho jati hai.",
+      "setting": "studio",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Result? Wo bada goal kabhi complete nahi hota.",
+      "setting": "night",
+      "expression": "angry",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Agli baar koi bada plan ho, toh kya aap chup rahoge ya sabko bataoge?",
+      "setting": "night",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

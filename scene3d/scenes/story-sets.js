@@ -316,7 +316,129 @@ const lab = {
   },
 };
 
-export const SETTINGS = { street, store, railway, kitchen, park, lab };
+// ===================================================================== FORT (history / heritage)
+const fort = {
+  light: { sun: 0xffe4b8, sunI: 3.3, amb: 0.52, sky: 0xffd9b0, ground: 0x8b6748, bloom: 0.2 },
+  bg(r) {
+    const c = makeCanvas(1536, 1024), g = c.getContext('2d');
+    sky(g, 1536, 1024, '#e87a48', '#ffd99e');
+    blob(g, 1180, 320, 90, 90, '#fff2ba', 0);
+    for (let i = 0; i < 4; i++) cloud(g, r() * 1400, 120 + r() * 240, 0.7 + r() * 0.6);
+    poly(g, [[0, 960], [260, 720], [540, 820], [880, 680], [1220, 790], [1536, 700], [1536, 1024], [0, 1024]], '#9d684c', 0);
+    // distant palace domes & battlements
+    box(g, 380, 520, 780, 504, '#d89b66', 7);
+    for (let x = 380; x < 1160; x += 65) box(g, x, 480, 40, 44, '#d89b66', 5, 4);
+    for (const dx of [540, 770, 1000]) {
+      blob(g, dx, 480, 86, 78, '#e8b37d', 6);
+      box(g, dx - 6, 370, 12, 40, '#ffd23f', 3);
+    }
+    return c;
+  },
+  mid(r) {
+    const c = makeCanvas(2048, 1200), g = c.getContext('2d');
+    // sandstone pillars and arches
+    for (const x of [160, 1680]) {
+      box(g, x, 260, 180, 940, '#c87e4d', 7, 10);
+      box(g, x - 24, 230, 228, 48, '#a96236', 6, 8);
+      box(g, x - 20, 1130, 220, 70, '#a96236', 6, 8);
+    }
+    // carved arch & warm torches
+    box(g, 420, 780, 1208, 420, '#b56c40', 7);
+    for (let x = 520; x < 1520; x += 240) {
+      box(g, x, 840, 140, 260, '#4f2b1c', 6, 65);
+    }
+    for (const tx of [380, 1630]) {
+      box(g, tx - 14, 620, 28, 180, '#4a3525', 5);
+      blob(g, tx, 590, 32, 46, '#ff8b2c', 4);
+      blob(g, tx, 596, 16, 26, '#ffe066', 0);
+    }
+    return c;
+  },
+  floor(r) {
+    const c = makeCanvas(1024, 1024), g = c.getContext('2d');
+    g.fillStyle = '#cfa074'; g.fillRect(0, 0, 1024, 1024);
+    noise(g, 1024, 1024, r, 7000, ['#b98558', '#deb185', '#a67449'], 4);
+    g.strokeStyle = '#8b5d38'; g.lineWidth = 4;
+    for (let y = 0; y < 1024; y += 128) {
+      g.beginPath(); g.moveTo(0, y); g.lineTo(1024, y); g.stroke();
+      for (let x = (y / 128) % 2 ? 0 : 64; x < 1024; x += 128) {
+        g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 128); g.stroke();
+      }
+    }
+    return c;
+  },
+};
+
+// ===================================================================== NIGHT (dark psychology / mystery)
+const night = {
+  light: { sun: 0x9ecbff, sunI: 2.0, amb: 0.38, sky: 0x1e2c48, ground: 0x26293a, bloom: 0.32 },
+  bg(r) {
+    const c = makeCanvas(1536, 1024), g = c.getContext('2d');
+    sky(g, 1536, 1024, '#0c1026', '#242e54');
+    for (let i = 0; i < 80; i++) blob(g, r() * 1536, r() * 760, 2 + r() * 3, 2 + r() * 3, '#fff6d6', 0);
+    blob(g, 1180, 240, 82, 82, '#eef4ff', 0);
+    for (let x = 0; x < 1536;) {
+      const w = 80 + r() * 120, h = 240 + r() * 360;
+      g.fillStyle = '#141932'; g.fillRect(x, 1024 - h, w, h);
+      g.fillStyle = 'rgba(255,210,100,0.45)';
+      for (let wy = 1024 - h + 30; wy < 980; wy += 44) for (let wx = x + 16; wx < x + w - 20; wx += 30) if (r() > 0.55) g.fillRect(wx, wy, 12, 18);
+      x += w + 8;
+    }
+    return c;
+  },
+  mid(r) {
+    const c = makeCanvas(2048, 1200), g = c.getContext('2d');
+    for (const x of [240, 1740]) lamp(g, x, 1200, 620);
+    box(g, 520, 680, 1000, 520, '#1e2438', 7, 14);
+    box(g, 600, 740, 840, 320, '#0d1424', 6, 10);
+    for (let i = 0; i < 6; i++) strokeLine(g, 640 + i * 140, 960 - (i % 3) * 60, 720 + i * 140, 880 - ((i + 1) % 3) * 50, 5, '#4fb3ff');
+    return c;
+  },
+  floor(r) {
+    const c = makeCanvas(1024, 1024), g = c.getContext('2d');
+    g.fillStyle = '#252b3d'; g.fillRect(0, 0, 1024, 1024);
+    noise(g, 1024, 1024, r, 5000, ['#1b2030', '#31384f'], 3);
+    g.strokeStyle = '#141824'; g.lineWidth = 4;
+    for (let i = 0; i <= 1024; i += 128) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 1024); g.moveTo(0, i); g.lineTo(1024, i); g.stroke(); }
+    return c;
+  },
+};
+
+// ===================================================================== STUDIO (tech / facts / explainer)
+const studio = {
+  light: { sun: 0xe6f2ff, sunI: 2.7, amb: 0.58, sky: 0x354a78, ground: 0x3a4052, bloom: 0.28 },
+  bg(r) {
+    const c = makeCanvas(1536, 1024), g = c.getContext('2d');
+    sky(g, 1536, 1024, '#1b2238', '#2a3758');
+    g.strokeStyle = 'rgba(110,180,255,0.16)'; g.lineWidth = 3;
+    for (let x = 0; x <= 1536; x += 96) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1024); g.stroke(); }
+    for (let y = 0; y <= 1024; y += 96) { g.beginPath(); g.moveTo(0, y); g.lineTo(1536, y); g.stroke(); }
+    box(g, 380, 180, 776, 460, '#121828', 8, 18);
+    box(g, 404, 204, 728, 412, '#18243c', 4, 10);
+    for (let i = 0; i < 6; i++) box(g, 450 + i * 110, 480 - (i % 3) * 70, 70, 90 + (i % 3) * 70, ['#4fb3ff', '#ffd23f', '#5fd38a'][i % 3], 4, 6);
+    return c;
+  },
+  mid(r) {
+    const c = makeCanvas(2048, 1200), g = c.getContext('2d');
+    box(g, 280, 790, 1488, 410, '#2e3548', 7, 14);
+    box(g, 240, 760, 1568, 46, '#434d66', 6, 8);
+    box(g, 760, 510, 520, 260, '#1e2432', 8, 16);
+    box(g, 784, 534, 472, 212, '#102438', 0, 8);
+    box(g, 990, 760, 60, 30, '#1e2432', 5);
+    for (const sx of [420, 1540]) { box(g, sx, 610, 110, 150, '#222838', 6, 10); blob(g, sx + 55, 685, 34, 34, '#4fb3ff', 4); }
+    return c;
+  },
+  floor(r) {
+    const c = makeCanvas(1024, 1024), g = c.getContext('2d');
+    g.fillStyle = '#363d4f'; g.fillRect(0, 0, 1024, 1024);
+    noise(g, 1024, 1024, r, 4000, ['#2b3142', '#424b61'], 3);
+    g.strokeStyle = '#4f88c6'; g.lineWidth = 2;
+    for (let i = 0; i <= 1024; i += 256) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 1024); g.moveTo(0, i); g.lineTo(1024, i); g.stroke(); }
+    return c;
+  },
+};
+
+export const SETTINGS = { street, store, railway, kitchen, park, lab, fort, night, studio };
 
 // =================================================================== PROPS
 function star(g, x, y, R, fill) {

@@ -1,0 +1,131 @@
+{
+  "id": "17_train_battery_drain",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why Your Phone Battery Drains 3x Faster on a Moving Indian Train",
+  "youtubeTitle": "Why Train Travel Drains Your Phone Battery So Fast",
+  "instagramCaption": "Train mein battery drain hone ka asli reason pata chala! 🚂🔋 Kit explains why. Drop your thoughts below! 👇",
+  "hashtags": [
+    "#TechFacts",
+    "#BatteryDrain",
+    "#IndianRailways",
+    "#TechHacks",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#EverydayIndianTech",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "TechFacts",
+    "BatteryDrain",
+    "IndianRailways",
+    "TechHacks",
+    "ReelsIndia",
+    "YouTubeShorts",
+    "EverydayIndianTech",
+    "HindiFacts"
+  ],
+  "topic": "Train Phone Battery Drain",
+  "corePremise": "Constantly switching cell towers at high speed and boosting transmit power through metal train coaches drains smartphone batteries rapidly.",
+  "hook": "Train mein phone ki battery achanak itni jaldi kyun khatam hoti hai?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 488486,
+  "source": "Telecommunications cellular handover and signal attenuation physics",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3 exaggerates that train speed makes tower switching nonstop.",
+    "Sentence 5 overstates that steel coaches act like a perfect Faraday cage.",
+    "Sentence 6 overstates difficulty of signal entering the coach.",
+    "Sentence 7 claims phone doubles transmit power; actual increase is variable."
+  ],
+  "script": [
+    "Train mein phone ki battery achanak itni jaldi kyun khatam hoti hai?",
+    "Jab aap train mein safar karte hain, aapka phone lagataar cell towers badalta hai.",
+    "Train ki speed itni hoti hai ki tower switching ka process lagataar hota rehta hai.",
+    "Kit yahan ek aur bada reason highlight karta hai jo metal coaches se juda hai.",
+    "Train ke steel coaches signal ko kuch had tak block kar dete hain.",
+    "Iska matlab hai ki mobile signals andar aane mein kamzor ho jate hain.",
+    "Signal weak hone par phone apni transmit power ko badha kar network pakadne ki koshish karta hai.",
+    "Constant tower handover aur high power boost milkar battery ko tezi se drain karte hain.",
+    "Agli baar train mein airplane mode on karna mat bhulna.",
+    "Kya aap train mein travel karte waqt airplane mode use karte hain ya nahi?"
+  ],
+  "beats": [
+    {
+      "text": "Train mein phone ki battery achanak itni jaldi kyun khatam hoti hai?",
+      "setting": "railway",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Jab aap train mein safar karte hain, aapka phone lagataar cell towers badalta hai.",
+      "setting": "railway",
+      "expression": "thinking",
+      "prop": "train",
+      "shot": "wide"
+    },
+    {
+      "text": "Train ki speed itni hoti hai ki tower switching ka process lagataar hota rehta hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Kit yahan ek aur bada reason highlight karta hai jo metal coaches se juda hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Train ke steel coaches signal ko kuch had tak block kar dete hain.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Iska matlab hai ki mobile signals andar aane mein kamzor ho jate hain.",
+      "setting": "lab",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Signal weak hone par phone apni transmit power ko badha kar network pakadne ki koshish karta hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Constant tower handover aur high power boost milkar battery ko tezi se drain karte hain.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Agli baar train mein airplane mode on karna mat bhulna.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": "ticket",
+      "shot": "medium"
+    },
+    {
+      "text": "Kya aap train mein travel karte waqt airplane mode use karte hain ya nahi?",
+      "setting": "railway",
+      "expression": "neutral",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

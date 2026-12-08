@@ -1,0 +1,122 @@
+{
+  "id": "42_all_nighter_memory_loss",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why You Forget Everything After an Exam All-Nighter",
+  "youtubeTitle": "Why an All-Night Study Erases Your Memory (Science Explained)",
+  "instagramCaption": "Kya aap bhi exam ke liye raat bhar padhte ho? 🧠💤 Comment karo!",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Exam Night Memory Loss",
+  "corePremise": "Skipping sleep prevents sleep spindles from transferring short-term hippocampus memories into long-term storage.",
+  "hook": "Raat bhar padhai, subah sab kuch bhool jaate ho?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 227746,
+  "source": "Rasch, B., & Born, J. (2013). The memory function of sleep. Nature Reviews Neuroscience.",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 mentions Kit, but Kit is an arbitrary name not established in context.",
+    "Sentence 3 attributes sleep spindles as the sole magic for memory, which is a simplification of complex sleep architecture.",
+    "Sentence 4 is a metaphor that simplifies scientific memory consolidation mechanisms."
+  ],
+  "script": [
+    "Raat bhar padhai, subah sab kuch bhool jaate ho?",
+    "Tumhara hippocampus ab thak kar kaam nahi kar raha.",
+    "Neend ki kami se brain ki memory process ruk jaati hai.",
+    "Yeh woh stage hai jo yaadon ko sambhaal kar rakhti hai.",
+    "Jab tum jagte ho, brain sirf temporary notes hi rakhta.",
+    "Long-term storage ke liye neend zaroori hai, warna data delete.",
+    "Isliye exam ke baad brain ek blank page ban jaata hai.",
+    "Agle din sab formula yaad nahi rehta, sab wipe ho jaata.",
+    "Toh kya tum bhi aisi raat ki padhai ko chhodoge? Comment karo!"
+  ],
+  "beats": [
+    {
+      "text": "Raat bhar padhai, subah sab kuch bhool jaate ho?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Tumhara hippocampus ab thak kar kaam nahi kar raha.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Neend ki kami se brain ki memory process ruk jaati hai.",
+      "setting": "lab",
+      "expression": "worried",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh woh stage hai jo yaadon ko sambhaal kar rakhti hai.",
+      "setting": "park",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Jab tum jagte ho, brain sirf temporary notes hi rakhta.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "Long-term storage ke liye neend zaroori hai, warna data delete.",
+      "setting": "store",
+      "expression": "angry",
+      "prop": "question",
+      "shot": "wide"
+    },
+    {
+      "text": "Isliye exam ke baad brain ek blank page ban jaata hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Agle din sab formula yaad nahi rehta, sab wipe ho jaata.",
+      "setting": "railway",
+      "expression": "worried",
+      "prop": "train",
+      "shot": "medium"
+    },
+    {
+      "text": "Toh kya tum bhi aisi raat ki padhai ko chhodoge? Comment karo!",
+      "setting": "night",
+      "expression": "smug",
+      "prop": "phone",
+      "shot": "wide"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

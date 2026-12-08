@@ -1,0 +1,121 @@
+{
+  "id": "08_jantar_mantar_accuracy",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "The 18th-Century Indian King Who Built a 2-Second Accurate Observatory",
+  "youtubeTitle": "Jai Singh ka 2-Second Time Machine!",
+  "instagramCaption": "Kit ke saath dekho kaise ek stone instrument ne time ko 2 second tak measure kiya ⏱️ Comment karo kya aap bhi aise ancient tech ko miss karte ho?",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Forgotten Indian History",
+  "corePremise": "Maharaja Sawai Jai Singh II built Jantar Mantar with massive stone instruments capable of measuring time to within 2 seconds without telescopes.",
+  "hook": "Ek aisa observatory jo 2 second tak ka time bata sakta tha!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 9580,
+  "source": "Jantar Mantar, Jaipur – UNESCO World Heritage documentation",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5: comparing shadow movement to a digital clock is an exaggeration.",
+    "Sentence 6: claim of \"2 second\" accuracy without telescope is not well‑established."
+  ],
+  "script": [
+    "Kit ek bustling fort ke gate pe aata hai, aankhen khuli!",
+    "18th century mein Maharaja Sawai Jai Singh ne astronomy ko royal hobby bana diya.",
+    "Usne Jantar Mantar banaya, 13 massive stone instruments ka collection.",
+    "Sabse bada, Samrat Yantra, lagbhag 27 meter high, ek giant sundial jaisa dikhta hai.",
+    "Iski shadow movement se din ka samay pata chalta tha, modern clocks ki tarah.",
+    "Kit kehta hai, \"Yeh instrument bahut precise tha, kuch seconds tak ka accuracy deta tha.\"",
+    "Aaj bhi researchers iski precision ko study karte hain, aur kahte hain ki ye apne samay se aage tha.",
+    "Agar aapko lagta hai ki ancient India sirf myth hi tha, toh kya aap is engineering marvel ko ignore karenge?",
+    "Kit poochta hai, Kya aapke shehar mein koi aisa historic tech hai jo log bhool gaye? Comment karo!"
+  ],
+  "beats": [
+    {
+      "text": "Kit ek bustling fort ke gate pe aata hai, aankhen khuli!",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "18th century mein Maharaja Sawai Jai Singh ne astronomy ko royal hobby bana diya.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Usne Jantar Mantar banaya, 13 massive stone instruments ka collection.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Sabse bada, Samrat Yantra, lagbhag 27 meter high, ek giant sundial jaisa dikhta hai.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Iski shadow movement se din ka samay pata chalta tha, modern clocks ki tarah.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Kit kehta hai, \"Yeh instrument bahut precise tha, kuch seconds tak ka accuracy deta tha.\"",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Aaj bhi researchers iski precision ko study karte hain, aur kahte hain ki ye apne samay se aage tha.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Agar aapko lagta hai ki ancient India sirf myth hi tha, toh kya aap is engineering marvel ko ignore karenge?",
+      "setting": "street",
+      "expression": "angry",
+      "prop": "phone",
+      "shot": "medium"
+    },
+    {
+      "text": "Kit poochta hai, Kya aapke shehar mein koi aisa historic tech hai jo log bhool gaye? Comment karo!",
+      "setting": "park",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

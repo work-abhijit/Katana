@@ -1,0 +1,121 @@
+{
+  "id": "39_border_town_fuel_price",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "The Indian Town Where Fuel Is Cheaper on the Other Side of the Road",
+  "youtubeTitle": "The Indian Town Where Petrol Is Cheaper Across The Street",
+  "instagramCaption": "Kit found the ultimate life hack for road trips! Would you cross the street to save money? ⛽👇",
+  "hashtags": [
+    "#IndianGeography",
+    "#PetrolPrices",
+    "#ReelsIndia",
+    "#ShortsIndia",
+    "#KitTheFox",
+    "#WeirdIndianGeography",
+    "#HindiFacts",
+    "#YouTubeShorts"
+  ],
+  "tags": [
+    "IndianGeography",
+    "PetrolPrices",
+    "ReelsIndia",
+    "ShortsIndia",
+    "KitTheFox",
+    "WeirdIndianGeography",
+    "HindiFacts",
+    "YouTubeShorts"
+  ],
+  "topic": "Indian border town fuel VAT difference",
+  "corePremise": "Border towns straddling two states have different state VAT rates, causing drivers to cross a single street for cheaper petrol.",
+  "hook": "Ek hi sadak, par do alag duniya aur alag petrol prices.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 201139,
+  "source": "State VAT policy records and border town fuel station reports in India",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4 incorrectly mentions VAT; India uses state excise duty and GST, not VAT.",
+    "Sentence 8 claims a specific five‑minute time saving, which is not substantiated."
+  ],
+  "script": [
+    "Ek hi sadak, par do alag duniya aur alag petrol prices.",
+    "Yeh kamaal hota hai India ke border towns mein.",
+    "Kit ne dekha ki kaise log gaadi bas road ke uss par le jaate hain.",
+    "Wajah hai alag states ke alag state excise duty rates.",
+    "Ek state mein tax zyada, toh doosre mein thoda kam.",
+    "Result yeh hota hai ki ek pump pe lambi line lagti hai.",
+    "Aur doosri taraf wala pump khaali baitha rehta hai.",
+    "Log thoda time bachane ke liye state border cross karte hain.",
+    "Kitni door tak jaoge sirf kuch rupaye bachane ke liye?"
+  ],
+  "beats": [
+    {
+      "text": "Ek hi sadak, par do alag duniya aur alag petrol prices.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "car",
+      "shot": "close"
+    },
+    {
+      "text": "Yeh kamaal hota hai India ke border towns mein.",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit ne dekha ki kaise log gaadi bas road ke uss par le jaate hain.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Wajah hai alag states ke alag state excise duty rates.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Ek state mein tax zyada, toh doosre mein thoda kam.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Result yeh hota hai ki ek pump pe lambi line lagti hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aur doosri taraf wala pump khaali baitha rehta hai.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Log thoda time bachane ke liye state border cross karte hain.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "car",
+      "shot": "wide"
+    },
+    {
+      "text": "Kitni door tak jaoge sirf kuch rupaye bachane ke liye?",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

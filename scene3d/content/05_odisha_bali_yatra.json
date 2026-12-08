@@ -1,0 +1,130 @@
+{
+  "id": "05_odisha_bali_yatra",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "Why Odisha Floats Paper Boats Every Year (Bali Yatra)",
+  "youtubeTitle": "Why Odisha Floats Paper Boats Every Year!",
+  "instagramCaption": "The secret history behind Bali Yatra. Drop a comment if you sailed one this year! ⛵️👇",
+  "hashtags": [
+    "#BaliYatra",
+    "#OdishaHistory",
+    "#AncientIndia",
+    "#IndianHistory",
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "BaliYatra",
+    "OdishaHistory",
+    "AncientIndia",
+    "IndianHistory",
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts"
+  ],
+  "topic": "Odisha Bali Yatra Tradition",
+  "corePremise": "Odisha's annual boat-floating tradition honors ancient Kalinga sailors who voyaged across the sea to trade with Bali and Southeast Asia.",
+  "hook": "Har saal Odisha ke log yeh kagaz ke naukayein paani mein kyun chhodte hain?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 639865,
+  "source": "Historical records of Kalinga maritime trade with Bali, Java, and Sumatra",
+  "trend": "",
+  "factCheckIssues": [
+    "Exaggerated claim of \"lakho log\" attending in November; attendance is in thousands.",
+    "Phrase \"blockbuster itihaas\" is vague and promotional.",
+    "Reference to \"ancient empire\" as tribute is overstated."
+  ],
+  "script": [
+    "Har saal Odisha ke log kagaz ki naukayein paani mein chhodte hain, ek anokha riwaaz hai.",
+    "Iske peeche lagbhag do hazaar saal purana ek rochak itihaas chhupa hai.",
+    "Jab Kalinga ke sailors apne bade jahazon par baithkar samundar paar karte the.",
+    "Yeh log Bali, Java aur Sumatra jaise deshon mein vyapar karte the.",
+    "Kit bhi yeh dekhkar hairan reh gaya ki uss zamaane mein log itna mushkil safar karte the.",
+    "Unki is safalta ki yaad mein aaj bhi Bali Yatra festival manaya jaata hai.",
+    "Kartik Purnima ke din hazaron log nadi ya talaab ke kinare ikattha hote hain.",
+    "Aur 'Boita Bandana' bolkar apni kagaz ki naukayein paani mein baha dete hain.",
+    "Toh agli baar jab aap nauka chalao, yaad rakhna aap ek purane samay ko salam de rahe ho.",
+    "Kya aapne kabhi Bali Yatra dekhi hai? Comments mein batao."
+  ],
+  "beats": [
+    {
+      "text": "Har saal Odisha ke log kagaz ki naukayein paani mein chhodte hain, ek anokha riwaaz hai.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Iske peeche lagbhag do hazaar saal purana ek rochak itihaas chhupa hai.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Jab Kalinga ke sailors apne bade jahazon par baithkar samundar paar karte the.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Yeh log Bali, Java aur Sumatra jaise deshon mein vyapar karte the.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Kit bhi yeh dekhkar hairan reh gaya ki uss zamaane mein log itna mushkil safar karte the.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Unki is safalta ki yaad mein aaj bhi Bali Yatra festival manaya jaata hai.",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Kartik Purnima ke din hazaron log nadi ya talaab ke kinare ikattha hote hain.",
+      "setting": "park",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Aur 'Boita Bandana' bolkar apni kagaz ki naukayein paani mein baha dete hain.",
+      "setting": "park",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Toh agli baar jab aap nauka chalao, yaad rakhna aap ek purane samay ko salam de rahe ho.",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kya aapne kabhi Bali Yatra dekhi hai? Comments mein batao.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

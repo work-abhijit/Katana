@@ -1,0 +1,130 @@
+{
+  "id": "33_punjab_airplane_tanks",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "The Punjab Villages Where Water Tanks Are Shaped Like Airplanes",
+  "youtubeTitle": "Why Punjab Rooftops Have Giant Airplanes! #shorts",
+  "instagramCaption": "Next-level flex by NRIs in Punjab! Plane wala water tank dekha hai kabhi? Drop your thoughts below! ✈️👇",
+  "hashtags": [
+    "#Punjab",
+    "#NRI",
+    "#WeirdGeography",
+    "#India",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "Punjab",
+    "NRI",
+    "WeirdGeography",
+    "India",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Punjab Airplane Water Tanks",
+  "corePremise": "In parts of Punjab, NRI families build rooftop water tanks shaped like airplanes, tractors, and footballs to showcase their status and roots.",
+  "hook": "Punjab ke in gharo ki chhat par airplane kya kar raha hai?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 242540,
+  "source": "Documented cultural phenomenon in rural Punjab regions like Doaba regarding NRI status symbols",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4: May overstate that rooftop water tanks are a widespread status symbol in Doaba villages.",
+    "Sentence 6: Specific motifs (airplane, giant tractor, football) are anecdotal and not universally documented.",
+    "Sentence 8: Claim that artisans need months of work is likely exaggerated; weeks is more realistic."
+  ],
+  "script": [
+    "Punjab ke in gharo ki chhat par airplane ka design kyu hai?",
+    "Ye koi movie set nahi, balki asli rooftop water tanks hain.",
+    "Jab Kit ne pehli baar dekha, toh thoda confuse ho gaya.",
+    "Doaba ke kai gaon mein ye tanks ab ek alag status symbol ban gaye hain.",
+    "NRI families apne pind ke gharon par aise tanks lagwate hain.",
+    "Kuch tanks par airplane, kuch par tractor ya football ka motif hota hai.",
+    "Iska matlab hai ki videsh ki yaad, par dil yahin Punjab ka hai.",
+    "In tanks ko banane mein artisans ko kai hafte lagte hain.",
+    "Kitna bhi paisa ho, apni jadd ko dikhane ka ye alag andaaz hai.",
+    "Agar mauka mile, toh aap apne chhat par kya lagwayenge?"
+  ],
+  "beats": [
+    {
+      "text": "Punjab ke in gharo ki chhat par airplane ka design kyu hai?",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Ye koi movie set nahi, balki asli rooftop water tanks hain.",
+      "setting": "railway",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Jab Kit ne pehli baar dekha, toh thoda confuse ho gaya.",
+      "setting": "park",
+      "expression": "thinking",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Doaba ke kai gaon mein ye tanks ab ek alag status symbol ban gaye hain.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "NRI families apne pind ke gharon par aise tanks lagwate hain.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Kuch tanks par airplane, kuch par tractor ya football ka motif hota hai.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Iska matlab hai ki videsh ki yaad, par dil yahin Punjab ka hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "In tanks ko banane mein artisans ko kai hafte lagte hain.",
+      "setting": "park",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Kitna bhi paisa ho, apni jadd ko dikhane ka ye alag andaaz hai.",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Agar mauka mile, toh aap apne chhat par kya lagwayenge?",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

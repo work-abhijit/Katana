@@ -1,0 +1,129 @@
+{
+  "id": "25_no_cost_emi_math",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "The No-Cost EMI Illusion: How You Still Pay Extra",
+  "youtubeTitle": "The Truth Behind No-Cost EMI #Shorts",
+  "instagramCaption": "Are you falling for the no-cost EMI trap? Drop your thoughts below! 👇📉 #NoCostEMI #FinanceTips",
+  "hashtags": [
+    "#NoCostEMI",
+    "#PersonalFinance",
+    "#IndianMoney",
+    "#SmartShopping",
+    "#MoneyMistakes",
+    "#ReelsIndia",
+    "#IndianMoneyPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "NoCostEMI",
+    "PersonalFinance",
+    "IndianMoney",
+    "SmartShopping",
+    "MoneyMistakes",
+    "ReelsIndia",
+    "IndianMoneyPsychology",
+    "HindiFacts"
+  ],
+  "topic": "No-Cost EMI Hidden Charges",
+  "corePremise": "Even when the merchant discounts the interest upfront, banks still charge 18% GST on the interest component plus processing fees.",
+  "hook": "No-cost EMI waala phone aapko mehenga pad raha hai.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 537987,
+  "source": "RBI and credit card billing guidelines on EMI interest components",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4: Overgeneralizes that merchants always adjust interest upfront under the guise of a discount.",
+    "Sentence 6: Incorrectly states that 18% GST is applied to the interest amount; GST is not charged on interest in India."
+  ],
+  "script": [
+    "No-cost EMI waala phone aapko mehenga pad sakta hai.",
+    "Aapko lagta hai ki bank ek bhi rupiya extra nahi le raha.",
+    "Lekin yahi par asli khel shuru hota hai.",
+    "Kabhi kabhi merchant discount ke naam par interest ka hisaab adjust ho jata hai.",
+    "Bank apna GST vasoolna nahi bhoolta.",
+    "GST sirf fees par lagta hai, interest par nahi.",
+    "Saath mein bank processing fee alag se kaat leta hai.",
+    "Kit yahi dekh kar apna sar pakad leta hai.",
+    "Agli baar zero-cost board dekhkar fass mat jaana.",
+    "Kaunsi hidden fee aapko pata honi chahiye?"
+  ],
+  "beats": [
+    {
+      "text": "No-cost EMI waala phone aapko mehenga pad sakta hai.",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Aapko lagta hai ki bank ek bhi rupiya extra nahi le raha.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Lekin yahi par asli khel shuru hota hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Kabhi kabhi merchant discount ke naam par interest ka hisaab adjust ho jata hai.",
+      "setting": "store",
+      "expression": "neutral",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Bank apna GST vasoolna nahi bhoolta.",
+      "setting": "studio",
+      "expression": "worried",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "GST sirf fees par lagta hai, interest par nahi.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Saath mein bank processing fee alag se kaat leta hai.",
+      "setting": "store",
+      "expression": "angry",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Kit yahi dekh kar apna sar pakad leta hai.",
+      "setting": "studio",
+      "expression": "worried",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Agli baar zero-cost board dekhkar fass mat jaana.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "phone",
+      "shot": "wide"
+    },
+    {
+      "text": "Kaunsi hidden fee aapko pata honi chahiye?",
+      "setting": "street",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

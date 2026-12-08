@@ -15,10 +15,24 @@ on:
   workflow_dispatch:
     inputs:
       format:
-        description: "story = Kit the fox acts out a Why...? story (30-40 s); fact = 2.5D science short (15-20 s)"
+        description: "story = Kit the fox acts out a story (30-55 s); fact = 2.5D science short (15-20 s)"
         type: choice
         default: story
         options: [story, fact]
+      preset:
+        description: "default = standard Katana; indian-reel = 35-55s high-retention Indian Reels/Shorts"
+        type: choice
+        default: default
+        options: [default, indian-reel]
+      niche:
+        description: "Optional niche for indian-reel (e.g. Indian history, dark psychology, tech facts)"
+        type: string
+        default: ""
+      lang:
+        description: "Voice & script language"
+        type: choice
+        default: en
+        options: [en, hinglish, hi]
       count:
         description: "How many videos (1-10). Ignored when a topic or content file is given."
         type: number
@@ -33,9 +47,17 @@ on:
         default: trending
         options: [trending, everyday life, money, food, science, space, human body, animals, ocean, technology, history, physics, psychology, earth]
       content:
-        description: "Optional: render an existing scene3d/content file instead (e.g. bacteria). Skips Groq."
+        description: "Optional: render an existing scene3d/content file instead (e.g. bacteria). Skips LLM."
         type: string
         default: ""
+      manifest:
+        description: "Optional: manifest JSON path (e.g. manifests/indian-50.json) for batch/pilot runs."
+        type: string
+        default: ""
+      range:
+        description: "Manifest 1-based range (e.g. 1-2 for pilot, 3-12 for batch; max 10 per run)."
+        type: string
+        default: "1-2"
       chunks:
         description: "Parallel render jobs per video (1-10)"
         type: number
@@ -70,29 +92,74 @@ jobs:
           cache: npm
           cache-dependency-path: scene3d/package-lock.json
       - run: npm ci --no-audit --no-fund
+      - name: Restore recent topic & visual deduplication cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            scene3d/content/.recent.json
+            scene3d/content/.recent-visuals.json
+          key: katana-dedup-${{ github.run_id }}
+          restore-keys: |
+            katana-dedup-
       - name: Scripts, visuals and voiceovers
         id: pick
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           IN_COUNT: ${{ inputs.count }}
           IN_CONTENT: ${{ inputs.content }}
+          IN_MANIFEST: ${{ inputs.manifest }}
+          IN_RANGE: ${{ inputs.range }}
           IN_TOPIC: ${{ inputs.topic }}
           IN_AREA: ${{ inputs.area }}
           IN_FORMAT: ${{ inputs.format }}
+          IN_PRESET: ${{ inputs.preset }}
+          IN_NICHE: ${{ inputs.niche }}
+          IN_LANG: ${{ inputs.lang }}
         run: |
           ids=()
-          if [ -n "$IN_CONTENT" ]; then
+          if [ -n "$IN_MANIFEST" ]; then
+            [ -f "$IN_MANIFEST" ] || { echo "Manifest not found: $IN_MANIFEST"; exit 1; }
+            mapfile -t items < <(node -e '
+              const fs = require("fs"), path = require("path");
+              const m = JSON.parse(fs.readFileSync(process.env.IN_MANIFEST, "utf8"));
+              const r = (process.env.IN_RANGE || "1-2").trim();
+              const [a, b] = r.includes("-") ? r.split("-").map(Number) : [Number(r), Number(r)];
+              const start = Math.max(1, a || 1), end = Math.min(m.length, b || start);
+              if (end - start + 1 > 10) throw new Error("Max 10 videos per GitHub Actions run (use e.g. 1-2, 3-12, 13-22)");
+              for (let i = start - 1; i < end; i++) {
+                const it = m[i];
+                const id = it.file_path ? path.basename(it.file_path, ".mp4") : String(it.id || i + 1).padStart(2, "0");
+                console.log(JSON.stringify({ id, title: it.title, premise: it.core_premise, category: it.category }));
+              }
+            ')
+            for row in "${items[@]}"; do
+              id=$(echo "$row" | jq -r .id)
+              if [ ! -f "content/$id.json" ]; then
+                [ -n "$GROQ_API_KEY" ] || [ -n "$GEMINI_API_KEY" ] || { echo "Missing content/$id.json and no LLM API key"; exit 1; }
+                title=$(echo "$row" | jq -r .title)
+                premise=$(echo "$row" | jq -r .premise)
+                cat=$(echo "$row" | jq -r .category)
+                GITHUB_OUTPUT= node scripts/plan.js --preset "${IN_PRESET:-indian-reel}" --lang "${IN_LANG:-hinglish}" --niche "$cat" --topic "$title. Core premise: $premise" --id "$id" || continue
+              fi
+              ids+=("$id")
+            done
+          elif [ -n "$IN_CONTENT" ]; then
             [[ "$IN_CONTENT" =~ ^[a-z0-9_-]+$ ]] || { echo "Invalid content name"; exit 1; }
             [ -f "content/$IN_CONTENT.json" ] || { echo "content/$IN_CONTENT.json not found"; exit 1; }
             ids+=("$IN_CONTENT")
           else
-            [ -n "$GROQ_API_KEY" ] || { echo "GROQ_API_KEY secret is missing"; exit 1; }
+            [ -n "$GROQ_API_KEY" ] || [ -n "$GEMINI_API_KEY" ] || { echo "GROQ_API_KEY or GEMINI_API_KEY secret is missing"; exit 1; }
             n="${IN_COUNT:-1}"; [ -n "$IN_TOPIC" ] && n=1
             [ "$n" -lt 1 ] && n=1; [ "$n" -gt 10 ] && n=10
+            extra_args=()
+            [ -n "$IN_PRESET" ] && extra_args+=(--preset "$IN_PRESET")
+            [ -n "$IN_NICHE" ] && extra_args+=(--niche "$IN_NICHE")
+            [ -n "$IN_LANG" ] && extra_args+=(--lang "$IN_LANG")
             for i in $(seq 1 "$n"); do
               before=$(ls content/*.json)
-              if [ -n "$IN_TOPIC" ]; then GITHUB_OUTPUT= node scripts/plan.js --format "${IN_FORMAT:-story}" --topic "$IN_TOPIC" || continue
-              else GITHUB_OUTPUT= node scripts/plan.js --format "${IN_FORMAT:-story}" --area "${IN_AREA:-trending}" || continue; fi
+              if [ -n "$IN_TOPIC" ]; then GITHUB_OUTPUT= node scripts/plan.js --format "${IN_FORMAT:-story}" --topic "$IN_TOPIC" "${extra_args[@]}" || continue
+              else GITHUB_OUTPUT= node scripts/plan.js --format "${IN_FORMAT:-story}" --area "${IN_AREA:-trending}" "${extra_args[@]}" || continue; fi
               new=$(comm -13 <(echo "$before") <(ls content/*.json) | head -1)
               [ -n "$new" ] && ids+=("$(basename "$new" .json)")
             done
@@ -189,15 +256,38 @@ jobs:
           pattern: scene3d-frames-${{ matrix.id }}--*
           path: scene3d/output/${{ matrix.id }}/frames
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: scene3d-test-${{ matrix.id }}
+          path: scene3d/output/${{ matrix.id }}/test
       # render.js refuses to encode if any frame is missing, so a failed chunk fails only its video.
       - name: Stitch frames + voice into MP4
         run: node scripts/render.js --content "$CONTENT" --encode
+      - name: Quality Gate & Metadata
+        env:
+          IN_PRESET: ${{ inputs.preset }}
+          IN_MANIFEST: ${{ inputs.manifest }}
+        run: |
+          if [ "$IN_PRESET" = "indian-reel" ] || [ -n "$IN_MANIFEST" ]; then
+            node scripts/render.js --content "$CONTENT" --verify --min-dur 35 --max-dur 55
+          else
+            node scripts/render.js --content "$CONTENT" --verify --min-dur 8 --max-dur 65
+          fi
+          node -e '
+            const fs = require("fs");
+            const { formatMetadataTxt } = require("./scripts/batch");
+            const id = process.env.CONTENT;
+            const c = JSON.parse(fs.readFileSync(`content/${id}.json`, "utf8"));
+            fs.writeFileSync(`output/${id}/${id}_metadata.txt`, formatMetadataTxt(c), "utf8");
+          '
       - uses: actions/upload-artifact@v4
         with:
           name: scene3d-video-${{ matrix.id }}
           path: |
             scene3d/output/${{ matrix.id }}/${{ matrix.id }}.mp4
             scene3d/output/${{ matrix.id }}/${{ matrix.id }}.txt
+            scene3d/output/${{ matrix.id }}/${{ matrix.id }}_metadata.txt
             scene3d/content/${{ matrix.id }}.json
           if-no-files-found: error
           retention-days: 7
@@ -226,3 +316,13 @@ jobs:
           path: 1.zip
           if-no-files-found: error
           retention-days: 7
+      - name: Notify Telegram on run completion (optional)
+        if: always() && env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_CHAT_ID != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          count=$(unzip -l 1.zip 2>/dev/null | grep -c '\.mp4' || echo 0)
+          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${TELEGRAM_CHAT_ID}" \
+            -d "text=Katana run #${{ github.run_number }} finished: ${count} video(s) bundled." >/dev/null || true

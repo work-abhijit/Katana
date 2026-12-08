@@ -1,0 +1,452 @@
+[
+  {
+    "id": "01",
+    "category": "Forgotten Indian History",
+    "title": "Why Pharaoh Ramesses II Was Buried With Indian Black Pepper",
+    "core_premise": "Ancient Malabar-Egypt trade in 1200 BC led to Indian black pepper being stuffed inside Pharaoh Ramesses II's nose during mummification.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/01_ramesses_black_pepper.mp4"
+  },
+  {
+    "id": "02",
+    "category": "Forgotten Indian History",
+    "title": "How the British Bribed Bengal Farmers to Eat Potatoes",
+    "core_premise": "The British had to offer tax breaks and incentives to Bengal farmers just to convince Indians to adopt the potato.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/02_british_potato_bribe.mp4"
+  },
+  {
+    "id": "03",
+    "category": "Forgotten Indian History",
+    "title": "The Gupta Prince Who Disguised Himself as a Queen to Assassinate an Enemy",
+    "core_premise": "When a Gupta king agreed to trade his wife Dhruvadevi for peace, his brother Chandragupta II disguised himself as the queen to kill the enemy ruler.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/03_chandragupta_disguise.mp4"
+  },
+  {
+    "id": "04",
+    "category": "Forgotten Indian History",
+    "title": "The Forgotten 1894 Patharughat Massacre in Assam",
+    "core_premise": "25 years before Jallianwala Bagh, British forces opened fire on protesting Assamese peasants in Patharughat over unfair land taxes.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/04_patharughat_massacre.mp4"
+  },
+  {
+    "id": "05",
+    "category": "Forgotten Indian History",
+    "title": "Why Odisha Floats Paper Boats Every Year (Bali Yatra)",
+    "core_premise": "Odisha's annual boat-floating tradition honors ancient Kalinga sailors who voyaged across the sea to trade with Bali and Southeast Asia.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/05_odisha_bali_yatra.mp4"
+  },
+  {
+    "id": "06",
+    "category": "Forgotten Indian History",
+    "title": "How a 1,000-Year-Old Migration From Karnataka Shaped Bihar's Mithila",
+    "core_premise": "The historic migration of the Karna dynasty from Karnataka established unique cultural roots and 'Mool' villages in Bihar's Mithila region.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/06_karnataka_mithila_migration.mp4"
+  },
+  {
+    "id": "07",
+    "category": "Forgotten Indian History",
+    "title": "What Indian Food Actually Tasted Like Before 1600",
+    "core_premise": "Before Portuguese trade in the 1600s, Indian cuisine had zero chillies, zero tomatoes, and zero potatoes—relying on black pepper and long pepper.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/07_indian_food_before_1600.mp4"
+  },
+  {
+    "id": "08",
+    "category": "Forgotten Indian History",
+    "title": "The 18th-Century Indian King Who Built a 2-Second Accurate Observatory",
+    "core_premise": "Maharaja Sawai Jai Singh II built Jantar Mantar with massive stone instruments capable of measuring time to within 2 seconds without telescopes.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/08_jantar_mantar_accuracy.mp4"
+  },
+  {
+    "id": "09",
+    "category": "Forgotten Indian History",
+    "title": "How One Indian Region Supplied 100% of the World's Diamonds",
+    "core_premise": "For over 1,000 years, India's Krishna Delta and Golconda mines were the only known source of diamonds on Earth.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/09_golconda_diamonds.mp4"
+  },
+  {
+    "id": "10",
+    "category": "Forgotten Indian History",
+    "title": "The Forgotten 4,000 km Great Hedge of India",
+    "core_premise": "In the 19th century, the British grew a massive 4,000 km impenetrable thorny hedge across India solely to enforce the salt tax.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/10_great_hedge_of_india.mp4"
+  },
+  {
+    "id": "11",
+    "category": "Everyday Indian Tech",
+    "title": "What Happens in the 2 Seconds After You Scan a UPI QR Code",
+    "core_premise": "A breakdown of the exact handshake between your app, NPCI, and both banks that happens before the soundbox announces payment.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/11_upi_2_seconds.mp4"
+  },
+  {
+    "id": "12",
+    "category": "Everyday Indian Tech",
+    "title": "Why the Top Pin of an Indian 3-Pin Plug Is Thicker and Longer",
+    "core_premise": "The earth pin is longer to connect first and open safety shutters, and thicker so it has lower resistance and cannot fit into live slots.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/12_three_pin_plug_earth.mp4"
+  },
+  {
+    "id": "13",
+    "category": "Everyday Indian Tech",
+    "title": "How FASTag Works at 80 km/h Without Any Battery Inside",
+    "core_premise": "FASTag uses passive RFID technology, harvesting radio energy from the toll scanner to power its chip and transmit your vehicle ID.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/13_fastag_no_battery.mp4"
+  },
+  {
+    "id": "14",
+    "category": "Everyday Indian Tech",
+    "title": "Why Indian Railways Overhead Wires Zig-Zag",
+    "core_premise": "Overhead catenary wires zig-zag intentionally so the train's pantograph wears down evenly instead of cutting a deep groove in one spot.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/14_railway_wire_zigzag.mp4"
+  },
+  {
+    "id": "15",
+    "category": "Everyday Indian Tech",
+    "title": "Why Indian Ceiling Fans Spin Counter-Clockwise",
+    "core_premise": "Counter-clockwise rotation pushes cool air straight down in summer, while clockwise rotation pulls air up to circulate warmth in winter.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/15_ceiling_fan_direction.mp4"
+  },
+  {
+    "id": "16",
+    "category": "Everyday Indian Tech",
+    "title": "How Aadhaar's 12-Digit Number Catches Typos Instantly",
+    "core_premise": "The last digit of an Aadhaar number is a Verhoeff algorithm checksum that instantly detects single-digit mistakes or swapped digits.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/16_aadhaar_verhoeff_math.mp4"
+  },
+  {
+    "id": "17",
+    "category": "Everyday Indian Tech",
+    "title": "Why Your Phone Battery Drains 3x Faster on a Moving Indian Train",
+    "core_premise": "Constantly switching cell towers at high speed and boosting transmit power through metal train coaches drains smartphone batteries rapidly.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/17_train_battery_drain.mp4"
+  },
+  {
+    "id": "18",
+    "category": "Everyday Indian Tech",
+    "title": "How Mumbai Dabbawalas Achieved Six Sigma Accuracy Without Apps",
+    "core_premise": "Mumbai's Dabbawalas use a simple color, number, and symbol coding system to deliver 200,000+ lunches daily with near-zero errors.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/18_mumbai_dabbawalas_system.mp4"
+  },
+  {
+    "id": "19",
+    "category": "Everyday Indian Tech",
+    "title": "What the Colors on Indian Highway Milestones Actually Mean",
+    "core_premise": "Yellow marks National Highways, green marks State Highways, black/blue marks city roads, and orange marks rural PMGSY roads.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/19_highway_milestone_colors.mp4"
+  },
+  {
+    "id": "20",
+    "category": "Everyday Indian Tech",
+    "title": "Why a Rs 10 Coin Is Harder to Counterfeit Than a Rs 500 Note",
+    "core_premise": "Bi-metallic construction, precise weight tolerances, and expensive minting machinery make fake Rs 10 coins unprofitable to produce.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/20_10_rupee_coin_security.mp4"
+  },
+  {
+    "id": "21",
+    "category": "Indian Money & Psychology",
+    "title": "The MRP Trap: How Theaters Legally Sell Rs 20 Water for Rs 100",
+    "core_premise": "Companies print separate 'institutional MRP' packaging exclusively for multiplexes and airports to legally charge 5x the normal price.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/21_mrp_trap_theaters.mp4"
+  },
+  {
+    "id": "22",
+    "category": "Indian Money & Psychology",
+    "title": "Why Quick-Commerce Apps Offer Free Delivery Then Add Handling Fees",
+    "core_premise": "Unbundling delivery into small 'handling' and 'platform' fees lowers psychological cart abandonment while protecting unit economics.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/22_quick_commerce_fees.mp4"
+  },
+  {
+    "id": "23",
+    "category": "Indian Money & Psychology",
+    "title": "Why Indian Kirana Stores Still Beat Supermarkets on Daily Orders",
+    "core_premise": "Informal monthly credit (khata), zero minimum order, and hyper-local trust give kiranas an edge supermarkets struggle to replicate.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/23_kirana_vs_supermarket.mp4"
+  },
+  {
+    "id": "24",
+    "category": "Indian Money & Psychology",
+    "title": "The Truth Behind 0% Making Charges at Indian Gold Shops",
+    "core_premise": "Jewelers offering 0% making charges often recover margins through higher per-gram gold rates, wastage fees, or stone weight inclusion.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/24_gold_making_charges.mp4"
+  },
+  {
+    "id": "25",
+    "category": "Indian Money & Psychology",
+    "title": "The No-Cost EMI Illusion: How You Still Pay Extra",
+    "core_premise": "Even when the merchant discounts the interest upfront, banks still charge 18% GST on the interest component plus processing fees.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/25_no_cost_emi_math.mp4"
+  },
+  {
+    "id": "26",
+    "category": "Indian Money & Psychology",
+    "title": "Why Coaching Institutes Print Toppers' Faces Everywhere",
+    "core_premise": "Mock test and distance-learning enrollment clauses allow multiple institutes to legally claim the exact same AIR-1 topper in ads.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/26_coaching_topper_ads.mp4"
+  },
+  {
+    "id": "27",
+    "category": "Indian Money & Psychology",
+    "title": "How Shrinkflation Hit Your Rs 5 Parle-G and Rs 10 Lays",
+    "core_premise": "Instead of raising iconic price points like Rs 5 or Rs 10, FMCG brands quietly reduce gram weight to protect profit margins.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/27_indian_shrinkflation.mp4"
+  },
+  {
+    "id": "28",
+    "category": "Indian Money & Psychology",
+    "title": "How Indian Restaurants Use the Decoy Effect on Paneer Dishes",
+    "core_premise": "Placing an overpriced 'Chef's Special' next to a high-margin paneer dish makes the second option look like a smart bargain.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/28_restaurant_decoy_effect.mp4"
+  },
+  {
+    "id": "29",
+    "category": "Indian Money & Psychology",
+    "title": "Why Banks Keep Calling to Offer Lifetime Free Credit Cards",
+    "core_premise": "Banks earn 1.5-2% merchant discount fees on every swipe, plus massive 36-42% APR interest from users who miss even one due date.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/29_lifetime_free_credit_cards.mp4"
+  },
+  {
+    "id": "30",
+    "category": "Indian Money & Psychology",
+    "title": "Why a Bad ULIP Loses Lakhs Compared to a Basic Index Fund",
+    "core_premise": "Mixing insurance and investment in a ULIP adds heavy allocation, mortality, and fund management charges that erode 15-year compounding.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/30_ulip_vs_index_fund.mp4"
+  },
+  {
+    "id": "31",
+    "category": "Weird Indian Geography",
+    "title": "Navapur: The Railway Station Split Between Two States",
+    "core_premise": "At Navapur station, the ticket counter is in Maharashtra while the waiting room and part of the platform sit in Gujarat.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/31_navapur_station.mp4"
+  },
+  {
+    "id": "32",
+    "category": "Weird Indian Geography",
+    "title": "How India's Single Time Zone Costs Northeast India Millions",
+    "core_premise": "Because sunrise and sunset happen nearly 2 hours earlier in the Northeast, following IST wastes daylight and spikes evening electricity bills.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/32_india_single_timezone.mp4"
+  },
+  {
+    "id": "33",
+    "category": "Weird Indian Geography",
+    "title": "The Punjab Villages Where Water Tanks Are Shaped Like Airplanes",
+    "core_premise": "In parts of Punjab, NRI families build rooftop water tanks shaped like airplanes, tractors, and footballs to showcase their status and roots.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/33_punjab_airplane_tanks.mp4"
+  },
+  {
+    "id": "34",
+    "category": "Weird Indian Geography",
+    "title": "India's Longest Train Route: 75 Hours Across 9 States",
+    "core_premise": "The Vivek Express runs over 4,100 km from Dibrugarh to Kanyakumari, crossing 9 states and nearly 60 stops in one continuous journey.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/34_vivek_express_route.mp4"
+  },
+  {
+    "id": "35",
+    "category": "Weird Indian Geography",
+    "title": "The Kerala Village Where Kids Take Boats to School Instead of Buses",
+    "core_premise": "In Kuttanad's backwater islands, daily life—from school runs to grocery shopping—operates entirely on boats rather than roads.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/35_kerala_boat_village.mp4"
+  },
+  {
+    "id": "36",
+    "category": "Weird Indian Geography",
+    "title": "Why Bangalore Is Much Cooler Than Chennai at the Same Latitude",
+    "core_premise": "Bangalore sits at ~900 meters above sea level on the Deccan Plateau, dropping its temperature significantly compared to sea-level Chennai.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/36_bangalore_vs_chennai_weather.mp4"
+  },
+  {
+    "id": "37",
+    "category": "Weird Indian Geography",
+    "title": "The Floating Post Office in Srinagar That Still Delivers Mail",
+    "core_premise": "Built on a houseboat on Dal Lake, India's only floating post office still handles regular mail, banking, and special tourist postmarks.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/37_srinagar_floating_post_office.mp4"
+  },
+  {
+    "id": "38",
+    "category": "Weird Indian Geography",
+    "title": "Why the Konkan Railway Needed 91 Tunnels Through Hard Rock",
+    "core_premise": "Cutting through the rugged Western Ghats required 91 tunnels and 2,000+ bridges, making it one of India's toughest engineering feats.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/38_konkan_railway_tunnels.mp4"
+  },
+  {
+    "id": "39",
+    "category": "Weird Indian Geography",
+    "title": "The Indian Town Where Fuel Is Cheaper on the Other Side of the Road",
+    "core_premise": "Border towns straddling two states have different state VAT rates, causing drivers to cross a single street for cheaper petrol.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/39_border_town_fuel_price.mp4"
+  },
+  {
+    "id": "40",
+    "category": "Weird Indian Geography",
+    "title": "Lonar Lake: The 50,000-Year-Old Meteorite Crater in Maharashtra",
+    "core_premise": "Lonar Lake was formed by a hyper-velocity meteorite impact on basalt rock, creating a rare saline-alkaline ecosystem that even turns pink.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/40_lonar_meteorite_lake.mp4"
+  },
+  {
+    "id": "41",
+    "category": "Indianized Dark Psychology",
+    "title": "The Log Kya Kahenge Bias: The Spotlight Effect Explained",
+    "core_premise": "The Spotlight Effect tricks people into thinking everyone notices their choices, driving massive overspending on weddings and status symbols.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/41_spotlight_effect_weddings.mp4"
+  },
+  {
+    "id": "42",
+    "category": "Indianized Dark Psychology",
+    "title": "Why You Forget Everything After an Exam All-Nighter",
+    "core_premise": "Skipping sleep prevents sleep spindles from transferring short-term hippocampus memories into long-term storage.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/42_all_nighter_memory_loss.mp4"
+  },
+  {
+    "id": "43",
+    "category": "Indianized Dark Psychology",
+    "title": "The Zeigarnik Effect: Why Indian TV Serials Freeze-Frame 3 Times",
+    "core_premise": "The human brain obsesses over unfinished loops, which is why daily soaps cut to commercials right at a dramatic cliffhanger.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/43_zeigarnik_effect_serials.mp4"
+  },
+  {
+    "id": "44",
+    "category": "Indianized Dark Psychology",
+    "title": "Why 1 Hour of Reels Makes You More Tired Than 1 Hour of Work",
+    "core_premise": "Rapid-fire dopamine spikes from short-form videos crash your baseline motivation, leaving your brain foggy and exhausted.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/44_reels_dopamine_fatigue.mp4"
+  },
+  {
+    "id": "45",
+    "category": "Indianized Dark Psychology",
+    "title": "The Sunk Cost Trap in Indian Competitive Exam Prep",
+    "core_premise": "Students often spend 4-5 years chasing an exam not because the odds are good, but because they fear 'wasting' the years already invested.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/45_sunk_cost_exam_prep.mp4"
+  },
+  {
+    "id": "46",
+    "category": "Indianized Dark Psychology",
+    "title": "Why Telling Friends Your Goals Makes You Less Likely to Finish Them",
+    "core_premise": "The Social Reality effect gives your brain premature praise when you announce a goal, reducing the actual drive to do the hard work.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/46_social_reality_goals.mp4"
+  },
+  {
+    "id": "47",
+    "category": "Indianized Dark Psychology",
+    "title": "How Street Vendors Use Anchoring to Win Every Bargain",
+    "core_premise": "Starting at Rs 1,200 for a Rs 250 item sets a high mental anchor so you feel victorious paying Rs 600.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/47_anchoring_bargaining.mp4"
+  },
+  {
+    "id": "48",
+    "category": "Indianized Dark Psychology",
+    "title": "The Pratfall Effect: Why a Small Mistake Makes You More Likeable",
+    "core_premise": "Competent people who make a minor, relatable blunder appear more human and trustworthy than someone who seems robotic and flawless.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/48_pratfall_effect_interviews.mp4"
+  },
+  {
+    "id": "49",
+    "category": "Indianized Dark Psychology",
+    "title": "Why You Feel Your Phone Vibrate When It Didn't",
+    "core_premise": "Phantom Vibration Syndrome happens when your brain misinterprets minor muscle twitches or clothing friction as a notification alert.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/49_phantom_vibration_syndrome.mp4"
+  },
+  {
+    "id": "50",
+    "category": "Indianized Dark Psychology",
+    "title": "The Doorway Effect: Why You Forget Why You Walked Into a Room",
+    "core_premise": "Crossing a physical doorway triggers an 'event boundary' in your brain, clearing out the previous room's short-term context.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/50_doorway_effect_memory.mp4"
+  }
+]

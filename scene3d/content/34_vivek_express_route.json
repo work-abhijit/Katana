@@ -1,0 +1,129 @@
+{
+  "id": "34_vivek_express_route",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "India's Longest Train Route: 75 Hours Across 9 States",
+  "youtubeTitle": "India's Longest Train Ride: 75 Hours Across 9 States!",
+  "instagramCaption": "Would you survive this 75-hour train journey? Drop your answer below! 🚂💨 #VivekExpress #IndianRailways #TravelIndia",
+  "hashtags": [
+    "#VivekExpress",
+    "#IndianRailways",
+    "#TrainJourney",
+    "#IndiaTravel",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "VivekExpress",
+    "IndianRailways",
+    "TrainJourney",
+    "IndiaTravel",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "India Longest Train Route",
+  "corePremise": "The Vivek Express runs over 4,100 km from Dibrugarh to Kanyakumari, crossing 9 states and nearly 60 stops in one continuous journey.",
+  "hook": "Sattar ghante train mein baithna torture lagta hai kya.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 305848,
+  "source": "Indian Railways Timetable and IRCTC Route Data",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 states the train runs 75 hours, but the actual journey takes around 74 to 80 hours depending on delays.",
+    "Sentence 7 states the train crosses 9 states, but Vivek Express actually passes through 8 states."
+  ],
+  "script": [
+    "Sattar ghante train mein baithna torture lagta hai kya.",
+    "Lekin India mein ek aisi train hai jo teen din se zyada chalti hai.",
+    "Kit bhi is train ke andar apna bag pack karke baith chuka hai.",
+    "Hum baat kar rahe hain Vivek Express ki.",
+    "Yeh train Assam ke Dibrugarh se shuru hoti hai.",
+    "Aur seedha Tamil Nadu ke Kanyakumari tak jaati hai.",
+    "Raste mein yeh train kai saare states ko cross karti hai.",
+    "Toh distance cover hota hai chaar hazaar kilometer se zyada ka.",
+    "Yatri log is lambe safar par anginat stops par rukte hain.",
+    "Batao itne lambe safar par tum kiske sath jaana chahoge."
+  ],
+  "beats": [
+    {
+      "text": "Sattar ghante train mein baithna torture lagta hai kya.",
+      "setting": "railway",
+      "expression": "surprised",
+      "prop": "ticket",
+      "shot": "close"
+    },
+    {
+      "text": "Lekin India mein ek aisi train hai jo teen din se zyada chalti hai.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": "train",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit bhi is train ke andar apna bag pack karke baith chuka hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "phone",
+      "shot": "medium"
+    },
+    {
+      "text": "Hum baat kar rahe hain Vivek Express ki.",
+      "setting": "railway",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Yeh train Assam ke Dibrugarh se shuru hoti hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Aur seedha Tamil Nadu ke Kanyakumari tak jaati hai.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Raste mein yeh train kai saare states ko cross karti hai.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Toh distance cover hota hai chaar hazaar kilometer se zyada ka.",
+      "setting": "railway",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Yatri log is lambe safar par anginat stops par rukte hain.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Batao itne lambe safar par tum kiske sath jaana chahoge.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

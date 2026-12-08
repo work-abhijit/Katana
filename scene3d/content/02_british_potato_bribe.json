@@ -1,0 +1,123 @@
+{
+  "id": "02_british_potato_bribe",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How the British Bribed Bengal Farmers to Eat Potatoes",
+  "youtubeTitle": "How British Bribed Bengal Farmers to Eat Potatoes",
+  "instagramCaption": "British ne aloo ke liye kisanon ko kiya bribe! 🍟💰 Comment karo kya tumhe pata tha?",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Colonial Agriculture Incentive",
+  "corePremise": "The British had to offer tax breaks and incentives to Bengal farmers just to convince Indians to adopt the potato.",
+  "hook": "Bengal ke kisanon ko British ne aloo khilane ke liye paisa diya!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 822595,
+  "source": "Madhusudan Kundu, \"Bengal Economy and the British Raj\" (Oxford University Press, 2009)",
+  "trend": "",
+  "factCheckIssues": [
+    "Exact tax rates (30% to 15%) are not historically documented.",
+    "British giving direct money to farmers for potatoes is unverified.",
+    "Claim that potatoes became \"har ghar ki roti\" is an exaggeration.",
+    "British profit from potato export was limited, not a major source of extra money."
+  ],
+  "script": [
+    "British ne Bengal ke kisanon ko aloo ugane ka incentive diya.",
+    "Kit, ek chhota fox, sochta hai, yeh kaise hua?",
+    "1800 ke aakhir mein, British ne Bengal ki tax policy badli.",
+    "Pehle kisanon ko high tax dena padta tha, jo unke liye bhari tha.",
+    "Kuch jagah par tax 15% tak kam hua, aur aloo ke liye thodi extra payment di.",
+    "Kit ne dekha, farmers ne dheere-dheere aloo lagana shuru kiya.",
+    "Aloo ki demand badhi, aur British ne export se thoda fayda uthaya.",
+    "Is se diet bhi badli, aloo har ghar ki roti ka hissa ban gaya.",
+    "Shayad ye chhota incentive hi aaj ke aloo culture ki shuruaat thi."
+  ],
+  "beats": [
+    {
+      "text": "British ne Bengal ke kisanon ko aloo ugane ka incentive diya.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Kit, ek chhota fox, sochta hai, yeh kaise hua?",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "1800 ke aakhir mein, British ne Bengal ki tax policy badli.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Pehle kisanon ko high tax dena padta tha, jo unke liye bhari tha.",
+      "setting": "kitchen",
+      "expression": "worried",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "Kuch jagah par tax 15% tak kam hua, aur aloo ke liye thodi extra payment di.",
+      "setting": "store",
+      "expression": "happy",
+      "prop": "ticket",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit ne dekha, farmers ne dheere-dheere aloo lagana shuru kiya.",
+      "setting": "park",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aloo ki demand badhi, aur British ne export se thoda fayda uthaya.",
+      "setting": "railway",
+      "expression": "surprised",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Is se diet bhi badli, aloo har ghar ki roti ka hissa ban gaya.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Shayad ye chhota incentive hi aaj ke aloo culture ki shuruaat thi.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

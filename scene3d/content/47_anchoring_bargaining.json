@@ -1,0 +1,130 @@
+{
+  "id": "47_anchoring_bargaining",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "How Street Vendors Use Anchoring to Win Every Bargain",
+  "youtubeTitle": "How Street Vendors Hack Your Brain With Anchoring",
+  "instagramCaption": "Kit reveals how street vendors make you pay double and still feel like a winner. Drop your bargaining stories below! 🛍️👇",
+  "hashtags": [
+    "#DarkPsychology",
+    "#Bargaining",
+    "#StreetSmart",
+    "#IndianShorts",
+    "#ReelsIndia",
+    "#HumanBehavior",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "Bargaining",
+    "StreetSmart",
+    "IndianShorts",
+    "ReelsIndia",
+    "HumanBehavior",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Indian Street Vendor Bargain Anchoring",
+  "corePremise": "Starting at Rs 1,200 for a Rs 250 item sets a high mental anchor so you feel victorious paying Rs 600.",
+  "hook": "Aap baarish mein bhi bargaining jeet nahi paate.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 820147,
+  "source": "Behaviors and negotiation anchoring psychology principles by Daniel Kahneman",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 makes an absolute claim that you never win bargaining even in rain, which is unverified.",
+    "Sentence 3 suggests vendors always quote twelve hundred rupees for a regular shirt, which is not universally true.",
+    "Sentence 9 states the shirt’s true price is exactly two fifty rupees, which is likely inaccurate."
+  ],
+  "script": [
+    "Baarish mein bhi bargaining mushkil lag sakti hai.",
+    "Jab aap sarojini ya local market mein kapde kharidne jaate hain.",
+    "Vendor aksar ek aam shirt ke liye around twelve hundred rupees bolta hai.",
+    "Kit yahan dark psychology ka ek dangerous trick spot karta hai.",
+    "Ise anchoring bias kehte hain jo aapke dimag ko hijack karta hai.",
+    "Pehla number itna bada hota hai ki aapka standard reset ho jata hai.",
+    "Jab aap six hundred rupees mein deal finalize karte hain.",
+    "Aapko lagta hai ki aapne vendor ko buri tarah hara diya.",
+    "Asal mein us shirt ki market price lagbhag two fifty rupees hoti hai.",
+    "Toh agli baar aap kitna discount lenge ya fir trap mein phas jayenge?"
+  ],
+  "beats": [
+    {
+      "text": "Baarish mein bhi bargaining mushkil lag sakti hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Jab aap sarojini ya local market mein kapde kharidne jaate hain.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Vendor aksar ek aam shirt ke liye around twelve hundred rupees bolta hai.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit yahan dark psychology ka ek dangerous trick spot karta hai.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Ise anchoring bias kehte hain jo aapke dimag ko hijack karta hai.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Pehla number itna bada hota hai ki aapka standard reset ho jata hai.",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Jab aap six hundred rupees mein deal finalize karte hain.",
+      "setting": "store",
+      "expression": "happy",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Aapko lagta hai ki aapne vendor ko buri tarah hara diya.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Asal mein us shirt ki market price lagbhag two fifty rupees hoti hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Toh agli baar aap kitna discount lenge ya fir trap mein phas jayenge?",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

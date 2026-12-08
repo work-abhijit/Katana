@@ -1,0 +1,130 @@
+{
+  "id": "23_kirana_vs_supermarket",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Indian Kirana Stores Still Beat Supermarkets on Daily Orders",
+  "youtubeTitle": "Why Kirana Stores Beat Supermarkets Everyday",
+  "instagramCaption": "Bade malls aate jaate hain, par nukkad ka khata amar hai. What is your go-to kirana memory? 🛒👇",
+  "hashtags": [
+    "#KiranaStore",
+    "#IndianRetail",
+    "#MoneyPsychology",
+    "#BusinessFacts",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianMoneyPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "KiranaStore",
+    "IndianRetail",
+    "MoneyPsychology",
+    "BusinessFacts",
+    "ReelsIndia",
+    "Shorts",
+    "IndianMoneyPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Indian Kirana vs Supermarkets",
+  "corePremise": "Informal monthly credit (khata), zero minimum order, and hyper-local trust give kiranas an edge supermarkets struggle to replicate.",
+  "hook": "Badi badi supermarkets fail ho gayi, par nukkad ki dukaan aaj bhi zinda hai.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 225016,
+  "source": "Retail business case studies on Indian unorganized retail and consumer credit behavior",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3 is exaggerated because self-checkout or specific items can sometimes total zero or promotional items exist, though practically unlikely.",
+    "Sentence 5 is slightly exaggerated calling a traditional ledger system magical.",
+    "Sentence 9 generalizes psychology claims broadly about personal connections."
+  ],
+  "script": [
+    "Badi badi supermarkets fail ho gayi, par nukkad ki dukaan aaj bhi zinda hai.",
+    "Kit samajhta hai iska sabse bada secret, aur woh hai trust.",
+    "Supermarket mein bina cash ke chota item khareedna mushkil hota hai.",
+    "Par kirane wala ek chocolate bhi udhaar de deta hai.",
+    "Yeh khata system bina kisi app ke chalta hai.",
+    "Mahine ke ant mein payment dena Indian middle class ki habit hai.",
+    "Supermarkets delivery ke liye minimum order mangte hain.",
+    "Kirana wala sirf ek phone call par paanch minute mein samaan bhejta hai.",
+    "Log wahi jaana pasand karte hain jahan personal connection ho.",
+    "Kit poochta hai, aapka favourite dukaan wala kaun hai?"
+  ],
+  "beats": [
+    {
+      "text": "Badi badi supermarkets fail ho gayi, par nukkad ki dukaan aaj bhi zinda hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Kit samajhta hai iska sabse bada secret, aur woh hai trust.",
+      "setting": "store",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Supermarket mein bina cash ke chota item khareedna mushkil hota hai.",
+      "setting": "store",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Par kirane wala ek chocolate bhi udhaar de deta hai.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Yeh khata system bina kisi app ke chalta hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Mahine ke ant mein payment dena Indian middle class ki habit hai.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Supermarkets delivery ke liye minimum order mangte hain.",
+      "setting": "store",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kirana wala sirf ek phone call par paanch minute mein samaan bhejta hai.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Log wahi jaana pasand karte hain jahan personal connection ho.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit poochta hai, aapka favourite dukaan wala kaun hai?",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

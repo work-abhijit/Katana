@@ -1,0 +1,130 @@
+{
+  "id": "30_ulip_vs_index_fund",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why a Bad ULIP Loses Lakhs Compared to a Basic Index Fund",
+  "youtubeTitle": "Why ULIPs Lose You Lakhs vs Index Funds",
+  "instagramCaption": "Kit is exposing how ULIP hidden charges quietly eat your retirement fund. Are you still mixing insurance with investment? Drop your thoughts below! 👇📉",
+  "hashtags": [
+    "#PersonalFinance",
+    "#ULIPvsMutualFund",
+    "#FinancialMistakes",
+    "#SmartInvesting",
+    "#ReelsIndia",
+    "#MoneyTips",
+    "#IndianMoneyPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "PersonalFinance",
+    "ULIPvsMutualFund",
+    "FinancialMistakes",
+    "SmartInvesting",
+    "ReelsIndia",
+    "MoneyTips",
+    "IndianMoneyPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Why ULIPs Lose Lakhs",
+  "corePremise": "Mixing insurance and investment in a ULIP adds heavy allocation, mortality, and fund management charges that erode 15-year compounding.",
+  "hook": "Apne agent ko bolo ULIP bechna band kare.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 564639,
+  "source": "IRDAI guidelines and mutual fund expense ratio documentation",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4: Claim that a large portion of premium goes to allocation charges in the first year is exaggerated; typical allocation charges are around 5‑10% of premium.",
+    "Sentence 6: Stating that compounding power is gone after fifteen years is inaccurate; compounding still works but growth may slow.",
+    "Sentence 8: Suggesting returns could double without hidden fees is speculative and not supported by evidence."
+  ],
+  "script": [
+    "Apne agent ko bolo ULIP bechna band kare.",
+    "Yeh policy insurance aur investment ka mix hai.",
+    "Kit samajh nahi pa raha ki log isme lakhs fasa dete hain.",
+    "Pehle saal premium ka thoda hissa allocation charges me jaata hai.",
+    "Mortality charges aur fund management fees alag se lagti hain.",
+    "Fifteen saal ke baad bhi compounding ka fayda milta hai, lekin growth dheere ho sakti hai.",
+    "Wahi agar aap ek simple index fund aur term insurance alag lete...",
+    "toh behtar returns mil sakte the, kam fees ke saath.",
+    "Kit ki maano toh term insurance alag rakho aur SIP alag.",
+    "Aapka agent aapko iske baare me sach kyun nahi batata?"
+  ],
+  "beats": [
+    {
+      "text": "Apne agent ko bolo ULIP bechna band kare.",
+      "setting": "studio",
+      "expression": "angry",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Yeh policy insurance aur investment ka mix hai.",
+      "setting": "store",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit samajh nahi pa raha ki log isme lakhs fasa dete hain.",
+      "setting": "park",
+      "expression": "worried",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Pehle saal premium ka thoda hissa allocation charges me jaata hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Mortality charges aur fund management fees alag se lagti hain.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "clock",
+      "shot": "wide"
+    },
+    {
+      "text": "Fifteen saal ke baad bhi compounding ka fayda milta hai, lekin growth dheere ho sakti hai.",
+      "setting": "night",
+      "expression": "worried",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Wahi agar aap ek simple index fund aur term insurance alag lete...",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "toh behtar returns mil sakte the, kam fees ke saath.",
+      "setting": "store",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit ki maano toh term insurance alag rakho aur SIP alag.",
+      "setting": "park",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aapka agent aapko iske baare me sach kyun nahi batata?",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

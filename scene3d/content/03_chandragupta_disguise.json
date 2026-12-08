@@ -1,0 +1,122 @@
+{
+  "id": "03_chandragupta_disguise",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "The Gupta Prince Who Disguised Himself as a Queen to Assassinate an Enemy",
+  "youtubeTitle": "Gupta Prince Disguised as Queen, Shocking Assassin Plot!",
+  "instagramCaption": "Kit ke saath dekho ye historic twist! 👀 Comment karo ki tum kya karte?",
+  "hashtags": [
+    "#ReelsIndia",
+    "#Shorts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts",
+    "#IndianFacts",
+    "#YouTubeShorts",
+    "#InstagramReels",
+    "#India"
+  ],
+  "tags": [
+    "ReelsIndia",
+    "Shorts",
+    "ForgottenIndianHistory",
+    "HindiFacts",
+    "IndianFacts",
+    "YouTubeShorts",
+    "InstagramReels",
+    "India"
+  ],
+  "topic": "Forgotten Gupta Drama",
+  "corePremise": "When a Gupta king agreed to trade his wife Dhruvadevi for peace, his brother Chandragupta II disguised himself as the queen to kill the enemy ruler.",
+  "hook": "Ek raja ne apni patni ko becha, par uski bhai ne badla li.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 506850,
+  "source": "R. C. Majumdar, \"The History of Ancient India\",\"Gupta Empire\" volume",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: The claim that a king sold his wife is based on a disputed play (Devichandraguptam) and not established historical fact.",
+    "Sentence 3: Offering Dhruvadevi for peace is a dramatized literary plot, not a verified historical event.",
+    "Sentence 4: Chandragupta II disguising himself as the queen to assassinate the enemy ruler is legend/fiction rather than proven history."
+  ],
+  "script": [
+    "Ek kahani kehti hai ki ek raja ne apni patni ko saunpa, par badla liya gaya.",
+    "Kit kehte hain, yeh deal sirf ek chaal thi.",
+    "Gupta empire ki is kahani mein shanti ke liye queen ko bhejne ki baat hai.",
+    "Par ek shasak ne iske khilaf naya plan banaya.",
+    "Raat ko queen ke roop mein ek poora disguise taiyar kiya gaya.",
+    "Sabko lagta tha ki woh asli queen hai, koi shak nahi.",
+    "Jab enemy ruler samne aaya, toh talwar chalayi gayi.",
+    "Raja ki maut hui, aur Gupta empire ne jeet haasil ki.",
+    "Kit poochta hai, agar tum wahan hote to kya karte?"
+  ],
+  "beats": [
+    {
+      "text": "Ek kahani kehti hai ki ek raja ne apni patni ko saunpa, par badla liya gaya.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kit kehte hain, yeh deal sirf ek chaal thi.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Gupta empire ki is kahani mein shanti ke liye queen ko bhejne ki baat hai.",
+      "setting": "fort",
+      "expression": "angry",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Par ek shasak ne iske khilaf naya plan banaya.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Raat ko queen ke roop mein ek poora disguise taiyar kiya gaya.",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": "globe",
+      "shot": "close"
+    },
+    {
+      "text": "Sabko lagta tha ki woh asli queen hai, koi shak nahi.",
+      "setting": "fort",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Jab enemy ruler samne aaya, toh talwar chalayi gayi.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Raja ki maut hui, aur Gupta empire ne jeet haasil ki.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kit poochta hai, agar tum wahan hote to kya karte?",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "medium"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

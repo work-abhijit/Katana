@@ -1,0 +1,131 @@
+{
+  "id": "24_gold_making_charges",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "The Truth Behind 0% Making Charges at Indian Gold Shops",
+  "youtubeTitle": "The Truth Behind 0% Making Charges Gold!",
+  "instagramCaption": "Gold kharidne se pehle yeh video zaroor dekhna. ⚠️ Comment below if you knew this trick! 👇",
+  "hashtags": [
+    "#GoldShopping",
+    "#FinancialLiteracy",
+    "#MoneyMatters",
+    "#ReelsIndia",
+    "#IndianShorts",
+    "#IndianMoneyPsychology",
+    "#HindiFacts",
+    "#YouTubeShorts"
+  ],
+  "tags": [
+    "GoldShopping",
+    "FinancialLiteracy",
+    "MoneyMatters",
+    "ReelsIndia",
+    "IndianShorts",
+    "IndianMoneyPsychology",
+    "HindiFacts",
+    "YouTubeShorts"
+  ],
+  "topic": "Indian Gold Shopping Psychology",
+  "corePremise": "Jewelers offering 0% making charges often recover margins through higher per-gram gold rates, wastage fees, or stone weight inclusion.",
+  "hook": "Zero making charges ka board dekh kar khush ho gaye?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 958373,
+  "source": "Bureau of Indian Standards and Indian consumer jewelry pricing audits",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2: \"dukaandar kabhi apna nuksan nahi karta\" is an absolute claim and not accurate.",
+    "Sentence 4: Claim that gold rate is always quoted higher than market rate is not universally true.",
+    "Sentence 6: Suggests wastage charges are always hidden, which can be misleading.",
+    "Sentence 7: States that heavy stone or glass weight is charged at gold rate, which is inaccurate."
+  ],
+  "script": [
+    "Zero making charges ka board dekh kar hairaan ho gaye?",
+    "Kit kehta hai, dukaandar hamesha profit margin ko dhyan mein rakhta hai.",
+    "Jab making charge zero hota hai, tab asli daam ka hisaab shuru hota hai.",
+    "Kabhi-kabhi wo market rate se thoda upar gold price dikhate hain.",
+    "Iska matlab hai, aap making ke naam par nahi, seedha gold price par extra de rahe hain.",
+    "Wastage charges bhi bill mein alag line se aate hain, jo nazarandaz ho sakte hain.",
+    "Kuch jewellers non-gold items ka weight bhi gold rate se charge karte hain.",
+    "Isliye 'free' ka label aksar hidden cost ka signal hota hai.",
+    "Agli baar jeweller ke paas jaane par poora bill breakdown maangna na bhoolen.",
+    "Aapke hisaab se sabse bada hidden charge kaun sa hai? Comment mein likho."
+  ],
+  "beats": [
+    {
+      "text": "Zero making charges ka board dekh kar hairaan ho gaye?",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Kit kehta hai, dukaandar hamesha profit margin ko dhyan mein rakhta hai.",
+      "setting": "store",
+      "expression": "smug",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Jab making charge zero hota hai, tab asli daam ka hisaab shuru hota hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Kabhi-kabhi wo market rate se thoda upar gold price dikhate hain.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Iska matlab hai, aap making ke naam par nahi, seedha gold price par extra de rahe hain.",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Wastage charges bhi bill mein alag line se aate hain, jo nazarandaz ho sakte hain.",
+      "setting": "store",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kuch jewellers non-gold items ka weight bhi gold rate se charge karte hain.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "close"
+    },
+    {
+      "text": "Isliye 'free' ka label aksar hidden cost ka signal hota hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Agli baar jeweller ke paas jaane par poora bill breakdown maangna na bhoolen.",
+      "setting": "store",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aapke hisaab se sabse bada hidden charge kaun sa hai? Comment mein likho.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

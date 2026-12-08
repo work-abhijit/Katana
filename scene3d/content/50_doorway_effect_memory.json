@@ -1,0 +1,130 @@
+{
+  "id": "50_doorway_effect_memory",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "The Doorway Effect: Why You Forget Why You Walked Into a Room",
+  "youtubeTitle": "Why You Always Forget Things In New Rooms #shorts",
+  "instagramCaption": "Kit reveals why your brain completely trolls you the second you cross a door. Drop a yes if this happens to you every single day! 🚪🧠",
+  "hashtags": [
+    "#DarkPsychology",
+    "#BrainFacts",
+    "#PsychologyTricks",
+    "#Relatable",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "BrainFacts",
+    "PsychologyTricks",
+    "Relatable",
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Why you forget things in rooms",
+  "corePremise": "Crossing a physical doorway triggers an 'event boundary' in your brain, clearing out the previous room's short-term context.",
+  "hook": "Kitchen mein ghuste hi bhul gaye ki wahan aaye kyun the?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 876922,
+  "source": "Cognitive psychology research by Gabriel Radvansky on location updating effect",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 6: Claim that old‑room data is \"deleted or hidden\" is inaccurate – memories become less accessible, not erased.",
+    "Sentence 8: Stating the effect is an \"evolutionary security feature\" is speculative and not firmly established.",
+    "Sentence 9: Implying phones or fridges now cause the effect is anecdotal and not a proven cause."
+  ],
+  "script": [
+    "Kitchen mein ghuste hi bhul gaye ki wahan aaye kyun the?",
+    "Yeh roz ka drama hai aur iska zimmedar aapka dimaag hai.",
+    "Kit kehti hai ki iska naam hai doorway effect.",
+    "Jaise hi aap ek darwaza cross karke doosre room mein jaate hain,",
+    "Aapka dimaag ek event boundary banata hai.",
+    "Purane room ki yaadein turant kam accessible ho jati hain.",
+    "Nayi jagah par aane se dimaag sochta hai ki pehle ka kaam ab poora ho gaya.",
+    "Kuchh sochne wale maante hain ki yeh feature purane samay mein faydemand tha.",
+    "Aajkal phone ya fridge ke paas aane se bhi yeh confusion ho sakta hai.",
+    "Abhi aap kis room mein baithe ho, yaad hai ya bhul gaye?"
+  ],
+  "beats": [
+    {
+      "text": "Kitchen mein ghuste hi bhul gaye ki wahan aaye kyun the?",
+      "setting": "kitchen",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Yeh roz ka drama hai aur iska zimmedar aapka dimaag hai.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit kehti hai ki iska naam hai doorway effect.",
+      "setting": "lab",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "Jaise hi aap ek darwaza cross karke doosre room mein jaate hain,",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Aapka dimaag ek event boundary banata hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Purane room ki yaadein turant kam accessible ho jati hain.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Nayi jagah par aane se dimaag sochta hai ki pehle ka kaam ab poora ho gaya.",
+      "setting": "night",
+      "expression": "smug",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kuchh sochne wale maante hain ki yeh feature purane samay mein faydemand tha.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Aajkal phone ya fridge ke paas aane se bhi yeh confusion ho sakta hai.",
+      "setting": "kitchen",
+      "expression": "happy",
+      "prop": "phone",
+      "shot": "wide"
+    },
+    {
+      "text": "Abhi aap kis room mein baithe ho, yaad hai ya bhul gaye?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

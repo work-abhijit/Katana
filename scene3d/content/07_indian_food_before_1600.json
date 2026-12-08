@@ -1,0 +1,126 @@
+{
+  "id": "07_indian_food_before_1600",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "What Indian Food Actually Tasted Like Before 1600",
+  "youtubeTitle": "Indian Food Was Totally Different Before 1600!",
+  "instagramCaption": "Can you imagine Indian food without aloo and mirchi? 🤯 Let us know in the comments! #IndianHistory #FoodFacts",
+  "hashtags": [
+    "#IndianHistory",
+    "#FoodHistory",
+    "#ReelsIndia",
+    "#IndianFood",
+    "#ShortsIndia",
+    "#HistoryFacts",
+    "#ForgottenIndianHistory",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndianHistory",
+    "FoodHistory",
+    "ReelsIndia",
+    "IndianFood",
+    "ShortsIndia",
+    "HistoryFacts",
+    "ForgottenIndianHistory",
+    "HindiFacts"
+  ],
+  "topic": "Forgotten Indian Food History",
+  "corePremise": "Before Portuguese trade in the 1600s, Indian cuisine had zero chillies, zero tomatoes, and zero potatoes—relying on black pepper and long pepper.",
+  "hook": "Aloo ki sabzi aur mirchi ke bina Indian khana kaisa lagta?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 307813,
+  "source": "Historical food archives and trade documentation of the Portuguese era in India",
+  "trend": "",
+  "factCheckIssues": [],
+  "script": [
+    "Aloo ki sabzi aur mirchi ke bina Indian khana kaisa lagta?",
+    "Socho zara, 1600 se pehle India mein mirchi bahut hi kam thi.",
+    "Na tomato, na potato, aur na hi koi green chilli ka naamo-nishan tha.",
+    "Kit heran hai ye sunkar ki tab khana itna spicy kaise banta hoga.",
+    "Asli swaad aata tha sirf black pepper yaani kali mirch se.",
+    "Sath mein long pepper yaani pippali kaafi use hoti thi.",
+    "Fir aaye Portuguese traders aur wo apne saath ye sabhi sabziyan le aaye.",
+    "Warna socho, butter chicken ka wo red color kahan se aata?",
+    "History sach mein kitni badal gayi hai.",
+    "Bina mirchi ke ek din reh sakte ho kya, comments mein batao."
+  ],
+  "beats": [
+    {
+      "text": "Aloo ki sabzi aur mirchi ke bina Indian khana kaisa lagta?",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Socho zara, 1600 se pehle India mein mirchi bahut hi kam thi.",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Na tomato, na potato, aur na hi koi green chilli ka naamo-nishan tha.",
+      "setting": "store",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit heran hai ye sunkar ki tab khana itna spicy kaise banta hoga.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Asli swaad aata tha sirf black pepper yaani kali mirch se.",
+      "setting": "kitchen",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Sath mein long pepper yaani pippali kaafi use hoti thi.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Fir aaye Portuguese traders aur wo apne saath ye sabhi sabziyan le aaye.",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": "globe",
+      "shot": "close"
+    },
+    {
+      "text": "Warna socho, butter chicken ka wo red color kahan se aata?",
+      "setting": "kitchen",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "History sach mein kitni badal gayi hai.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Bina mirchi ke ek din reh sakte ho kya, comments mein batao.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

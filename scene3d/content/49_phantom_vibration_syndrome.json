@@ -1,0 +1,121 @@
+{
+  "id": "49_phantom_vibration_syndrome",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why You Feel Your Phone Vibrate When It Didn't",
+  "youtubeTitle": "Why Your Phone Vibrates When It Doesn't #shorts",
+  "instagramCaption": "Kit is judging us all for checking empty pockets. Drop a comment if this happens to you every single day! 📱👀",
+  "hashtags": [
+    "#DarkPsychology",
+    "#BrainHacks",
+    "#PhantomVibration",
+    "#IndianGenZ",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "BrainHacks",
+    "PhantomVibration",
+    "IndianGenZ",
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Phantom Vibration Syndrome Psychology",
+  "corePremise": "Phantom Vibration Syndrome happens when your brain misinterprets minor muscle twitches or clothing friction as a notification alert.",
+  "hook": "Tera phone silent pe hai, phir bhi jeb me vibration mehsoos hui?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 208926,
+  "source": "Journal of Medical Internet Research studies on Phantom Vibration Syndrome",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5: \"har waqt\" (all the time) overstates how constantly the brain expects notifications.",
+    "Sentence 7: Claim that tiny muscle twitches or clothing friction are interpreted as phone vibrations is not definitively proven; it's a plausible hypothesis but not established."
+  ],
+  "script": [
+    "Tera phone silent pe hai, phir bhi jeb me vibration mehsoos hui?",
+    "Tu turant screen check karta hai par wahan kuch nahi hota.",
+    "Kit kehta hai ki yeh koi bhoot ya glitch nahi hai.",
+    "Yeh seedha tere dimaag ke sath ek psychological khel hai.",
+    "Hamara brain aksar notification ki ummeed karta rehta hai.",
+    "Isi hyper-awareness ki wajah se dimaag confuse ho jata hai.",
+    "Kabhi choti muscle twitch ya kapde ki friction ko bhi vibration samajh leta hai.",
+    "Matlab tera nervous system phone ki aadat se prabhavit ho gaya hai.",
+    "Kitna ghanta din me tu apna phone check karta hai bina kisi message ke?"
+  ],
+  "beats": [
+    {
+      "text": "Tera phone silent pe hai, phir bhi jeb me vibration mehsoos hui?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Tu turant screen check karta hai par wahan kuch nahi hota.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit kehta hai ki yeh koi bhoot ya glitch nahi hai.",
+      "setting": "night",
+      "expression": "smug",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Yeh seedha tere dimaag ke sath ek psychological khel hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Hamara brain aksar notification ki ummeed karta rehta hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Isi hyper-awareness ki wajah se dimaag confuse ho jata hai.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Kabhi choti muscle twitch ya kapde ki friction ko bhi vibration samajh leta hai.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Matlab tera nervous system phone ki aadat se prabhavit ho gaya hai.",
+      "setting": "night",
+      "expression": "worried",
+      "prop": "phone",
+      "shot": "medium"
+    },
+    {
+      "text": "Kitna ghanta din me tu apna phone check karta hai bina kisi message ke?",
+      "setting": "night",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "wide"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

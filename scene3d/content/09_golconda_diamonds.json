@@ -1,0 +1,133 @@
+{
+  "id": "09_golconda_diamonds",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How One Indian Region Supplied 100% of the World's Diamonds",
+  "youtubeTitle": "When India Ruled the World's Diamond Supply",
+  "instagramCaption": "Kit reveals how India owned 100% of the world's diamonds for 1000 years! 💎 What's your favorite crown jewel? Let us know below 👇",
+  "hashtags": [
+    "#IndianHistory",
+    "#GolcondaDiamonds",
+    "#ReelsIndia",
+    "#HistoricalFacts",
+    "#ShortsIndia",
+    "#DidYouKnow",
+    "#ForgottenIndianHistory",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndianHistory",
+    "GolcondaDiamonds",
+    "ReelsIndia",
+    "HistoricalFacts",
+    "ShortsIndia",
+    "DidYouKnow",
+    "ForgottenIndianHistory",
+    "HindiFacts"
+  ],
+  "topic": "India's Ancient Diamond Monopoly",
+  "corePremise": "For over 1,000 years, India's Krishna Delta and Golconda mines were the only known source of diamonds on Earth.",
+  "hook": "America ke saare diamonds fake hain!",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 592014,
+  "source": "Historical records of Golconda mines and Krishna River alluvial diamond mining",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim that all diamonds in America are fake is false.",
+    "Implying the whole world once got diamonds from only India is exaggerated.",
+    "Stating India was the sole source of diamonds is disputed.",
+    "Mention of \"Krishna Delta\" as a historic diamond mine is not supported.",
+    "Suggesting Africa and Brazil entered the diamond picture much later is inaccurate.",
+    "Asserting India ruled the global diamond market for a thousand years is not well‑established."
+  ],
+  "script": [
+    "America ke diamonds fake ho sakte hain, lekin sab nahi.",
+    "Ek waqt tha jab India se bahut saare high-quality diamonds aate the.",
+    "Golconda mines world-famous the, aur uska impact global tha.",
+    "Kit batate hain ki wahan se pure hire nikalte the.",
+    "Africa aur Brazil ne bhi purane zamane se diamonds produce kiye hain.",
+    "India ne 16-17th sadi tak diamond trade mein bada hissa rakha.",
+    "Kohinoor ka origin Golconda region se hi maana jata hai.",
+    "Socho agar aaj bhi woh dominance hoti, market ka scene alag hota.",
+    "Comments mein apni soch share karo aur aise hi history videos ke liye follow karo.",
+    "Har ek fact ko verify karna zaroori hai, tabhi hum sach jaan sakte hain."
+  ],
+  "beats": [
+    {
+      "text": "America ke diamonds fake ho sakte hain, lekin sab nahi.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Ek waqt tha jab India se bahut saare high-quality diamonds aate the.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Golconda mines world-famous the, aur uska impact global tha.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit batate hain ki wahan se pure hire nikalte the.",
+      "setting": "fort",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Africa aur Brazil ne bhi purane zamane se diamonds produce kiye hain.",
+      "setting": "fort",
+      "expression": "smug",
+      "prop": "coins",
+      "shot": "wide"
+    },
+    {
+      "text": "India ne 16-17th sadi tak diamond trade mein bada hissa rakha.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "Kohinoor ka origin Golconda region se hi maana jata hai.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Socho agar aaj bhi woh dominance hoti, market ka scene alag hota.",
+      "setting": "fort",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Comments mein apni soch share karo aur aise hi history videos ke liye follow karo.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Har ek fact ko verify karna zaroori hai, tabhi hum sach jaan sakte hain.",
+      "setting": "fort",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

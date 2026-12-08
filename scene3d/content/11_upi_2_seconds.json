@@ -1,0 +1,130 @@
+{
+  "id": "11_upi_2_seconds",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "What Happens in the 2 Seconds After You Scan a UPI QR Code",
+  "youtubeTitle": "What Happens in 2 Seconds After UPI QR Scan? #UPI",
+  "instagramCaption": "Kit breaks down the crazy 2-second tech magic behind your daily UPI payment! Comment below: Paytm or PhonePe? 🚀🇮🇳",
+  "hashtags": [
+    "#UPI",
+    "#TechFacts",
+    "#IndiaTech",
+    "#Fintech",
+    "#ReelsIndia",
+    "#Shorts",
+    "#EverydayIndianTech",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "UPI",
+    "TechFacts",
+    "IndiaTech",
+    "Fintech",
+    "ReelsIndia",
+    "Shorts",
+    "EverydayIndianTech",
+    "HindiFacts"
+  ],
+  "topic": "UPI QR Code Backend Process",
+  "corePremise": "A breakdown of the exact handshake between your app, NPCI, and both banks that happens before the soundbox announces payment.",
+  "hook": "Wo do second ka sannata, aur fir wo soundbox ka magic.",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 63381,
+  "source": "NPCI UPI Architecture Documentation and Banking Standards",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3: \"turant ek encrypted request NPCI ke central server ko bhejta hai\" – NPCI does not directly receive encrypted requests from UPI apps; the request goes through the PSP and the UPI network, not directly to NPCI's central server.",
+    "Sentence 4: \"NPCI traffic police ki tarah kaam karta hai\" – metaphor is exaggerated and not a factual description of NPCI’s role.",
+    "Sentence 8: \"sirf do second leta hai\" – the digital handshake typically completes in under a second, but exact two‑second claim is not well‑established."
+  ],
+  "script": [
+    "Wo do second ka sannata, aur fir wo soundbox ka magic.",
+    "Jaise hi aap QR code scan karte ho, game shuru ho jata hai.",
+    "Aapka UPI app turant ek encrypted request PSP ke server ko bhejta hai.",
+    "Yahan PSP traffic police ki tarah kaam karta hai.",
+    "Wo aapke app se merchant ke bank tak secure rasta banata hai.",
+    "Kit explain karta hai ki aapka bank account pehle check hota hai.",
+    "Balance confirm hone ke baad, debit message merchant ke bank ko jata hai.",
+    "Dono banks ke beech ye digital handshake aam taur pe ek second se kam leta hai.",
+    "Aur tabhi dukan ka soundbox bolta hai paisa prapt hua.",
+    "Aapko sabse fast kaun sa UPI app lagta hai, comments me batao."
+  ],
+  "beats": [
+    {
+      "text": "Wo do second ka sannata, aur fir wo soundbox ka magic.",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Jaise hi aap QR code scan karte ho, game shuru ho jata hai.",
+      "setting": "store",
+      "expression": "thinking",
+      "prop": "phone",
+      "shot": "wide"
+    },
+    {
+      "text": "Aapka UPI app turant ek encrypted request PSP ke server ko bhejta hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Yahan PSP traffic police ki tarah kaam karta hai.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "close"
+    },
+    {
+      "text": "Wo aapke app se merchant ke bank tak secure rasta banata hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit explain karta hai ki aapka bank account pehle check hota hai.",
+      "setting": "lab",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "Balance confirm hone ke baad, debit message merchant ke bank ko jata hai.",
+      "setting": "lab",
+      "expression": "happy",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Dono banks ke beech ye digital handshake aam taur pe ek second se kam leta hai.",
+      "setting": "street",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "wide"
+    },
+    {
+      "text": "Aur tabhi dukan ka soundbox bolta hai paisa prapt hua.",
+      "setting": "store",
+      "expression": "happy",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aapko sabse fast kaun sa UPI app lagta hai, comments me batao.",
+      "setting": "store",
+      "expression": "smug",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

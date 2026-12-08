@@ -1,0 +1,122 @@
+{
+  "id": "45_sunk_cost_exam_prep",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "The Sunk Cost Trap in Indian Competitive Exam Prep",
+  "youtubeTitle": "The Trap of 5 Years of Exam Prep",
+  "instagramCaption": "Kit is exposing the dark psychology behind exam prep traps. Drop your thoughts below! 📉🧠",
+  "hashtags": [
+    "#DarkPsychology",
+    "#ExamPrep",
+    "#SunkCostFallacy",
+    "#India",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "DarkPsychology",
+    "ExamPrep",
+    "SunkCostFallacy",
+    "India",
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "Sunk Cost Fallacy Exam Prep",
+  "corePremise": "Students often spend 4-5 years chasing an exam not because the odds are good, but because they fear 'wasting' the years already invested.",
+  "hook": "Paanch saal waste karne ke baad bhi exam chhod nahi pa rahe ho kya?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 452386,
+  "source": "Behavioral economics research on sunk cost fallacy and decision making",
+  "trend": "",
+  "factCheckIssues": [
+    "Specific claim of \"Paanch saal waste\" is likely exaggerated and not universally true.",
+    "Describing Kit's reason as a \"dark psychological reason\" is vague and unsubstantiated.",
+    "The term \"sunk cost trap\" is inaccurate; the established term is \"sunk cost fallacy\"."
+  ],
+  "script": [
+    "Kaafi saal padhai mein laga ke bhi exam chhod nahi pa rahe?",
+    "Kit ke paas iska ek psychological reason hai.",
+    "Isko kehte hain sunk cost fallacy.",
+    "Aapko lagta hai ki aap success ke kareeb ho.",
+    "Jabki sach yeh hai ki aap bas time invest kiye ja rahe ho.",
+    "Dimag manta hi nahi ki ab piche hatna chahiye.",
+    "Kyunki pichle attempts ka dard bhulaya nahi jata.",
+    "Aur yahi darr aapko aur saal fasa ke rakhta hai.",
+    "Kya aapne bhi yeh trap face kiya hai?"
+  ],
+  "beats": [
+    {
+      "text": "Kaafi saal padhai mein laga ke bhi exam chhod nahi pa rahe?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Kit ke paas iska ek psychological reason hai.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Isko kehte hain sunk cost fallacy.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "wide"
+    },
+    {
+      "text": "Aapko lagta hai ki aap success ke kareeb ho.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Jabki sach yeh hai ki aap bas time invest kiye ja rahe ho.",
+      "setting": "night",
+      "expression": "worried",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Dimag manta hi nahi ki ab piche hatna chahiye.",
+      "setting": "night",
+      "expression": "angry",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Kyunki pichle attempts ka dard bhulaya nahi jata.",
+      "setting": "studio",
+      "expression": "worried",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aur yahi darr aapko aur saal fasa ke rakhta hai.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Kya aapne bhi yeh trap face kiya hai?",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "wide"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

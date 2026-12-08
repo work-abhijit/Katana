@@ -194,14 +194,14 @@ composer.addPass(grain);
 composer.addPass(new OutputPass());
 
 // ============================================ captions on a transparent plane
-const capCanvas = makeCanvas(1080, 420), capCtx = capCanvas.getContext('2d');
+const capCanvas = makeCanvas(720, 420), capCtx = capCanvas.getContext('2d');
 const capTex = new THREE.CanvasTexture(capCanvas); capTex.colorSpace = THREE.SRGBColorSpace;
 const capMesh = new THREE.Mesh(
-  new THREE.PlaneGeometry(1.5, 1.5 * 420 / 1080),
+  new THREE.PlaneGeometry(1.09, 1.09 * 420 / 720),
   new THREE.MeshBasicMaterial({ map: capTex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false })
 );
 capMesh.renderOrder = 999;
-capMesh.position.set(0, -0.78, -4);
+capMesh.position.set(0, -0.50, -4);
 // Overlay scene: its own camera at the origin, so the caption plane stays in front of the
 // push-in camera at all times, and it is drawn after bloom/grain so text never gets a glow halo.
 const capScene = new THREE.Scene();
@@ -210,31 +210,31 @@ capScene.add(capCam);
 capCam.add(capMesh);
 
 function drawCaption(t) {
-  const ctx = capCtx, MAXW = 980, FONT = (px) => `900 ${px}px "Arial Black", Arial, sans-serif`;
-  ctx.clearRect(0, 0, 1080, 420);
+  const ctx = capCtx, MAXW = 680, FONT = (px) => `900 ${px}px "Arial Black", "Nirmala UI", "Noto Sans Devanagari", Arial, sans-serif`;
+  ctx.clearRect(0, 0, 720, 420);
   const chunk = chunks.find((c) => t >= c.start && t <= c.end);
   if (!chunk) { capTex.needsUpdate = true; return; }
   const label = chunk.words.map((w) => w.text.toUpperCase());
   const widthOf = (idx, px) => { ctx.font = FONT(px); return idx.reduce((s, k) => s + ctx.measureText(label[k]).width, 0) + ctx.measureText(' ').width * (idx.length - 1); };
   const all = label.map((_, k) => k);
-  // one line if it fits at >= 84px, otherwise two balanced lines
-  let lines = [all], size = 128;
-  while (widthOf(all, size) > MAXW && size > 84) size -= 4;
+  // one line if it fits at >= 64px, otherwise two balanced lines inside 680px safe width
+  let lines = [all], size = 96;
+  while (widthOf(all, size) > MAXW && size > 64) size -= 4;
   if (widthOf(all, size) > MAXW && label.length > 1) {
     let best = 1, bestDiff = Infinity;
     for (let k = 1; k < label.length; k++) {
-      const d = Math.abs(widthOf(all.slice(0, k), 100) - widthOf(all.slice(k), 100));
+      const d = Math.abs(widthOf(all.slice(0, k), 80) - widthOf(all.slice(k), 80));
       if (d < bestDiff) { bestDiff = d; best = k; }
     }
     lines = [all.slice(0, best), all.slice(best)];
-    size = 120;
-    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 48) size -= 4;
+    size = 88;
+    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 40) size -= 4;
   }
   ctx.font = FONT(size); ctx.textBaseline = 'middle'; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
   const gap = ctx.measureText(' ').width, lineH = size * 1.12;
   lines.forEach((idxs, li) => {
     const y = 210 + (li - (lines.length - 1) / 2) * lineH;
-    let x = (1080 - widthOf(idxs, size)) / 2;
+    let x = (720 - widthOf(idxs, size)) / 2;
     ctx.font = FONT(size);
     for (const k of idxs) {
       const w = chunk.words[k], wd = ctx.measureText(label[k]).width;
@@ -338,6 +338,13 @@ window.__checkDepth = function () {
       minGap = Math.min(minGap, gap);
       if (gap < NEAR) fails.push(`t=${t.toFixed(2)} camera clips the hero (gap ${gap.toFixed(3)})`);
     }
+  }
+  capCam.updateMatrixWorld(true); capMesh.updateMatrixWorld(true);
+  const cb = new THREE.Box3().setFromObject(capMesh), v = new THREE.Vector3();
+  for (const [cx, cy] of [[cb.min.x, cb.min.y], [cb.max.x, cb.max.y]]) {
+    v.set(cx, cy, cb.min.z).project(capCam);
+    if (cy === cb.min.y && v.y < -0.60) fails.push(`captions overlap bottom 20% safe zone (ndc y=${v.y.toFixed(2)})`);
+    if (cx === cb.max.x && v.x > 0.70) fails.push(`captions overlap right 15% safe zone (ndc x=${v.x.toFixed(2)})`);
   }
   return { fails: fails.slice(0, 20), failCount: fails.length, frames: total + 1, duration: DURATION,
            heroPassAt: passT, beforeEnd: passT === null ? null : DURATION - passT, minClearance: minGap };

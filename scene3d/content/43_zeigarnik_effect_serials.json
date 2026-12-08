@@ -1,0 +1,133 @@
+{
+  "id": "43_zeigarnik_effect_serials",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "The Zeigarnik Effect: Why Indian TV Serials Freeze-Frame 3 Times",
+  "youtubeTitle": "Why Indian Serials Freeze-Frame 3 Times! #shorts",
+  "instagramCaption": "Why do Indian daily soaps always freeze-frame 3 times on one shock? Drop your thoughts below 👇🔥",
+  "hashtags": [
+    "#ZeigarnikEffect",
+    "#DarkPsychology",
+    "#IndianTV",
+    "#DailySoaps",
+    "#ReelsIndia",
+    "#Shorts",
+    "#IndianizedDarkPsychology",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "ZeigarnikEffect",
+    "DarkPsychology",
+    "IndianTV",
+    "DailySoaps",
+    "ReelsIndia",
+    "Shorts",
+    "IndianizedDarkPsychology",
+    "HindiFacts"
+  ],
+  "topic": "The Zeigarnik Effect in Indian Daily Soaps",
+  "corePremise": "The human brain obsesses over unfinished loops, which is why daily soaps cut to commercials right at a dramatic cliffhanger.",
+  "hook": "Sasu maa ka wo teen baar zoom in wala shock yaad hai?",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 644540,
+  "source": "B.V. Zeigarnik psychological research on memory for completed versus uncompleted tasks",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2: claim that a dramatic pause \"shakes your brain\" is exaggerated.",
+    "Sentence 3: stating directors do it knowingly is speculative.",
+    "Sentence 4: directly equating the pause with the Zeigarnik effect is not well‑established.",
+    "Sentence 5: saying the brain cannot forget incomplete things is overstated.",
+    "Sentence 7: phrasing \"brain loop\" is not a precise scientific term.",
+    "Sentence 9: calling it \"dark psychology's oldest and most dangerous weapon\" is exaggerated."
+  ],
+  "script": [
+    "Sasu maa ka wo teen baar zoom in wala shock yaad hai?",
+    "Wahi dramatic pause jo aapko sochne par majboor kar deta hai.",
+    "Directors aksar aise pauses plan karte hain.",
+    "Isse Zeigarnik effect kaha jata hai.",
+    "Dimaag ko adhoori baatein yaad rehna pasand hota hai.",
+    "Kit explain karta hai ki jab scene beech mein rukta hai...",
+    "...toh aapka dimaag uss jagah par atak jata hai.",
+    "Ad break ke baad bhi hum chupchap screen ke saamne baithe rehte hain.",
+    "Ye technique psychology ka ek purana tool hai.",
+    "Aapka favourite serial kaunsa hai jo aapko aise trap karta hai?"
+  ],
+  "beats": [
+    {
+      "text": "Sasu maa ka wo teen baar zoom in wala shock yaad hai?",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "phone",
+      "shot": "close"
+    },
+    {
+      "text": "Wahi dramatic pause jo aapko sochne par majboor kar deta hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Directors aksar aise pauses plan karte hain.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Isse Zeigarnik effect kaha jata hai.",
+      "setting": "lab",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Dimaag ko adhoori baatein yaad rehna pasand hota hai.",
+      "setting": "night",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Kit explain karta hai ki jab scene beech mein rukta hai...",
+      "setting": "lab",
+      "expression": "happy",
+      "prop": "lightbulb",
+      "shot": "wide"
+    },
+    {
+      "text": "...toh aapka dimaag uss jagah par atak jata hai.",
+      "setting": "night",
+      "expression": "surprised",
+      "prop": "clock",
+      "shot": "close"
+    },
+    {
+      "text": "Ad break ke baad bhi hum chupchap screen ke saamne baithe rehte hain.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Ye technique psychology ka ek purana tool hai.",
+      "setting": "night",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Aapka favourite serial kaunsa hai jo aapko aise trap karta hai?",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

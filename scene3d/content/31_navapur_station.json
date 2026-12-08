@@ -1,0 +1,129 @@
+{
+  "id": "31_navapur_station",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Navapur: The Railway Station Split Between Two States",
+  "youtubeTitle": "One Railway Station, Two Different States! #Shorts",
+  "instagramCaption": "Ek hi station par do states ka maza! Comment below which state you are visiting first. 🚂🇮🇳",
+  "hashtags": [
+    "#IndianRailways",
+    "#WeirdGeography",
+    "#Maharashtra",
+    "#Gujarat",
+    "#ReelsIndia",
+    "#Shorts",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndianRailways",
+    "WeirdGeography",
+    "Maharashtra",
+    "Gujarat",
+    "ReelsIndia",
+    "Shorts",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Weird Indian Geography Navapur Station",
+  "corePremise": "At Navapur station, the ticket counter is in Maharashtra while the waiting room and part of the platform sit in Gujarat.",
+  "hook": "Ek aisa railway station jahan ticket lo Maharashtra mein aur train pakdo Gujarat mein.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 934098,
+  "source": "Indian Railways Official Geographic Records",
+  "trend": "",
+  "factCheckIssues": [
+    "Train ka engine ek state mein aur pichhla dabba doosre state mein hona exaggeration aur false hai, kyunki standard train ki lambaai platform ya station ki border limit se zyada hoti hai par engine aur last coach alag state mein hona har samay sach nahi hota.",
+    "TTE fine kis state mein vasool karega ye legal jurisdiction par depend karta hai, doubtful claim hai."
+  ],
+  "script": [
+    "Ek aisa railway station jahan ticket lo Maharashtra mein aur train pakdo Gujarat mein.",
+    "Kit yahan khade hokar confuse ho gaya ki kaunse state mein khada hai.",
+    "Is station ka naam Navapur hai jo ek state border par bana hai.",
+    "Jab aap ticket counter par khade ho, toh aap Maharashtra ke andar ho.",
+    "Lekin jaise hi aap waiting room mein jaate ho, aap Gujarat pahunch jaate ho.",
+    "Yahan tak ki platform par ek aisi bench hai jo aadha Maharashtra aur aadha Gujarat mein hai.",
+    "Station ki yeh unique border line passengers ko hairan kar deti hai.",
+    "Socho TTE aapse bina ticket ke yahan kaise fine vasool karega.",
+    "Aise ajeeb-o-gareb border twists aapko sirf India mein milenge.",
+    "Aisi kisi interesting jagah ke baare mein comments mein batao."
+  ],
+  "beats": [
+    {
+      "text": "Ek aisa railway station jahan ticket lo Maharashtra mein aur train pakdo Gujarat mein.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "ticket",
+      "shot": "close"
+    },
+    {
+      "text": "Kit yahan khade hokar confuse ho gaya ki kaunse state mein khada hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Is station ka naam Navapur hai jo ek state border par bana hai.",
+      "setting": "studio",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Jab aap ticket counter par khade ho, toh aap Maharashtra ke andar ho.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "ticket",
+      "shot": "close"
+    },
+    {
+      "text": "Lekin jaise hi aap waiting room mein jaate ho, aap Gujarat pahunch jaate ho.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "globe",
+      "shot": "medium"
+    },
+    {
+      "text": "Yahan tak ki platform par ek aisi bench hai jo aadha Maharashtra aur aadha Gujarat mein hai.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Station ki yeh unique border line passengers ko hairan kar deti hai.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "train",
+      "shot": "close"
+    },
+    {
+      "text": "Socho TTE aapse bina ticket ke yahan kaise fine vasool karega.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "coins",
+      "shot": "medium"
+    },
+    {
+      "text": "Aise ajeeb-o-gareb border twists aapko sirf India mein milenge.",
+      "setting": "studio",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Aisi kisi interesting jagah ke baare mein comments mein batao.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "close"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

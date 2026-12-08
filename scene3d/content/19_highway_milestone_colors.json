@@ -1,0 +1,129 @@
+{
+  "id": "19_highway_milestone_colors",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "What the Colors on Indian Highway Milestones Actually Mean",
+  "youtubeTitle": "What Indian Highway Milestone Colors Actually Mean",
+  "instagramCaption": "Kit ne bataya road ke milestones ka raaz! Aapne kaunsa color sabse zyada dekha hai? 👇🚗",
+  "hashtags": [
+    "#IndianRoads",
+    "#HighwayFacts",
+    "#KitExplains",
+    "#TechShorts",
+    "#DidYouKnow",
+    "#ReelsIndia",
+    "#EverydayIndianTech",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "IndianRoads",
+    "HighwayFacts",
+    "KitExplains",
+    "TechShorts",
+    "DidYouKnow",
+    "ReelsIndia",
+    "EverydayIndianTech",
+    "HindiFacts"
+  ],
+  "topic": "Indian Highway Milestone Colors",
+  "corePremise": "Yellow marks National Highways, green marks State Highways, black/blue marks city roads, and orange marks rural PMGSY roads.",
+  "hook": "Safar karte waqt road ke milestones par yeh rang kyun badalte hain?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 232493,
+  "source": "Ministry of Road Transport and Highways, India",
+  "trend": "",
+  "factCheckIssues": [
+    "Milestone color codes for road types in India are a common internet myth; yellow does not exclusively mean National Highways, green does not exclusively mean State Highways, and orange does not specifically mean Pradhan Mantri Sadak Yojana roads.",
+    "Attributing this specific knowledge or system of breakdown to Kit is an unverified fictional claim."
+  ],
+  "script": [
+    "Safar karte waqt road ke milestones par yeh rang kyun badalte hain?",
+    "Kit ke paas hai iska poora hisaab.",
+    "Agar milestone par peela rang dikhe toh yeh National Highway ka sanket hota hai.",
+    "In roads ko central government maintain karti hai.",
+    "Wahin green paint ka matlab hai ki aap State Highway par aa chuke ho.",
+    "Inhe state government sambhalti hai.",
+    "Agar milestone ka upar ka hissa kala ya neela dikhe toh aap city road par ho.",
+    "Aur orange color ka matlab hai ki aap kisi gaon ki sadak par drive kar rahe ho.",
+    "Kitna simple tha yeh logic.",
+    "Next road trip par kaunsa milestone sabse zyada dikhega, comments mein batao."
+  ],
+  "beats": [
+    {
+      "text": "Safar karte waqt road ke milestones par yeh rang kyun badalte hain?",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": "car",
+      "shot": "close"
+    },
+    {
+      "text": "Kit ke paas hai iska poora hisaab.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "question",
+      "shot": "medium"
+    },
+    {
+      "text": "Agar milestone par peela rang dikhe toh yeh National Highway ka sanket hota hai.",
+      "setting": "street",
+      "expression": "happy",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "In roads ko central government maintain karti hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": "chart",
+      "shot": "medium"
+    },
+    {
+      "text": "Wahin green paint ka matlab hai ki aap State Highway par aa chuke ho.",
+      "setting": "park",
+      "expression": "thinking",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Inhe state government sambhalti hai.",
+      "setting": "park",
+      "expression": "neutral",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Agar milestone ka upar ka hissa kala ya neela dikhe toh aap city road par ho.",
+      "setting": "studio",
+      "expression": "surprised",
+      "prop": null,
+      "shot": "medium"
+    },
+    {
+      "text": "Aur orange color ka matlab hai ki aap kisi gaon ki sadak par drive kar rahe ho.",
+      "setting": "railway",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Kitna simple tha yeh logic.",
+      "setting": "studio",
+      "expression": "smug",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Next road trip par kaunsa milestone sabse zyada dikhega, comments mein batao.",
+      "setting": "studio",
+      "expression": "thinking",
+      "prop": "question",
+      "shot": "wide"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

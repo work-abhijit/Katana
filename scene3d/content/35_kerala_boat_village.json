@@ -1,0 +1,122 @@
+{
+  "id": "35_kerala_boat_village",
+  "scene": "story.html",
+  "format": "story",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "The Kerala Village Where Kids Take Boats to School Instead of Buses",
+  "youtubeTitle": "The Indian Village Where Kids Go To School By Boat!",
+  "instagramCaption": "Would you trade your school bus for a boat ride? 🛶 Drop your thoughts below! 👇 #Kerala #Backwaters #India",
+  "hashtags": [
+    "#Kerala",
+    "#Kuttanad",
+    "#IndianGeography",
+    "#ReelsIndia",
+    "#ShortsIndia",
+    "#UniqueIndia",
+    "#WeirdIndianGeography",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "Kerala",
+    "Kuttanad",
+    "IndianGeography",
+    "ReelsIndia",
+    "ShortsIndia",
+    "UniqueIndia",
+    "WeirdIndianGeography",
+    "HindiFacts"
+  ],
+  "topic": "Kerala Village Boat Commute",
+  "corePremise": "In Kuttanad's backwater islands, daily life—from school runs to grocery shopping—operates entirely on boats rather than roads.",
+  "hook": "Is school bus ki jagah yahan boat me baithna padta hai.",
+  "voice": "en-IN-NeerjaNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 142657,
+  "source": "Kerala Tourism and documented geography of Kuttanad backwaters",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 exaggerates that there are no roads in Kuttanad – roads do exist, though many areas rely on water.",
+    "Sentence 4 implies all school boats are yellow – many are yellow but not universally.",
+    "Sentence 7 states the whole area is below sea level – only parts of Kuttanad are slightly below sea level."
+  ],
+  "script": [
+    "Is school bus ki jagah yahan boat me baithna padta hai.",
+    "Kerala ke Kuttanad me kai jagah road kam, paani hi rasta hota hai.",
+    "Yahan bachhe subah uth kar bus stop nahi, jetty par jate hain.",
+    "School uniform me bachhe aur unke aksar yellow school boats ka alag hi view hota hai.",
+    "Sirf school hi nahi, groceries aur milk delivery bhi boats par hi hoti hai.",
+    "Kit bhi is floating village ko dekh kar shock ho gaya.",
+    "Is area ke kuch hisson me samudra tal se thoda niche hai, isliye yahan zameen se zyada paani dikhai deta hai.",
+    "Traffic jam ki jagah yahan boat traffic milta hai.",
+    "Aisi jagah travel karna chahoge ya nahi?"
+  ],
+  "beats": [
+    {
+      "text": "Is school bus ki jagah yahan boat me baithna padta hai.",
+      "setting": "park",
+      "expression": "surprised",
+      "prop": "question",
+      "shot": "close"
+    },
+    {
+      "text": "Kerala ke Kuttanad me kai jagah road kam, paani hi rasta hota hai.",
+      "setting": "street",
+      "expression": "neutral",
+      "prop": "globe",
+      "shot": "wide"
+    },
+    {
+      "text": "Yahan bachhe subah uth kar bus stop nahi, jetty par jate hain.",
+      "setting": "railway",
+      "expression": "thinking",
+      "prop": "clock",
+      "shot": "medium"
+    },
+    {
+      "text": "School uniform me bachhe aur unke aksar yellow school boats ka alag hi view hota hai.",
+      "setting": "park",
+      "expression": "happy",
+      "prop": null,
+      "shot": "close"
+    },
+    {
+      "text": "Sirf school hi nahi, groceries aur milk delivery bhi boats par hi hoti hai.",
+      "setting": "store",
+      "expression": "surprised",
+      "prop": "car",
+      "shot": "wide"
+    },
+    {
+      "text": "Kit bhi is floating village ko dekh kar shock ho gaya.",
+      "setting": "lab",
+      "expression": "surprised",
+      "prop": "lightbulb",
+      "shot": "medium"
+    },
+    {
+      "text": "Is area ke kuch hisson me samudra tal se thoda niche hai, isliye yahan zameen se zyada paani dikhai deta hai.",
+      "setting": "fort",
+      "expression": "thinking",
+      "prop": "chart",
+      "shot": "close"
+    },
+    {
+      "text": "Traffic jam ki jagah yahan boat traffic milta hai.",
+      "setting": "street",
+      "expression": "smug",
+      "prop": null,
+      "shot": "wide"
+    },
+    {
+      "text": "Aisi jagah travel karna chahoge ya nahi?",
+      "setting": "park",
+      "expression": "happy",
+      "prop": "question",
+      "shot": "medium"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}
