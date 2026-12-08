@@ -10,7 +10,159 @@ permissions:
   contents: read
 
 jobs:
-  check:
+  plan:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      total: ${{ steps.calc.outputs.total }}
+      chunks: ${{ steps.calc.outputs.chunks }}
+      slots: ${{ steps.calc.outputs.slots }}
+    defaults:
+      run:
+        working-directory: studio
     steps:
-      - run: echo "workflow push test"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg and numpy
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install --quiet numpy
+
+      - name: Install studio dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Generate Edge TTS voiceover & word timings
+        run: node scripts/generate_eiffel_voice.mjs
+
+      - name: Mix Parisian caper score + SFX + voice
+        run: python src/videos/eiffel/audio/mix_eiffel.py
+
+      - name: Compute render frame chunks
+        id: calc
+        run: |
+          CHUNKS=10
+          TOTAL=$(node -e "const w=require('./src/videos/eiffel/words.json'); console.log(Math.max(300, Math.ceil((w[w.length-1].e + 0.7) * 30)));")
+          echo "total=$TOTAL" >> "$GITHUB_OUTPUT"
+          echo "chunks=$CHUNKS" >> "$GITHUB_OUTPUT"
+          echo "slots=$(seq 0 $((CHUNKS-1)) | jq -cs .)" >> "$GITHUB_OUTPUT"
+          echo "Total frames: $TOTAL across $CHUNKS chunks"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eiffel-prep
+          path: |
+            studio/src/videos/eiffel/words.json
+            studio/src/videos/eiffel/audio/mix.wav
+          retention-days: 1
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.slots) }}
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+
+      - name: Install Chromium system libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libxshmfence1
+          sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2
+
+      - name: Install studio dependencies & Remotion browser
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: eiffel-prep
+          path: studio/src/videos/eiffel
+
+      - name: Render chunk ${{ matrix.chunk }}
+        run: |
+          mkdir -p out
+          TOTAL=${{ needs.plan.outputs.total }}
+          CHUNKS=${{ needs.plan.outputs.chunks }}
+          C=${{ matrix.chunk }}
+          A=$(( C * TOTAL / CHUNKS ))
+          B=$(( (C + 1) * TOTAL / CHUNKS - 1 ))
+          echo "Rendering frames ${A}-${B} of ${TOTAL}"
+          npx remotion render src/index.ts EiffelShort "out/chunk_${C}.mp4" \
+            --frames="${A}-${B}" \
+            --codec=h264 \
+            --crf=17 \
+            --scale=1 \
+            --concurrency=2 \
+            --timeout=180000 \
+            --gl=swiftshader \
+            --props='{"post":{"msaa":0,"dpr":0.75}}'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eiffel-chunk-${{ matrix.chunk }}
+          path: studio/out/chunk_${{ matrix.chunk }}.mp4
+          if-no-files-found: error
+          retention-days: 1
+
+  encode:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: eiffel-prep
+          path: prep
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: eiffel-chunk-*
+          path: chunks
+          merge-multiple: true
+
+      - name: Stitch video chunks + audio mix
+        run: |
+          set -e
+          for i in $(seq 0 $((${{ needs.plan.outputs.chunks }} - 1))); do
+            [ -f "chunks/chunk_${i}.mp4" ] || { echo "Missing chunk_${i}.mp4"; exit 1; }
+            echo "file '$PWD/chunks/chunk_${i}.mp4'" >> list.txt
+          done
+          ffmpeg -y -f concat -safe 0 -i list.txt -i prep/audio/mix.wav \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart eiffel_short.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 eiffel_short.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eiffel-short-video
+          path: eiffel_short.mp4
+          if-no-files-found: error
+          retention-days: 7
