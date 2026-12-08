@@ -111,15 +111,7 @@ jobs:
           A=$(( C * TOTAL / CHUNKS ))
           B=$(( (C + 1) * TOTAL / CHUNKS - 1 ))
           echo "Rendering frames ${A}-${B} of ${TOTAL}"
-          npx remotion render src/index.ts EiffelShort "out/chunk_${C}.mp4" \
-            --frames="${A}-${B}" \
-            --codec=h264 \
-            --crf=17 \
-            --scale=1 \
-            --concurrency=2 \
-            --timeout=180000 \
-            --gl=swiftshader \
-            --props='{"post":{"msaa":0,"dpr":0.75}}'
+          node scripts/render_eiffel_chunk.mjs "${A}" "${B}" "out/chunk_${C}.mp4"
 
       - uses: actions/upload-artifact@v4
         with:
