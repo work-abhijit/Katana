@@ -1,0 +1,16 @@
+name: Eiffel Cartoon 3D Short
+
+on:
+  push:
+    branches:
+      - "feat/eiffel-short"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "workflow push test"
