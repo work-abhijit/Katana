@@ -33,10 +33,29 @@ const HEROES = ['bacterium', 'virus', 'planet', 'atom', 'crystal', 'dna'];
 
 // Voice pools by language (AndrewMultilingual drops the TTS stream on GitHub runners more often).
 const VOICES_BY_LANG = {
-  en: ['en-US-ChristopherNeural', 'en-US-GuyNeural', 'en-US-EmmaMultilingualNeural', 'en-US-BrianMultilingualNeural'],
-  hinglish: ['en-IN-PrabhatNeural', 'en-IN-NeerjaNeural'],
+  en: ['en-US-AndrewNeural', 'en-US-BrianMultilingualNeural', 'en-US-GuyNeural'],
+  hinglish: ['hi-IN-MadhurNeural', 'hi-IN-SwaraNeural'],
   hi: ['hi-IN-MadhurNeural', 'hi-IN-SwaraNeural'],
 };
+
+const MOTIFS_BY_THEME = {
+  history: ['mummy', 'pepper', 'potato', 'crown_sword', 'protest_crowd', 'boat_ocean', 'observatory', 'diamond', 'map_pin', 'coin_note', 'gold_bars', 'clock_time', 'magnifying_glass', 'lightbulb_idea', 'chart_rise', 'shield_lock', 'doorway'],
+  tech: ['upi_qr', 'plug_pin', 'fastag_car', 'train_wire', 'ceiling_fan', 'aadhaar_math', 'battery_signal', 'coin_note', 'shield_lock', 'clock_time', 'chart_rise', 'lightbulb_idea', 'magnifying_glass'],
+  money: ['price_tag', 'coin_note', 'gold_bars', 'chart_rise', 'shield_lock', 'clock_time', 'magnifying_glass', 'lightbulb_idea', 'brain_spotlight'],
+  geography: ['map_pin', 'boat_ocean', 'train_wire', 'fastag_car', 'clock_time', 'chart_rise', 'observatory', 'magnifying_glass'],
+  psychology: ['brain_spotlight', 'doorway', 'clock_time', 'chart_rise', 'price_tag', 'battery_signal', 'magnifying_glass', 'lightbulb_idea', 'shield_lock'],
+};
+const MOTIFS = [...new Set(Object.values(MOTIFS_BY_THEME).flat())];
+const CAM_MOVES = ['push_in', 'whip_zoom', 'dutch_left', 'dutch_right', 'pan_left', 'pan_right'];
+
+function motifThemeFor(niche = '') {
+  const s = String(niche).toLowerCase();
+  if (/tech|upi|rail|fan|aadhaar|coin|fastag|battery|dabbawala|highway/.test(s)) return 'tech';
+  if (/money|emi|gold|kirana|shrinkflation|mrp|card|ulip|coaching|restaurant/.test(s)) return 'money';
+  if (/geo|station|train|kerala|bangalore|srinagar|lonar|punjab|timezone|fuel/.test(s)) return 'geography';
+  if (/psych|bias|memory|serial|reels|sunk|goal|bargain|pratfall|vibration|doorway/.test(s)) return 'psychology';
+  return 'history';
+}
 
 // Story format: must match scenes/story-sets.js and scenes/character.js
 const SETTINGS = {
@@ -149,7 +168,7 @@ Reply with JSON only:
  "tags": ["shorts", "science", "explainer", "facts"],
  "beats": [{"text": "sentence", "setting": "...", "expression": "...", "prop": "..." or null, "shot": "..."}]}`;
 
-const INDIAN_REEL_PROMPT = (niche, lang, topic, recent, trends) => `You write high-retention 35-55 second vertical shorts (Instagram Reels & YouTube Shorts) tailored for an Indian audience, hosted by Kit (an expressive animated fox guide).
+const INDIAN_REEL_PROMPT = (niche, lang, topic, recent, trends, allowedMotifs) => `You write viral, fast-paced 36-44 second vertical documentary Shorts/Reels for an Indian audience (lively RicksClips3000 / FactTechz pacing).
 Niche: ${niche || 'Indian history & curious facts'}
 Language & Tone: ${LANG_RULES[lang] || LANG_RULES.hinglish}
 ${topic ? `Specific Topic: ${topic}` : trends ? TREND_RULES(trends, recent)
@@ -157,18 +176,22 @@ ${topic ? `Specific Topic: ${topic}` : trends ? TREND_RULES(trends, recent)
 DEDUPLICATION RULE: Strictly avoid these already-used premises/titles and cliché overused viral tropes:
 ${recent || 'none'}`}
 
-RETENTION & STRUCTURE RULES (CRITICAL — 9 to 11 beats, 100-130 words total, target 40-50 seconds spoken):
-1. Beat 1 (0-3s Hook, max 10 words): Pattern interrupt or sharp curiosity gap! NEVER open with "Did you know", "Kya aapko pata hai", "Have you ever wondered", or "Aaj hum baat karenge".
-2. Beats 2-9 (Body): Fast-paced storytelling where every beat is 1 short punchy sentence (~3-5 seconds each) with escalating tension or surprising contrast. Mention Kit naturally or let Kit react visually on screen (if mentioning Kit, always call Kit "Kit", never "he/she/it").
-3. Last Beat (Ending): Strong payoff + natural engagement trigger (a debate question for comments or a subtle loop back to the hook).
-- Strictly well-established facts only. No fabricated numbers; round honestly. Spell numbers clearly for TTS.
-- No emojis, hashtags, or stage directions inside beat "text".
+RETENTION & PACING RULES (STRICT — EXACTLY 10-11 beats, 8-11 words per beat, 90-110 words TOTAL):
+1. Beat 1 (0-3s Hook, MAX 10 words): Instant pattern interrupt or curiosity gap!
+   - NEVER open with "Did you know", "Kya aapko pata hai", "Have you ever wondered", or boring textbook background.
+   - NEVER use hedging words like "shayad", "maybe", or "lagbhag" in Beat 1!
+2. Beats 2-9 (Body): Lively friend-explaining-an-absurd-true-story tone! Each beat is ONE ultra-crisp 8-11 word sentence (~3s per visual cut). NEVER mention "Kit" or any fox.
+3. Act 3 Pivot & Ending (Last 2 beats): Pivot with a "Samjho iske peeche ka twist..." / "Asli reason suno..." reveal, then end on a sharp debate question or seamless loop back to Beat 1 (never generic "Comment karo!").
+4. DUAL-SCRIPT RULE (STRICT FOR NATIVE INDIAN AUDIO + READABLE CAPTIONS):
+   - "text": Crisp Roman Hinglish for captions (max 11 words!).
+   - "voiceText": Exact same sentence in EVERYDAY SPOKEN Hindi Devanagari + English words in English script (e.g., "British ne Bengal ke farmers ko aloo ugane par tax discount diya!" -> "British ने Bengal के farmers को आलू उगाने पर tax discount दिया!").
+     CRITICAL: Do NOT use stiff textbook Sanskrit words like "उपनिवेशकाल", "प्रशासन", "आपूर्ति", "प्रोत्साहन", "निर्यात", "प्रभावशाली" — keep English loanwords ("British", "tax", "farmers", "export", "researchers", "rule", "market", "discount") in English! Spell numbers in Devanagari words ("तीन हज़ार", "पंद्रह percent").
+- Strictly well-established facts only. No fabricated statistics. No emojis in beat text.
 
-VISUAL STAGING (scene/visual change every 3-5 seconds via beats):
-- "setting": pick from ${JSON.stringify(SETTINGS)} (use keys only; match the niche — e.g. "fort" for Indian history/mythology, "night" for dark psychology, "studio" for tech facts, "street"/"railway"/"store"/"lab"/"park"/"kitchen" for everyday scenes). Vary settings/shots so visuals change dynamically.
-- "expression": one of ${JSON.stringify(EXPRESSIONS)} matching the beat's emotion.
-- "prop": one of ${JSON.stringify(PROPS)} or null (use props on 4-6 beats).
-- "shot": one of ${JSON.stringify(SHOTS)}; NEVER the same shot twice in a row. Start "close" on Beat 1.
+VISUAL STAGING (every beat MUST visually match its sentence):
+- "motif": pick ONE ONLY from ${JSON.stringify(allowedMotifs)} that matches this sentence.
+- "stat": optional 1-3 word uppercase badge (e.g. "1200 BC", "₹20 VS ₹100", "TAX FREE") on 4-5 beats, otherwise null.
+- "camera": pick ONE from ${JSON.stringify(CAM_MOVES)}; use "whip_zoom" on Beat 1 and vary consecutive beats.
 
 Reply with JSON only:
 {
@@ -178,17 +201,19 @@ Reply with JSON only:
   "hook": "exact Beat 1 opening sentence",
   "source": "credible historical/scientific/documented source",
   "youtubeTitle": "click-worthy YouTube Shorts title under 60 chars",
-  "instagramCaption": "punchy Reels caption with 1-2 emojis + comment CTA (under 160 chars)",
+  "instagramCaption": "punchy Reels caption with 1-2 emojis + debate CTA (under 160 chars)",
   "hashtags": ["#SpecificTopicTag", "#NicheIndia", "#ReelsIndia", "#YouTubeShorts", "#HindiFacts", "#India"],
   "tags": ["youtube", "tags", "for", "niche"],
-  "beats": [{"text": "sentence", "setting": "...", "expression": "...", "prop": "..." or null, "shot": "..."}]
+  "beats": [{"text": "8-11 word Roman Hinglish line", "voiceText": "Everyday Devanagari + English TTS line", "motif": "...", "stat": "..." or null, "camera": "..."}]
 }`;
 
 const CHECK_PROMPT = (script, extraRule = '') => `Fact-check and tighten this short video script. Flag any claim that is false, exaggerated,
 disputed, or a number that is wrong or not well established. Then return a corrected script that keeps the EXACT
 same number of sentences (each sentence keeping its role), removing or softening anything doubtful.
-Removing a doubtful detail is better than adding qualifiers. Keep the length (${words(script)} words, within 10%),
-short punchy spoken sentences, the first sentence still a sharp hook (NEVER "Did you know" or "Kya aapko pata hai"), numbers readable for TTS.${extraRule ? '\n' + extraRule : ''}
+CRITICAL LENGTH & HOOK RULES:
+- Keep EVERY sentence short and punchy (8-11 words max; total ${words(script)} words or shorter, NEVER longer).
+- Sentence 1 MUST remain a punchy, intriguing scroll-stopper hook (NEVER turn Sentence 1 into dry textbook prose, and NEVER add "shayad" or "maybe").
+- If a detail is legendary or debated, frame the mystery directly (e.g. "Kya sach mein Pharaoh ki naak mein Indian kaali mirch mili?").${extraRule ? '\n' + extraRule : ''}
 
 SCRIPT:
 ${script.map((s, i) => `${i + 1}. ${s}`).join('\n')}
@@ -426,20 +451,24 @@ async function planContent(opts = {}) {
   const trends = !topic && area === 'trending' ? await fetchTrends(process.env.KATANA_TRENDS_GEO || defaultGeo) : '';
 
   if (format === 'story') {
-    const prompt = preset === 'indian-reel'
-      ? INDIAN_REEL_PROMPT(niche, lang, topic, recentStr, trends)
+    const isReel = preset === 'indian-reel';
+    const themeKey = motifThemeFor(niche || topic || area);
+    const allowedMotifs = MOTIFS_BY_THEME[themeKey] || MOTIFS_BY_THEME.history;
+    const prompt = isReel
+      ? INDIAN_REEL_PROMPT(niche, lang, topic, recentStr, trends, allowedMotifs)
       : STORY_PROMPT(topic, area === 'trending' && !trends ? 'everyday life' : area, recentStr, trends);
 
-    const plan = await llm(prompt, 0.9, 3000, provider);
+    const plan = await llm(prompt, 0.9, 3400, provider);
     if (plan.trend) console.log(`[plan] trend picked: ${plan.trend}`);
     const raw = (Array.isArray(plan.beats) ? plan.beats : []).filter((b) => b && String(b.text || '').trim());
     if (raw.length < 4) throw new Error('LLM returned no usable story beats');
 
-    const extraRule = [
-      'Always refer to Kit by name only if mentioned, never "he", "his", "him", "she" or "her".',
-      lang === 'hinglish' ? 'Keep every line in natural Roman-script Hinglish (NO Devanagari).' : '',
-      lang === 'hi' ? 'Keep every line in Devanagari Hindi.' : '',
-    ].filter(Boolean).join(' ');
+    const extraRule = isReel
+      ? [
+          'Do NOT mention "Kit" or any fox character.',
+          lang === 'hinglish' ? 'Keep every sentence in casual conversational Roman Hinglish (8-11 words max per sentence, NO Devanagari).' : '',
+        ].filter(Boolean).join(' ')
+      : 'Always refer to Kit by name only if mentioned, never "he", "his", "him", "she" or "her".';
 
     const check = await llm(CHECK_PROMPT(raw.map((b) => b.text), extraRule), 0.1, 2500, provider);
     const fixed = Array.isArray(check.script) && check.script.length === raw.length ? check.script : null;
@@ -448,9 +477,87 @@ async function planContent(opts = {}) {
     console.log(`[plan] fact-check: ${issues.length ? issues.join(' | ') : 'no issues raised'}`);
 
     const one = (v, list, def) => (list.includes(v) ? v : def);
+
+    if (isReel) {
+      let voiceLines = raw.map((b) => clean(b.voiceText || b.text));
+      const captionLines = raw.map((b, i) => clean(fixed ? fixed[i] : b.text));
+      if (lang === 'hinglish' && fixed && fixed.some((s, i) => clean(s) !== clean(raw[i].text))) {
+        try {
+          const conv = await llm(
+            `Convert each Roman Hinglish sentence into EVERYDAY SPOKEN Hindi Devanagari, keeping English loanwords ("British", "tax", "farmers", "pepper", "mummy", "export", "discount", "market", "researchers", "UPI", "EMI") in English script and spelling numbers in Devanagari words. Avoid stiff Sanskritized Hindi. Keep exact array length (${captionLines.length}).\nSentences:\n${captionLines.map((s, i) => `${i + 1}. ${s}`).join('\n')}\nReply JSON only: {"voiceLines": ["..."]}`,
+            0.1, 2000, provider
+          );
+          if (Array.isArray(conv.voiceLines) && conv.voiceLines.length === captionLines.length) {
+            voiceLines = conv.voiceLines.map(clean);
+          }
+        } catch (e) {
+          console.warn('[plan] voiceLines conversion skipped:', e.message);
+        }
+      }
+
+      const beats = raw.map((b, i) => {
+        const txt = captionLines[i];
+        let stat = b.stat ? clean(b.stat).slice(0, 24) : null;
+        // Drop stale numeric stat badge if fact-check removed that number from the beat text.
+        if (stat && /\d/.test(stat) && !stat.match(/\d+/g).every((d) => txt.includes(d) || (d === '1800' && txt.includes('19th')))) {
+          stat = null;
+        }
+        return {
+          text: txt,
+          voiceText: voiceLines[i] || txt,
+          motif: one(b.motif, allowedMotifs, allowedMotifs[0]),
+          stat,
+          camera: one(b.camera, CAM_MOVES, CAM_MOVES[i % CAM_MOVES.length]),
+        };
+      }).filter((b) => b.text);
+
+      if (beats.length && BANNED_OPENERS.some((rx) => rx.test(beats[0].text))) {
+        console.warn('[plan] warning: beat 1 matched discouraged generic opener:', beats[0].text);
+      }
+
+      const title = clean(plan.title || plan.youtubeTitle || '');
+      const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
+      const baseId = opts.forcedId || `${slug(title || plan.topic || topic || area)}-${stamp}`;
+      let id = baseId;
+      if (!opts.forcedId) {
+        for (let k = 2; fs.existsSync(path.join(contentDir, `${id}.json`)); k++) id = `${baseId}-${k}`;
+      }
+      const hashtags = normalizeHashtags(plan.hashtags, niche, lang);
+      const content = {
+        id,
+        scene: 'reel.html',
+        format: 'reel',
+        preset,
+        niche: niche || area,
+        lang,
+        title: title.slice(0, 90),
+        youtubeTitle: clean(plan.youtubeTitle || title).slice(0, 95),
+        instagramCaption: clean(plan.instagramCaption || `${title} — comment your thoughts!`),
+        hashtags,
+        tags: Array.isArray(plan.tags) && plan.tags.length ? plan.tags.slice(0, 15) : hashtags.map((h) => h.slice(1)),
+        topic: plan.topic || topic || title,
+        corePremise: clean(plan.corePremise || plan.topic || title),
+        hook: clean(plan.hook || beats[0]?.text || ''),
+        voice: pickVoice(lang),
+        rate: '+14%',
+        pitch: '+0Hz',
+        seed: Math.floor(Math.random() * 1e6),
+        source: plan.source || '',
+        trend: plan.trend || '',
+        factCheckIssues: issues,
+        script: beats.map((b) => b.text),
+        beats,
+      };
+      fs.writeFileSync(path.join(contentDir, `${id}.json`), JSON.stringify(content, null, 2));
+      fs.writeFileSync(recentFile, JSON.stringify([...recentLocal, content.corePremise || content.title].slice(-120)));
+      console.log(`[plan] ${id}: "${content.title}"  ${beats.length} beats, ${words(content.script)} words, lang=${lang}, motifs=${[...new Set(beats.map((b) => b.motif))].join('/')}`);
+      if (process.env.GITHUB_OUTPUT && !opts.skipGithubOutput) fs.appendFileSync(process.env.GITHUB_OUTPUT, `id=${id}\n`);
+      return content;
+    }
+
     const beats = raw.map((b, i) => ({
       text: clean(fixed ? fixed[i] : b.text),
-      setting: one(b.setting, Object.keys(SETTINGS), niche && /history|myth/i.test(niche) ? 'fort' : 'studio'),
+      setting: one(b.setting, Object.keys(SETTINGS), 'street'),
       expression: one(b.expression, EXPRESSIONS, 'neutral'),
       prop: one(b.prop, PROPS, null),
       shot: one(b.shot, SHOTS, i === 0 ? 'close' : 'medium'),

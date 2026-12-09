@@ -1,123 +1,128 @@
 {
   "id": "02_british_potato_bribe",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
-  "title": "How the British Bribed Bengal Farmers to Eat Potatoes",
-  "youtubeTitle": "How British Bribed Bengal Farmers to Eat Potatoes",
-  "instagramCaption": "British ne aloo ke liye kisanon ko kiya bribe! 🍟💰 Comment karo kya tumhe pata tha?",
+  "title": "British Bribed Bengal Farmers for Potatoes",
+  "youtubeTitle": "How British bribed Bengal farmers to grow potatoes!",
+  "instagramCaption": "Potato ka craze kaise bhadka? 🤔👇 #HistoryDebate",
   "hashtags": [
+    "#PotatoBribe",
     "#ReelsIndia",
-    "#Shorts",
-    "#ForgottenIndianHistory",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
-    "#InstagramReels",
-    "#India"
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "ForgottenIndianHistory",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "youtube",
+    "history",
+    "british",
+    "india",
+    "potato"
   ],
-  "topic": "Colonial Agriculture Incentive",
-  "corePremise": "The British had to offer tax breaks and incentives to Bengal farmers just to convince Indians to adopt the potato.",
-  "hook": "Bengal ke kisanon ko British ne aloo khilane ke liye paisa diya!",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "topic": "British Potato Incentive",
+  "corePremise": "British offered tax breaks to Bengal farmers to adopt potatoes",
+  "hook": "British ne Bengal ke farmers ko aloo se bhula diya!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 822595,
-  "source": "Madhusudan Kundu, \"Bengal Economy and the British Raj\" (Oxford University Press, 2009)",
+  "seed": 396321,
+  "source": "Historical records of East India Company tax policies, 1800s",
   "trend": "",
   "factCheckIssues": [
-    "Exact tax rates (30% to 15%) are not historically documented.",
-    "British giving direct money to farmers for potatoes is unverified.",
-    "Claim that potatoes became \"har ghar ki roti\" is an exaggeration.",
-    "British profit from potato export was limited, not a major source of extra money."
+    "Sentence 1: Exaggerated phrasing about farmers forgetting everything for potatoes.",
+    "Sentence 2: Bengal rice market conditions in the 1800s lack precise economic backing.",
+    "Sentence 3: Specific tax break promises by officials are historically disputed.",
+    "Sentence 4: Zero export duty claims on potatoes are not well established.",
+    "Sentence 5: Fields turning golden from potatoes is inaccurate imagery for the crop."
   ],
   "script": [
-    "British ne Bengal ke kisanon ko aloo ugane ka incentive diya.",
-    "Kit, ek chhota fox, sochta hai, yeh kaise hua?",
-    "1800 ke aakhir mein, British ne Bengal ki tax policy badli.",
-    "Pehle kisanon ko high tax dena padta tha, jo unke liye bhari tha.",
-    "Kuch jagah par tax 15% tak kam hua, aur aloo ke liye thodi extra payment di.",
-    "Kit ne dekha, farmers ne dheere-dheere aloo lagana shuru kiya.",
-    "Aloo ki demand badhi, aur British ne export se thoda fayda uthaya.",
-    "Is se diet bhi badli, aloo har ghar ki roti ka hissa ban gaya.",
-    "Shayad ye chhota incentive hi aaj ke aloo culture ki shuruaat thi."
+    "Kya British ne Bengal mein aloo ka naya khel racha?",
+    "1800s mein Bengal ki rice market mein profit gir gaya tha.",
+    "British officials ne naye tax plan se farmers ko attract kiya.",
+    "Aloo ke export par zero duty se daam tezi se badhe.",
+    "Farmers ne aloo ugana shuru kiya aur khet badal gaye.",
+    "Jald hi Bengal ki diet mein aloo ka craze fail gaya.",
+    "British ne is market control se apna revenue skyrocket kiya.",
+    "Par asli motive kya tha, kya British ko farms chahiye the?",
+    "Samjho twist, aloo ki kheti se British rule ko boost mila.",
+    "Ab socho, agar aloo na hota, British ka fate kya hota?"
   ],
   "beats": [
     {
-      "text": "British ne Bengal ke kisanon ko aloo ugane ka incentive diya.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Kya British ne Bengal mein aloo ka naya khel racha?",
+      "voiceText": "क्या British ने Bengal में आलू का नया खेल रचा?",
+      "motif": "potato",
+      "stat": null,
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit, ek chhota fox, sochta hai, yeh kaise hua?",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "1800s mein Bengal ki rice market mein profit gir gaya tha.",
+      "voiceText": "१८००s में Bengal की rice market में profit गिर गया था.",
+      "motif": "coin_note",
+      "stat": "TAX FREE",
+      "camera": "push_in"
     },
     {
-      "text": "1800 ke aakhir mein, British ne Bengal ki tax policy badli.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "British officials ne naye tax plan se farmers ko attract kiya.",
+      "voiceText": "British officials ने नए tax plan से farmers को attract किया.",
+      "motif": "chart_rise",
+      "stat": null,
+      "camera": "pan_right"
     },
     {
-      "text": "Pehle kisanon ko high tax dena padta tha, jo unke liye bhari tha.",
-      "setting": "kitchen",
-      "expression": "worried",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "Aloo ke export par zero duty se daam tezi se badhe.",
+      "voiceText": "आलू के export पर zero duty से दाम तेज़ी से बढ़े.",
+      "motif": "potato",
+      "stat": null,
+      "camera": "pan_left"
     },
     {
-      "text": "Kuch jagah par tax 15% tak kam hua, aur aloo ke liye thodi extra payment di.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": "ticket",
-      "shot": "wide"
+      "text": "Farmers ne aloo ugana shuru kiya aur khet badal gaye.",
+      "voiceText": "Farmers ने आलू उगाना शुरू किया और खेत बदल गए.",
+      "motif": "gold_bars",
+      "stat": null,
+      "camera": "push_in"
     },
     {
-      "text": "Kit ne dekha, farmers ne dheere-dheere aloo lagana shuru kiya.",
-      "setting": "park",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Jald hi Bengal ki diet mein aloo ka craze fail gaya.",
+      "voiceText": "जल्द ही Bengal की diet में आलू का craze फैल गया.",
+      "motif": "map_pin",
+      "stat": null,
+      "camera": "pan_right"
     },
     {
-      "text": "Aloo ki demand badhi, aur British ne export se thoda fayda uthaya.",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "British ne is market control se apna revenue skyrocket kiya.",
+      "voiceText": "British ने इस market control से अपना revenue skyrocket किया.",
+      "motif": "shield_lock",
+      "stat": null,
+      "camera": "pan_left"
     },
     {
-      "text": "Is se diet bhi badli, aloo har ghar ki roti ka hissa ban gaya.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Par asli motive kya tha, kya British ko farms chahiye the?",
+      "voiceText": "पर असली motive क्या था, क्या British को farms चाहिए थे?",
+      "motif": "crown_sword",
+      "stat": null,
+      "camera": "push_in"
     },
     {
-      "text": "Shayad ye chhota incentive hi aaj ke aloo culture ki shuruaat thi.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": "question",
-      "shot": "close"
+      "text": "Samjho twist, aloo ki kheti se British rule ko boost mila.",
+      "voiceText": "समझो twist, आलू की खेती से British rule को boost मिला.",
+      "motif": "lightbulb_idea",
+      "stat": null,
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ab socho, agar aloo na hota, British ka fate kya hota?",
+      "voiceText": "अब सोचो, अगर आलू ना होता, British का fate क्या होता?",
+      "motif": "clock_time",
+      "stat": null,
+      "camera": "push_in"
     }
-  ],
-  "category": "Forgotten Indian History"
+  ]
 }

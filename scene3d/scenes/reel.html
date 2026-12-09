@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Katana 2.5D Documentary Reel</title>
+<style>
+  * { margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "../node_modules/three/build/three.module.js",
+  "three/addons/": "../node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<script type="module">
+// High-retention 2.5D documentary reel scene:
+// - Topic-matched backdrop theme + 3D parallax + spotlight shadow
+// - Custom illustrated motif + optional upper-third stat badge per 2.5-3.5s beat
+// - Dynamic camera cuts (whip_zoom, push_in, dutch_left, dutch_right, pan_left, pan_right)
+// - Word-synced Roman Hinglish kinetic captions inside Reels/Shorts safe zones
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { rng, makeCanvas } from './painters.js';
+import { themeForNiche, paintThemeBackdrop, paintMotif, paintStatBadge, MOTIF_NAMES } from './reel-art.js';
+
+const W = 1080, H = 1920, FPS = 30;
+const lerp = (a, b, t) => a + (b - a) * t;
+const clamp01 = (u) => Math.min(1, Math.max(0, u));
+const smooth = (u) => { u = clamp01(u); return u * u * (3 - 2 * u); };
+
+const CONTENT_ID = new URLSearchParams(location.search).get('id') || '01_ramesses_black_pepper';
+const content = await (await fetch(`../content/${CONTENT_ID}.json`)).json();
+const meta = await (await fetch(`../output/${CONTENT_ID}/vo/metadata.json`)).json();
+
+const voiceWords = meta.Metadata.filter((m) => m.Type === 'WordBoundary').map((m) => ({
+  t: m.Data.Offset / 1e7,
+  end: (m.Data.Offset + m.Data.Duration) / 1e7,
+  text: m.Data.text.Text,
+}));
+const sentenceStarts = meta.Metadata.filter((m) => m.Type === 'SentenceBoundary').map((m) => m.Data.Offset / 1e7);
+const DURATION = voiceWords[voiceWords.length - 1].end + 0.9;
+window.__duration = DURATION;
+
+// ------------------------------------------------------------------- beats
+const CAM_MOVES = ['push_in', 'whip_zoom', 'dutch_left', 'dutch_right', 'pan_left', 'pan_right'];
+const rawBeats = Array.isArray(content.beats) && content.beats.length
+  ? content.beats
+  : (content.script || []).map((text) => ({ text }));
+
+const beats = rawBeats.map((b, i) => ({
+  text: String(b.text || content.script?.[i] || ''),
+  voiceText: String(b.voiceText || b.text || ''),
+  motif: MOTIF_NAMES.includes(b.motif) ? b.motif : 'magnifying_glass',
+  stat: b.stat ? String(b.stat) : '',
+  camera: CAM_MOVES.includes(b.camera) ? b.camera : CAM_MOVES[i % CAM_MOVES.length],
+}));
+
+const countTokens = (s) => s.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+if (sentenceStarts.length === beats.length) {
+  beats.forEach((b, i) => { b.start = i === 0 ? 0 : sentenceStarts[i]; });
+} else {
+  const totalTok = beats.reduce((s, b) => s + countTokens(b.voiceText), 0) || 1;
+  let acc = 0;
+  beats.forEach((b, i) => {
+    const idx = Math.min(voiceWords.length - 1, Math.round((acc / totalTok) * voiceWords.length));
+    b.start = i === 0 ? 0 : voiceWords[idx].t;
+    acc += countTokens(b.voiceText);
+  });
+}
+beats.forEach((b, i) => {
+  b.end = i + 1 < beats.length ? beats[i + 1].start : DURATION;
+});
+const beatAt = (t) => { let k = 0; for (let i = 0; i < beats.length; i++) if (t >= beats[i].start - 1e-6) k = i; return k; };
+window.__beats = beats.map(({ text, motif, stat, camera, start, end }) => ({ text, motif, stat, camera, start, end }));
+
+// ---------------------------------------------------------- align Roman captions to voice timing
+const captionWords = [];
+beats.forEach((b, bi) => {
+  const tokens = b.text.split(/\s+/).filter(Boolean);
+  const bVoiceWords = voiceWords.filter((w) => w.t >= b.start - 0.05 && w.t < b.end - 0.02);
+  if (bVoiceWords.length === tokens.length && tokens.length > 0) {
+    tokens.forEach((tok, k) => {
+      captionWords.push({ text: tok, t: bVoiceWords[k].t, end: bVoiceWords[k].end, beat: bi });
+    });
+  } else {
+    const span = Math.max(0.4, (bi + 1 < beats.length ? b.end : voiceWords[voiceWords.length - 1].end) - b.start);
+    const totalChars = tokens.reduce((s, w) => s + Math.max(1, w.length), 0) || 1;
+    let curT = b.start;
+    tokens.forEach((tok) => {
+      const wd = span * (Math.max(1, tok.length) / totalChars);
+      captionWords.push({ text: tok, t: curT, end: curT + wd, beat: bi });
+      curT += wd;
+    });
+  }
+});
+
+// Group captions into max-3-word kinetic chunks (never crossing beat boundaries)
+const chunks = [];
+let cur = [];
+captionWords.forEach((w, i) => {
+  if (cur.length && (cur.length === 3 || w.beat !== cur[0].beat)) {
+    chunks.push(cur); cur = [];
+  }
+  cur.push(w);
+  if (i === captionWords.length - 1) chunks.push(cur);
+});
+chunks.forEach((c, i) => {
+  c.start = c[0].t;
+  c.end = i + 1 < chunks.length ? chunks[i + 1][0].t : c[c.length - 1].end + 0.4;
+  c.words = c.slice();
+});
+
+// ================================================================== ASSETS
+const SEED = Number(content.seed) || 1;
+const themeKey = themeForNiche(content.niche || content.category || content.title);
+const backdrop = paintThemeBackdrop(themeKey, SEED);
+const T = backdrop.theme;
+
+function tex(canvas, repeat) {
+  const t = new THREE.CanvasTexture(canvas);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.minFilter = THREE.LinearMipmapLinearFilter;
+  if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(repeat[0], repeat[1]); }
+  return t;
+}
+
+const usedMotifs = [...new Set(beats.map((b) => b.motif))];
+const motifTex = Object.fromEntries(usedMotifs.map((m) => [m, tex(paintMotif(m))]));
+const statTex = Object.fromEntries(
+  beats.filter((b) => b.stat).map((b) => [b.stat, tex(paintStatBadge(b.stat, T.accent))])
+);
+window.__assets = {
+  backdrop: backdrop.bg.toDataURL('image/png'),
+  ['motif_' + beats[0].motif]: paintMotif(beats[0].motif).toDataURL('image/png'),
+};
+
+// ================================================================ RENDERER
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); }
+catch (e) { window.__error = 'WebGL unavailable: ' + e.message; throw e; }
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.96;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(T.bgTop);
+const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 120);
+scene.add(camera);
+
+// ================================================================ STAGING
+// Strict depth order: bg z=-18 < mid z=-8 < hero z=0 < stat z=2.5 < camera z>=9
+const BG_Z = -18, MID_Z = -8, HERO_Z = 0, STAT_Z = 2.5, FLOOR_Y = -4.2;
+
+const bgMat = new THREE.MeshBasicMaterial({ map: tex(backdrop.bg) });
+const bgMesh = new THREE.Mesh(new THREE.PlaneGeometry(34, 52), bgMat);
+bgMesh.position.set(0, 0, BG_Z);
+scene.add(bgMesh);
+
+const midMat = new THREE.MeshBasicMaterial({ map: tex(backdrop.mid), transparent: true, opacity: 0.72, depthWrite: false });
+const midMesh = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), midMat);
+midMesh.position.set(0, 0.4, MID_Z);
+scene.add(midMesh);
+
+const floorMat = new THREE.MeshLambertMaterial({ map: tex(backdrop.floor, [6, 6]), emissiveMap: tex(backdrop.floor, [6, 6]), emissive: 0xffffff, emissiveIntensity: 0.35 });
+const floorMesh = new THREE.Mesh(new THREE.PlaneGeometry(50, 50), floorMat);
+floorMesh.rotation.x = -Math.PI / 2;
+floorMesh.position.set(0, FLOOR_Y, -4);
+floorMesh.receiveShadow = true;
+scene.add(floorMesh);
+
+// Floating atmospheric particles
+const particles = (() => {
+  const r = rng(SEED * 7 + 11), n = 160, pos = new Float32Array(n * 3), base = new Float32Array(n * 3), ph = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    base[i * 3] = (r() - 0.5) * 14;
+    base[i * 3 + 1] = (r() - 0.5) * 18;
+    base[i * 3 + 2] = -12 + r() * 14;
+    ph[i] = r() * 6.28;
+  }
+  pos.set(base);
+  const dot = makeCanvas(32, 32), dg = dot.getContext('2d');
+  const gr = dg.createRadialGradient(16, 16, 0, 16, 16, 16);
+  gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  dg.fillStyle = gr; dg.fillRect(0, 0, 32, 32);
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({
+    size: 0.14, map: new THREE.CanvasTexture(dot), color: new THREE.Color(T.particle),
+    transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending,
+  }));
+  scene.add(pts);
+  return { pts, base, ph, n };
+})();
+
+// Hero illustrated card
+const heroMat = new THREE.MeshStandardMaterial({
+  map: motifTex[beats[0].motif],
+  emissiveMap: motifTex[beats[0].motif],
+  emissive: 0xffffff,
+  emissiveIntensity: 0.45,
+  roughness: 0.5,
+  metalness: 0.05,
+  transparent: true,
+  alphaTest: 0.05,
+  side: THREE.DoubleSide,
+});
+const heroMesh = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 4.2), heroMat);
+heroMesh.position.set(0, 0.85, HERO_Z);
+heroMesh.castShadow = true;
+scene.add(heroMesh);
+
+// Upper-third stat callout badge (safely inside top 12-22% zone)
+const statMat = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false });
+const statMesh = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 4.2 * 130 / 720), statMat);
+statMesh.position.set(0, 3.05, STAT_Z);
+statMesh.visible = false;
+scene.add(statMesh);
+
+// ================================================================ LIGHTS & POST
+scene.add(new THREE.AmbientLight(0xffffff, 0.35));
+scene.add(new THREE.HemisphereLight(T.hemiTop, T.hemiBot, 0.45));
+const rim = new THREE.PointLight(T.rim, 16, 18, 2);
+rim.position.set(-4, 3.5, 4);
+scene.add(rim);
+
+const spot = new THREE.SpotLight(T.sun, 420, 0, 0.55, 0.6, 2);
+spot.position.set(3.5, 7.5, 9);
+spot.castShadow = true;
+spot.shadow.mapSize.set(1024, 1024);
+spot.shadow.camera.near = 2; spot.shadow.camera.far = 40;
+spot.target = heroMesh;
+scene.add(spot);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.22, 0.45, 0.78));
+const grain = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uAmount: { value: 0.028 }, uVig: { value: 0.34 }, uFlash: { value: 0 } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+  fragmentShader: `
+    uniform sampler2D tDiffuse; uniform float uTime, uAmount, uVig, uFlash; varying vec2 vUv;
+    float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uTime*0.37) * 43758.5453); }
+    void main(){
+      vec4 c = texture2D(tDiffuse, vUv);
+      c.rgb += (hash(floor(vUv * vec2(540.0, 960.0))) - 0.5) * uAmount;
+      float d = distance(vUv, vec2(0.5)); c.rgb *= 1.0 - uVig * smoothstep(0.36, 0.88, d);
+      c.rgb = mix(c.rgb, vec3(1.0), uFlash);
+      gl_FragColor = c;
+    }`,
+});
+composer.addPass(grain);
+composer.addPass(new OutputPass());
+
+// ============================================ safe-zone kinetic captions
+const capCanvas = makeCanvas(720, 420), capCtx = capCanvas.getContext('2d');
+const capTex = new THREE.CanvasTexture(capCanvas); capTex.colorSpace = THREE.SRGBColorSpace;
+const capMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(1.09, 1.09 * 420 / 720),
+  new THREE.MeshBasicMaterial({ map: capTex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false })
+);
+capMesh.position.set(0, -0.50, -4);
+const capScene = new THREE.Scene(), capCam = new THREE.PerspectiveCamera(40, W / H, 0.1, 20);
+capScene.add(capCam); capCam.add(capMesh);
+
+function drawCaption(t) {
+  const ctx = capCtx, MAXW = 680, FONT = (px) => `900 ${px}px "Arial Black", "Nirmala UI", Arial, sans-serif`;
+  ctx.clearRect(0, 0, 720, 420);
+  const chunk = chunks.find((c) => t >= c.start && t <= c.end);
+  if (!chunk) { capTex.needsUpdate = true; return; }
+  const label = chunk.words.map((w) => w.text.toUpperCase());
+  const widthOf = (idx, px) => { ctx.font = FONT(px); return idx.reduce((s, k) => s + ctx.measureText(label[k]).width, 0) + ctx.measureText(' ').width * (idx.length - 1); };
+  const all = label.map((_, k) => k);
+  let lines = [all], size = 96;
+  while (widthOf(all, size) > MAXW && size > 64) size -= 4;
+  if (widthOf(all, size) > MAXW && label.length > 1) {
+    let best = 1, bestDiff = Infinity;
+    for (let k = 1; k < label.length; k++) {
+      const d = Math.abs(widthOf(all.slice(0, k), 80) - widthOf(all.slice(k), 80));
+      if (d < bestDiff) { bestDiff = d; best = k; }
+    }
+    lines = [all.slice(0, best), all.slice(best)]; size = 88;
+    while (Math.max(widthOf(lines[0], size), widthOf(lines[1], size)) > MAXW && size > 40) size -= 4;
+  }
+  ctx.font = FONT(size); ctx.textBaseline = 'middle'; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  const gap = ctx.measureText(' ').width, lineH = size * 1.12;
+  lines.forEach((idxs, li) => {
+    const y = 210 + (li - (lines.length - 1) / 2) * lineH;
+    let x = (720 - widthOf(idxs, size)) / 2;
+    ctx.font = FONT(size);
+    for (const k of idxs) {
+      const w = chunk.words[k], wd = ctx.measureText(label[k]).width;
+      const active = t >= w.t && t <= w.end + 0.08;
+      const pop = active ? 1 + 0.11 * Math.max(0, 1 - (t - w.t) / 0.14) : 1;
+      ctx.save(); ctx.translate(x + wd / 2, y); ctx.scale(pop, pop);
+      ctx.lineWidth = size * 0.20; ctx.strokeStyle = '#05040a'; ctx.strokeText(label[k], 0, 0);
+      ctx.fillStyle = active ? '#ffd23f' : '#ffffff'; ctx.fillText(label[k], 0, 0);
+      ctx.restore();
+      x += wd + gap;
+    }
+  });
+  capTex.needsUpdate = true;
+}
+
+// ============================================================ choreography
+function updateAt(t, override) {
+  const bi = beatAt(t), b = beats[bi], tb = Math.max(0, t - b.start), len = Math.max(0.4, b.end - b.start);
+  const u = smooth(tb / len);
+
+  // Swap hero motif texture
+  const mt = motifTex[b.motif];
+  if (heroMat.map !== mt) { heroMat.map = mt; heroMat.emissiveMap = mt; heroMat.needsUpdate = true; }
+
+  // Hero spring pop-in + gentle float
+  const pop = 1 - Math.exp(-tb * 9.5) * Math.cos(tb * 15) * 0.35;
+  heroMesh.scale.setScalar(Math.max(0.05, pop));
+  heroMesh.position.y = 0.85 + Math.sin(t * 2.1) * 0.10;
+  heroMesh.rotation.z = Math.sin(t * 1.4) * 0.03;
+  heroMesh.rotation.y = Math.sin(t * 1.1) * 0.10;
+
+  // Stat callout badge
+  if (b.stat && statTex[b.stat]) {
+    statMesh.visible = true;
+    if (statMat.map !== statTex[b.stat]) { statMat.map = statTex[b.stat]; statMat.needsUpdate = true; }
+    const sPop = 1 - Math.exp(-tb * 11) * Math.cos(tb * 14) * 0.3;
+    statMesh.scale.setScalar(Math.max(0.05, sPop));
+    statMesh.position.y = 3.05 + Math.sin(t * 2.4) * 0.04;
+  } else {
+    statMesh.visible = false;
+  }
+
+  // Midground slow rotation & drift
+  midMesh.rotation.z = t * 0.06 * (bi % 2 ? -1 : 1);
+  const arr = particles.pts.geometry.attributes.position.array;
+  for (let i = 0; i < particles.n; i++) {
+    arr[i * 3] = particles.base[i * 3] + Math.sin(t * 0.5 + particles.ph[i]) * 0.35;
+    arr[i * 3 + 1] = particles.base[i * 3 + 1] + ((t * 0.4 + particles.ph[i]) % 6) - 3;
+  }
+  particles.pts.geometry.attributes.position.needsUpdate = true;
+
+  // Per-beat camera move (always monotonic push-in or hold in Z)
+  let x = 0, y = 0.45, z = lerp(12.2, 10.6, u), roll = 0;
+  if (b.camera === 'whip_zoom') {
+    const k = 1 - Math.exp(-tb * 8);
+    z = lerp(13.6, 10.2, k);
+  } else if (b.camera === 'dutch_left') {
+    z = lerp(11.8, 10.4, u); roll = lerp(-0.045, -0.015, u);
+  } else if (b.camera === 'dutch_right') {
+    z = lerp(11.8, 10.4, u); roll = lerp(0.045, 0.015, u);
+  } else if (b.camera === 'pan_left') {
+    x = lerp(0.55, -0.35, u); z = lerp(11.8, 10.7, u);
+  } else if (b.camera === 'pan_right') {
+    x = lerp(-0.55, 0.35, u); z = lerp(11.8, 10.7, u);
+  }
+  const shake = Math.exp(-tb * 10) * 0.08 * Math.sin(tb * 42);
+  x += shake;
+  if (override) { if (override.x !== undefined) x = override.x; if (override.z !== undefined) z = override.z; }
+  camera.position.set(x, y, z);
+  camera.lookAt(0, 0.4, 0);
+  camera.rotation.z += roll + 0.006 * Math.sin(t * 0.9);
+  grain.uniforms.uFlash.value = bi > 0 ? 0.32 * Math.max(0, 1 - tb / 0.07) : 0;
+}
+
+window.__checkDepth = function () {
+  const fails = [], box = new THREE.Box3(), v = new THREE.Vector3();
+  let prevZ = Infinity, prevBeat = -1, minGap = Infinity;
+  const total = Math.ceil(DURATION * FPS);
+  for (let i = 0; i <= total; i++) {
+    const t = i / FPS, bi = beatAt(t);
+    updateAt(t); scene.updateMatrixWorld(true); camera.updateMatrixWorld(true);
+    const p = camera.position;
+    if (bi !== prevBeat) prevZ = Infinity;
+    if (p.z > prevZ + 1e-4) fails.push(`t=${t.toFixed(2)} camera moved backwards in beat ${bi + 1}`);
+    prevZ = p.z; prevBeat = bi;
+    const gap = p.z - STAT_Z;
+    minGap = Math.min(minGap, gap);
+    if (gap < 1.5) fails.push(`t=${t.toFixed(2)} camera too close (${gap.toFixed(2)})`);
+  }
+  capCam.updateMatrixWorld(true); capMesh.updateMatrixWorld(true);
+  const cb = new THREE.Box3().setFromObject(capMesh);
+  for (const [cx, cy] of [[cb.min.x, cb.min.y], [cb.max.x, cb.max.y]]) {
+    v.set(cx, cy, cb.min.z).project(capCam);
+    if (cy === cb.min.y && v.y < -0.60) fails.push(`captions overlap bottom 20% safe zone (ndc y=${v.y.toFixed(2)})`);
+    if (cx === cb.max.x && v.x > 0.70) fails.push(`captions overlap right 15% safe zone (ndc x=${v.x.toFixed(2)})`);
+  }
+  return {
+    fails: fails.slice(0, 20), failCount: fails.length, frames: total + 1, duration: DURATION,
+    beats: beats.length, minClearance: minGap,
+    summary: `${beats.length} beats, theme=${themeKey}, motifs=${usedMotifs.join(',')}, minGap=${minGap.toFixed(2)}`,
+  };
+};
+
+window.__testShots = beats.map((b, i) => ({
+  name: `b${String(i + 1).padStart(2, '0')}_${b.motif}_${b.camera}`,
+  t: Number(Math.min(b.end - 0.05, b.start + Math.max(0.4, (b.end - b.start) * 0.4)).toFixed(2)),
+}));
+
+window.renderAt = function (t, override) {
+  updateAt(t, override);
+  drawCaption(t);
+  grain.uniforms.uTime.value = Math.floor(t * 12);
+  composer.render();
+  renderer.autoClear = false; renderer.clearDepth(); renderer.render(capScene, capCam); renderer.autoClear = true;
+};
+window.renderFrame = (i) => window.renderAt(i / FPS);
+window.__ready = true;
+</script>
+</body>
+</html>

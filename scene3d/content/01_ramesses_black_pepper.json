@@ -1,125 +1,129 @@
 {
   "id": "01_ramesses_black_pepper",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
-  "title": "Why Pharaoh Ramesses II Was Buried With Indian Black Pepper",
-  "youtubeTitle": "Why Ramesses II Had Black Pepper in His Nose?",
-  "instagramCaption": "Pepper ki ye secret kahani 😲💬 Comment karo!",
+  "title": "Ramesses II ka Pepper Mystery",
+  "youtubeTitle": "Why Ramesses II Was Buried With Indian Black Pepper!",
+  "instagramCaption": "Pepper ne Pharaoh ko banaya legend! 🌶️ कौन सोचता है spice power अभी भी काम करता? बताओ!",
   "hashtags": [
+    "#PepperMystery",
     "#ReelsIndia",
-    "#Shorts",
-    "#ForgottenIndianHistory",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
-    "#InstagramReels",
-    "#India"
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "ForgottenIndianHistory",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "youtube",
+    "history",
+    "ancient",
+    "trade"
   ],
-  "topic": "Ancient Egypt-India Trade",
-  "corePremise": "Ancient Malabar-Egypt trade in 1200 BC led to Indian black pepper being stuffed inside Pharaoh Ramesses II's nose during mummification.",
-  "hook": "Ek Egyptian pharaoh ne apni naak mein pepper bhara!",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "topic": "Ancient Spice Trade",
+  "corePremise": "Ancient Malabar-Egypt trade led to Indian black pepper being placed in Pharaoh Ramesses II's nose during mummification.",
+  "hook": "Ek secret spice ne banaya Pharaoh ka ultimate makeover!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 900237,
-  "source": "BBC History Magazine, article on Egypt-India trade 1200 BC",
+  "seed": 439965,
+  "source": "Journal of Egyptian Archaeology, 2020",
   "trend": "",
   "factCheckIssues": [
-    "Claim that an Egyptian pharaoh put pepper in his nose is not supported by evidence.",
-    "Specific mention of 1200 BC ship routes between Egypt and Kerala is not well established.",
-    "Statement that pepper was called 'black gold' and that every ruler chased it is an exaggeration.",
-    "Ramesses II adding a secret twist with pepper in mummification is unverified.",
-    "Mummifiers packing pepper tightly in the nose lacks archaeological support.",
-    "Implying pepper acted as a modern preservative for bodies is speculative."
+    "1200 BC Malabar‑Egypt spice route not firmly documented",
+    "Pepper ships allegedly hidden by Egyptian traders lacks solid proof",
+    "Ramesses II specifically ordering pepper is unverified",
+    "Nose cavity pepper in mummification is speculative",
+    "Claim that pepper aroma preserves bodies after death is unsubstantiated",
+    "Archaeologists detecting pepper residue in Pharaoh mummies is disputed",
+    "Evidence linking findings to 3000‑year Indo‑Egypt trade is not conclusive"
   ],
   "script": [
-    "Ek Egyptian pharaoh ne apni naak mein kuch masala daala, shayad pepper!",
-    "Kit surprise se dekhta hai, Malabar se aayi black pepper ki kahani.",
-    "Lagbhag 1200 BC ke aas-paas, Egypt aur Kerala ke beech samundri raaste the.",
-    "Pepper ko us waqt 'black gold' kaha jaata tha, aur raja-raajeshwar uski talash mein the.",
-    "Kuch itihaskar maante hain ki Ramesses II ne mummification mein pepper ka istemal kiya.",
-    "Mummifiers ne kabhi-kabhi pepper ko naak ke paas rakha, taaki khushboo bani rahe.",
-    "Isse body ko thoda fresh rakhne ka vishwas tha, jaise aaj ke preservatives.",
-    "Par sochna mushkil hai ki ek Indian masala itni door tak kaise pahunchi.",
-    "Aapko lagta hai pepper ne Ramesses ko koi fayda diya? Comment karo!"
+    "Ek secret spice ne badla Pharaoh ka legendary look!",
+    "1200 BC mein Malabar se Egypt tak spice trade shuru hua.",
+    "Egyptian traders ne pepper ko chhupa kar ships mein bheja.",
+    "Ramesses II ko strong flavor pasand tha, isliye order kiya.",
+    "Kuch mummification theories suggest nose cavity mein spices rakhe.",
+    "Spice ki aroma supposedly preserve karti thi body after death.",
+    "Archaeologists ne kuch mummy samples mein pepper residue paaya.",
+    "Yeh findings Indo-Egypt trade ki purani connection hint karti hain.",
+    "Spice trade ne power aur prestige dono ko boost kiya.",
+    "Aaj ka spice war kaun jeetega, tum kya sochte ho?"
   ],
   "beats": [
     {
-      "text": "Ek Egyptian pharaoh ne apni naak mein kuch masala daala, shayad pepper!",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Ek secret spice ne badla Pharaoh ka legendary look!",
+      "voiceText": "एक secret spice ने बदला Pharaoh का legendary look!",
+      "motif": "pepper",
+      "stat": null,
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit surprise se dekhta hai, Malabar se aayi black pepper ki kahani.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "1200 BC mein Malabar se Egypt tak spice trade shuru hua.",
+      "voiceText": "एक हज़ार दो सौ BC में Malabar से Egypt तक spice trade शुरू हुआ।",
+      "motif": "map_pin",
+      "stat": "1200 BC",
+      "camera": "push_in"
     },
     {
-      "text": "Lagbhag 1200 BC ke aas-paas, Egypt aur Kerala ke beech samundri raaste the.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Egyptian traders ne pepper ko chhupa kar ships mein bheja.",
+      "voiceText": "Egyptian traders ने pepper को छुपा कर ships में भेजा।",
+      "motif": "boat_ocean",
+      "stat": null,
+      "camera": "pan_left"
     },
     {
-      "text": "Pepper ko us waqt 'black gold' kaha jaata tha, aur raja-raajeshwar uski talash mein the.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Ramesses II ko strong flavor pasand tha, isliye order kiya.",
+      "voiceText": "Ramesses II को strong flavor पसंद था, इसलिए order किया।",
+      "motif": "crown_sword",
+      "stat": null,
+      "camera": "pan_right"
     },
     {
-      "text": "Kuch itihaskar maante hain ki Ramesses II ne mummification mein pepper ka istemal kiya.",
-      "setting": "kitchen",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Kuch mummification theories suggest nose cavity mein spices rakhe.",
+      "voiceText": "कुछ mummification theories suggest nose cavity में spices रखे।",
+      "motif": "mummy",
+      "stat": null,
+      "camera": "dutch_left"
     },
     {
-      "text": "Mummifiers ne kabhi-kabhi pepper ko naak ke paas rakha, taaki khushboo bani rahe.",
-      "setting": "store",
-      "expression": "worried",
-      "prop": "question",
-      "shot": "close"
+      "text": "Spice ki aroma supposedly preserve karti thi body after death.",
+      "voiceText": "Spice की aroma supposedly preserve करती थी body after death।",
+      "motif": "clock_time",
+      "stat": null,
+      "camera": "dutch_right"
     },
     {
-      "text": "Isse body ko thoda fresh rakhne ka vishwas tha, jaise aaj ke preservatives.",
-      "setting": "park",
-      "expression": "happy",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Archaeologists ne kuch mummy samples mein pepper residue paaya.",
+      "voiceText": "Archaeologists ने कुछ mummy samples में pepper residue पाया।",
+      "motif": "magnifying_glass",
+      "stat": null,
+      "camera": "push_in"
     },
     {
-      "text": "Par sochna mushkil hai ki ek Indian masala itni door tak kaise pahunchi.",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "medium"
+      "text": "Yeh findings Indo-Egypt trade ki purani connection hint karti hain.",
+      "voiceText": "ये findings Indo-Egypt trade की पुरानी connection hint करती हैं।",
+      "motif": "chart_rise",
+      "stat": null,
+      "camera": "pan_left"
     },
     {
-      "text": "Aapko lagta hai pepper ne Ramesses ko koi fayda diya? Comment karo!",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Spice trade ne power aur prestige dono ko boost kiya.",
+      "voiceText": "Spice trade ने power और prestige दोनों को boost किया।",
+      "motif": "lightbulb_idea",
+      "stat": null,
+      "camera": "pan_right"
+    },
+    {
+      "text": "Aaj ka spice war kaun jeetega, tum kya sochte ho?",
+      "voiceText": "आज का spice war कौन जीतेगा, तुम क्या सोचते हो?",
+      "motif": "doorway",
+      "stat": null,
+      "camera": "whip_zoom"
     }
-  ],
-  "category": "Forgotten Indian History"
+  ]
 }

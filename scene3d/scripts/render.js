@@ -142,6 +142,152 @@ async function renderFrames(page, framesDir, total, chunk = 0, chunks = 1) {
   }
 }
 
+function buildDocumentaryBedWav(outWav, duration, cutTimes, content = {}) {
+  const sr = 22050;
+  const n = Math.ceil(duration * sr);
+  const buf = new Float32Array(n);
+  const beats = Array.isArray(content.beats) ? content.beats : [];
+
+  // RicksClips3000 3-Act Music Arc (114 BPM = 0.5263s per quarter beat)
+  // Act 1 & 2 (0 -> 70%): Bouncy staccato pizzicato bass + playful marimba + brushed woodblock
+  // Act 3 Pivot (70% -> 92%): Curious explainer synth pulse + crisp clockwork tick + staccato piano
+  // Ending (last ~1.2s): Cheeky staccato button / descending plink (no long fade-out tail)
+  const act3Start = duration * 0.70;
+  const endStart = Math.max(act3Start + 1.5, duration - 1.1);
+  const beatLen = 60 / 114; // 0.5263s
+
+  const bassProgression = [130.81, 196.0, 116.54, 174.61]; // C3-G3-Bb2-F3
+  const marimbaNotes = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.0, 783.99];
+  const pianoPivot = [261.63, 311.13, 392.0]; // Cm curious triad
+
+  let seed = 4242;
+  const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return (seed / 4294967296) * 2 - 1; };
+
+  for (let i = 0; i < n; i++) {
+    const t = i / sr;
+    const step = Math.floor(t / (beatLen / 2)); // 8th-note grid (~0.263s)
+    const subT = t - step * (beatLen / 2);
+    let s = 0;
+
+    if (t < act3Start) {
+      // Act 1 & 2: Bouncy pizzicato bass on quarter notes + marimba 8th-note plucks + woodblock
+      const qStep = Math.floor(t / beatLen);
+      const qT = t - qStep * beatLen;
+      const bassF = bassProgression[Math.floor(qStep / 2) % bassProgression.length];
+      s += Math.sin(2 * Math.PI * bassF * qT) * Math.exp(-10 * qT) * 0.24;
+
+      const mF = marimbaNotes[step % marimbaNotes.length];
+      s += (Math.sin(2 * Math.PI * mF * subT) + 0.3 * Math.sin(2 * Math.PI * mF * 3 * subT)) * Math.exp(-20 * subT) * 0.11;
+
+      if (step % 2 === 1) {
+        // Light woodblock + shaker off-beat
+        s += Math.sin(2 * Math.PI * 980 * subT) * Math.exp(-42 * subT) * 0.08 + rand() * Math.exp(-38 * subT) * 0.04;
+      }
+    } else if (t < endStart) {
+      // Act 3 Pivot ("The You See Reveal"): brief 0.2s dip then curious synth pulse + clockwork tick + piano
+      const dtPivot = t - act3Start;
+      const dip = dtPivot < 0.22 ? 0.15 : Math.min(1, (dtPivot - 0.22) / 0.2);
+      const pulse = 0.65 + 0.35 * Math.sin(2 * Math.PI * 2.0 * t);
+      s += Math.sin(2 * Math.PI * 130.81 * t) * 0.16 * pulse * dip;
+      // Clockwork tick every 0.5s
+      const tickT = t % 0.5;
+      s += Math.sin(2 * Math.PI * 1450 * tickT) * Math.exp(-55 * tickT) * 0.12 * dip;
+      // Minimal staccato piano chord every 2s
+      const pT = dtPivot % 2.0;
+      for (const pf of pianoPivot) s += Math.sin(2 * Math.PI * pf * pT) * Math.exp(-6.5 * pT) * 0.055 * dip;
+    } else {
+      // Ending button: crisp playful staccato descending plink right near the end
+      const bt = t - endStart;
+      if (bt > 0.4 && bt < 0.85) {
+        const pt = bt - 0.4;
+        const nF = pt < 0.14 ? 783.99 : 523.25;
+        const lt = pt < 0.14 ? pt : pt - 0.14;
+        s += Math.sin(2 * Math.PI * nF * lt) * Math.exp(-16 * lt) * 0.22;
+      }
+    }
+    buf[i] = s;
+  }
+
+  // Hyper-synced SFX layer:
+  // 1) Hook 0.0s whip-pan whoosh + sub-bass impact thud
+  const hookLen = Math.min(n, Math.floor(0.45 * sr));
+  for (let i = 0; i < hookLen; i++) {
+    const t = i / sr;
+    buf[i] += Math.sin(2 * Math.PI * (76 * Math.exp(-6 * t) + 34) * t) * Math.exp(-7 * t) * 0.45;
+    if (t < 0.22) buf[i] += rand() * Math.sin(Math.PI * t / 0.22) * 0.16;
+  }
+
+  // 2) Act 3 pivot whoosh reset
+  const pivStart = Math.max(0, Math.floor((act3Start - 0.12) * sr));
+  const pivEnd = Math.min(n, Math.floor((act3Start + 0.18) * sr));
+  for (let i = pivStart; i < pivEnd; i++) {
+    const u = (i - pivStart) / Math.max(1, pivEnd - pivStart);
+    buf[i] += rand() * Math.sin(Math.PI * u) * 0.14;
+  }
+
+  // 3) Per-beat cut SFX (~every 2.5-3.5s): airy whip whoosh + wooden bubble pop + topic chime/cha-ching
+  cutTimes.forEach((tc, idx) => {
+    if (tc <= 0.25 || tc >= duration - 0.25) return;
+    const beat = beats[idx] || {};
+    const motif = String(beat.motif || '');
+    const txt = String(beat.text || '');
+
+    // Pre-cut airy whip-pan whoosh (-0.14s .. +0.04s)
+    const w0 = Math.max(0, Math.floor((tc - 0.14) * sr));
+    const w1 = Math.min(n, Math.floor((tc + 0.04) * sr));
+    for (let i = w0; i < w1; i++) {
+      const u = (i - w0) / Math.max(1, w1 - w0);
+      buf[i] += rand() * Math.sin(Math.PI * u) * 0.11;
+    }
+
+    // Bright wooden bubble pop (+0.0s .. +0.11s)
+    const p0 = Math.max(0, Math.floor(tc * sr));
+    const p1 = Math.min(n, Math.floor((tc + 0.11) * sr));
+    for (let i = p0; i < p1; i++) {
+      const dt = i / sr - tc;
+      const f = 320 + 480 * Math.exp(-22 * dt);
+      buf[i] += Math.sin(2 * Math.PI * f * dt) * Math.exp(-28 * dt) * 0.22;
+    }
+
+    // Accent stinger: Cha-ching for money/tax beats OR glockenspiel ding for insight/stat beats
+    const isMoney = /coin_note|price_tag|gold_bars/.test(motif) || /\b(tax|bribe|paisa|rupee|rs|₹|gold|emi|price|discount)\b/i.test(txt);
+    const isInsight = /lightbulb_idea|magnifying_glass|brain_spotlight|observatory/.test(motif) || Boolean(beat.stat);
+    if (isMoney || isInsight) {
+      const c0 = Math.max(0, Math.floor((tc + 0.03) * sr));
+      const c1 = Math.min(n, Math.floor((tc + 0.35) * sr));
+      for (let i = c0; i < c1; i++) {
+        const dt = i / sr - (tc + 0.03);
+        if (isMoney) {
+          buf[i] += (Math.sin(2 * Math.PI * 2489 * dt) + 0.6 * Math.sin(2 * Math.PI * 3729 * dt)) * Math.exp(-13 * dt) * 0.10;
+        } else {
+          buf[i] += (Math.sin(2 * Math.PI * 1568 * dt) + 0.4 * Math.sin(2 * Math.PI * 3136 * dt)) * Math.exp(-14 * dt) * 0.09;
+        }
+      }
+    }
+  });
+
+  const pcmBytes = n * 2;
+  const wav = Buffer.alloc(44 + pcmBytes);
+  wav.write('RIFF', 0);
+  wav.writeUInt32LE(36 + pcmBytes, 4);
+  wav.write('WAVE', 8);
+  wav.write('fmt ', 12);
+  wav.writeUInt32LE(16, 16);
+  wav.writeUInt16LE(1, 20);
+  wav.writeUInt16LE(1, 22);
+  wav.writeUInt32LE(sr, 24);
+  wav.writeUInt32LE(sr * 2, 28);
+  wav.writeUInt16LE(2, 32);
+  wav.writeUInt16LE(16, 34);
+  wav.write('data', 36);
+  wav.writeUInt32LE(pcmBytes, 40);
+  for (let i = 0; i < n; i++) {
+    const v = Math.max(-0.98, Math.min(0.98, buf[i]));
+    wav.writeInt16LE(Math.round(v * 32767), 44 + i * 2);
+  }
+  fs.writeFileSync(outWav, wav);
+}
+
 async function encodeVideo(id, content, outDir, duration, total, opts = {}) {
   const framesDir = path.join(outDir, 'frames');
   const missing = [];
@@ -153,22 +299,31 @@ async function encodeVideo(id, content, outDir, duration, total, opts = {}) {
   const d = duration.toFixed(2);
   const musicPath = opts.music && fs.existsSync(opts.music) ? opts.music : null;
 
-  // Procedural copyright-free warm ambient pad (Am7 harmonic chord with gentle pulse) when no external track is provided.
-  const padExpr = '0.32*sin(2*PI*110*t)+0.22*sin(2*PI*164.81*t)+0.18*sin(2*PI*220*t)+0.12*sin(2*PI*261.63*t)';
-  const audioArgs = musicPath
-    ? ['-stream_loop', '-1', '-i', musicPath]
-    : ['-f', 'lavfi', '-i', `aevalsrc=${padExpr}|${padExpr}:s=44100:d=${d}`];
-  const bedFilter = musicPath
-    ? '[2:a]aresample=44100,volume=0.11,lowpass=f=4500[bed]'
-    : '[2:a]volume=0.07,lowpass=f=320[bed]';
+  let bedInput = musicPath;
+  if (!bedInput) {
+    let cutTimes = [];
+    const metaPath = path.join(outDir, 'vo', 'metadata.json');
+    if (fs.existsSync(metaPath)) {
+      const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+      cutTimes = meta.Metadata.filter((m) => m.Type === 'SentenceBoundary').map((m) => m.Data.Offset / 1e7);
+    }
+    bedInput = path.join(outDir, 'vo', 'bed_sfx.wav');
+    buildDocumentaryBedWav(bedInput, duration, cutTimes, content);
+  }
 
+  const audioArgs = musicPath ? ['-stream_loop', '-1', '-i', bedInput] : ['-i', bedInput];
+  const bedFilter = musicPath
+    ? '[2:a]aresample=44100,volume=0.12,lowpass=f=5000[bedraw]'
+    : '[2:a]aresample=44100,volume=0.62[bedraw]';
+
+  // Broadcast vocal chain (80Hz HPF, 3:1 compression, 9kHz air boost) + sidechain ducking + -14 LUFS master
   await runFfmpeg([
     '-y', '-framerate', String(FPS), '-i', path.join(framesDir, 'f_%04d.jpg'),
     '-i', path.join(outDir, 'vo', 'audio.webm'),
     ...audioArgs,
     '-filter_complex',
-    `[1:a]aresample=44100,volume=1.35[vo];${bedFilter};[vo][bed]amix=inputs=2:duration=first:dropout_transition=2,loudnorm=I=-14:TP=-1.5:LRA=11[a]`,
-    '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '23',
+    `[1:a]aresample=44100,highpass=f=80,acompressor=threshold=-18dB:ratio=3:attack=5:release=60,treble=g=2.5:f=9000,volume=1.50,asplit=2[vo][vosc];${bedFilter};[bedraw][vosc]sidechaincompress=threshold=0.022:ratio=5:attack=12:release=240[bedduck];[vo][bedduck]amix=inputs=2:duration=first:dropout_transition=1,loudnorm=I=-14:TP=-1.0:LRA=11[a]`,
+    '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '22',
     '-c:a', 'aac', '-b:a', '192k', '-t', d, '-movflags', '+faststart', video,
   ]);
   fs.writeFileSync(path.join(outDir, `${id}.txt`),
@@ -293,4 +448,4 @@ if (require.main === module) {
   main().catch((e) => { console.error(e); process.exit(1); });
 }
 
-module.exports = { durationFromMetadata, openScene, testFrames, renderFrames, encodeVideo, verifyVideo, FPS };
+module.exports = { durationFromMetadata, openScene, testFrames, renderFrames, encodeVideo, verifyVideo, buildDocumentaryBedWav, FPS };
