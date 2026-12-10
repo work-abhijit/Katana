@@ -124,12 +124,18 @@ jobs:
               const fs = require("fs"), path = require("path");
               const m = JSON.parse(fs.readFileSync(process.env.IN_MANIFEST, "utf8"));
               const r = (process.env.IN_RANGE || "1-2").trim();
-              const [a, b] = r.includes("-") ? r.split("-").map(Number) : [Number(r), Number(r)];
-              const start = Math.max(1, a || 1), end = Math.min(m.length, b || start);
-              if (end - start + 1 > 10) throw new Error("Max 10 videos per GitHub Actions run (use e.g. 1-2, 3-12, 13-22)");
-              for (let i = start - 1; i < end; i++) {
-                const it = m[i];
-                const id = it.file_path ? path.basename(it.file_path, ".mp4") : String(it.id || i + 1).padStart(2, "0");
+              let indices = [];
+              if (r.includes(",")) {
+                indices = r.split(",").map((x) => Number(x.trim())).filter((n) => n >= 1 && n <= m.length);
+              } else {
+                const [a, b] = r.includes("-") ? r.split("-").map(Number) : [Number(r), Number(r)];
+                const start = Math.max(1, a || 1), end = Math.min(m.length, b || start);
+                for (let k = start; k <= end; k++) indices.push(k);
+              }
+              if (indices.length > 10) throw new Error("Max 10 videos per GitHub Actions run (use e.g. 1-2, 3-12, 13-22)");
+              for (const k of indices) {
+                const it = m[k - 1];
+                const id = it.file_path ? path.basename(it.file_path, ".mp4") : String(it.id || k).padStart(2, "0");
                 console.log(JSON.stringify({ id, title: it.title, premise: it.core_premise, category: it.category }));
               }
             ')

@@ -29,7 +29,7 @@
   "corePremise": "The last digit of an Aadhaar number is a Verhoeff algorithm checksum that instantly detects single-digit mistakes or swapped digits.",
   "hook": "Aadhaar ka aakhri digit kaise janta hai aapka typo?",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 779433,
   "source": "UIDAI Technical Specifications & Verhoeff Algorithm Research",

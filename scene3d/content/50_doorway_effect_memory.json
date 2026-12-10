@@ -29,7 +29,7 @@
   "corePremise": "Crossing a physical doorway triggers an 'event boundary' in your brain, clearing out the previous room's short-term context.",
   "hook": "Ek chhota sa darwaza, aur aapka dimaag reboot!",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 271169,
   "source": "Harvard University Psychological Science (2014) on event boundaries",

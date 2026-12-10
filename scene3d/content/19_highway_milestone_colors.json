@@ -28,7 +28,7 @@
   "corePremise": "Yellow marks National Highways, green marks State Highways, black/blue marks city roads, and orange marks rural PMGSY roads.",
   "hook": "Road pe mile markers, colors ka secret aaj decode!",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 822049,
   "source": "Ministry of Road Transport and Highways (MoRTH) official guidelines",

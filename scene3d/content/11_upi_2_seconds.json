@@ -29,7 +29,7 @@
   "corePremise": "A breakdown of the exact handshake between your app, NPCI, and both banks that happens before the soundbox announces payment.",
   "hook": "Scan karo QR, aur 2 seconds mein kya hota?",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 564293,
   "source": "NPCI Technical Whitepaper, 2022",

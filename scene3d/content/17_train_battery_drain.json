@@ -29,7 +29,7 @@
   "corePremise": "Constantly switching cell towers at high speed and boosting transmit power through metal train coaches drains smartphone batteries rapidly.",
   "hook": "Train mein baithte hi phone ki battery achanak khatam kyun hoti hai?",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 771289,
   "source": "Telecommunications signal propagation and cellular handover physics in high-speed rail",

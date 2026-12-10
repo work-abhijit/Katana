@@ -29,7 +29,7 @@
   "corePremise": "The Vivek Express runs over 4,100 km from Dibrugarh to Kanyakumari, crossing 9 states and nearly 60 stops in one continuous journey.",
   "hook": "Is train mein baitho toh teen din tak utarna mana hai.",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 13689,
   "source": "Indian Railways Official Timetable / Ministry of Railways",

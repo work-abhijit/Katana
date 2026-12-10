@@ -30,7 +30,7 @@
   "corePremise": "Placing an overpriced 'Chef's Special' next to a high-margin paneer dish makes the second option look like a smart bargain.",
   "hook": "Paneer order karte waqt aap har baar loot jaate ho.",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 880526,
   "source": "Predictably Irrational by Dan Ariely",

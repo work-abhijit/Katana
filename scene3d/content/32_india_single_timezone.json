@@ -29,7 +29,7 @@
   "corePremise": "Because sunrise and sunset happen nearly 2 hours earlier in the Northeast, following IST wastes daylight and spikes evening electricity bills.",
   "hook": "Northeast India mein subah char baje hi suraj nikal jata hai.",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 643411,
   "source": "CSIR-NPL Research on IST and Energy Conservation",

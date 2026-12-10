@@ -29,7 +29,7 @@
   "corePremise": "Skipping sleep prevents sleep spindles from transferring short-term hippocampus memories into long-term storage.",
   "hook": "Exam wali raat poori raat jagna sabse badi bewakoofi hai.",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 25919,
   "source": "Journal of Neuroscience sleep spindle research",

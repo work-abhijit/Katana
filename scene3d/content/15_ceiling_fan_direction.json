@@ -28,7 +28,7 @@
   "corePremise": "Counter-clockwise rotation pushes cool air straight down in summer, while clockwise rotation pulls air up to circulate warmth in winter.",
   "hook": "Ghar ka ceiling fan hamesha ulta kyun ghoomta hai?",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 708052,
   "source": "ASHRAE Standard 55 Thermal Environmental Conditions for Human Occupancy",

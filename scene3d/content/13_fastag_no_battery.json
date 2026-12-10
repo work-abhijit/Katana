@@ -29,7 +29,7 @@
   "corePremise": "FASTag uses passive RFID technology, harvesting radio energy from the toll scanner to power its chip and transmit your vehicle ID.",
   "hook": "Bina battery ke toll par balance kaise kat jata hai?",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 925225,
   "source": "National Highways Authority of India RFID specifications",

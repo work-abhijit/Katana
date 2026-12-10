@@ -29,7 +29,7 @@
   "corePremise": "Overhead catenary wires zig-zag intentionally so the train's pantograph wears down evenly instead of cutting a deep groove in one spot.",
   "hook": "Train ke upar ye wire seedhi kyun nahi hoti?",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 28772,
   "source": "Indian Railways Engineering Manual",

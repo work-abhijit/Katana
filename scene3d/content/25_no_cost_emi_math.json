@@ -29,7 +29,7 @@
   "corePremise": "Even when the merchant discounts the interest upfront, banks still charge 18% GST on the interest component plus processing fees.",
   "hook": "No-cost EMI suna? Socho, extra paise kahaan jaata!",
   "voice": "hi-IN-SwaraNeural",
-  "rate": "+14%",
+  "rate": "+5%",
   "pitch": "+0Hz",
   "seed": 619123,
   "source": "Reserve Bank of India circular on EMI GST applicability (RBI, 2022)",

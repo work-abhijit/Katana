@@ -28,7 +28,7 @@
   "corePremise": "Border towns straddling two states have different state VAT rates, causing drivers to cross a single street for cheaper petrol.",
   "hook": "Ek road ke do taraf petrol ke price alag kyu hai?",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 657383,
   "source": "Ministry of Petroleum and Natural Gas, Indian Government VAT data",

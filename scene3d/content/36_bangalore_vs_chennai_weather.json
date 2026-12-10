@@ -30,7 +30,7 @@
   "corePremise": "Bangalore sits at ~900 meters above sea level on the Deccan Plateau, dropping its temperature significantly compared to sea-level Chennai.",
   "hook": "Chennai aur Bangalore same latitude par hain par climate alag.",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+14%",
+  "rate": "+2%",
   "pitch": "+0Hz",
   "seed": 283406,
   "source": "India Meteorological Department (IMD) Climate Records",
