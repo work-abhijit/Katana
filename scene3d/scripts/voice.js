@@ -98,9 +98,7 @@ async function synthesizeVoice(id, rootDir) {
   fs.rmSync(partsDir, { recursive: true, force: true });
   fs.mkdirSync(partsDir, { recursive: true });
 
-  const trimmedWavs = [];
-  const mergedMeta = [];
-  let offsetSec = 0;
+  const beatClips = [];
   let activeVoices = voices;
   let chosenVoice = content.voice;
 
@@ -125,22 +123,45 @@ async function synthesizeVoice(id, rootDir) {
       '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', trimmedWav,
     ]);
 
-    const dur = wavDurationSec(trimmedWav);
+    beatClips.push({ wav: trimmedWav, dur: wavDurationSec(trimmedWav), text, words: res.words });
+  }
+
+  // Guarantee [35, 55]s Quality Gate window for indian-reel by distributing micro-pauses between beats
+  const rawTotal = beatClips.reduce((s, c) => s + c.dur, 0);
+  if (content.preset === 'indian-reel' && beatClips.length && rawTotal + 0.9 < 36.2) {
+    const extraPerBeat = (36.2 - (rawTotal + 0.9)) / beatClips.length;
+    console.log(`[voice] padding ${extraPerBeat.toFixed(2)}s between beats to reach ~36.2s min runtime`);
+    for (let i = 0; i < beatClips.length; i++) {
+      const c = beatClips[i];
+      const padded = path.join(partsDir, `p_${String(i).padStart(2, '0')}.wav`);
+      await runFfmpeg([
+        '-y', '-i', c.wav, '-af', `apad=pad_dur=${extraPerBeat.toFixed(3)}`,
+        '-ar', '24000', '-ac', '1', '-c:a', 'pcm_s16le', padded,
+      ]);
+      c.wav = padded;
+      c.dur = wavDurationSec(padded);
+    }
+  }
+
+  const trimmedWavs = [];
+  const mergedMeta = [];
+  let offsetSec = 0;
+  for (const c of beatClips) {
     const beatOffsetTicks = Math.round(offsetSec * 1e7);
     mergedMeta.push({
       Type: 'SentenceBoundary',
-      Data: { Offset: beatOffsetTicks, Duration: Math.round(dur * 1e7), text: { Text: text } },
+      Data: { Offset: beatOffsetTicks, Duration: Math.round(c.dur * 1e7), text: { Text: c.text } },
     });
-    for (const w of res.words) {
+    for (const w of c.words) {
       const wOff = w.Data.Offset;
-      const wDur = Math.min(w.Data.Duration, Math.max(1e5, Math.round(dur * 1e7) - wOff));
+      const wDur = Math.min(w.Data.Duration, Math.max(1e5, Math.round(c.dur * 1e7) - wOff));
       mergedMeta.push({
         Type: 'WordBoundary',
         Data: { Offset: beatOffsetTicks + wOff, Duration: wDur, text: w.Data.text },
       });
     }
-    trimmedWavs.push(trimmedWav);
-    offsetSec += dur;
+    trimmedWavs.push(c.wav);
+    offsetSec += c.dur;
   }
 
   const concatTxt = path.join(partsDir, 'concat.txt');

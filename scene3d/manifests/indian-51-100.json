@@ -1,0 +1,452 @@
+[
+  {
+    "id": "51",
+    "category": "Everyday Indian Tech",
+    "title": "The 5-Digit Secret Code Painted on Every Indian Train Coach",
+    "core_premise": "The first two digits on an Indian Railways coach tell you its exact manufacturing year, while the last three reveal AC, Sleeper, or General class.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/51_railway_coach_numbers.mp4"
+  },
+  {
+    "id": "52",
+    "category": "Everyday Indian Tech",
+    "title": "The Hidden Expiry Code Stamped Inside Your Kitchen LPG Cylinder",
+    "core_premise": "Letters A, B, C, D plus two digits on LPG cylinder stays reveal the exact quarter and year the cylinder is due for safety pressure testing.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/52_lpg_cylinder_expiry_code.mp4"
+  },
+  {
+    "id": "53",
+    "category": "Everyday Indian Tech",
+    "title": "What the Raised Angled Lines on a Rs 500 Note Were Actually Built For",
+    "core_premise": "Those tactile bleed lines along the left and right edges of Indian currency notes vary in count by denomination so visually impaired users can identify notes by touch.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/53_currency_note_angled_lines.mp4"
+  },
+  {
+    "id": "54",
+    "category": "Everyday Indian Tech",
+    "title": "Why Runway Numbers at Indian Airports Quietly Change Every Few Decades",
+    "core_premise": "Runway numbers match magnetic compass headings divided by 10, so Earth's drifting magnetic North pole forces airports to repaint runway numbers.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/54_airport_runway_numbers.mp4"
+  },
+  {
+    "id": "55",
+    "category": "Everyday Indian Tech",
+    "title": "Why Parle-G and Marie Biscuits Have Tiny Precision Holes",
+    "core_premise": "Called docker holes, those perforations let trapped steam escape evenly during high-speed oven baking so biscuits stay crisp instead of puffing and cracking.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/55_biscuit_holes_dockers.mp4"
+  },
+  {
+    "id": "56",
+    "category": "Everyday Indian Tech",
+    "title": "Why Cinema Projectors Flash Every Movie Frame Twice at 48 Hz",
+    "core_premise": "Traditional film is shot at 24 fps, so theater shutters flash each frame twice or thrice to pass human flicker fusion threshold without speeding up the movie.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/56_cinema_24fps_flicker.mp4"
+  },
+  {
+    "id": "57",
+    "category": "Everyday Indian Tech",
+    "title": "How Automated Traffic Lights Sense Waiting Cars Without Cameras",
+    "core_premise": "Inductive copper wire loops buried in shallow asphalt cuts detect the metal chassis of waiting vehicles via magnetic inductance shifts to trigger green signals.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/57_traffic_inductive_loops.mp4"
+  },
+  {
+    "id": "58",
+    "category": "Everyday Indian Tech",
+    "title": "Why Every ATM Keypress Plays the Exact Same Monotone Beep",
+    "core_premise": "ATMs use a single constant-frequency beep tone on every button so criminals listening nearby cannot acoustic-decode your 4-digit PIN from differing pitches.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/58_atm_monotone_beep_security.mp4"
+  },
+  {
+    "id": "59",
+    "category": "Everyday Indian Tech",
+    "title": "What That Tiny Pin-Sized Hole in Every Airplane Window Actually Prevents",
+    "core_premise": "The bleed hole in the middle acrylic pane equalizes cabin pressure onto the stronger outer pane while preventing fogging at 35,000 feet.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/59_flight_window_pinhole.mp4"
+  },
+  {
+    "id": "60",
+    "category": "Everyday Indian Tech",
+    "title": "How a Petrol Pump Nozzle Shuts Off Automatically Without Any Sensor Chip",
+    "core_premise": "A mechanical Venturi vacuum tube inside the nozzle tip stops suction the moment rising fuel submerges it, snapping the trigger latch shut instantly.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/60_fuel_pump_auto_cutoff.mp4"
+  },
+  {
+    "id": "61",
+    "category": "Indianized Dark Psychology",
+    "title": "Why Self-Cooked Maggi Tastes Better Than Takeout (The IKEA Effect)",
+    "core_premise": "When you put minor effort into building or cooking something yourself, cognitive bias disproportionately boosts how much value and flavor your brain assigns to it.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/61_ikea_effect_diy.mp4"
+  },
+  {
+    "id": "62",
+    "category": "Indianized Dark Psychology",
+    "title": "Why You Spot the Same Car Everywhere Right After Thinking About Buying It",
+    "core_premise": "The Baader-Meinhof frequency illusion primes selective attention so cars that were always on the road suddenly leap out to your conscious mind.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/62_baader_meinhof_cars.mp4"
+  },
+  {
+    "id": "63",
+    "category": "Indianized Dark Psychology",
+    "title": "How Supermarket Free Samples Wire Your Brain to Buy",
+    "core_premise": "Accepting even a bite-sized sample triggers the reciprocity bias—an unconscious social obligation to return the favor by adding the full pack to your cart.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/63_free_sample_reciprocity.mp4"
+  },
+  {
+    "id": "64",
+    "category": "Indianized Dark Psychology",
+    "title": "Why Premium Indian Cafes Print 499 Instead of Rs 499 on Menus",
+    "core_premise": "Dropping the currency symbol reduces payment pain signals in the brain's insula, encouraging customers to order higher-margin dishes.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/64_menu_no_rupee_sign.mp4"
+  },
+  {
+    "id": "65",
+    "category": "Indianized Dark Psychology",
+    "title": "Why App Notification Badges Are Bright Red Instead of Calming Blue",
+    "core_premise": "Red triggers high-arousal urgency circuits in human visual processing, driving compulsive taps even when notifications are meaningless.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/65_notification_red_badge.mp4"
+  },
+  {
+    "id": "66",
+    "category": "Indianized Dark Psychology",
+    "title": "Why One Catchy Song Loops in Your Head for Hours (And How to Stop It)",
+    "core_premise": "Earworms happen when your auditory cortex replays an incomplete musical loop; chewing gum or finishing the song breaks the working-memory loop.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/66_earworm_unfinished_song.mp4"
+  },
+  {
+    "id": "67",
+    "category": "Indianized Dark Psychology",
+    "title": "Why Being Surrounded by 100 Strangers Reduces Your Odds of Getting Help",
+    "core_premise": "The Bystander Effect splits perceived responsibility across the crowd so every observer assumes someone else will step forward first.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/67_bystander_effect_crowd.mp4"
+  },
+  {
+    "id": "68",
+    "category": "Indianized Dark Psychology",
+    "title": "How Seeing a Fake Forward 3 Times Tricks Your Brain Into Believing It",
+    "core_premise": "The Illusory Truth Effect causes brains to mistake processing familiarity from repetition for factual accuracy—even when a claim lacks proof.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/68_illusory_truth_forwards.mp4"
+  },
+  {
+    "id": "69",
+    "category": "Indianized Dark Psychology",
+    "title": "Why 40 Minutes on Streaming Apps Leaves You Picking Nothing",
+    "core_premise": "Choice overload exhausts working memory and amplifies anticipated regret, causing viewers to abandon picking altogether or rewatch old comfort shows.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/69_paradox_of_choice_ott.mp4"
+  },
+  {
+    "id": "70",
+    "category": "Indianized Dark Psychology",
+    "title": "Why Your Brain Glitches Reading RED Written in Green Ink",
+    "core_premise": "The Stroop Effect exposes automatic reading speed clashing against deliberate color naming, creating measurable millisecond neural bottlenecks.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/70_stroop_red_green_confusion.mp4"
+  },
+  {
+    "id": "71",
+    "category": "Forgotten Indian History",
+    "title": "How Ancient Artisans Carved Ellora's Massive Kailasa Temple From the Roof Down",
+    "core_premise": "Rock-cut engineers excavated over 200,000 tons of volcanic basalt from the cliff top downward without mortar—one mistake could never be patched.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/71_kailasa_temple_top_down.mp4"
+  },
+  {
+    "id": "72",
+    "category": "Forgotten Indian History",
+    "title": "How Ancient South Indian Wootz Steel Created the Unbreakable Damascus Blade",
+    "core_premise": "Crucible smelting in Tamil Nadu and Telangana trapped carbon nanotubes inside high-carbon steel cakes exported worldwide for legendary blades.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/72_wootz_steel_damascus.mp4"
+  },
+  {
+    "id": "73",
+    "category": "Forgotten Indian History",
+    "title": "Why Ancient Gujarat Built Seven-Story Underground Palaces Just for Water",
+    "core_premise": "Stepwells like Rani Ki Vav inverted temple architecture deep into arid earth to harvest monsoon water, cool surrounding stone, and host travelers.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/73_stepwell_rani_ki_vav.mp4"
+  },
+  {
+    "id": "74",
+    "category": "Forgotten Indian History",
+    "title": "How Indus Valley Cities Built Covered Sewer Drains 4,000 Years Ago",
+    "core_premise": "Dholavira and Mohenjo-daro homes connected baked-brick bathing rooms directly into sloped municipal underground brick channels with inspection sumps.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/74_indus_valley_sewer_drains.mp4"
+  },
+  {
+    "id": "75",
+    "category": "Forgotten Indian History",
+    "title": "How Ancient Indian Surgeon Sushruta Performed Nose Reconstruction 2,600 Years Ago",
+    "core_premise": "Described in the Sushruta Samhita, the pedicled forehead-flap rhinoplasty technique survived centuries and inspired modern plastic surgery.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/75_sushruta_nose_surgery.mp4"
+  },
+  {
+    "id": "76",
+    "category": "Forgotten Indian History",
+    "title": "How Chola Engineers Built a 1,900-Year-Old Stone Dam That Still Works Today",
+    "core_premise": "Karikala Chola's Kallanai Grand Anicut locked unmortared rough stones into shifting river silt to split and control the Kaveri delta.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/76_chola_kallanai_dam.mp4"
+  },
+  {
+    "id": "77",
+    "category": "Forgotten Indian History",
+    "title": "How Assam's Ahom Kingdom Defeated Mughal Invasions 17 Times",
+    "core_premise": "Led by Lachit Borphukan, Ahom forces turned Brahmaputra river narrows and bamboo mud embankments into fatal choke points against cavalry.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/77_ahom_river_victory.mp4"
+  },
+  {
+    "id": "78",
+    "category": "Forgotten Indian History",
+    "title": "How Konark Sun Temple Held Massive Sandstone Blocks Without Cement",
+    "core_premise": "Kalinga builders locked carved stone blocks together with massive forged iron dowels and counterbalanced counterweight slabs.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/78_konark_iron_dowels.mp4"
+  },
+  {
+    "id": "79",
+    "category": "Forgotten Indian History",
+    "title": "Why Shravanabelagola's 57-Foot Granite Statue Never Cracked Over a Millennium",
+    "core_premise": "Carved in situ from a single monolithic granite peak in Karnataka, the Bahubali statue survived earthquakes and monsoons intact since 981 CE.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/79_shravanabelagola_monolith.mp4"
+  },
+  {
+    "id": "80",
+    "category": "Forgotten Indian History",
+    "title": "How Maratha Ganimi Kava Guerrilla Tactics Crushed Supply Lines in the Sahyadris",
+    "core_premise": "Chhatrapati Shivaji Maharaj used agile mountain forts, rapid night marches, and scorched-supply ambushes to neutralize armies far larger than his own.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/80_maratha_ganimi_kava.mp4"
+  },
+  {
+    "id": "81",
+    "category": "Indian Money & Psychology",
+    "title": "Why Ink Cartridges Cost More Per Litre Than Luxury Perfume",
+    "core_premise": "The razor-and-blades model sells printers at near cost so brands can lock buyers into high-margin proprietary ink refills for years.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/81_razor_blade_pricing.mp4"
+  },
+  {
+    "id": "82",
+    "category": "Indian Money & Psychology",
+    "title": "The Pre-Sale MRP Illusion Before Giant Online Festival Discounts",
+    "core_premise": "Brands frequently elevate reference prices or introduce exclusive high-MRP SKUs weeks before mega sales to showcase dramatic 60% off slashes.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/82_festival_sale_mrp_trick.mp4"
+  },
+  {
+    "id": "83",
+    "category": "Indian Money & Psychology",
+    "title": "Why Bread, Milk, and Eggs Sit at the Back of Every Indian Supermarket",
+    "core_premise": "Placing daily staples farthest from the entrance forces shoppers down high-margin snack and impulse aisles twice per trip.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/83_supermarket_back_corner.mp4"
+  },
+  {
+    "id": "84",
+    "category": "Indian Money & Psychology",
+    "title": "Why Having Zero Loans Can Hurt Your Home Loan Interest Rate",
+    "core_premise": "Being credit-invisible leaves banks with no repayment history score, whereas disciplined small-limit card usage builds top-tier CIBIL pricing power.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/84_credit_score_zero_trap.mp4"
+  },
+  {
+    "id": "85",
+    "category": "Indian Money & Psychology",
+    "title": "The 3-Cup Pricing Trick That Makes Medium Coffee Look Smart",
+    "core_premise": "Setting Small just Rs 30 below Medium but Large slightly higher makes Medium deliver the highest profit volume through Goldilocks compromise framing.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/85_coffee_cup_compromise.mp4"
+  },
+  {
+    "id": "86",
+    "category": "Indian Money & Psychology",
+    "title": "Why Checking the Same Flight Ticket Price Twice Makes It Jump",
+    "core_premise": "Airline fare buckets dynamically lock inventory as seats fill or temporary holds clear—rather than simply punishing individual browser cookies.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/86_airline_fare_buckets.mp4"
+  },
+  {
+    "id": "87",
+    "category": "Indian Money & Psychology",
+    "title": "How 'Only 2 Left' Scarcity Timers Hijack Rational Shopping",
+    "core_premise": "Artificial countdown clocks and low-stock warnings trigger loss aversion, pushing shoppers to check out before comparing real alternatives.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/87_scarcity_timer_bias.mp4"
+  },
+  {
+    "id": "88",
+    "category": "Indian Money & Psychology",
+    "title": "Why Indian Weddings Choose 22K Hallmarked Gold Instead of 24K Pure",
+    "core_premise": "Pure 24K gold is too soft to hold gemstones and clasps securely, so mixing ~8.3% copper/silver creates durable 22K wearable ornaments.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/88_wedding_gold_22k_alloy.mp4"
+  },
+  {
+    "id": "89",
+    "category": "Indian Money & Psychology",
+    "title": "Why Signing Up Takes 1 Tap While Cancelling Takes 6 Hidden Screens",
+    "core_premise": "Roach-motel dark patterns introduce friction, guilt copy, and buried buttons on cancellation paths to retain accidental auto-renewals.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/89_subscription_dark_patterns.mp4"
+  },
+  {
+    "id": "90",
+    "category": "Indian Money & Psychology",
+    "title": "What Printing a Single Rs 500 Note Actually Costs vs Its Face Value",
+    "core_premise": "RBI data reveals printing each cotton-linen Rs 500 banknote with advanced security threads and intaglio ink costs only around Rs 2.2 to Rs 2.6.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/90_rupee_printing_cost.mp4"
+  },
+  {
+    "id": "91",
+    "category": "Weird Indian Geography",
+    "title": "Why Parked Cars Appear to Roll Uphill on Ladakh's Magnetic Hill",
+    "core_premise": "The surrounding obstructed horizon tricks human balance perception so a slight downward slope looks steep uphill.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/91_magnetic_hill_ladakh_illusion.mp4"
+  },
+  {
+    "id": "92",
+    "category": "Weird Indian Geography",
+    "title": "Loktak Lake: The Only Floating National Park on Earth in Manipur",
+    "core_premise": "Thick mats of living organic soil and grass called phumdis float naturally across Loktak Lake, supporting an entire national park ecosystem.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/92_loktak_floating_park.mp4"
+  },
+  {
+    "id": "93",
+    "category": "Weird Indian Geography",
+    "title": "How Meghalaya Villagers Grow Living Bridges That Get Stronger Each Monsoon",
+    "core_premise": "Khasi builders weave aerial roots of Ficus elastica trees over bamboo guides across streams until living timber bridges support full crossings for centuries.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/93_living_root_bridges.mp4"
+  },
+  {
+    "id": "94",
+    "category": "Weird Indian Geography",
+    "title": "Why Mawsynram Gets Over 11,000 mm of Rain Every Year",
+    "core_premise": "Funnel-shaped Khasi hills trap warm moisture blowing straight up from the Bay of Bengal, forcing sudden intense orographic cloudbursts.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/94_mawsynram_rain_funnel.mp4"
+  },
+  {
+    "id": "95",
+    "category": "Weird Indian Geography",
+    "title": "Why Dhanushkodi Was Wiped Out Overnight in 1964 and Left a Ghost Town",
+    "core_premise": "A massive December 1964 cyclone submerged the Pamban-Dhanushkodi railway line and destroyed the port town in hours, leaving surreal ruins on a narrow sand spit.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/95_dhanushkodi_ghost_town.mp4"
+  },
+  {
+    "id": "96",
+    "category": "Weird Indian Geography",
+    "title": "Why White Makrana Marble Turned the Taj Mahal Self-Sealing Against Water",
+    "core_premise": "Virtually non-porous Rajasthan Makrana marble combined with lime-jaggery-urad-dal mortar keeps Mughal masonry dry across centuries of humidity.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/96_makrana_marble_science.mp4"
+  },
+  {
+    "id": "97",
+    "category": "Weird Indian Geography",
+    "title": "Why Ancient Ocean Fossils Sit 14,000 Feet Up in Spiti Valley",
+    "core_premise": "Before India collided with Eurasia 50 million years ago, Spiti was the floor of the ancient Tethys Sea, pushing marine ammonites skyward.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/97_spiti_ocean_fossils.mp4"
+  },
+  {
+    "id": "98",
+    "category": "Weird Indian Geography",
+    "title": "How Odisha's Chilika Lagoon Sustains Rare Brackish Irrawaddy Dolphins",
+    "core_premise": "Separating coastal sea from 52 freshwater rivers by a narrow sandbar creates Asia's largest brackish lagoon teeming with unique wildlife.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/98_chilika_lagoon_ecosystem.mp4"
+  },
+  {
+    "id": "99",
+    "category": "Weird Indian Geography",
+    "title": "Why Gujarat's Rann of Kutch Switches From Sea to Glowing White Salt Mirror",
+    "core_premise": "Shallow monsoon tides flood the flat mud marsh every summer and evaporate completely by winter, leaving crisp blinding salt polygons.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/99_rann_kutch_salt_desert.mp4"
+  },
+  {
+    "id": "100",
+    "category": "Weird Indian Geography",
+    "title": "Why Western Ghats Pour Rain on Mahabaleshwar While Leaving Pune's East Dry",
+    "core_premise": "Steep Sahyadri ridges force southwest monsoon winds upward to dump rain on coastal slopes before descending dry across the rainshadow plateau.",
+    "status": "PENDING",
+    "retries": 0,
+    "file_path": "videos/100_western_ghats_rainshadow.mp4"
+  }
+]

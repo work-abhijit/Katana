@@ -39,11 +39,11 @@ const VOICES_BY_LANG = {
 };
 
 const MOTIFS_BY_THEME = {
-  history: ['mummy', 'pepper', 'potato', 'crown_sword', 'protest_crowd', 'boat_ocean', 'observatory', 'diamond', 'map_pin', 'coin_note', 'gold_bars', 'hourglass', 'brass_loupe', 'cutaway_slab', 'balance_scale', 'shield_lock', 'stone_arch', 'globe_arcs'],
-  tech: ['upi_qr', 'plug_pin', 'fastag_car', 'train_wire', 'ceiling_fan', 'aadhaar_math', 'battery_signal', 'coin_note', 'shield_lock', 'hourglass', 'balance_scale', 'cutaway_slab', 'brass_loupe', 'globe_arcs'],
-  money: ['price_tag', 'coin_note', 'gold_bars', 'balance_scale', 'shield_lock', 'hourglass', 'brass_loupe', 'cutaway_slab', 'brain_spotlight', 'globe_arcs'],
-  geography: ['map_pin', 'boat_ocean', 'train_wire', 'fastag_car', 'hourglass', 'balance_scale', 'observatory', 'brass_loupe', 'globe_arcs', 'stone_arch'],
-  psychology: ['brain_spotlight', 'stone_arch', 'hourglass', 'balance_scale', 'price_tag', 'battery_signal', 'brass_loupe', 'cutaway_slab', 'shield_lock', 'globe_arcs'],
+  history: ['mummy', 'pepper', 'potato', 'crown_sword', 'temple_monolith', 'dam_water', 'boat_ocean', 'observatory', 'diamond', 'map_pin', 'coin_note', 'gold_bars', 'hourglass', 'brass_loupe', 'cutaway_slab', 'balance_scale', 'shield_lock', 'stone_arch', 'globe_arcs'],
+  tech: ['upi_qr', 'plug_pin', 'fastag_car', 'train_wire', 'ceiling_fan', 'aadhaar_math', 'battery_signal', 'lpg_cylinder', 'biscuit_holes', 'airplane_window', 'fuel_nozzle', 'coin_note', 'shield_lock', 'hourglass', 'balance_scale', 'cutaway_slab', 'brass_loupe', 'globe_arcs'],
+  money: ['price_tag', 'coin_note', 'gold_bars', 'coffee_cups', 'balance_scale', 'shield_lock', 'hourglass', 'brass_loupe', 'cutaway_slab', 'brain_spotlight', 'globe_arcs'],
+  geography: ['map_pin', 'boat_ocean', 'train_wire', 'fastag_car', 'fossil_ammonite', 'dam_water', 'temple_monolith', 'hourglass', 'balance_scale', 'observatory', 'brass_loupe', 'globe_arcs', 'stone_arch'],
+  psychology: ['brain_spotlight', 'stone_arch', 'coffee_cups', 'hourglass', 'balance_scale', 'price_tag', 'battery_signal', 'brass_loupe', 'cutaway_slab', 'shield_lock', 'globe_arcs'],
 };
 const MOTIFS = [...new Set(Object.values(MOTIFS_BY_THEME).flat())];
 const CAM_MOVES = ['push_in', 'whip_zoom', 'dutch_left', 'dutch_right', 'pan_left', 'pan_right'];

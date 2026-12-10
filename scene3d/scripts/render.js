@@ -321,7 +321,7 @@ async function encodeVideo(id, content, outDir, duration, total, opts = {}) {
     ...audioArgs,
     '-filter_complex',
     `[1:a]aresample=44100,highpass=f=80,acompressor=threshold=-18dB:ratio=3:attack=5:release=60,treble=g=2.5:f=9000,volume=1.50,asplit=2[vo][vosc];${bedFilter};[bedraw][vosc]sidechaincompress=threshold=0.022:ratio=5:attack=12:release=240[bedduck];[vo][bedduck]amix=inputs=2:duration=first:dropout_transition=1,loudnorm=I=-14:TP=-1.0:LRA=11[a]`,
-    '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '22',
+    '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '24',
     '-c:a', 'aac', '-b:a', '192k', '-t', d, '-movflags', '+faststart', video,
   ]);
   fs.writeFileSync(path.join(outDir, `${id}.txt`),

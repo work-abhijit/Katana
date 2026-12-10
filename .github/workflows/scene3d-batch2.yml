@@ -1,0 +1,229 @@
+name: Katana Parallel Batch (51-100)
+
+on:
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "story or fact"
+        type: choice
+        default: story
+        options: [story, fact]
+      preset:
+        description: "indian-reel or default"
+        type: choice
+        default: indian-reel
+        options: [indian-reel, default]
+      lang:
+        description: "Voice & script language"
+        type: choice
+        default: hinglish
+        options: [hinglish, hi, en]
+      manifest:
+        description: "Manifest JSON path inside scene3d/"
+        type: string
+        default: "manifests/indian-51-100.json"
+      range:
+        description: "1-based range or comma IDs (e.g. 1-10, 11-20, 41-50; max 10 per run)"
+        type: string
+        default: "1-10"
+      chunks:
+        description: "Parallel render chunks per video (2 = fast low overhead)"
+        type: number
+        default: 2
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      ids: ${{ steps.pick.outputs.ids }}
+      slots: ${{ steps.chunks.outputs.slots }}
+      chunks: ${{ steps.chunks.outputs.chunks }}
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plan chunks
+        id: chunks
+        run: |
+          n="${{ inputs.chunks }}"; [ -z "$n" ] && n=2
+          [ "$n" -lt 1 ] && n=1; [ "$n" -gt 10 ] && n=10
+          echo "chunks=$n" >> "$GITHUB_OUTPUT"
+          echo "slots=$(seq 0 $((n-1)) | jq -cs .)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - name: Scripts & voiceovers
+        id: pick
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IN_MANIFEST: ${{ inputs.manifest }}
+          IN_RANGE: ${{ inputs.range }}
+          IN_PRESET: ${{ inputs.preset }}
+          IN_LANG: ${{ inputs.lang }}
+        run: |
+          mapfile -t items < <(node -e '
+            const fs = require("fs"), path = require("path");
+            const m = JSON.parse(fs.readFileSync(process.env.IN_MANIFEST, "utf8"));
+            const r = (process.env.IN_RANGE || "1-10").trim();
+            let indices = [];
+            if (r.includes(",")) {
+              indices = r.split(",").map((x) => Number(x.trim())).filter((n) => n >= 1 && n <= m.length);
+            } else {
+              const [a, b] = r.includes("-") ? r.split("-").map(Number) : [Number(r), Number(r)];
+              const start = Math.max(1, a || 1), end = Math.min(m.length, b || start);
+              for (let k = start; k <= end; k++) indices.push(k);
+            }
+            if (indices.length > 10) throw new Error("Max 10 videos per GitHub Actions run");
+            for (const k of indices) {
+              const it = m[k - 1];
+              const id = it.file_path ? path.basename(it.file_path, ".mp4") : String(it.id || k).padStart(2, "0");
+              console.log(JSON.stringify({ id, title: it.title, premise: it.core_premise, category: it.category }));
+            }
+          ')
+          ids=()
+          for row in "${items[@]}"; do
+            id=$(echo "$row" | jq -r .id)
+            if [ ! -f "content/$id.json" ]; then
+              title=$(echo "$row" | jq -r .title)
+              premise=$(echo "$row" | jq -r .premise)
+              cat=$(echo "$row" | jq -r .category)
+              GITHUB_OUTPUT= node scripts/plan.js --preset "${IN_PRESET:-indian-reel}" --lang "${IN_LANG:-hinglish}" --niche "$cat" --topic "$title. Core premise: $premise" --id "$id" || continue
+            fi
+            ids+=("$id")
+          done
+          ok=()
+          for id in "${ids[@]}"; do
+            if node scripts/voice.js --content "$id"; then ok+=("$id"); else echo "::warning::voiceover failed, skipping $id"; fi
+          done
+          [ ${#ok[@]} -gt 0 ] || { echo "No video could be planned"; exit 1; }
+          echo "ids=$(printf '%s\n' "${ok[@]}" | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-input
+          path: |
+            scene3d/content/*.json
+            scene3d/output/*/vo/**
+          retention-days: 1
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+        chunk: ${{ fromJSON(needs.plan.outputs.slots) }}
+    env:
+      CONTENT: ${{ matrix.id }}
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: scene3d-input
+          path: scene3d
+      - name: Test frames
+        if: matrix.chunk == 0
+        run: node scripts/render.js --content "$CONTENT" --test
+      - name: Render frame chunk ${{ matrix.chunk }}
+        run: node scripts/render.js --content "$CONTENT" --chunk ${{ matrix.chunk }} --chunks ${{ needs.plan.outputs.chunks }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-frames-${{ matrix.id }}--${{ matrix.chunk }}
+          path: scene3d/output/${{ matrix.id }}/frames
+          retention-days: 1
+
+  encode:
+    needs: [plan, render]
+    if: ${{ always() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      CONTENT: ${{ matrix.id }}
+    defaults:
+      run:
+        working-directory: scene3d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scene3d/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: scene3d-input
+          path: scene3d
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: scene3d-frames-${{ matrix.id }}--*
+          path: scene3d/output/${{ matrix.id }}/frames
+          merge-multiple: true
+      - name: Stitch frames + voice into MP4
+        run: node scripts/render.js --content "$CONTENT" --encode
+      - name: Quality Gate & Metadata
+        run: |
+          node scripts/render.js --content "$CONTENT" --verify --min-dur 35 --max-dur 55
+          node -e '
+            const fs = require("fs");
+            const { formatMetadataTxt } = require("./scripts/batch");
+            const id = process.env.CONTENT;
+            const c = JSON.parse(fs.readFileSync(`content/${id}.json`, "utf8"));
+            fs.writeFileSync(`output/${id}/${id}_metadata.txt`, formatMetadataTxt(c), "utf8");
+          '
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene3d-video-${{ matrix.id }}
+          path: |
+            scene3d/output/${{ matrix.id }}/${{ matrix.id }}.mp4
+            scene3d/output/${{ matrix.id }}/${{ matrix.id }}.txt
+            scene3d/output/${{ matrix.id }}/${{ matrix.id }}_metadata.txt
+            scene3d/content/${{ matrix.id }}.json
+          if-no-files-found: error
+          retention-days: 7
+
+  bundle:
+    needs: encode
+    if: ${{ always() && needs.encode.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download every video from this run
+        uses: actions/download-artifact@v4
+        with:
+          pattern: scene3d-video-*
+          path: bundle
+          merge-multiple: true
+      - name: Create 1.zip
+        run: |
+          [ -d bundle ] && [ -n "$(ls -A bundle)" ] || { echo "No videos were produced"; exit 1; }
+          (cd bundle && zip -qr ../1.zip .)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bundle-1
+          path: 1.zip
+          if-no-files-found: error
+          retention-days: 7

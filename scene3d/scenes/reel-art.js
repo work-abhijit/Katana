@@ -207,12 +207,12 @@ export function makePbrMaterial(kind, opts = {}) {
 
 // Semantic mapping so every beat lands on a matching physical 3D stage (never one repeating radar)
 export function stageForBeat(motif, beatIndex, themeKey) {
-  if (['boat_ocean'].includes(motif)) return 'ocean_horizon';
+  if (['boat_ocean', 'dam_water'].includes(motif)) return 'ocean_horizon';
   if (['map_pin', 'observatory'].includes(motif)) return 'map_desk';
-  if (['brass_loupe', 'cutaway_slab', 'aadhaar_math', 'brain_spotlight'].includes(motif)) return 'archival_lab';
-  if (['train_wire', 'plug_pin', 'fastag_car', 'battery_signal'].includes(motif)) return 'engineering_slate';
+  if (['brass_loupe', 'cutaway_slab', 'aadhaar_math', 'brain_spotlight', 'fossil_ammonite'].includes(motif)) return 'archival_lab';
+  if (['train_wire', 'plug_pin', 'fastag_car', 'battery_signal', 'lpg_cylinder', 'airplane_window', 'fuel_nozzle'].includes(motif)) return 'engineering_slate';
   if (['gold_bars', 'coin_note', 'balance_scale', 'shield_lock', 'crown_sword'].includes(motif)) return 'vault_plinth';
-  if (['pepper', 'potato', 'price_tag'].includes(motif)) return 'bazaar_crate';
+  if (['pepper', 'potato', 'price_tag', 'biscuit_holes', 'coffee_cups'].includes(motif)) return 'bazaar_crate';
   if (['globe_arcs'].includes(motif)) return 'cosmos_glass';
   const cycle = themeKey === 'tech' ? ['engineering_slate', 'archival_lab', 'vault_plinth', 'cosmos_glass']
     : themeKey === 'geography' ? ['map_desk', 'ocean_horizon', 'bazaar_crate', 'cosmos_glass']

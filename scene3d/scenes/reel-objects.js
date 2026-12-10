@@ -474,6 +474,82 @@ export function buildHeroArtifact(motif, theme) {
       coil.rotation.z = t * 0.5;
       node.rotation.y = -t * 1.1;
     };
+  } else if (motif === 'lpg_cylinder') {
+    const redSteel = new THREE.MeshStandardMaterial({ color: 0x991b1b, metalness: 0.55, roughness: 0.38 });
+    const tank = new THREE.Mesh(new THREE.CylinderGeometry(0.88, 0.88, 1.55, 28), redSteel); tank.position.y = -0.5;
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(0.88, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), redSteel); dome.position.y = 0.27;
+    const collar = new THREE.Mesh(new THREE.CylinderGeometry(0.54, 0.54, 0.65, 20, 1, true), redSteel); collar.material.side = THREE.DoubleSide; collar.position.y = 0.95;
+    const valve = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 0.45, 14), brass); valve.position.y = 0.85;
+    const band = new THREE.Mesh(new THREE.CylinderGeometry(0.895, 0.895, 0.24, 28, 1, true), gold); band.position.y = 0.05;
+    g.add(tank, dome, collar, valve, band);
+    animateFn = (t) => { g.rotation.y = Math.sin(t * 0.45) * 0.42; };
+  } else if (motif === 'biscuit_holes') {
+    const dough = makePbrMaterial('parchment', { color: 0xc88b43, roughness: 0.88 });
+    const biscuit = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.24, 1.35), dough); biscuit.rotation.set(0.55, 0.15, 0);
+    g.add(biscuit);
+    for (let ix = -2; ix <= 2; ix++) {
+      for (let iz = -1; iz <= 1; iz++) {
+        const hole = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.27, 12), obsidian);
+        hole.position.set(ix * 0.36, 0, iz * 0.36);
+        biscuit.add(hole);
+      }
+    }
+    animateFn = (t) => { g.rotation.y = Math.sin(t * 0.48) * 0.32; g.position.y = 0.68 + Math.sin(t * 1.2) * 0.05; };
+  } else if (motif === 'airplane_window') {
+    const bezel = new THREE.Mesh(new THREE.TorusGeometry(0.95, 0.22, 16, 36), makePbrMaterial('obsidian', { color: 0x334155, roughness: 0.35, metalness: 0.4 }));
+    bezel.scale.set(0.82, 1.15, 1);
+    const sky = new THREE.Mesh(new THREE.CircleGeometry(0.88, 32), new THREE.MeshBasicMaterial({ color: 0x0c4a6e }));
+    sky.scale.set(0.82, 1.15, 1); sky.position.z = -0.14;
+    const glass = new THREE.Mesh(new THREE.CircleGeometry(0.88, 32), new THREE.MeshPhysicalMaterial({ color: 0xe0f2fe, transmission: 0.7, roughness: 0.06, ior: 1.49, transparent: true, opacity: 0.45 }));
+    glass.scale.set(0.82, 1.15, 1); glass.position.z = 0.04;
+    const bleedHole = new THREE.Mesh(new THREE.RingGeometry(0.03, 0.085, 20), keyGlow);
+    bleedHole.position.set(0, -0.58, 0.06);
+    g.add(bezel, sky, glass, bleedHole);
+    animateFn = (t) => { g.rotation.y = Math.sin(t * 0.4) * 0.28; };
+  } else if (motif === 'fuel_nozzle') {
+    const steel = makePbrMaterial('obsidian', { color: 0x94a3b8, metalness: 0.92, roughness: 0.22 });
+    const grip = new THREE.Mesh(new THREE.BoxGeometry(0.45, 1.1, 0.35), obsidian); grip.position.set(-0.45, -0.55, 0); grip.rotation.z = -0.25;
+    const valveBody = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.48, 0.38), steel); valveBody.position.set(-0.2, 0.1, 0);
+    const spoutCurve = new THREE.CatmullRomCurve3([new THREE.Vector3(0.2, 0.12, 0), new THREE.Vector3(0.85, 0.22, 0), new THREE.Vector3(1.38, -0.35, 0)]);
+    const spout = new THREE.Mesh(new THREE.TubeGeometry(spoutCurve, 20, 0.11, 14, false), steel);
+    const tipGlow = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.03, 8, 20), keyGlow); tipGlow.position.set(1.38, -0.35, 0); tipGlow.rotation.y = Math.PI / 2;
+    g.add(grip, valveBody, spout, tipGlow);
+    animateFn = (t) => { g.rotation.y = -0.25 + Math.sin(t * 0.45) * 0.28; };
+  } else if (motif === 'fossil_ammonite') {
+    const spiral = [];
+    for (let i = 0; i <= 48; i++) {
+      const a = i * 0.28, rad = 0.08 + i * 0.024;
+      spiral.push(new THREE.Vector3(Math.cos(a) * rad, Math.sin(a) * rad, Math.sin(i * 0.4) * 0.04));
+    }
+    const shell = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(spiral), 60, 0.16, 12, false), makePbrMaterial('stone', { color: 0xa18868 }));
+    const matrix = new THREE.Mesh(new THREE.BoxGeometry(2.3, 1.9, 0.42), stone); matrix.position.z = -0.28;
+    g.add(matrix, shell);
+    animateFn = (t) => { g.rotation.y = Math.sin(t * 0.42) * 0.32; };
+  } else if (motif === 'coffee_cups') {
+    const cupMat = makePbrMaterial('parchment', { color: 0xe7dcc8, roughness: 0.42 });
+    const lidMat = obsidian;
+    [[-0.95, 0.62, 0.72], [0, 0.78, 0.96], [0.95, 0.92, 1.22]].forEach(([x, rTop, h], idx) => {
+      const cup = new THREE.Mesh(new THREE.CylinderGeometry(rTop * 0.55, rTop * 0.38, h, 22), idx === 1 ? gold : cupMat);
+      cup.position.set(x, -1.2 + h / 2, 0);
+      const lid = new THREE.Mesh(new THREE.CylinderGeometry(rTop * 0.58, rTop * 0.58, 0.12, 22), lidMat);
+      lid.position.set(x, -1.2 + h + 0.05, 0);
+      g.add(cup, lid);
+    });
+    animateFn = (t) => { g.rotation.y = Math.sin(t * 0.45) * 0.28; };
+  } else if (motif === 'temple_monolith' || motif === 'dam_water') {
+    const rock = makePbrMaterial('stone', { color: 0x5c4738, roughness: 0.9 });
+    for (let i = 0; i < 4; i++) {
+      const tier = new THREE.Mesh(new THREE.BoxGeometry(2.1 - i * 0.42, 0.48, 1.8 - i * 0.35), rock);
+      tier.position.y = -1.1 + i * 0.5;
+      g.add(tier);
+    }
+    const kalash = new THREE.Mesh(new THREE.SphereGeometry(0.22, 16, 16), gold); kalash.position.y = 0.82;
+    g.add(kalash);
+    if (motif === 'dam_water') {
+      const flow = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.25, 0.95), makePbrMaterial('water'));
+      flow.position.set(0, -1.22, 1.1); g.add(flow);
+    }
+    animateFn = (t) => { g.rotation.y = Math.sin(t * 0.38) * 0.25; };
   } else {
     // Tactile Heavy Vault Lock, Ledger, and Embossed Parchment Seal (`shield_lock`, `price_tag`, default)
     const lockBody = new THREE.Mesh(new THREE.BoxGeometry(1.35, 1.45, 0.55), obsidian); lockBody.position.y = -0.3;
