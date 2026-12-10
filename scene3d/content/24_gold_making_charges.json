@@ -1,130 +1,117 @@
 {
   "id": "24_gold_making_charges",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "The Truth Behind 0% Making Charges at Indian Gold Shops",
-  "youtubeTitle": "The Truth Behind 0% Making Charges Gold!",
-  "instagramCaption": "Gold kharidne se pehle yeh video zaroor dekhna. ⚠️ Comment below if you knew this trick! 👇",
+  "youtubeTitle": "Why 0% Making Charges are a Gold Shop Trick",
+  "instagramCaption": "0% making charge ka asli raaz! 🤔💰 Apni soch share karo!",
   "hashtags": [
-    "#GoldShopping",
-    "#FinancialLiteracy",
-    "#MoneyMatters",
+    "#GoldPricing",
     "#ReelsIndia",
-    "#IndianShorts",
-    "#IndianMoneyPsychology",
+    "#YouTubeShorts",
     "#HindiFacts",
-    "#YouTubeShorts"
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "GoldShopping",
-    "FinancialLiteracy",
-    "MoneyMatters",
-    "ReelsIndia",
-    "IndianShorts",
-    "IndianMoneyPsychology",
-    "HindiFacts",
-    "YouTubeShorts"
+    "youtube",
+    "gold",
+    "pricing",
+    "india"
   ],
-  "topic": "Indian Gold Shopping Psychology",
+  "topic": "Gold Shop Pricing",
   "corePremise": "Jewelers offering 0% making charges often recover margins through higher per-gram gold rates, wastage fees, or stone weight inclusion.",
-  "hook": "Zero making charges ka board dekh kar khush ho gaye?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Zero making charge? Yeh gold shop ka secret deal!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 958373,
-  "source": "Bureau of Indian Standards and Indian consumer jewelry pricing audits",
+  "seed": 114609,
+  "source": "Reserve Bank of India circulars on jewellery pricing and Consumer Forum of India rulings.",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2: \"dukaandar kabhi apna nuksan nahi karta\" is an absolute claim and not accurate.",
-    "Sentence 4: Claim that gold rate is always quoted higher than market rate is not universally true.",
-    "Sentence 6: Suggests wastage charges are always hidden, which can be misleading.",
-    "Sentence 7: States that heavy stone or glass weight is charged at gold rate, which is inaccurate."
+    "Claim that shops hide an extra ₹50 per gram is unverified.",
+    "Statement that wastage fees are silently added lacks evidence.",
+    "Allegation of mixing stone weight with gold is disputed.",
+    "Implying shops always recover margin quickly from high gold price is exaggerated.",
+    "Suggesting price inflation guarantees profit is not well established."
   ],
   "script": [
-    "Zero making charges ka board dekh kar hairaan ho gaye?",
-    "Kit kehta hai, dukaandar hamesha profit margin ko dhyan mein rakhta hai.",
-    "Jab making charge zero hota hai, tab asli daam ka hisaab shuru hota hai.",
-    "Kabhi-kabhi wo market rate se thoda upar gold price dikhate hain.",
-    "Iska matlab hai, aap making ke naam par nahi, seedha gold price par extra de rahe hain.",
-    "Wastage charges bhi bill mein alag line se aate hain, jo nazarandaz ho sakte hain.",
-    "Kuch jewellers non-gold items ka weight bhi gold rate se charge karte hain.",
-    "Isliye 'free' ka label aksar hidden cost ka signal hota hai.",
-    "Agli baar jeweller ke paas jaane par poora bill breakdown maangna na bhoolen.",
-    "Aapke hisaab se sabse bada hidden charge kaun sa hai? Comment mein likho."
+    "Zero making charge? Yeh gold shop ka secret deal!",
+    "Unke rate mein extra ₹50 per gram kabhi chhupa hota.",
+    "Wastage fees bill mein silently add ho jati hai.",
+    "Kahin stone weight ko gold ke saath mix kar dete.",
+    "Customer sochta, 'Zero charge, free gold!' profit fir bhi.",
+    "Shop owners high gold price se margin recover karte fast.",
+    "Online compare karo, wahi gold same weight, sasta milta.",
+    "Kisi ne bataya, '0% making charge sirf marketing trick.'",
+    "Twist ye hai: price inflate hota, profit guarantee milti.",
+    "Ab tum decide karo, kya aapko bhi lagta?"
   ],
   "beats": [
     {
-      "text": "Zero making charges ka board dekh kar hairaan ho gaye?",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Zero making charge? Yeh gold shop ka secret deal!",
+      "voiceText": "शून्य making charge? ये gold shop की secret deal है!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit kehta hai, dukaandar hamesha profit margin ko dhyan mein rakhta hai.",
-      "setting": "store",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Unke rate mein extra ₹50 per gram kabhi chhupa hota.",
+      "voiceText": "उनके rate में extra पचास रुपये per gram कभी छुपा होता है।",
+      "motif": "gold_bars",
+      "camera": "push_in"
     },
     {
-      "text": "Jab making charge zero hota hai, tab asli daam ka hisaab shuru hota hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Wastage fees bill mein silently add ho jati hai.",
+      "voiceText": "Wastage fees bill में चुपचाप add हो जाती है।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Kabhi-kabhi wo market rate se thoda upar gold price dikhate hain.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Kahin stone weight ko gold ke saath mix kar dete.",
+      "voiceText": "कहीं stone weight को gold के साथ mix कर देते हैं।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
     },
     {
-      "text": "Iska matlab hai, aap making ke naam par nahi, seedha gold price par extra de rahe hain.",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "Customer sochta, 'Zero charge, free gold!' profit fir bhi.",
+      "voiceText": "Customer सोचता है 'शून्य charge free gold!' पर profit फिर भी होता है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Wastage charges bhi bill mein alag line se aate hain, jo nazarandaz ho sakte hain.",
-      "setting": "store",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Shop owners high gold price se margin recover karte fast.",
+      "voiceText": "Shop owners high gold price से margin जल्दी recover कर लेते हैं।",
+      "motif": "price_tag",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kuch jewellers non-gold items ka weight bhi gold rate se charge karte hain.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Online compare karo, wahi gold same weight, sasta milta.",
+      "voiceText": "Online compare करो वही gold same weight में सस्ता मिलता है।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Isliye 'free' ka label aksar hidden cost ka signal hota hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Kisi ne bataya, '0% making charge sirf marketing trick.'",
+      "voiceText": "किसी ने बताया 'शून्य प्रतिशत making charge सिर्फ marketing trick है।'",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Agli baar jeweller ke paas jaane par poora bill breakdown maangna na bhoolen.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Twist ye hai: price inflate hota, profit guarantee milti.",
+      "voiceText": "Twist ये है कि price बढ़ा देते हैं profit की guarantee मिलती है।",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Aapke hisaab se sabse bada hidden charge kaun sa hai? Comment mein likho.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ab tum decide karo, kya aapko bhi lagta?",
+      "voiceText": "अब तुम decide करो क्या आपको भी ऐसा लगता है?",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
     }
   ],
   "category": "Indian Money & Psychology"

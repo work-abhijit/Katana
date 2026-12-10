@@ -1,132 +1,115 @@
 {
   "id": "43_zeigarnik_effect_serials",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "The Zeigarnik Effect: Why Indian TV Serials Freeze-Frame 3 Times",
-  "youtubeTitle": "Why Indian Serials Freeze-Frame 3 Times! #shorts",
-  "instagramCaption": "Why do Indian daily soaps always freeze-frame 3 times on one shock? Drop your thoughts below 👇🔥",
+  "youtubeTitle": "Why Indian TV Shows Always Cut at Cliffhangers?",
+  "instagramCaption": "Sachi batao, kya aapne bhi kabhi gusse mein remote fenka hai? 📺🧠 Zeigarnik effect ka asli khel samjho. Tell me, kaunsa show sabse zyada torture karta hai? 👇",
   "hashtags": [
     "#ZeigarnikEffect",
-    "#DarkPsychology",
-    "#IndianTV",
-    "#DailySoaps",
+    "#DarkPsychologyIndia",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "ZeigarnikEffect",
-    "DarkPsychology",
-    "IndianTV",
-    "DailySoaps",
-    "ReelsIndia",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "psychology",
+    "indian television",
+    "media manipulation",
+    "brain hacks"
   ],
-  "topic": "The Zeigarnik Effect in Indian Daily Soaps",
+  "topic": "Psychological Tricks of Indian TV Serials",
   "corePremise": "The human brain obsesses over unfinished loops, which is why daily soaps cut to commercials right at a dramatic cliffhanger.",
-  "hook": "Sasu maa ka wo teen baar zoom in wala shock yaad hai?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Indian TV serials ka har climax adha kyun hota hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 644540,
-  "source": "B.V. Zeigarnik psychological research on memory for completed versus uncompleted tasks",
+  "seed": 506510,
+  "source": "Zeigarnik Effect (Bluma Zeigarnik, 1927, Psychological Research)",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2: claim that a dramatic pause \"shakes your brain\" is exaggerated.",
-    "Sentence 3: stating directors do it knowingly is speculative.",
-    "Sentence 4: directly equating the pause with the Zeigarnik effect is not well‑established.",
-    "Sentence 5: saying the brain cannot forget incomplete things is overstated.",
-    "Sentence 7: phrasing \"brain loop\" is not a precise scientific term.",
-    "Sentence 9: calling it \"dark psychology's oldest and most dangerous weapon\" is exaggerated."
+    "Sentence 5 exaggerates effect size ('interest double') – not proven.",
+    "Sentence 6 overstates creators' certainty ('you won't stay without cliffhanger').",
+    "Sentence 7 vague about brain tension, lacks evidence."
   ],
   "script": [
-    "Sasu maa ka wo teen baar zoom in wala shock yaad hai?",
-    "Wahi dramatic pause jo aapko sochne par majboor kar deta hai.",
-    "Directors aksar aise pauses plan karte hain.",
-    "Isse Zeigarnik effect kaha jata hai.",
-    "Dimaag ko adhoori baatein yaad rehna pasand hota hai.",
-    "Kit explain karta hai ki jab scene beech mein rukta hai...",
-    "...toh aapka dimaag uss jagah par atak jata hai.",
-    "Ad break ke baad bhi hum chupchap screen ke saamne baithe rehte hain.",
-    "Ye technique psychology ka ek purana tool hai.",
-    "Aapka favourite serial kaunsa hai jo aapko aise trap karta hai?"
+    "Indian TV serials ka har climax adha kyun hota?",
+    "Screen par freeze frame dekh kar dimaag thoda ghoomta.",
+    "Psychology kehti hai hum incomplete loops se fascinated hain.",
+    "Isko Zeigarnik Effect kehte hain, jo memory ko stir karta.",
+    "Story beech mein rukne se curiosity thodi badh jaati.",
+    "Creators jaante hain, cliffhanger bina viewers kam engage hote.",
+    "Us pause mein dimaag thoda tension feel karta.",
+    "Ads khatam hote hi hum wapas screen par chipak jaate.",
+    "Yeh simple trick business ko bhi fayda deti hai.",
+    "Kya aap bhi is cliffhanger se chipke rehte ho?"
   ],
   "beats": [
     {
-      "text": "Sasu maa ka wo teen baar zoom in wala shock yaad hai?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Indian TV serials ka har climax adha kyun hota?",
+      "voiceText": "Indian TV serials का हर क्लाइमैक्स आधा क्यों होता?",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Wahi dramatic pause jo aapko sochne par majboor kar deta hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Screen par freeze frame dekh kar dimaag thoda ghoomta.",
+      "voiceText": "स्क्रीन पर freeze frame देख कर दिमाग थोड़ा घूमता।",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Directors aksar aise pauses plan karte hain.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "wide"
+      "text": "Psychology kehti hai hum incomplete loops se fascinated hain.",
+      "voiceText": "Psychology कहती है हम incomplete loops से fascinated हैं।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
     },
     {
-      "text": "Isse Zeigarnik effect kaha jata hai.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Isko Zeigarnik Effect kehte hain, jo memory ko stir karta.",
+      "voiceText": "इसे Zeigarnik Effect कहते हैं जो memory को stir करता।",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Dimaag ko adhoori baatein yaad rehna pasand hota hai.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Story beech mein rukne se curiosity thodi badh jaati.",
+      "voiceText": "स्टोरी बीच में रुकने से curiosity थोड़ी बढ़ जाती।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Kit explain karta hai ki jab scene beech mein rukta hai...",
-      "setting": "lab",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Creators jaante hain, cliffhanger bina viewers kam engage hote.",
+      "voiceText": "Creators जानते हैं cliffhanger बिना viewers कम engage होते।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "...toh aapka dimaag uss jagah par atak jata hai.",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Us pause mein dimaag thoda tension feel karta.",
+      "voiceText": "उस pause में दिमाग थोड़ा tension फील करता।",
+      "motif": "battery_signal",
+      "camera": "push_in"
     },
     {
-      "text": "Ad break ke baad bhi hum chupchap screen ke saamne baithe rehte hain.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Ads khatam hote hi hum wapas screen par chipak jaate.",
+      "voiceText": "Ads खत्म होते ही हम वापस स्क्रीन पर chipके जाते।",
+      "motif": "stone_arch",
+      "camera": "dutch_left"
     },
     {
-      "text": "Ye technique psychology ka ek purana tool hai.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Yeh simple trick business ko bhi fayda deti hai.",
+      "voiceText": "ये simple trick business को भी फायदा देती है।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_right"
     },
     {
-      "text": "Aapka favourite serial kaunsa hai jo aapko aise trap karta hai?",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "close"
+      "text": "Kya aap bhi is cliffhanger se chipke rehte ho?",
+      "voiceText": "क्या आप भी इस cliffhanger से chipके रहते हो?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indianized Dark Psychology"

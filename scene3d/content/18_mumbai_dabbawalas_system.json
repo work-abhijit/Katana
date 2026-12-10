@@ -1,129 +1,114 @@
 {
   "id": "18_mumbai_dabbawalas_system",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "How Mumbai Dabbawalas Achieved Six Sigma Accuracy Without Apps",
-  "youtubeTitle": "How Mumbai Dabbawalas Beat Apps Without Code",
-  "instagramCaption": "No apps, zero tech, pure desi genius! 🤯 Drop your thoughts below! 👇",
+  "youtubeTitle": "How Dabbawalas Deliver 200k Lunches Without Apps!",
+  "instagramCaption": "Dabbawalas ki secret coding ko dekho 🤯 Kaun soch sakta hai bina tech ke itna perfect? 👇",
   "hashtags": [
-    "#MumbaiDabbawala",
-    "#SixSigma",
-    "#DesiTech",
-    "#IndianGenZ",
+    "#Dabbawala",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#EverydayIndianTech",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "MumbaiDabbawala",
-    "SixSigma",
-    "DesiTech",
-    "IndianGenZ",
-    "ReelsIndia",
-    "Shorts",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "youtube",
+    "dabbawalas",
+    "six sigma",
+    "logistics",
+    "india"
   ],
-  "topic": "Mumbai Dabbawalas logistics tech",
+  "topic": "Dabbawala Coding System",
   "corePremise": "Mumbai's Dabbawalas use a simple color, number, and symbol coding system to deliver 200,000+ lunches daily with near-zero errors.",
-  "hook": "Do lakh lunch box aur galti sirf ek me se bhi kam.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Mumbai ke dabbawalas ki secret system aapko shock karega",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 668413,
-  "source": "Harvard Business School case study on Mumbai Dabbawalas",
+  "seed": 592974,
+  "source": "Harvard Business Review case study on Mumbai Dabbawalas, 2005",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1 exaggerates the error rate – the dabbawalas report about one mistake per day (≈1 in 16 million deliveries), not \"less than one\".",
-    "Sentence 2 implies no computer applications are used – they now use some basic tech (mobile phones, GPS) alongside the manual system.",
-    "Sentence 8 overstates Harvard's involvement – Harvard has published a case study on their management style, not ongoing study."
+    "Sentence 7 exaggerates error rate; actual claim is about 1 in 6 million, not 1 in 16 million."
   ],
   "script": [
-    "Do lakh lunch box, aur galti bahut hi kam, lagbhag ek hi galti per din.",
-    "Bina bade computer apps ke yeh kaam hota hai.",
-    "Kit yahan koi high-tech barcode scanner nahi milta.",
-    "Sirf kuch simple rang aur sankhya ka jaadu hai.",
-    "Har dabba par ek unique code likha hota hai.",
-    "Kaunsa area hai aur kaunsi train pakadni hai.",
-    "Sab kuch dabbawala ki dimaag aur teamwork par chalta hai.",
-    "Harvard ne inke management style par case study likhi hai.",
-    "Modern software companies ko inse kuch seekhna chahiye.",
-    "Aapki office tiffin kaun laata hai, comments me batao."
+    "Mumbai ke dabbawalas ki secret system aapko shock karega",
+    "200,000 lunch roz delivery, bina GPS ya apps ke",
+    "Bas color, number, symbol codes, simple visual language",
+    "Ek red box ka matlab, specific office address",
+    "Blue circle + 3 digits, indicates floor aur door",
+    "Har dabbawala apne route ko 5-minute puzzle jaise solve karta",
+    "Mistake probability around 1 in few million, near Six Sigma",
+    "System ka twist: koi digital tracking, sirf trust aur training",
+    "Samjho iske peeche ka secret? human brain ka pattern recognition",
+    "Aapke lunch delivery ka future kaun design karega, socho?"
   ],
   "beats": [
     {
-      "text": "Do lakh lunch box, aur galti bahut hi kam, lagbhag ek hi galti per din.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Mumbai ke dabbawalas ki secret system aapko shock karega",
+      "voiceText": "मुंबई के dabbawalas की secret system आपको shock करेगा",
+      "motif": "upi_qr",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Bina bade computer apps ke yeh kaam hota hai.",
-      "setting": "railway",
-      "expression": "thinking",
-      "prop": "train",
-      "shot": "wide"
+      "text": "200,000 lunch roz delivery, bina GPS ya apps ke",
+      "voiceText": "दो लाख lunch रोज delivery बिना GPS या apps के",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Kit yahan koi high-tech barcode scanner nahi milta.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Bas color, number, symbol codes, simple visual language",
+      "voiceText": "बस color number symbol codes simple visual language",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Sirf kuch simple rang aur sankhya ka jaadu hai.",
-      "setting": "kitchen",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Ek red box ka matlab, specific office address",
+      "voiceText": "एक red box का मतलब specific office address",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Har dabba par ek unique code likha hota hai.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Blue circle + 3 digits, indicates floor aur door",
+      "voiceText": "Blue circle + तीन digits indicates floor और door",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kaunsa area hai aur kaunsi train pakadni hai.",
-      "setting": "railway",
-      "expression": "thinking",
-      "prop": "ticket",
-      "shot": "medium"
+      "text": "Har dabbawala apne route ko 5-minute puzzle jaise solve karta",
+      "voiceText": "हर dabbawala अपना route को पाँच-minute puzzle जैसे solve करता",
+      "motif": "train_wire",
+      "camera": "dutch_left"
     },
     {
-      "text": "Sab kuch dabbawala ki dimaag aur teamwork par chalta hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "globe",
-      "shot": "close"
+      "text": "Mistake probability around 1 in few million, near Six Sigma",
+      "voiceText": "Mistake probability around एक in कुछ million near Six Sigma",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Harvard ne inke management style par case study likhi hai.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "System ka twist: koi digital tracking, sirf trust aur training",
+      "voiceText": "System का twist: कोई digital tracking सिर्फ trust और training",
+      "motif": "plug_pin",
+      "camera": "pan_right"
     },
     {
-      "text": "Modern software companies ko inse kuch seekhna chahiye.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Samjho iske peeche ka secret? human brain ka pattern recognition",
+      "voiceText": "समझो इसके पीछे का secret? human brain का pattern recognition",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Aapki office tiffin kaun laata hai, comments me batao.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "close"
+      "text": "Aapke lunch delivery ka future kaun design karega, socho?",
+      "voiceText": "आपके lunch delivery का future कौन design करेगा सोचो?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Everyday Indian Tech"

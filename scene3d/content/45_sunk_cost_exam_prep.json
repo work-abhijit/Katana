@@ -1,121 +1,115 @@
 {
   "id": "45_sunk_cost_exam_prep",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "The Sunk Cost Trap in Indian Competitive Exam Prep",
-  "youtubeTitle": "The Trap of 5 Years of Exam Prep",
-  "instagramCaption": "Kit is exposing the dark psychology behind exam prep traps. Drop your thoughts below! 📉🧠",
+  "youtubeTitle": "Why Aspirants Spend 5 Years on 1 Exam? Dark Psychology",
+  "instagramCaption": "Are you chasing a goal or just trapped by past years? 🧠 Drop your thoughts below!",
   "hashtags": [
+    "#CompetitiveExams",
     "#DarkPsychology",
-    "#ExamPrep",
     "#SunkCostFallacy",
-    "#India",
+    "#UPSCAspirants",
     "#ReelsIndia",
-    "#Shorts",
+    "#IndianStudents",
     "#IndianizedDarkPsychology",
     "#HindiFacts"
   ],
   "tags": [
-    "DarkPsychology",
-    "ExamPrep",
-    "SunkCostFallacy",
-    "India",
-    "ReelsIndia",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "upsc trap",
+    "sunk cost fallacy",
+    "dark psychology hindi",
+    "exam preparation tips",
+    "jee neet reality"
   ],
   "topic": "Sunk Cost Fallacy Exam Prep",
   "corePremise": "Students often spend 4-5 years chasing an exam not because the odds are good, but because they fear 'wasting' the years already invested.",
-  "hook": "Paanch saal waste karne ke baad bhi exam chhod nahi pa rahe ho kya?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Tumhara brain tumhe UPSC drop karne se rokh raha hai.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 452386,
-  "source": "Behavioral economics research on sunk cost fallacy and decision making",
+  "seed": 476594,
+  "source": "Cognitive Psychology & Behavioral Economics Research on Sunk Cost Fallacy",
   "trend": "",
   "factCheckIssues": [
-    "Specific claim of \"Paanch saal waste\" is likely exaggerated and not universally true.",
-    "Describing Kit's reason as a \"dark psychological reason\" is vague and unsubstantiated.",
-    "The term \"sunk cost trap\" is inaccurate; the established term is \"sunk cost fallacy\"."
+    "Sentence 1 exaggerates brain's role in stopping UPSC drop.",
+    "Sentence 2 cites an unverified \"less than 1%\" success chance."
   ],
   "script": [
-    "Kaafi saal padhai mein laga ke bhi exam chhod nahi pa rahe?",
-    "Kit ke paas iska ek psychological reason hai.",
-    "Isko kehte hain sunk cost fallacy.",
-    "Aapko lagta hai ki aap success ke kareeb ho.",
-    "Jabki sach yeh hai ki aap bas time invest kiye ja rahe ho.",
-    "Dimag manta hi nahi ki ab piche hatna chahiye.",
-    "Kyunki pichle attempts ka dard bhulaya nahi jata.",
-    "Aur yahi darr aapko aur saal fasa ke rakhta hai.",
-    "Kya aapne bhi yeh trap face kiya hai?"
+    "Tumhara brain tumhe UPSC drop karne se rokh raha hai.",
+    "Ek percent se kam chances par log saalon waste karte.",
+    "Yeh passion ki wajah se nahi, psychology ki vajah se hai.",
+    "Dark psychology mein isse Sunk Cost Fallacy kehte hain.",
+    "Jab teen saal invest karte, brain dar jata hai.",
+    "Future decision past ke time loss par depend hone lagta hai.",
+    "Brain bolta hai quit kiya toh purana time waste ho jayega.",
+    "Toh tum baseline logic chhod kar bass attempts dete rehte ho.",
+    "Asli truth yeh hai ki lost time kabhi wapas nahi aata.",
+    "Kya tum exam crack kar rahe ho ya trap mein ho?"
   ],
   "beats": [
     {
-      "text": "Kaafi saal padhai mein laga ke bhi exam chhod nahi pa rahe?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Tumhara brain tumhe UPSC drop karne se rokh raha hai.",
+      "voiceText": "तुम्हारा brain तुम्हें UPSC ड्रॉप करने से रोक रहा है।",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit ke paas iska ek psychological reason hai.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Ek percent se kam chances par log saalon waste karte.",
+      "voiceText": "एक percent से कम chances पर लोग सालों waste करते।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Isko kehte hain sunk cost fallacy.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Yeh passion ki wajah se nahi, psychology ki vajah se hai.",
+      "voiceText": "ये passion की वजह से नहीं psychology की वजह से है।",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Aapko lagta hai ki aap success ke kareeb ho.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Dark psychology mein isse Sunk Cost Fallacy kehte hain.",
+      "voiceText": "डार्क psychology में इसे Sunk Cost Fallacy कहते हैं।",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Jabki sach yeh hai ki aap bas time invest kiye ja rahe ho.",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Jab teen saal invest karte, brain dar jata hai.",
+      "voiceText": "जब तीन साल invest करते brain डर जाता है।",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Dimag manta hi nahi ki ab piche hatna chahiye.",
-      "setting": "night",
-      "expression": "angry",
-      "prop": null,
-      "shot": "wide"
+      "text": "Future decision past ke time loss par depend hone lagta hai.",
+      "voiceText": "Future decision past के time loss पर depend होने लगता है।",
+      "motif": "battery_signal",
+      "camera": "pan_right"
     },
     {
-      "text": "Kyunki pichle attempts ka dard bhulaya nahi jata.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Brain bolta hai quit kiya toh purana time waste ho jayega.",
+      "voiceText": "Brain बोलता है quit किया तो पुराना time waste हो जाएगा।",
+      "motif": "price_tag",
+      "camera": "dutch_left"
     },
     {
-      "text": "Aur yahi darr aapko aur saal fasa ke rakhta hai.",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Toh tum baseline logic chhod kar bass attempts dete rehte ho.",
+      "voiceText": "तो तुम baseline logic छोड़ कर बस attempts देते रहते हो।",
+      "motif": "stone_arch",
+      "camera": "push_in"
     },
     {
-      "text": "Kya aapne bhi yeh trap face kiya hai?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Asli truth yeh hai ki lost time kabhi wapas nahi aata.",
+      "voiceText": "असली truth ये है कि lost time कभी वापस नहीं आता।",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya tum exam crack kar rahe ho ya trap mein ho?",
+      "voiceText": "क्या तुम exam crack कर रहे हो या trap में हो?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indianized Dark Psychology"

@@ -1,129 +1,117 @@
 {
   "id": "30_ulip_vs_index_fund",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "Why a Bad ULIP Loses Lakhs Compared to a Basic Index Fund",
-  "youtubeTitle": "Why ULIPs Lose You Lakhs vs Index Funds",
-  "instagramCaption": "Kit is exposing how ULIP hidden charges quietly eat your retirement fund. Are you still mixing insurance with investment? Drop your thoughts below! 👇📉",
+  "youtubeTitle": "Why ULIPs Are Destroying Your Money",
+  "instagramCaption": "Are you losing lakhs to your ULIP policy? Drop your thoughts below! 👇📉 #ULIPvsMutualFund #FinanceIndia",
   "hashtags": [
-    "#PersonalFinance",
     "#ULIPvsMutualFund",
-    "#FinancialMistakes",
-    "#SmartInvesting",
+    "#PersonalFinance",
     "#ReelsIndia",
+    "#YouTubeShorts",
     "#MoneyTips",
+    "#India",
     "#IndianMoneyPsychology",
     "#HindiFacts"
   ],
   "tags": [
-    "PersonalFinance",
-    "ULIPvsMutualFund",
-    "FinancialMistakes",
-    "SmartInvesting",
-    "ReelsIndia",
-    "MoneyTips",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "ulip",
+    "index fund",
+    "mutual funds",
+    "finance india",
+    "investing"
   ],
-  "topic": "Why ULIPs Lose Lakhs",
+  "topic": "ULIP vs Index Fund Wealth Trap",
   "corePremise": "Mixing insurance and investment in a ULIP adds heavy allocation, mortality, and fund management charges that erode 15-year compounding.",
-  "hook": "Apne agent ko bolo ULIP bechna band kare.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Insurance agent ne ULIP bechkar aapka lakhon ka nuksan kiya.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 564639,
-  "source": "IRDAI guidelines and mutual fund expense ratio documentation",
+  "seed": 417619,
+  "source": "SEBI and IRDAI Mutual Fund vs ULIP Fee Structure Reports",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 4: Claim that a large portion of premium goes to allocation charges in the first year is exaggerated; typical allocation charges are around 5‑10% of premium.",
-    "Sentence 6: Stating that compounding power is gone after fifteen years is inaccurate; compounding still works but growth may slow.",
-    "Sentence 8: Suggesting returns could double without hidden fees is speculative and not supported by evidence."
+    "Sentence 1 exaggerates agents causing lakhon loss.",
+    "Sentence 6 falsely claims index funds have zero extra charges.",
+    "Sentence 8 overstates impact without context.",
+    "Sentence 10 implies mixing insurance and investment is always bad."
   ],
   "script": [
-    "Apne agent ko bolo ULIP bechna band kare.",
-    "Yeh policy insurance aur investment ka mix hai.",
-    "Kit samajh nahi pa raha ki log isme lakhs fasa dete hain.",
-    "Pehle saal premium ka thoda hissa allocation charges me jaata hai.",
-    "Mortality charges aur fund management fees alag se lagti hain.",
-    "Fifteen saal ke baad bhi compounding ka fayda milta hai, lekin growth dheere ho sakti hai.",
-    "Wahi agar aap ek simple index fund aur term insurance alag lete...",
-    "toh behtar returns mil sakte the, kam fees ke saath.",
-    "Kit ki maano toh term insurance alag rakho aur SIP alag.",
-    "Aapka agent aapko iske baare me sach kyun nahi batata?"
+    "ULIP bechne wale agents kaafi profit ke liye push karte.",
+    "Aapko lagta hai ki aap safe invest kar rahe.",
+    "Par hidden charges ka ek complex structure hota hai.",
+    "Pehle saal allocation charge se returns thode kam ho jate.",
+    "Har saal mortality aur fund management fees bhi lagti hain.",
+    "Index funds mein fees kam hoti, par zero nahi hoti.",
+    "Woh aapke paise ko low cost se compound karte.",
+    "15 saal baad chhote fees ka impact noticeable hota.",
+    "Yahi financial trap hota, jab fees samajh na aaye.",
+    "Ab socho, insurance aur investment ko alag rakhna sahi?"
   ],
   "beats": [
     {
-      "text": "Apne agent ko bolo ULIP bechna band kare.",
-      "setting": "studio",
-      "expression": "angry",
-      "prop": "phone",
-      "shot": "close"
+      "text": "ULIP bechne wale agents kaafi profit ke liye push karte.",
+      "voiceText": "ULIP बेचने वाले एजेंट्स काफ़ी प्रॉफ़िट के लिए पुश करते।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Yeh policy insurance aur investment ka mix hai.",
-      "setting": "store",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Aapko lagta hai ki aap safe invest kar rahe.",
+      "voiceText": "आपको लगता है कि आप सेफ़ इन्वेस्ट कर रहे।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Kit samajh nahi pa raha ki log isme lakhs fasa dete hain.",
-      "setting": "park",
-      "expression": "worried",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Par hidden charges ka ek complex structure hota hai.",
+      "voiceText": "पर हिडन चार्जेस का एक कॉम्पलेक्स स्ट्रक्चर होता है।",
+      "motif": "coin_note",
+      "camera": "dutch_left"
     },
     {
-      "text": "Pehle saal premium ka thoda hissa allocation charges me jaata hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Pehle saal allocation charge se returns thode kam ho jate.",
+      "voiceText": "पहले साल एलोकेशन चार्ज से रिटर्न्स थोड़े कम हो जाते।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Mortality charges aur fund management fees alag se lagti hain.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Har saal mortality aur fund management fees bhi lagti hain.",
+      "voiceText": "हर साल मॉर्टेलिटी और फ़ंड मैनेजमेंट फ़ीस भी लगती हैं।",
+      "motif": "coin_note",
+      "camera": "pan_left"
     },
     {
-      "text": "Fifteen saal ke baad bhi compounding ka fayda milta hai, lekin growth dheere ho sakti hai.",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Index funds mein fees kam hoti, par zero nahi hoti.",
+      "voiceText": "इंडेक्स फ़ंड्स में फ़ीस कम होती पर ज़ीरो नहीं होती।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Wahi agar aap ek simple index fund aur term insurance alag lete...",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Woh aapke paise ko low cost se compound karte.",
+      "voiceText": "वो आपके पैसे को लो कॉस्ट से कंपाउंड करते।",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "toh behtar returns mil sakte the, kam fees ke saath.",
-      "setting": "store",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "15 saal baad chhote fees ka impact noticeable hota.",
+      "voiceText": "पंद्रह साल बाद छोटे फ़ीस का इंपैक्ट नोटिसेबल होता।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kit ki maano toh term insurance alag rakho aur SIP alag.",
-      "setting": "park",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Yahi financial trap hota, jab fees samajh na aaye.",
+      "voiceText": "यही फ़ाइनेंशियल ट्रैप होता जब फ़ीस समझ न आए।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_right"
     },
     {
-      "text": "Aapka agent aapko iske baare me sach kyun nahi batata?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ab socho, insurance aur investment ko alag rakhna sahi?",
+      "voiceText": "अब सोचो इंश्योरेंस और इनवेस्टमेंट को अलग रखना सही?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indian Money & Psychology"

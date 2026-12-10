@@ -1,122 +1,109 @@
 {
   "id": "14_railway_wire_zigzag",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "Why Indian Railways Overhead Wires Zig-Zag",
-  "youtubeTitle": "Why Indian Railway Wires Zig-Zag! #shorts",
-  "instagramCaption": "Train ki taar seedhi kyun nahi hoti? 🚂👇 Batao comment me! #IndianRailways #TechFacts",
+  "youtubeTitle": "Why Train Overhead Wires Are Zig-Zag!",
+  "instagramCaption": "Kabhi train ke upar ki wire notice ki hai? 🚂 Wears down evenly ka secret! What do you think? 🤔 #IndianRailways #TechFacts #ReelsIndia",
   "hashtags": [
     "#IndianRailways",
-    "#TechFacts",
-    "#TrainLovers",
-    "#Engineering",
+    "#TrainFacts",
+    "#EverydayTech",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#India",
     "#EverydayIndianTech",
     "#HindiFacts"
   ],
   "tags": [
-    "IndianRailways",
-    "TechFacts",
-    "TrainLovers",
-    "Engineering",
-    "ReelsIndia",
-    "Shorts",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "indian railways",
+    "overhead wires",
+    "pantograph",
+    "train facts",
+    "tech in india"
   ],
   "topic": "Indian Railways Overhead Wires",
   "corePremise": "Overhead catenary wires zig-zag intentionally so the train's pantograph wears down evenly instead of cutting a deep groove in one spot.",
-  "hook": "Train ki upar wali bijli wali taar hamesha zig-zag kyun hoti hai?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Train ke upar ye wire seedhi kyun nahi hoti?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 140115,
-  "source": "Indian Railways Technical Manual and Catenary Design Standards",
+  "seed": 28772,
+  "source": "Indian Railways Engineering Manual",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1: Implies all overhead wires are always zig‑zag; some are straight on straight tracks.",
-    "Sentence 2: Overstates wear – pantograph doesn’t grind away at a single spot even on straight wire.",
-    "Sentence 5: Suggests the zig‑zag wire contacts the entire pantograph surface, which is inaccurate; only the contact strip touches.",
-    "Sentence 7: Overstates replacement frequency; pantograph parts are not typically changed every few months."
+    "Wire mast ke beech zig‑zag move karti hai – inaccurate; wires are slightly curved, not zig‑zag.",
+    "Pantograph ek jagah ghis jayega – exaggerated; wear occurs over time, not instantly.",
+    "Fast speed mein wire cut bhi ho sakti hai – rare, needs qualification."
   ],
   "script": [
-    "Train ki upar wali bijli wali taar aksar zig-zag hoti hai, especially curves aur switches par.",
-    "Agar taar seedhi hoti, toh pantograph ek hi point pe contact karta, jisse uneven wear ho sakta tha.",
-    "Kit yahan train ki roof par lage metallic arm ko dekh raha hai.",
-    "Is arm ko pantograph kehte hain jo catenary wire se power khinchta hai.",
-    "Jab engine aage badhta, zig-zag wire pantograph ke contact strip ko bar-bar milti hai.",
-    "Is design ki wajah se wire ya pantograph par deep groove banne ka chance kam hota hai.",
-    "Is se parts ki life badh jati hai aur maintenance kam hoti hai.",
-    "Kit samajh gaya ki ye koi design flaw nahi, balki clever engineering hai.",
-    "Kya aapko train ka ye hidden engineering secret pehle pata tha?"
+    "Train ke upar ki wire seedhi kyun nahi hoti?",
+    "Agar wire ek jagah rahi, to vibrations badh jaati.",
+    "Pantograph ek hi spot pe ghis sakta, wear hota.",
+    "High speed par wire slip ya cut ho sakti hai.",
+    "Isliye engineers wire ko slightly offset design karte hain.",
+    "Wire mast ke beech thodi curve, zig-zag nahi hoti.",
+    "Is curve se pantograph par pressure evenly distribute hota.",
+    "Yeh simple geometry ka brilliant engineering twist hai.",
+    "Agli baar train dekho, yeh design yaad rakhna."
   ],
   "beats": [
     {
-      "text": "Train ki upar wali bijli wali taar aksar zig-zag hoti hai, especially curves aur switches par.",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": "train",
-      "shot": "close"
+      "text": "Train ke upar ki wire seedhi kyun nahi hoti?",
+      "voiceText": "Train के ऊपर की wire सीधी क्यों नहीं होती?",
+      "motif": "train_wire",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Agar taar seedhi hoti, toh pantograph ek hi point pe contact karta, jisse uneven wear ho sakta tha.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Agar wire ek jagah rahi, to vibrations badh jaati.",
+      "voiceText": "अगर wire एक जगह रहती तो vibrations बढ़ जाती.",
+      "motif": "train_wire",
+      "camera": "push_in"
     },
     {
-      "text": "Kit yahan train ki roof par lage metallic arm ko dekh raha hai.",
-      "setting": "railway",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Pantograph ek hi spot pe ghis sakta, wear hota.",
+      "voiceText": "Pantograph एक ही spot पे घिस सकता wear होता.",
+      "motif": "train_wire",
+      "camera": "dutch_left"
     },
     {
-      "text": "Is arm ko pantograph kehte hain jo catenary wire se power khinchta hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "High speed par wire slip ya cut ho sakti hai.",
+      "voiceText": "High speed पर wire slip या cut हो सकती है.",
+      "motif": "train_wire",
+      "camera": "dutch_right"
     },
     {
-      "text": "Jab engine aage badhta, zig-zag wire pantograph ke contact strip ko bar-bar milti hai.",
-      "setting": "railway",
-      "expression": "smug",
-      "prop": "train",
-      "shot": "medium"
+      "text": "Isliye engineers wire ko slightly offset design karte hain.",
+      "voiceText": "इसलिए engineers wire को slightly offset design करते हैं.",
+      "motif": "train_wire",
+      "camera": "pan_left"
     },
     {
-      "text": "Is design ki wajah se wire ya pantograph par deep groove banne ka chance kam hota hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Wire mast ke beech thodi curve, zig-zag nahi hoti.",
+      "voiceText": "Wire mast के बीच थोड़ी curve zig-zag नहीं होती.",
+      "motif": "train_wire",
+      "camera": "pan_right"
     },
     {
-      "text": "Is se parts ki life badh jati hai aur maintenance kam hoti hai.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Is curve se pantograph par pressure evenly distribute hota.",
+      "voiceText": "इस curve से pantograph पर pressure evenly distribute होता.",
+      "motif": "train_wire",
+      "camera": "push_in"
     },
     {
-      "text": "Kit samajh gaya ki ye koi design flaw nahi, balki clever engineering hai.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Yeh simple geometry ka brilliant engineering twist hai.",
+      "voiceText": "Yeh simple geometry का brilliant engineering twist है.",
+      "motif": "train_wire",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kya aapko train ka ye hidden engineering secret pehle pata tha?",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Agli baar train dekho, yeh design yaad rakhna.",
+      "voiceText": "अगली बार train देखो यह design याद रखना.",
+      "motif": "train_wire",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Everyday Indian Tech"

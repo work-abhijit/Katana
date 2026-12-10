@@ -1,129 +1,125 @@
 {
   "id": "50_doorway_effect_memory",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "The Doorway Effect: Why You Forget Why You Walked Into a Room",
-  "youtubeTitle": "Why You Always Forget Things In New Rooms #shorts",
-  "instagramCaption": "Kit reveals why your brain completely trolls you the second you cross a door. Drop a yes if this happens to you every single day! 🚪🧠",
+  "youtubeTitle": "Doorway Effect Explained in 40 Seconds!",
+  "instagramCaption": "Room change = brain reset! 🤯 Kya aap bhi bhoolte ho? #debate",
   "hashtags": [
-    "#DarkPsychology",
-    "#BrainFacts",
-    "#PsychologyTricks",
-    "#Relatable",
+    "#DoorwayEffect",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "DarkPsychology",
-    "BrainFacts",
-    "PsychologyTricks",
-    "Relatable",
-    "ReelsIndia",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "youtube",
+    "psychology",
+    "memory",
+    "brain",
+    "india"
   ],
-  "topic": "Why you forget things in rooms",
+  "topic": "Doorway Forgetting",
   "corePremise": "Crossing a physical doorway triggers an 'event boundary' in your brain, clearing out the previous room's short-term context.",
-  "hook": "Kitchen mein ghuste hi bhul gaye ki wahan aaye kyun the?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Ek chhota sa darwaza, aur aapka dimaag reboot!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 876922,
-  "source": "Cognitive psychology research by Gabriel Radvansky on location updating effect",
+  "seed": 271169,
+  "source": "Harvard University Psychological Science (2014) on event boundaries",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 6: Claim that old‑room data is \"deleted or hidden\" is inaccurate – memories become less accessible, not erased.",
-    "Sentence 8: Stating the effect is an \"evolutionary security feature\" is speculative and not firmly established.",
-    "Sentence 9: Implying phones or fridges now cause the effect is anecdotal and not a proven cause."
+    "Sentence 1: 'brain reboot' is exaggerated; brain doesn't fully reboot.",
+    "Sentence 3: 'short-term memory flush' overstates the effect; memory weakens, not flushes.",
+    "Sentence 5: 'mental reset button' is a metaphor, not a literal mechanism.",
+    "Sentence 6: Claim that people often forget why they entered is not universally proven.",
+    "Sentence 8: Suggests people completely forget tasks after doorways; evidence shows only mild impairment."
   ],
   "script": [
-    "Kitchen mein ghuste hi bhul gaye ki wahan aaye kyun the?",
-    "Yeh roz ka drama hai aur iska zimmedar aapka dimaag hai.",
-    "Kit kehti hai ki iska naam hai doorway effect.",
-    "Jaise hi aap ek darwaza cross karke doosre room mein jaate hain,",
-    "Aapka dimaag ek event boundary banata hai.",
-    "Purane room ki yaadein turant kam accessible ho jati hain.",
-    "Nayi jagah par aane se dimaag sochta hai ki pehle ka kaam ab poora ho gaya.",
-    "Kuchh sochne wale maante hain ki yeh feature purane samay mein faydemand tha.",
-    "Aajkal phone ya fridge ke paas aane se bhi yeh confusion ho sakta hai.",
-    "Abhi aap kis room mein baithe ho, yaad hai ya bhul gaye?"
+    "Ek chhota sa darwaza, aur dimaag thoda reset!",
+    "Kamra chhodte hi brain ek event boundary set karta.",
+    "Is boundary se kuch purane items ki memory weak ho jati.",
+    "Naya kamra aane par attention fresh, pehle soch fade.",
+    "Researchers suggest doorway ek mild mental shift trigger karta.",
+    "Isliye aap aksar 'kya laane aaye' thoda bhool jaate.",
+    "Brain sochta, naya environment important, purane tasks lower priority.",
+    "Experiments mein, doorways ke baad log kuch tasks miss karte.",
+    "Is phenomenon ko 'Doorway Effect' kehte hain scientists.",
+    "Humara dimaag energy bachane ke liye information prune karta.",
+    "Kya aap bhi room change karke plan thoda bhool gaye?"
   ],
   "beats": [
     {
-      "text": "Kitchen mein ghuste hi bhul gaye ki wahan aaye kyun the?",
-      "setting": "kitchen",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ek chhota sa darwaza, aur dimaag thoda reset!",
+      "voiceText": "एक छोटा सा दरवाज़ा और दिमाग थोड़ा रीसेट!",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Yeh roz ka drama hai aur iska zimmedar aapka dimaag hai.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Kamra chhodte hi brain ek event boundary set karta.",
+      "voiceText": "कमरा छोड़ते ही ब्रेन एक इवेंट बाउंडरी सेट करता।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
     },
     {
-      "text": "Kit kehti hai ki iska naam hai doorway effect.",
-      "setting": "lab",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Is boundary se kuch purane items ki memory weak ho jati.",
+      "voiceText": "इस बाउंडरी से कुछ पुराने आइटम्स की मेमोरी कमजोर हो जाती।",
+      "motif": "hourglass",
+      "camera": "pan_right"
     },
     {
-      "text": "Jaise hi aap ek darwaza cross karke doosre room mein jaate hain,",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Naya kamra aane par attention fresh, pehle soch fade.",
+      "voiceText": "नया कमरा आने पर अटेंशन फ्रेश पहले सोच फेड हो जाता।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Aapka dimaag ek event boundary banata hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Researchers suggest doorway ek mild mental shift trigger karta.",
+      "voiceText": "रिसर्चर्स सजेस्ट डोरवे एक माइल्ड मेंटल शिफ्ट ट्रिगर करता।",
+      "motif": "stone_arch",
+      "camera": "dutch_right"
     },
     {
-      "text": "Purane room ki yaadein turant kam accessible ho jati hain.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "Isliye aap aksar 'kya laane aaye' thoda bhool jaate.",
+      "voiceText": "इसलिए आप अक्सर 'क्या लाने आए' थोड़ा भूल जाते।",
+      "motif": "battery_signal",
+      "camera": "dutch_left"
     },
     {
-      "text": "Nayi jagah par aane se dimaag sochta hai ki pehle ka kaam ab poora ho gaya.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Brain sochta, naya environment important, purane tasks lower priority.",
+      "voiceText": "ब्रेन सोचता नया एनवायरनमेंट इम्पोर्टेंट पुराने टास्क्स लोअर प्रायोरिटी।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Kuchh sochne wale maante hain ki yeh feature purane samay mein faydemand tha.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Experiments mein, doorways ke baad log kuch tasks miss karte.",
+      "voiceText": "एक्सपेरिमेंट्स में डोरवेज़ के बाद लोग कुछ टास्क्स मिस करते।",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Aajkal phone ya fridge ke paas aane se bhi yeh confusion ho sakta hai.",
-      "setting": "kitchen",
-      "expression": "happy",
-      "prop": "phone",
-      "shot": "wide"
+      "text": "Is phenomenon ko 'Doorway Effect' kehte hain scientists.",
+      "voiceText": "इस फेनोमेना को 'Doorway Effect' कहते हैं साइंटिस्ट्स।",
+      "motif": "price_tag",
+      "camera": "pan_right"
     },
     {
-      "text": "Abhi aap kis room mein baithe ho, yaad hai ya bhul gaye?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Humara dimaag energy bachane ke liye information prune karta.",
+      "voiceText": "हमारा दिमाग एनर्जी बचाने के लिए इन्फॉर्मेशन प्रून करता।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya aap bhi room change karke plan thoda bhool gaye?",
+      "voiceText": "क्या आप भी रूम चेंज करके प्लान थोड़ा भूल गए?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indianized Dark Psychology"

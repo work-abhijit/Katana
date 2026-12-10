@@ -1,128 +1,117 @@
 {
   "id": "21_mrp_trap_theaters",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "The MRP Trap: How Theaters Legally Sell Rs 20 Water for Rs 100",
-  "youtubeTitle": "How Multiplexes Sell Rs 20 Water For Rs 100 Legally!",
-  "instagramCaption": "Ye trick dekh kar apka dimaag hil jayega. Tag a friend who buys popcorn at movies! 🍿📉👇",
+  "youtubeTitle": "Why Multiplex Water Costs ₹100? The MRP Loophole",
+  "instagramCaption": "Are you paying for the water or the premium institutional packaging? 🧐 Tell us if this legal loophole feels fair to you. 👇",
   "hashtags": [
+    "#MRPScam",
     "#IndianMoney",
-    "#ConsumerRights",
-    "#MoneyPsychology",
     "#ReelsIndia",
-    "#ShortsIndia",
-    "#FinanceTips",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "IndianMoney",
-    "ConsumerRights",
-    "MoneyPsychology",
-    "ReelsIndia",
-    "ShortsIndia",
-    "FinanceTips",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "personal finance",
+    "indian economy",
+    "consumer rights",
+    "multiplex",
+    "mrp",
+    "money hacks"
   ],
-  "topic": "MRP trap in theaters",
+  "topic": "Multiplex and Airport Pricing Strategy",
   "corePremise": "Companies print separate 'institutional MRP' packaging exclusively for multiplexes and airports to legally charge 5x the normal price.",
-  "hook": "Multiplex mein so rupye ki paani ki bottle par asli MRP kitni hai?",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Multiplex mein ₹100 ki paani ki bottle ka asli sach.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 405108,
-  "source": "Legal Metrology Packaged Commodities Rules and Consumer Affairs Guidelines",
+  "seed": 763441,
+  "source": "Legal Metrology Act, 2009 and Supreme Court ruling on institutional packs",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2: specific price claim (\"bees rupye\") is not universally verified; price difference varies.",
-    "Sentence 6: wording suggests a single law mandates different rules for multiplexes and airports, which oversimplifies the regulatory landscape."
+    "Supreme Court's stance on institutional packs is limited, not blanket legal approval.",
+    "Statement that MRP rule never applies to these packs is overstated.",
+    "Claim that airports and cinemas fully exploit the loophole may be exaggerated."
   ],
   "script": [
-    "Multiplex mein so rupye ki paani ki bottle par asli MRP kitni hai?",
-    "Dukan par wahi bottle saste daam par milti hai.",
-    "Kit samajhata hai ki ye koi chori nahi hai.",
-    "Companies iske liye ek alag packaging banati hain.",
-    "Isko kehte hain institutional MRP ka bada khel.",
-    "Kanoon ke mutabik multiplex aur airports par alag pricing rules lagte hain.",
-    "Wahan normal product nahi balki service aur convenience bikta hai.",
-    "Matlab aap paani ke paise nahi balki theater ke AC ke bhi de rahe ho.",
-    "Agli baar movie dekhne jao toh ye baat zaroor yaad rakhna.",
-    "Kya aapne kabhi theater ke andar bottle par alag MRP notice kiya hai?"
+    "Multiplex mein ₹100 ki paani ki bottle ka asli sach.",
+    "Dukan par wahi bottle sirf bees rupaye mein milti hai.",
+    "Kya theater wale asliyat mein MRP ka rule tod rahe?",
+    "Companies inke liye alag packaging banati hain specifically.",
+    "Ise institutional pack kehte hain, jo sirf yahan bikta hai.",
+    "Is pack par MRP ka rule aam taur par nahi lagta.",
+    "Airports aur cinemas is loophole ka fayda poori tarah uthate.",
+    "Supreme Court ne is practice ko limited context mein legal maana.",
+    "Samjho peeche ka twist, aur apna paisa smartly bacha.",
+    "Kya premium pricing justified hai ya sirf overcharge?"
   ],
   "beats": [
     {
-      "text": "Multiplex mein so rupye ki paani ki bottle par asli MRP kitni hai?",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "ticket",
-      "shot": "close"
+      "text": "Multiplex mein ₹100 ki paani ki bottle ka asli sach.",
+      "voiceText": "Multiplex में एक सौ की पानी की बोतल का असली सच।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Dukan par wahi bottle saste daam par milti hai.",
-      "setting": "store",
-      "expression": "thinking",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Dukan par wahi bottle sirf bees rupaye mein milti hai.",
+      "voiceText": "दुकान पर वही बोतल सिर्फ बीस रुपये में मिलती है।",
+      "motif": "coin_note",
+      "camera": "push_in"
     },
     {
-      "text": "Kit samajhata hai ki ye koi chori nahi hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Kya theater wale asliyat mein MRP ka rule tod rahe?",
+      "voiceText": "क्या थिएटर वाले असलियत में MRP का रूल तोड़ रहे?",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
     },
     {
-      "text": "Companies iske liye ek alag packaging banati hain.",
-      "setting": "store",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Companies inke liye alag packaging banati hain specifically.",
+      "voiceText": "Companies इनके लिए अलग पैकेजिंग बनाती हैं specifically।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Isko kehte hain institutional MRP ka bada khel.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Ise institutional pack kehte hain, jo sirf yahan bikta hai.",
+      "voiceText": "इसे institutional pack कहते हैं जो सिर्फ यहाँ बिकता है।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kanoon ke mutabik multiplex aur airports par alag pricing rules lagte hain.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Is pack par MRP ka rule aam taur par nahi lagta.",
+      "voiceText": "इस pack पर MRP का रूल आम तौर पर नहीं लगता।",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Wahan normal product nahi balki service aur convenience bikta hai.",
-      "setting": "store",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Airports aur cinemas is loophole ka fayda poori tarah uthate.",
+      "voiceText": "Airports और cinemas इस loophole का फायदा पूरी तरह उठाते।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Matlab aap paani ke paise nahi balki theater ke AC ke bhi de rahe ho.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "medium"
+      "text": "Supreme Court ne is practice ko limited context mein legal maana.",
+      "voiceText": "Supreme Court ने इस practice को limited context में लीगल माना।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_left"
     },
     {
-      "text": "Agli baar movie dekhne jao toh ye baat zaroor yaad rakhna.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "ticket",
-      "shot": "wide"
+      "text": "Samjho peeche ka twist, aur apna paisa smartly bacha.",
+      "voiceText": "समझो पीछे का ट्विस्ट और अपना पैसा smartly बचा।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Kya aapne kabhi theater ke andar bottle par alag MRP notice kiya hai?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "close"
+      "text": "Kya premium pricing justified hai ya sirf overcharge?",
+      "voiceText": "क्या premium pricing justified है या सिर्फ overcharge?",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indian Money & Psychology"

@@ -1,129 +1,116 @@
 {
   "id": "29_lifetime_free_credit_cards",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "Why Banks Keep Calling to Offer Lifetime Free Credit Cards",
-  "youtubeTitle": "The Dark Truth Behind Lifetime Free Credit Cards",
-  "instagramCaption": "Kit is warning you about this credit card trap. Free nahi hai sab kuch! Drop your thoughts below. 👇💳",
+  "youtubeTitle": "Banks ki Free Card Call ka asli reason!",
+  "instagramCaption": "Free card call? 🤔 Paisa ka asli game dekho! #Debate",
   "hashtags": [
-    "#CreditCard",
-    "#IndianMoney",
-    "#FinancialLiteracy",
+    "#FreeCreditCard",
     "#MoneyPsychology",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "CreditCard",
-    "IndianMoney",
-    "FinancialLiteracy",
-    "MoneyPsychology",
-    "ReelsIndia",
-    "Shorts",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "youtube",
+    "finance",
+    "psychology",
+    "india"
   ],
-  "topic": "Credit card trap psychology",
+  "topic": "Free Credit Card Calls",
   "corePremise": "Banks earn 1.5-2% merchant discount fees on every swipe, plus massive 36-42% APR interest from users who miss even one due date.",
-  "hook": "Free credit card ka offer dekhkar khush mat ho jao.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Free credit card ka call aaya? Suno secret!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 243361,
-  "source": "RBI Credit Card Operations Data and Merchant Discount Rate Guidelines",
+  "seed": 186640,
+  "source": "Reserve Bank of India Annual Report 2023",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2 implies most banks give no‑annual‑fee cards; only some do.",
-    "Sentence 5 states merchants pay exactly 2% fee, but actual merchant discount rates vary (typically 1‑3%).",
-    "Sentence 8 says banks charge up to 40% annual interest on late payments without noting the usual range (around 30‑40%)."
+    "Merchant discount rate varies; not always 1.5% on every swipe.",
+    "APR of 36% is unusually high and not typical for most cards.",
+    "Balance doubling in one month is unrealistic for standard credit cards.",
+    "Statements implying banks always 'suck cash' on each swipe are exaggerated."
   ],
   "script": [
-    "Free credit card ka offer dekhkar turant khush mat ho jao.",
-    "Kayi banks bina annual fee ke card baant rahe hain?",
-    "Kit yahan ek simple sach batane wala hai.",
-    "Jab bhi tum card se kuch swipe karte ho,",
-    "Dukan wala aam taur pe bank ko lagbhag 2% merchant fee deta hai.",
-    "Yahin se bank ki pehli kamai shuru hoti hai.",
-    "Asli khel tab shuru hota hai jab due date miss hoti hai.",
-    "Late payment par bank 30-40% ke beech annual interest vasolta hai.",
-    "Ek choti si chook aur sara fokat ka fayda gayab.",
-    "Kya tumne bhi aisi free limit ka use karke loss uthaya hai?"
+    "Free credit card ka call aaya? Suno secret!",
+    "Banks aksar swipe pe around 1-2% merchant discount lete.",
+    "Ye fee unke profit ka ek silent engine ban jati.",
+    "Missed due date? High APR se interest quickly badh sakta.",
+    "Ek mahine late, balance noticeably badh sakta hai.",
+    "Bank ka call free lagta, par hidden costs ho sakti.",
+    "Lifetime free? Mostly marketing bait, profit ke liye.",
+    "Har swipe pe bank aapke pocket se thoda cut karta.",
+    "Isliye unke offers ignore karo, apni finance smart rakho.",
+    "Samjho twist... Kya aap free bait mein phasoge?"
   ],
   "beats": [
     {
-      "text": "Free credit card ka offer dekhkar turant khush mat ho jao.",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Free credit card ka call aaya? Suno secret!",
+      "voiceText": "Free credit card का कॉल आया? सुनो secret!",
+      "motif": "cutaway_slab",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kayi banks bina annual fee ke card baant rahe hain?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Banks aksar swipe pe around 1-2% merchant discount lete.",
+      "voiceText": "Banks अक्सर swipe पे लगभग एक-दो प्रतिशत merchant discount लेते।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Kit yahan ek simple sach batane wala hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Ye fee unke profit ka ek silent engine ban jati.",
+      "voiceText": "ये fee उनके profit का एक silent engine बन जाती।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Jab bhi tum card se kuch swipe karte ho,",
-      "setting": "store",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Missed due date? High APR se interest quickly badh sakta.",
+      "voiceText": "Missed due date? High APR से interest जल्दी बढ़ सकता।",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Dukan wala aam taur pe bank ko lagbhag 2% merchant fee deta hai.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Ek mahine late, balance noticeably badh sakta hai.",
+      "voiceText": "एक महीने लेट balance noticeable रूप से बढ़ सकता है।",
+      "motif": "coin_note",
+      "camera": "dutch_right"
     },
     {
-      "text": "Yahin se bank ki pehli kamai shuru hoti hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Bank ka call free lagta, par hidden costs ho sakti.",
+      "voiceText": "Bank का कॉल free लगता पर hidden costs हो सकती।",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
     },
     {
-      "text": "Asli khel tab shuru hota hai jab due date miss hoti hai.",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Lifetime free? Mostly marketing bait, profit ke liye.",
+      "voiceText": "Lifetime free? Mostly marketing bait profit के लिए।",
+      "motif": "price_tag",
+      "camera": "push_in"
     },
     {
-      "text": "Late payment par bank 30-40% ke beech annual interest vasolta hai.",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Har swipe pe bank aapke pocket se thoda cut karta.",
+      "voiceText": "हर swipe पे bank आपके pocket से थोड़ा cut करता।",
+      "motif": "gold_bars",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Ek choti si chook aur sara fokat ka fayda gayab.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Isliye unke offers ignore karo, apni finance smart rakho.",
+      "voiceText": "इसलिए उनके offers ignore करो अपनी finance smart रखो।",
+      "motif": "brain_spotlight",
+      "camera": "pan_right"
     },
     {
-      "text": "Kya tumne bhi aisi free limit ka use karke loss uthaya hai?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "close"
+      "text": "Samjho twist... Kya aap free bait mein phasoge?",
+      "voiceText": "समझो twist... क्या आप free bait में फसोगे?",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     }
   ],
   "category": "Indian Money & Psychology"

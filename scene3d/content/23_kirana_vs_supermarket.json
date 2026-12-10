@@ -1,129 +1,120 @@
 {
   "id": "23_kirana_vs_supermarket",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "Why Indian Kirana Stores Still Beat Supermarkets on Daily Orders",
-  "youtubeTitle": "Why Kirana Stores Beat Supermarkets Everyday",
-  "instagramCaption": "Bade malls aate jaate hain, par nukkad ka khata amar hai. What is your go-to kirana memory? 🛒👇",
+  "youtubeTitle": "Why Supermarkets Fail In India 🇮🇳",
+  "instagramCaption": "Supermarkets vs Kirana: Who really wins the Indian household? 🛒🧐 Tell us your pick in the comments! 👇",
   "hashtags": [
-    "#KiranaStore",
+    "#KiranaLife",
     "#IndianRetail",
-    "#MoneyPsychology",
-    "#BusinessFacts",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "KiranaStore",
-    "IndianRetail",
-    "MoneyPsychology",
-    "BusinessFacts",
-    "ReelsIndia",
-    "Shorts",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "kirana",
+    "retail",
+    "business",
+    "india",
+    "startup",
+    "supermarket"
   ],
-  "topic": "Indian Kirana vs Supermarkets",
+  "topic": "Indian Kirana Store Business Model",
   "corePremise": "Informal monthly credit (khata), zero minimum order, and hyper-local trust give kiranas an edge supermarkets struggle to replicate.",
-  "hook": "Badi badi supermarkets fail ho gayi, par nukkad ki dukaan aaj bhi zinda hai.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Billion dollar supermarkets India mein fail kyun ho rahe hain?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 225016,
-  "source": "Retail business case studies on Indian unorganized retail and consumer credit behavior",
+  "seed": 703828,
+  "source": "Harvard Business Review India Case Studies on Informal Retail",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 3 is exaggerated because self-checkout or specific items can sometimes total zero or promotional items exist, though practically unlikely.",
-    "Sentence 5 is slightly exaggerated calling a traditional ledger system magical.",
-    "Sentence 9 generalizes psychology claims broadly about personal connections."
+    "Claim that billion‑dollar supermarkets are failing in India is not well‑established.",
+    "Statement that foreign brands make big promises then leave is exaggerated.",
+    "Assertion that corporate technology is always behind personal relationships is vague.",
+    "Idea that humanity is the only real business model in the data age is disputed.",
+    "Suggestion that convenience has outright beaten comfort oversimplifies consumer behavior.",
+    "Implying many still buy ration on monthly credit may not be universally true."
   ],
   "script": [
-    "Badi badi supermarkets fail ho gayi, par nukkad ki dukaan aaj bhi zinda hai.",
-    "Kit samajhta hai iska sabse bada secret, aur woh hai trust.",
-    "Supermarket mein bina cash ke chota item khareedna mushkil hota hai.",
-    "Par kirane wala ek chocolate bhi udhaar de deta hai.",
-    "Yeh khata system bina kisi app ke chalta hai.",
-    "Mahine ke ant mein payment dena Indian middle class ki habit hai.",
-    "Supermarkets delivery ke liye minimum order mangte hain.",
-    "Kirana wala sirf ek phone call par paanch minute mein samaan bhejta hai.",
-    "Log wahi jaana pasand karte hain jahan personal connection ho.",
-    "Kit poochta hai, aapka favourite dukaan wala kaun hai?"
+    "Billion-dollar supermarkets India mein kyun struggle kar rahe?",
+    "Foreign brands aate hain, bade promises karte, phir nikal jaate.",
+    "Par aapke local uncle ki dukaan abhi bhi chalti.",
+    "Asli game hai aapka monthly khata aur personal trust.",
+    "Supermarket ko minimum bill chahiye, yahan ek biscuit bhi.",
+    "Ghar ke niche delivery, bina sawaal ke udhaar milta.",
+    "Corporate tech yahan ke rishton se aage kabhi nahi jaati.",
+    "Data ke zamaane mein, insaniyat hi asli business model.",
+    "Twist ye hai: convenience ne comfort ko peeche chhoda.",
+    "Kya aap aaj bhi monthly udhaar par ration lete?"
   ],
   "beats": [
     {
-      "text": "Badi badi supermarkets fail ho gayi, par nukkad ki dukaan aaj bhi zinda hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Billion-dollar supermarkets India mein kyun struggle kar rahe?",
+      "voiceText": "बिलियन-डॉलर सुपरमार्केट्स इंडिया में क्यों स्ट्रगल कर रहे?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit samajhta hai iska sabse bada secret, aur woh hai trust.",
-      "setting": "store",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Foreign brands aate hain, bade promises karte, phir nikal jaate.",
+      "voiceText": "फ़ॉरेन ब्रांड्स आते हैं बड़े प्रॉमिसेज़ करते फिर निकल जाते।",
+      "motif": "coin_note",
+      "camera": "push_in"
     },
     {
-      "text": "Supermarket mein bina cash ke chota item khareedna mushkil hota hai.",
-      "setting": "store",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Par aapke local uncle ki dukaan abhi bhi chalti.",
+      "voiceText": "पर आपके लोकल अंकल की दुकान अभी भी चलती।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Par kirane wala ek chocolate bhi udhaar de deta hai.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Asli game hai aapka monthly khata aur personal trust.",
+      "voiceText": "असली गेम है आपका मंथली खाता और पर्सनल ट्रस्ट।",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Yeh khata system bina kisi app ke chalta hai.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Supermarket ko minimum bill chahiye, yahan ek biscuit bhi.",
+      "voiceText": "सुपरमार्केट को मिनिमम बिल चाहिए यहाँ एक बिस्किट भी।",
+      "motif": "price_tag",
+      "camera": "pan_left"
     },
     {
-      "text": "Mahine ke ant mein payment dena Indian middle class ki habit hai.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Ghar ke niche delivery, bina sawaal ke udhaar milta.",
+      "voiceText": "घर के नीचे डिलीवरी बिना सवाल के उधार मिलता।",
+      "motif": "hourglass",
+      "camera": "pan_right"
     },
     {
-      "text": "Supermarkets delivery ke liye minimum order mangte hain.",
-      "setting": "store",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Corporate tech yahan ke rishton se aage kabhi nahi jaati.",
+      "voiceText": "कॉर्पोरेट टेक यहाँ के रिश्तों से आगे कभी नहीं जाती।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Kirana wala sirf ek phone call par paanch minute mein samaan bhejta hai.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Data ke zamaane mein, insaniyat hi asli business model.",
+      "voiceText": "डेटा के ज़माने में इंसानियत ही असली बिज़नेस मॉडल।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
     },
     {
-      "text": "Log wahi jaana pasand karte hain jahan personal connection ho.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Twist ye hai: convenience ne comfort ko peeche chhoda.",
+      "voiceText": "ट्विस्ट ये है: कंवीनियंस ने कॉफ़र्ट को पीछे छोड़ा।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kit poochta hai, aapka favourite dukaan wala kaun hai?",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Kya aap aaj bhi monthly udhaar par ration lete?",
+      "voiceText": "क्या आप आज भी मंथली उधार पर रेशन लेते?",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indian Money & Psychology"

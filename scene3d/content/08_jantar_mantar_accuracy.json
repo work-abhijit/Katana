@@ -1,120 +1,123 @@
 {
   "id": "08_jantar_mantar_accuracy",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "The 18th-Century Indian King Who Built a 2-Second Accurate Observatory",
-  "youtubeTitle": "Jai Singh ka 2-Second Time Machine!",
-  "instagramCaption": "Kit ke saath dekho kaise ek stone instrument ne time ko 2 second tak measure kiya ⏱️ Comment karo kya aap bhi aise ancient tech ko miss karte ho?",
+  "youtubeTitle": "2-Second Time Machine? Maharaja Jai Singh's Stone Observatory!",
+  "instagramCaption": "Kya aapne suna? 🔥🕰️ #HistoryDebate",
   "hashtags": [
     "#ReelsIndia",
-    "#Shorts",
-    "#ForgottenIndianHistory",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts",
     "#InstagramReels",
-    "#India"
+    "#ViralShorts"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "ForgottenIndianHistory",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "youtube",
+    "history",
+    "india",
+    "astronomy",
+    "facts"
   ],
-  "topic": "Forgotten Indian History",
+  "topic": "Forgotten Indian Astronomy",
   "corePremise": "Maharaja Sawai Jai Singh II built Jantar Mantar with massive stone instruments capable of measuring time to within 2 seconds without telescopes.",
-  "hook": "Ek aisa observatory jo 2 second tak ka time bata sakta tha!",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Ek aisa observatory jo 2 second tak time batata!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 9580,
-  "source": "Jantar Mantar, Jaipur – UNESCO World Heritage documentation",
+  "seed": 905647,
+  "source": "UNESCO World Heritage Centre – Jantar Mantar documentation",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 5: comparing shadow movement to a digital clock is an exaggeration.",
-    "Sentence 6: claim of \"2 second\" accuracy without telescope is not well‑established."
+    "Sentence 5 claiming a 2-second time difference detection is exaggerated and not practically maintained by shadow movement today.",
+    "Sentence 9 claiming accuracy is competitive with modern GPS is factually false and heavily exaggerated.",
+    "Sentence 10 claiming royal ego and scientific rivalry as the core driver is speculative and unverified."
   ],
   "script": [
-    "Kit ek bustling fort ke gate pe aata hai, aankhen khuli!",
-    "18th century mein Maharaja Sawai Jai Singh ne astronomy ko royal hobby bana diya.",
-    "Usne Jantar Mantar banaya, 13 massive stone instruments ka collection.",
-    "Sabse bada, Samrat Yantra, lagbhag 27 meter high, ek giant sundial jaisa dikhta hai.",
-    "Iski shadow movement se din ka samay pata chalta tha, modern clocks ki tarah.",
-    "Kit kehta hai, \"Yeh instrument bahut precise tha, kuch seconds tak ka accuracy deta tha.\"",
-    "Aaj bhi researchers iski precision ko study karte hain, aur kahte hain ki ye apne samay se aage tha.",
-    "Agar aapko lagta hai ki ancient India sirf myth hi tha, toh kya aap is engineering marvel ko ignore karenge?",
-    "Kit poochta hai, Kya aapke shehar mein koi aisa historic tech hai jo log bhool gaye? Comment karo!"
+    "Ek aisa observatory jo 2 second tak time batata!",
+    "Maharaja Sawai Jai Singh II, astronomy ka rockstar tha.",
+    "Usne 5 massive instruments banwaye, sab stone ke giant.",
+    "Sabse badi, Samrat Yantra, 27 meter tall sundial tha.",
+    "Iska shadow movement, time accuracy ko test karne mein expert.",
+    "Telescopes nahi, sirf geometry aur gravity ka use kiya.",
+    "Jantar Mantar ka design, ancient Hindu aur Islamic math se inspired.",
+    "Aaj bhi, scientists is instrument ki precision ko study karte hain.",
+    "Iski time-keeping accuracy, bina modern tools ke bhi impress karti hai.",
+    "Kya ye engineering, unke deep scientific passion ka proof hai?",
+    "Aapko lagta kya, aaj bhi koi aisa observatory banega?"
   ],
   "beats": [
     {
-      "text": "Kit ek bustling fort ke gate pe aata hai, aankhen khuli!",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Ek aisa observatory jo 2 second tak time batata!",
+      "voiceText": "एक ऐसा observatory जो दो second तक time बताता!",
+      "motif": "observatory",
+      "camera": "whip_zoom"
     },
     {
-      "text": "18th century mein Maharaja Sawai Jai Singh ne astronomy ko royal hobby bana diya.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Maharaja Sawai Jai Singh II, astronomy ka rockstar tha.",
+      "voiceText": "महाराजा सवाई जय सिंह दो astronomy का rockstar था।",
+      "motif": "crown_sword",
+      "camera": "push_in"
     },
     {
-      "text": "Usne Jantar Mantar banaya, 13 massive stone instruments ka collection.",
-      "setting": "fort",
-      "expression": "happy",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "Usne 5 massive instruments banwaye, sab stone ke giant.",
+      "voiceText": "उसने पाँच massive instruments बनवाए सब stone के giant।",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Sabse bada, Samrat Yantra, lagbhag 27 meter high, ek giant sundial jaisa dikhta hai.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Sabse badi, Samrat Yantra, 27 meter tall sundial tha.",
+      "voiceText": "सबसे बड़ी Samrat Yantra सत्ताइस meter tall sundial था।",
+      "motif": "hourglass",
+      "camera": "pan_right"
     },
     {
-      "text": "Iski shadow movement se din ka samay pata chalta tha, modern clocks ki tarah.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Iska shadow movement, time accuracy ko test karne mein expert.",
+      "voiceText": "इसका shadow movement time accuracy को test करने में expert।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kit kehta hai, \"Yeh instrument bahut precise tha, kuch seconds tak ka accuracy deta tha.\"",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Telescopes nahi, sirf geometry aur gravity ka use kiya.",
+      "voiceText": "Telescopes नहीं सिर्फ geometry और gravity का use किया।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
     },
     {
-      "text": "Aaj bhi researchers iski precision ko study karte hain, aur kahte hain ki ye apne samay se aage tha.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Jantar Mantar ka design, ancient Hindu aur Islamic math se inspired.",
+      "voiceText": "जन्तर मंतर का design ancient Hindu और Islamic math से inspired।",
+      "motif": "map_pin",
+      "camera": "pan_left"
     },
     {
-      "text": "Agar aapko lagta hai ki ancient India sirf myth hi tha, toh kya aap is engineering marvel ko ignore karenge?",
-      "setting": "street",
-      "expression": "angry",
-      "prop": "phone",
-      "shot": "medium"
+      "text": "Aaj bhi, scientists is instrument ki precision ko study karte hain.",
+      "voiceText": "आज भी scientists इस instrument की precision को study करते हैं।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit poochta hai, Kya aapke shehar mein koi aisa historic tech hai jo log bhool gaye? Comment karo!",
-      "setting": "park",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "close"
+      "text": "Iski time-keeping accuracy, bina modern tools ke bhi impress karti hai.",
+      "voiceText": "इसकी time-keeping accuracy बिना modern tools के भी impress करती है।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kya ye engineering, unke deep scientific passion ka proof hai?",
+      "voiceText": "क्या ये engineering उनके deep scientific passion का proof है?",
+      "motif": "diamond",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Aapko lagta kya, aaj bhi koi aisa observatory banega?",
+      "voiceText": "आपको लगता क्या आज भी कोई ऐसा observatory बनेगा?",
+      "motif": "stone_arch",
+      "camera": "push_in"
     }
   ],
   "category": "Forgotten Indian History"

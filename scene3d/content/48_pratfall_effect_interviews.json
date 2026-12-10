@@ -1,122 +1,117 @@
 {
   "id": "48_pratfall_effect_interviews",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "The Pratfall Effect: Why a Small Mistake Makes You More Likeable",
-  "youtubeTitle": "Why Mistakes Make You More Likeable #shorts",
-  "instagramCaption": "Perfection is boring. Be human. 🦊👇 What is your biggest daily blunder?",
+  "youtubeTitle": "Why Perfection Is Ruining Your Social Life",
+  "instagramCaption": "Being too perfect makes people suspicious of you. 🧠 Real power lies in being relatable. Do you agree? 👇",
   "hashtags": [
-    "#DarkPsychology",
     "#PratfallEffect",
-    "#PsychologyFacts",
-    "#HumanBehavior",
+    "#DarkPsychologyIndia",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "DarkPsychology",
-    "PratfallEffect",
-    "PsychologyFacts",
-    "HumanBehavior",
-    "ReelsIndia",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "psychology",
+    "social skills",
+    "human behavior",
+    "dark psychology"
   ],
-  "topic": "Why Small Mistakes Make You Likeable",
+  "topic": "Psychology of Likability",
   "corePremise": "Competent people who make a minor, relatable blunder appear more human and trustworthy than someone who seems robotic and flawless.",
-  "hook": "Perfect log sabko fake lagte hain.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Perfect log aksar fail kyun ho jaate hain social life?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 222929,
-  "source": "Psychological studies on the Pratfall Effect by Elliot Aronson",
+  "seed": 965324,
+  "source": "Aronson, E., Willerman, B., & Floyd, J. (1966). The effect of a pratfall on increasing interpersonal attractiveness.",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1: overgeneralizes that perfect people seem fake to everyone.",
-    "Sentence 3: claims people feel insecure because of flawless behavior, which is not well‑established.",
-    "Sentence 5: asserts everyone feels relief that Kit is human, which is exaggerated.",
-    "Sentence 8: states the mistake makes a person more trustworthy; research mainly shows increased likability, not necessarily trust."
+    "Claim that psychologists have proven perfection is boring is overstated.",
+    "Statement that minor mistakes increase trust lacks solid evidence.",
+    "Description of Pratfall Effect as changing human nature is exaggerated.",
+    "Generalization that people cannot connect with robotic, perfect individuals is overbroad.",
+    "Assertion that mistakes are a success badge for top-tier people is not well established."
   ],
   "script": [
-    "Jab koi perfect lagta hai, log usse alag mehsoos karte hain.",
-    "Agar aap office mein hamesha flawless behave karte ho.",
-    "Log aapke flawless behavior se thoda insecure ho sakte hain.",
-    "Lekin jab Kit se coffee cup gir jata hai.",
-    "Sabko lagta hai ki Kit bhi insaan hai.",
-    "Isse kehte hain Pratfall Effect.",
-    "Jab koi competent insaan choti si galti karta hai.",
-    "Isse unki likeability aur trust badh sakti hai.",
-    "Toh kya aap apni galtiyaan chupate ho ya accept karte ho?"
+    "Perfect log kyun struggle karte hain social circles?",
+    "Studies suggest extreme perfection can feel boring to others.",
+    "Small slip-ups often make people seem more trustworthy.",
+    "This is called the Pratfall Effect, shifting perceptions subtly.",
+    "People find overly flawless, robotic behavior hard to relate.",
+    "A tiny blunder can instantly boost your relatability.",
+    "Even high achievers can treat mistakes as growth signals.",
+    "Mistakes help only when you already have basic competence.",
+    "So, what's the real twist behind this phenomenon?",
+    "Is perfection a mask or just another insecurity game?"
   ],
   "beats": [
     {
-      "text": "Jab koi perfect lagta hai, log usse alag mehsoos karte hain.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Perfect log kyun struggle karte hain social circles?",
+      "voiceText": "परफेक्ट लोग क्यों स्ट्रगल करते हैं सोशल सर्कल्स?",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Agar aap office mein hamesha flawless behave karte ho.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Studies suggest extreme perfection can feel boring to others.",
+      "voiceText": "स्टडीज़ सुझाव देती हैं कि एक्सट्रीम परफेक्शन दूसरों को बोरिंग लग सकता है.",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Log aapke flawless behavior se thoda insecure ho sakte hain.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": null,
-      "shot": "wide"
+      "text": "Small slip-ups often make people seem more trustworthy.",
+      "voiceText": "छोटे स्लिप-अप्स अक्सर लोगों को ज्यादा भरोसेमंद दिखाते हैं.",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
     },
     {
-      "text": "Lekin jab Kit se coffee cup gir jata hai.",
-      "setting": "kitchen",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "This is called the Pratfall Effect, shifting perceptions subtly.",
+      "voiceText": "इसे प्रैटफॉल इफ़ेक्ट कहा जाता है जो धीरें से परसेप्शन बदलता है.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Sabko lagta hai ki Kit bhi insaan hai.",
-      "setting": "kitchen",
-      "expression": "happy",
-      "prop": "phone",
-      "shot": "medium"
+      "text": "People find overly flawless, robotic behavior hard to relate.",
+      "voiceText": "लोग ओवरली फ्लॉलेस रोबोटिक बिहेवियर को रिलेट करना मुश्किल पाते हैं.",
+      "motif": "stone_arch",
+      "camera": "dutch_right"
     },
     {
-      "text": "Isse kehte hain Pratfall Effect.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "A tiny blunder can instantly boost your relatability.",
+      "voiceText": "एक छोटा ब्लंडर तुरंत आपकी रिलेटेबिलिटी बढ़ा सकता है.",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Jab koi competent insaan choti si galti karta hai.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "close"
+      "text": "Even high achievers can treat mistakes as growth signals.",
+      "voiceText": "इवन हाई अचीवर्स भी मिस्टेक्स को ग्रोथ सिग्नल्स के रूप में ले सकते हैं.",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Isse unki likeability aur trust badh sakti hai.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Mistakes help only when you already have basic competence.",
+      "voiceText": "मिस्टेक्स तभी मदद करती हैं जब आपके पास पहले से बेसिक कॉम्पिटेंस हो.",
+      "motif": "battery_signal",
+      "camera": "dutch_left"
     },
     {
-      "text": "Toh kya aap apni galtiyaan chupate ho ya accept karte ho?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "wide"
+      "text": "So, what's the real twist behind this phenomenon?",
+      "voiceText": "तो इस फ़ेनोमेना के पीछे असली ट्विस्ट क्या है?",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Is perfection a mask or just another insecurity game?",
+      "voiceText": "क्या परफेक्शन एक मास्क है या सिर्फ़ एक और इनसेक्योरिटी गेम?",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Indianized Dark Psychology"

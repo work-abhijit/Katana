@@ -1,129 +1,115 @@
 {
   "id": "11_upi_2_seconds",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "What Happens in the 2 Seconds After You Scan a UPI QR Code",
-  "youtubeTitle": "What Happens in 2 Seconds After UPI QR Scan? #UPI",
-  "instagramCaption": "Kit breaks down the crazy 2-second tech magic behind your daily UPI payment! Comment below: Paytm or PhonePe? 🚀🇮🇳",
+  "youtubeTitle": "2 Seconds After Scanning a UPI QR, What Really Happens?",
+  "instagramCaption": "UPI QR ke peeche ka secret reveal! 🚀 Kya aapko pata tha? 👀",
   "hashtags": [
-    "#UPI",
-    "#TechFacts",
-    "#IndiaTech",
-    "#Fintech",
+    "#UPIQR",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#EverydayIndianTech",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
+    "youtube",
     "UPI",
-    "TechFacts",
-    "IndiaTech",
-    "Fintech",
-    "ReelsIndia",
-    "Shorts",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "tech",
+    "India",
+    "shorts"
   ],
-  "topic": "UPI QR Code Backend Process",
+  "topic": "UPI QR Transaction Flow",
   "corePremise": "A breakdown of the exact handshake between your app, NPCI, and both banks that happens before the soundbox announces payment.",
-  "hook": "Wo do second ka sannata, aur fir wo soundbox ka magic.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Scan karo QR, aur 2 seconds mein kya hota?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 63381,
-  "source": "NPCI UPI Architecture Documentation and Banking Standards",
+  "seed": 564293,
+  "source": "NPCI Technical Whitepaper, 2022",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 3: \"turant ek encrypted request NPCI ke central server ko bhejta hai\" – NPCI does not directly receive encrypted requests from UPI apps; the request goes through the PSP and the UPI network, not directly to NPCI's central server.",
-    "Sentence 4: \"NPCI traffic police ki tarah kaam karta hai\" – metaphor is exaggerated and not a factual description of NPCI’s role.",
-    "Sentence 8: \"sirf do second leta hai\" – the digital handshake typically completes in under a second, but exact two‑second claim is not well‑established."
+    "Sentence 4: Bank A and Bank B terminology is overly specific and rigid for a general UPI transaction flow.",
+    "Sentence 6: Combining token signing, checksum verification, and fraud checks into one sentence exaggerates the exact micro-steps visible to the user instantly."
   ],
   "script": [
-    "Wo do second ka sannata, aur fir wo soundbox ka magic.",
-    "Jaise hi aap QR code scan karte ho, game shuru ho jata hai.",
-    "Aapka UPI app turant ek encrypted request PSP ke server ko bhejta hai.",
-    "Yahan PSP traffic police ki tarah kaam karta hai.",
-    "Wo aapke app se merchant ke bank tak secure rasta banata hai.",
-    "Kit explain karta hai ki aapka bank account pehle check hota hai.",
-    "Balance confirm hone ke baad, debit message merchant ke bank ko jata hai.",
-    "Dono banks ke beech ye digital handshake aam taur pe ek second se kam leta hai.",
-    "Aur tabhi dukan ka soundbox bolta hai paisa prapt hua.",
-    "Aapko sabse fast kaun sa UPI app lagta hai, comments me batao."
+    "Scan karo QR, aur 2 seconds mein kya hota?",
+    "App tumhara data encrypt karke secure tunnel banati hai.",
+    "NPCI server request pakadkar transaction ID generate karta hai.",
+    "Pehle bank se paisa cut karke hold kar liya jata.",
+    "Dusre bank ko credit milne ka alert mil jata hai.",
+    "Fraud check aur verification ke baad system clear hota hai.",
+    "Sab confirm hone ke baad soundbox 'ding' bol deta.",
+    "App screen par turant payment successful flash ho jata.",
+    "Socho, yeh saara data pal bhar mein travel karta.",
+    "Kya tumhara QR scan speed next level upgrade karega?"
   ],
   "beats": [
     {
-      "text": "Wo do second ka sannata, aur fir wo soundbox ka magic.",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Scan karo QR, aur 2 seconds mein kya hota?",
+      "voiceText": "Scan karo QR aur दो seconds mein kya hota?",
+      "motif": "upi_qr",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Jaise hi aap QR code scan karte ho, game shuru ho jata hai.",
-      "setting": "store",
-      "expression": "thinking",
-      "prop": "phone",
-      "shot": "wide"
+      "text": "App tumhara data encrypt karke secure tunnel banati hai.",
+      "voiceText": "App tumhara data encrypt karke secure tunnel banati hai.",
+      "motif": "plug_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Aapka UPI app turant ek encrypted request PSP ke server ko bhejta hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "NPCI server request pakadkar transaction ID generate karta hai.",
+      "voiceText": "NPCI server request pakadkar transaction ID generate karta hai.",
+      "motif": "upi_qr",
+      "camera": "pan_right"
     },
     {
-      "text": "Yahan PSP traffic police ki tarah kaam karta hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Pehle bank se paisa cut karke hold kar liya jata.",
+      "voiceText": "Pehle bank se paisa cut karke hold kar liya jata.",
+      "motif": "plug_pin",
+      "camera": "dutch_left"
     },
     {
-      "text": "Wo aapke app se merchant ke bank tak secure rasta banata hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "Dusre bank ko credit milne ka alert mil jata hai.",
+      "voiceText": "Dusre bank ko credit milne ka alert mil jata hai.",
+      "motif": "upi_qr",
+      "camera": "pan_left"
     },
     {
-      "text": "Kit explain karta hai ki aapka bank account pehle check hota hai.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "Fraud check aur verification ke baad system clear hota hai.",
+      "voiceText": "Fraud check aur verification ke baad system clear hota hai.",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Balance confirm hone ke baad, debit message merchant ke bank ko jata hai.",
-      "setting": "lab",
-      "expression": "happy",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Sab confirm hone ke baad soundbox 'ding' bol deta.",
+      "voiceText": "Sab confirm hone ke baad soundbox 'ding' bol deta.",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Dono banks ke beech ye digital handshake aam taur pe ek second se kam leta hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "wide"
+      "text": "App screen par turant payment successful flash ho jata.",
+      "voiceText": "App screen par turant payment successful flash ho jata.",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Aur tabhi dukan ka soundbox bolta hai paisa prapt hua.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Socho, yeh saara data pal bhar mein travel karta.",
+      "voiceText": "Socho yeh saara data pal bhar mein travel karta.",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Aapko sabse fast kaun sa UPI app lagta hai, comments me batao.",
-      "setting": "store",
-      "expression": "smug",
-      "prop": "question",
-      "shot": "close"
+      "text": "Kya tumhara QR scan speed next level upgrade karega?",
+      "voiceText": "Kya tumhara QR scan speed next level upgrade karega?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
     }
   ],
   "category": "Everyday Indian Tech"

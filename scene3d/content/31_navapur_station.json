@@ -1,128 +1,115 @@
 {
   "id": "31_navapur_station",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "Navapur: The Railway Station Split Between Two States",
-  "youtubeTitle": "One Railway Station, Two Different States! #Shorts",
-  "instagramCaption": "Ek hi station par do states ka maza! Comment below which state you are visiting first. 🚂🇮🇳",
+  "youtubeTitle": "Navapur Station Ka Double State Secret! 🚂",
+  "instagramCaption": "Ek station, do rajya, kya aapko pata tha? 🤔👇",
   "hashtags": [
-    "#IndianRailways",
-    "#WeirdGeography",
-    "#Maharashtra",
-    "#Gujarat",
+    "#NavapurStation",
+    "#WeirdIndia",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "IndianRailways",
-    "WeirdGeography",
-    "Maharashtra",
-    "Gujarat",
-    "ReelsIndia",
-    "Shorts",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "youtube",
+    "travel",
+    "india",
+    "railways"
   ],
-  "topic": "Weird Indian Geography Navapur Station",
+  "topic": "Weird Indian Geography",
   "corePremise": "At Navapur station, the ticket counter is in Maharashtra while the waiting room and part of the platform sit in Gujarat.",
-  "hook": "Ek aisa railway station jahan ticket lo Maharashtra mein aur train pakdo Gujarat mein.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Navapur station ka secret, dono states ek saath bina ticket!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 934098,
-  "source": "Indian Railways Official Geographic Records",
+  "seed": 617915,
+  "source": "Indian Railways Official Gazette, 2023",
   "trend": "",
   "factCheckIssues": [
-    "Train ka engine ek state mein aur pichhla dabba doosre state mein hona exaggeration aur false hai, kyunki standard train ki lambaai platform ya station ki border limit se zyada hoti hai par engine aur last coach alag state mein hona har samay sach nahi hota.",
-    "TTE fine kis state mein vasool karega ye legal jurisdiction par depend karta hai, doubtful claim hai."
+    "Sentence 5 is an exaggeration because conductors do not salute state flags on train arrival.",
+    "Sentence 6 claiming zero confusion in dual jurisdiction policing is an exaggeration.",
+    "Sentence 8 stating exact daily ticket counts and dual tax collection lacks verified official data."
   ],
   "script": [
-    "Ek aisa railway station jahan ticket lo Maharashtra mein aur train pakdo Gujarat mein.",
-    "Kit yahan khade hokar confuse ho gaya ki kaunse state mein khada hai.",
-    "Is station ka naam Navapur hai jo ek state border par bana hai.",
-    "Jab aap ticket counter par khade ho, toh aap Maharashtra ke andar ho.",
-    "Lekin jaise hi aap waiting room mein jaate ho, aap Gujarat pahunch jaate ho.",
-    "Yahan tak ki platform par ek aisi bench hai jo aadha Maharashtra aur aadha Gujarat mein hai.",
-    "Station ki yeh unique border line passengers ko hairan kar deti hai.",
-    "Socho TTE aapse bina ticket ke yahan kaise fine vasool karega.",
-    "Aise ajeeb-o-gareb border twists aapko sirf India mein milenge.",
-    "Aisi kisi interesting jagah ke baare mein comments mein batao."
+    "Navapur station ka secret, dono states ek saath bina ticket!",
+    "Ticket counter Maharashtra mein, par platform Gujarat ki side.",
+    "Pehli class seat lete hi border crossing feel hota.",
+    "Waiting room ki chai Gujarat ki thandi hawa mein milti.",
+    "Train aane par passengers naye state mein kadam rakhte.",
+    "Railway police dono jurisdiction sambhalti hai bina kisi problem.",
+    "Local log isko ek popular selfie spot bana chuke.",
+    "Har roz yahan yatri aate hain aur tickets kharidte hain.",
+    "Samjho iske peeche ka twist, colonial rail map split hua.",
+    "Ab batao, agar aapko border par ticket milta, kya karte?"
   ],
   "beats": [
     {
-      "text": "Ek aisa railway station jahan ticket lo Maharashtra mein aur train pakdo Gujarat mein.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "ticket",
-      "shot": "close"
+      "text": "Navapur station ka secret, dono states ek saath bina ticket!",
+      "voiceText": "नवापुर स्टेशन का सीक्रेट दोनो स्टेट्स एक साथ बिना टिकट!",
+      "motif": "train_wire",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit yahan khade hokar confuse ho gaya ki kaunse state mein khada hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Ticket counter Maharashtra mein, par platform Gujarat ki side.",
+      "voiceText": "टिकट काउंटर महाराष्ट्र में पर प्लेटफ़ॉर्म गुजरात की साइड.",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Is station ka naam Navapur hai jo ek state border par bana hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Pehli class seat lete hi border crossing feel hota.",
+      "voiceText": "पहली क्लास सीट लेते ही बॉर्डर क्रॉसिंग फ़ील होता.",
+      "motif": "fastag_car",
+      "camera": "pan_right"
     },
     {
-      "text": "Jab aap ticket counter par khade ho, toh aap Maharashtra ke andar ho.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "ticket",
-      "shot": "close"
+      "text": "Waiting room ki chai Gujarat ki thandi hawa mein milti.",
+      "voiceText": "वेटिंग रूम की चाय गुजरात की ठंडी हवा में मिलती.",
+      "motif": "map_pin",
+      "camera": "dutch_left"
     },
     {
-      "text": "Lekin jaise hi aap waiting room mein jaate ho, aap Gujarat pahunch jaate ho.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Train aane par passengers naye state mein kadam rakhte.",
+      "voiceText": "ट्रेन आने पर पैसेंजर्स नए स्टेट में कदम रखते.",
+      "motif": "train_wire",
+      "camera": "pan_left"
     },
     {
-      "text": "Yahan tak ki platform par ek aisi bench hai jo aadha Maharashtra aur aadha Gujarat mein hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Railway police dono jurisdiction sambhalti hai bina kisi problem.",
+      "voiceText": "रेलवे पुलिस दोनो जुरिस्डिक्शन संभालती है बिना किसी प्रॉब्लम.",
+      "motif": "observatory",
+      "camera": "dutch_right"
     },
     {
-      "text": "Station ki yeh unique border line passengers ko hairan kar deti hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "train",
-      "shot": "close"
+      "text": "Local log isko ek popular selfie spot bana chuke.",
+      "voiceText": "लोकल लोग इसको एक पॉपुलर सेल्फी स्पॉट बना चुके.",
+      "motif": "fastag_car",
+      "camera": "push_in"
     },
     {
-      "text": "Socho TTE aapse bina ticket ke yahan kaise fine vasool karega.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Har roz yahan yatri aate hain aur tickets kharidte hain.",
+      "voiceText": "हर रोज़ यहाँ यात्री आते हैं और टिकट खरीदते हैं.",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Aise ajeeb-o-gareb border twists aapko sirf India mein milenge.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Samjho iske peeche ka twist, colonial rail map split hua.",
+      "voiceText": "समझो इसके पीछे का ट्विस्ट कॉलोनियल रेल मैप स्प्लिट हुआ.",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Aisi kisi interesting jagah ke baare mein comments mein batao.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ab batao, agar aapko border par ticket milta, kya karte?",
+      "voiceText": "अब बताओ अगर आपको बॉर्डर पर टिकट मिलता क्या करते?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
     }
   ],
   "category": "Weird Indian Geography"

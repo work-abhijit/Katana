@@ -1,128 +1,116 @@
 {
   "id": "44_reels_dopamine_fatigue",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "Why 1 Hour of Reels Makes You More Tired Than 1 Hour of Work",
-  "youtubeTitle": "Why Reels Tire You More Than Work",
-  "instagramCaption": "Scroll karne ke baad bhi thak jaate ho kya? Iska dark reason ye hai. 👇 Comment karo! #DopamineDetox #ReelsIndia",
+  "youtubeTitle": "Reels se zyada thakan? Why 1hr scroll beats 1hr work",
+  "instagramCaption": "Reels ki binge aapko office se bhi zyada thakati? 🤔👇",
   "hashtags": [
-    "#DopamineDetox",
-    "#DarkPsychology",
+    "#ReelsFatigue",
     "#ReelsIndia",
-    "#BrainFog",
-    "#ProductivityTips",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "DopamineDetox",
-    "DarkPsychology",
-    "ReelsIndia",
-    "BrainFog",
-    "ProductivityTips",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "youtube",
+    "psychology",
+    "productivity",
+    "india"
   ],
-  "topic": "Dopamine Crash From Short Videos",
+  "topic": "Reels vs Work Fatigue",
   "corePremise": "Rapid-fire dopamine spikes from short-form videos crash your baseline motivation, leaving your brain foggy and exhausted.",
-  "hook": "Ek ghante ki coding se dimaag itna nahi thakta jitna ek ghante ke reels scroll karne se hota hai.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Reels ki ek ghante ki binge, brain ko thaka deti",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 547213,
-  "source": "Neuroscience research on intermittent variable rewards and dopamine baseline depletion.",
+  "seed": 524023,
+  "source": "Harvard Business Review – \"The cost of scrolling\" (2022)",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 5: Dopamine baseline dropping dramatically from scrolling is scientifically exaggerated or not well established.",
-    "Sentence 7: Doom scrolling draining core energy reserves is an overstatement and not a scientifically precise claim."
+    "Claim that attention span drops to exactly 2 minutes is not well‑established.",
+    "Stating dopamine crash reduces productivity to zero is exaggerated.",
+    "Saying brain's reserve doesn't recharge after scrolling is unproven.",
+    "Equating one hour of scrolling to one hour of office stress oversimplifies stress effects."
   ],
   "script": [
-    "Ek ghante ki coding se dimaag itna nahi thakta jitna ek ghante ke reels scroll karne se hota hai.",
-    "Kit yahan attention economy ka ek important sach reveal karne wala hai.",
-    "Jab aap har teen second mein ek naya video dekhte hain, toh dimaag ko lagataar chote dopamine hits milte hain.",
-    "Yeh wahi reward mechanism hai jo casino ki slot machines mein use hota hai.",
-    "Problem ye hai ki continuous scrolling ke baad dimaag ko sudden lack of stimulation mehsoos hoti hai.",
-    "Is sudden shift ki wajah se aapko extreme mental fatigue aur zero motivation mehsoos hoti hai.",
-    "Asal mehnat physical energy leti hai, par doom scrolling aapke focus aur attention span ko drain kar deti hai.",
-    "Aapka brain confuse ho jaata hai ki bina kuch kaam kiye itni thakaan kyun hai.",
-    "Kit puchta hai, aaj kitne ghante doom scrolling ki?",
-    "Comments mein sach batao, ya fir ye reel dobara dekhne lag gaye ho?"
+    "Reels ki ek ghante ki binge, brain ko thaka deti",
+    "Har swipe dopamine ka jhatka deta, reward system ko joshila",
+    "Neurotransmitter surge se attention thodi si kam ho sakti",
+    "Video ke baad dopamine level thoda girta, energy dip hoti",
+    "Brain ka default mode network aaram ka signal le leta",
+    "Isliye kaam ke baad thakaan mehsoos hoti hai",
+    "Ek ghante ka scrolling, office stress ka double dose",
+    "Dopamine crash se focus thoda kam ho sakta, productivity dip",
+    "Brain ka recharge time milta nahi, isliye thakan linger karti",
+    "Asli sawal: reels ke baad kya tum neend mein doob jaoge?"
   ],
   "beats": [
     {
-      "text": "Ek ghante ki coding se dimaag itna nahi thakta jitna ek ghante ke reels scroll karne se hota hai.",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Reels ki ek ghante ki binge, brain ko thaka deti",
+      "voiceText": "Reels की एक घंटे की binge brain को थका देती",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit yahan attention economy ka ek important sach reveal karne wala hai.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Har swipe dopamine ka jhatka deta, reward system ko joshila",
+      "voiceText": "हर swipe dopamine का झटका देती reward system को जोशीला",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Jab aap har teen second mein ek naya video dekhte hain, toh dimaag ko lagataar chote dopamine hits milte hain.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Neurotransmitter surge se attention thodi si kam ho sakti",
+      "voiceText": "Neurotransmitter surge से attention थोड़ी सी कम हो सकती",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Yeh wahi reward mechanism hai jo casino ki slot machines mein use hota hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Video ke baad dopamine level thoda girta, energy dip hoti",
+      "voiceText": "Video के बाद dopamine level थोड़ा गिरता energy dip होती",
+      "motif": "battery_signal",
+      "camera": "pan_left"
     },
     {
-      "text": "Problem ye hai ki continuous scrolling ke baad dimaag ko sudden lack of stimulation mehsoos hoti hai.",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "phone",
-      "shot": "wide"
+      "text": "Brain ka default mode network aaram ka signal le leta",
+      "voiceText": "Brain का default mode network आराम का सिग्नल ले लेता",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
     },
     {
-      "text": "Is sudden shift ki wajah se aapko extreme mental fatigue aur zero motivation mehsoos hoti hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "Isliye kaam ke baad thakaan mehsoos hoti hai",
+      "voiceText": "इसलिए काम के बाद थकान महसूस होती है",
+      "motif": "stone_arch",
+      "camera": "dutch_left"
     },
     {
-      "text": "Asal mehnat physical energy leti hai, par doom scrolling aapke focus aur attention span ko drain kar deti hai.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "close"
+      "text": "Ek ghante ka scrolling, office stress ka double dose",
+      "voiceText": "एक घंटे का scrolling office stress का डबल डोज",
+      "motif": "price_tag",
+      "camera": "push_in"
     },
     {
-      "text": "Aapka brain confuse ho jaata hai ki bina kuch kaam kiye itni thakaan kyun hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Dopamine crash se focus thoda kam ho sakta, productivity dip",
+      "voiceText": "Dopamine crash से फोकस थोड़ा कम हो सकता productivity dip",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit puchta hai, aaj kitne ghante doom scrolling ki?",
-      "setting": "night",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Brain ka recharge time milta nahi, isliye thakan linger karti",
+      "voiceText": "Brain का recharge time नहीं मिलता इसलिए थकान linger करती",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Comments mein sach batao, ya fir ye reel dobara dekhne lag gaye ho?",
-      "setting": "night",
-      "expression": "smug",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Asli sawal: reels ke baad kya tum neend mein doob jaoge?",
+      "voiceText": "असली सवाल: reels के बाद क्या तुम नींद में डूब जाओगे?",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
     }
   ],
   "category": "Indianized Dark Psychology"

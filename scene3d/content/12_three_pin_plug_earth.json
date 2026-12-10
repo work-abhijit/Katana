@@ -1,123 +1,115 @@
 {
   "id": "12_three_pin_plug_earth",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "Why the Top Pin of an Indian 3-Pin Plug Is Thicker and Longer",
-  "youtubeTitle": "Why Is the Indian Plug's Earth Pin Bigger?",
-  "instagramCaption": "Bade earth pin ka reason kya hai? 🤔 Comment below!",
+  "youtubeTitle": "Plug ka Earth Pin Kyun Bada? Fast Fact!",
+  "instagramCaption": "Earth pin ka secret reveal! 🔌💡 Kya aapka plug safe hai?",
   "hashtags": [
     "#ReelsIndia",
-    "#Shorts",
-    "#EverydayIndianTech",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts",
     "#InstagramReels",
-    "#India"
+    "#ViralShorts"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "EverydayIndianTech",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "youtube",
+    "technology",
+    "india",
+    "plug",
+    "safety"
   ],
-  "topic": "Plug Pin Mystery",
+  "topic": "Indian Plug Earth Pin",
   "corePremise": "The earth pin is longer to connect first and open safety shutters, and thicker so it has lower resistance and cannot fit into live slots.",
-  "hook": "Yeh pin ka size, aapke ghar ki safety ka secret hai",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Plug ka earth pin kyun itna bada aur lamba?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 53480,
-  "source": "Electrical Standards Organization of India (ESOI) – IS 302‑1:2015",
+  "seed": 866434,
+  "source": "Bureau of Indian Standards (BIS) IS 1293:2006",
   "trend": "",
   "factCheckIssues": [
-    "Earth pin provides power (false)",
-    "Thicker design automatically means low resistance (overstated)",
-    "Earth pin is so thick it cannot fit live slots (inaccurate)",
-    "Accidental shock risk is practically zero (exaggerated)",
-    "Rule is mandatory in every Indian household (unverified)"
+    "Sentence 3 claims earth pin opens safety shutters directly, which is mechanically inaccurate in most standard sockets (the larger pin pushes the shutter mechanism, but usually all three pins interact with the shutter system together).",
+    "Sentence 5 states thick earth pin has less resistance for current flow, but low resistance is primarily to safely divert fault current to the ground, not for normal current flow."
   ],
   "script": [
-    "Kit zooms in on a common Indian plug, eyes wide.",
-    "Sabse pehle, earth pin plug ko ground karta hai.",
-    "Iski length longer hai, taaki pehle contact ho jaye.",
-    "Longer pin safety shutters kholti hai, live pins safe rahte hain.",
-    "Thicker design ka matlab contact area badhta hai, resistance kam hota hai.",
-    "Iska size aisa design kiya gaya hai ki live slots mein galti se fit na ho.",
-    "Isse accidental shock ka risk bahut kam ho jata hai.",
-    "Kit points out, yeh design Indian households mein kaafi common hai.",
-    "Aapko lagta hai koi aur design better ho sakta? Comment karo!"
+    "Plug ka earth pin kyun itna bada aur lamba?",
+    "Jab plug socket mein ghuse, earth pin pehle connect hota.",
+    "Isse safety mechanism active ho jata, live pins safe rahte.",
+    "Agar live pin pehle milti, severe shock ka khatra.",
+    "Mota earth pin fault current ko seedha zameen mein bhejta.",
+    "Iska size live slots mein fit nahi hota, mistake impossible.",
+    "India ka ye 3-pin design purane standards follow karta.",
+    "Har ghar ke socket mein earth connection, complete safety guarantee.",
+    "Samjho iske peeche ka twist: earth pin matlab ultimate safety.",
+    "Aapko lagta kya, koi better design possible ho sakta?"
   ],
   "beats": [
     {
-      "text": "Kit zooms in on a common Indian plug, eyes wide.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Plug ka earth pin kyun itna bada aur lamba?",
+      "voiceText": "Plug का earth pin क्यों इतना बड़ा और लंबा?",
+      "motif": "plug_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Sabse pehle, earth pin plug ko ground karta hai.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Jab plug socket mein ghuse, earth pin pehle connect hota.",
+      "voiceText": "जब plug socket में घुसे earth pin पहले कनेक्ट होता।",
+      "motif": "plug_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Iski length longer hai, taaki pehle contact ho jaye.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Isse safety mechanism active ho jata, live pins safe rahte.",
+      "voiceText": "इससे safety mechanism एक्टिव हो जाता live pins सेफ़ रहते।",
+      "motif": "plug_pin",
+      "camera": "pan_right"
     },
     {
-      "text": "Longer pin safety shutters kholti hai, live pins safe rahte hain.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Agar live pin pehle milti, severe shock ka khatra.",
+      "voiceText": "अगर live pin पहले मिलती severe shock का खतरा।",
+      "motif": "plug_pin",
+      "camera": "pan_left"
     },
     {
-      "text": "Thicker design ka matlab contact area badhta hai, resistance kam hota hai.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Mota earth pin fault current ko seedha zameen mein bhejta.",
+      "voiceText": "मोटा earth pin fault current को सीधे जमीन में भेजता।",
+      "motif": "plug_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Iska size aisa design kiya gaya hai ki live slots mein galti se fit na ho.",
-      "setting": "railway",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Iska size live slots mein fit nahi hota, mistake impossible.",
+      "voiceText": "इसका साइज live slots में फिट नहीं होता मिस्टेक इम्पॉसिबल।",
+      "motif": "plug_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Isse accidental shock ka risk bahut kam ho jata hai.",
-      "setting": "park",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "India ka ye 3-pin design purane standards follow karta.",
+      "voiceText": "India का ये तीन-pin डिज़ाइन पुराने स्टैंडर्ड्स फॉलो करता।",
+      "motif": "plug_pin",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit points out, yeh design Indian households mein kaafi common hai.",
-      "setting": "night",
-      "expression": "happy",
-      "prop": "globe",
-      "shot": "close"
+      "text": "Har ghar ke socket mein earth connection, complete safety guarantee.",
+      "voiceText": "हर घर के socket में earth कनेक्शन कंप्लीट सेफ़्टी गारंटी।",
+      "motif": "plug_pin",
+      "camera": "pan_left"
     },
     {
-      "text": "Aapko lagta hai koi aur design better ho sakta? Comment karo!",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "ticket",
-      "shot": "wide"
+      "text": "Samjho iske peeche ka twist: earth pin matlab ultimate safety.",
+      "voiceText": "समझो इसके पीछे का ट्विस्ट: earth pin मतलब अल्टिमेट सेफ़्टी।",
+      "motif": "plug_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Aapko lagta kya, koi better design possible ho sakta?",
+      "voiceText": "आपको लगता क्या कोई better design possible हो सकता?",
+      "motif": "plug_pin",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Everyday Indian Tech"

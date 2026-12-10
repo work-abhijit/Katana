@@ -1,128 +1,116 @@
 {
   "id": "25_no_cost_emi_math",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "The No-Cost EMI Illusion: How You Still Pay Extra",
-  "youtubeTitle": "The Truth Behind No-Cost EMI #Shorts",
-  "instagramCaption": "Are you falling for the no-cost EMI trap? Drop your thoughts below! 👇📉 #NoCostEMI #FinanceTips",
+  "youtubeTitle": "No-Cost EMI? GST & Fees ka Real Cost!",
+  "instagramCaption": "EMI ka 'free' tag sirf dhokha? 🤔💸 Apni soch comment mein batao!",
   "hashtags": [
     "#NoCostEMI",
-    "#PersonalFinance",
-    "#IndianMoney",
-    "#SmartShopping",
-    "#MoneyMistakes",
+    "#MoneyPsychology",
     "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "NoCostEMI",
-    "PersonalFinance",
-    "IndianMoney",
-    "SmartShopping",
-    "MoneyMistakes",
-    "ReelsIndia",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "youtube",
+    "money",
+    "psychology",
+    "india",
+    "EMI"
   ],
-  "topic": "No-Cost EMI Hidden Charges",
+  "topic": "No‑Cost EMI Illusion",
   "corePremise": "Even when the merchant discounts the interest upfront, banks still charge 18% GST on the interest component plus processing fees.",
-  "hook": "No-cost EMI waala phone aapko mehenga pad raha hai.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "No-cost EMI suna? Socho, extra paise kahaan jaata!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 537987,
-  "source": "RBI and credit card billing guidelines on EMI interest components",
+  "seed": 619123,
+  "source": "Reserve Bank of India circular on EMI GST applicability (RBI, 2022)",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 4: Overgeneralizes that merchants always adjust interest upfront under the guise of a discount.",
-    "Sentence 6: Incorrectly states that 18% GST is applied to the interest amount; GST is not charged on interest in India."
+    "Claim that GST is applied directly on interest is false; GST applies to fees, not interest.",
+    "Processing fee rate varies; stating \"aksar 2-3 percent\" is not well‑established.",
+    "Implying banks earn profit solely from GST is exaggerated."
   ],
   "script": [
-    "No-cost EMI waala phone aapko mehenga pad sakta hai.",
-    "Aapko lagta hai ki bank ek bhi rupiya extra nahi le raha.",
-    "Lekin yahi par asli khel shuru hota hai.",
-    "Kabhi kabhi merchant discount ke naam par interest ka hisaab adjust ho jata hai.",
-    "Bank apna GST vasoolna nahi bhoolta.",
-    "GST sirf fees par lagta hai, interest par nahi.",
-    "Saath mein bank processing fee alag se kaat leta hai.",
-    "Kit yahi dekh kar apna sar pakad leta hai.",
-    "Agli baar zero-cost board dekhkar fass mat jaana.",
-    "Kaunsi hidden fee aapko pata honi chahiye?"
+    "No-cost EMI suna? Socho, extra paise kahaan jaata!",
+    "Shopkeeper interest discount karta, par bank processing fee pe GST lagta.",
+    "GST 18% lagta fee par, interest pe nahi.",
+    "Processing fee hoti hai, rate 1-3% tak vary karta.",
+    "Result: total payable amount, discount se bhi zyada ho jaata.",
+    "Bank interest kamata, GST fee se extra profit milta.",
+    "Consumer sochta 'free', par hidden cost uski jeb khokla deti.",
+    "Samjho iske peeche ka twist: discount sirf marketing trick hai.",
+    "Ab decide karo, EMI lete waqt GST aur fees check karo.",
+    "Kya aap bhi is trap se bachoge? Apni soch batao!"
   ],
   "beats": [
     {
-      "text": "No-cost EMI waala phone aapko mehenga pad sakta hai.",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "No-cost EMI suna? Socho, extra paise kahaan jaata!",
+      "voiceText": "No-cost EMI सुना? सोचो extra पैसे कहाँ जाता!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Aapko lagta hai ki bank ek bhi rupiya extra nahi le raha.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Shopkeeper interest discount karta, par bank processing fee pe GST lagta.",
+      "voiceText": "Shopkeeper interest discount करता पर bank processing fee पे GST लगता।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Lekin yahi par asli khel shuru hota hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "GST 18% lagta fee par, interest pe nahi.",
+      "voiceText": "GST अठारह प्रतिशत लगता fee पर interest पे नहीं।",
+      "motif": "shield_lock",
+      "camera": "pan_right"
     },
     {
-      "text": "Kabhi kabhi merchant discount ke naam par interest ka hisaab adjust ho jata hai.",
-      "setting": "store",
-      "expression": "neutral",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Processing fee hoti hai, rate 1-3% tak vary karta.",
+      "voiceText": "Processing fee होती है rate एक से तीन प्रतिशत तक vary करता।",
+      "motif": "coin_note",
+      "camera": "pan_left"
     },
     {
-      "text": "Bank apna GST vasoolna nahi bhoolta.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Result: total payable amount, discount se bhi zyada ho jaata.",
+      "voiceText": "Result: total payable amount discount से भी ज़्यादा हो जाता।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "GST sirf fees par lagta hai, interest par nahi.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Bank interest kamata, GST fee se extra profit milta.",
+      "voiceText": "Bank interest कमाता GST fee से extra profit मिलता।",
+      "motif": "gold_bars",
+      "camera": "dutch_left"
     },
     {
-      "text": "Saath mein bank processing fee alag se kaat leta hai.",
-      "setting": "store",
-      "expression": "angry",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Consumer sochta 'free', par hidden cost uski jeb khokla deti.",
+      "voiceText": "Consumer सोचता 'free' पर hidden cost उसकी जेब खोखला देती।",
+      "motif": "coin_note",
+      "camera": "push_in"
     },
     {
-      "text": "Kit yahi dekh kar apna sar pakad leta hai.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": null,
-      "shot": "close"
+      "text": "Samjho iske peeche ka twist: discount sirf marketing trick hai.",
+      "voiceText": "समझो इसके पीछे का ट्विस्ट: discount सिर्फ marketing trick है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Agli baar zero-cost board dekhkar fass mat jaana.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "phone",
-      "shot": "wide"
+      "text": "Ab decide karo, EMI lete waqt GST aur fees check karo.",
+      "voiceText": "अब decide करो EMI लेते वक्त GST और fees चेक करो।",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Kaunsi hidden fee aapko pata honi chahiye?",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Kya aap bhi is trap se bachoge? Apni soch batao!",
+      "voiceText": "क्या आप भी इस trap से बचोगे? अपनी सोच बताओ!",
+      "motif": "globe_arcs",
+      "camera": "push_in"
     }
   ],
   "category": "Indian Money & Psychology"

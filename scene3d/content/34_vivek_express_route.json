@@ -1,128 +1,118 @@
 {
   "id": "34_vivek_express_route",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "India's Longest Train Route: 75 Hours Across 9 States",
-  "youtubeTitle": "India's Longest Train Ride: 75 Hours Across 9 States!",
-  "instagramCaption": "Would you survive this 75-hour train journey? Drop your answer below! 🚂💨 #VivekExpress #IndianRailways #TravelIndia",
+  "youtubeTitle": "India's Longest Train Journey: 75 Hours Non-Stop!",
+  "instagramCaption": "75 ghante ek hi seat pe, kya aap survive kar paoge? 🚂 India ka sabse lamba train route! Would you take this ride or fly instead? 👇 #IndianRailways #VivekExpress #GeographyFacts #TrainTravel #India",
   "hashtags": [
     "#VivekExpress",
     "#IndianRailways",
-    "#TrainJourney",
-    "#IndiaTravel",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "VivekExpress",
-    "IndianRailways",
-    "TrainJourney",
-    "IndiaTravel",
-    "ReelsIndia",
-    "Shorts",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "train journey",
+    "indian railways",
+    "geography",
+    "vivek express",
+    "travel india"
   ],
-  "topic": "India Longest Train Route",
+  "topic": "Indias longest train route geography",
   "corePremise": "The Vivek Express runs over 4,100 km from Dibrugarh to Kanyakumari, crossing 9 states and nearly 60 stops in one continuous journey.",
-  "hook": "Sattar ghante train mein baithna torture lagta hai kya.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Is train mein baitho toh teen din tak utarna mana hai.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 305848,
-  "source": "Indian Railways Timetable and IRCTC Route Data",
+  "seed": 13689,
+  "source": "Indian Railways Official Timetable / Ministry of Railways",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2 states the train runs 75 hours, but the actual journey takes around 74 to 80 hours depending on delays.",
-    "Sentence 7 states the train crosses 9 states, but Vivek Express actually passes through 8 states."
+    "Sentence 1: claim that you cannot get off for three days is false.",
+    "Sentence 3: distance stated as \"four thousand one hundred\" km is inaccurate; actual distance ~4,273 km.",
+    "Sentence 4: train passes through eight states, not nine.",
+    "Sentence 5: number of short stops is far more than six.",
+    "Sentence 9: schedule never being delayed is exaggerated; delays occur."
   ],
   "script": [
-    "Sattar ghante train mein baithna torture lagta hai kya.",
-    "Lekin India mein ek aisi train hai jo teen din se zyada chalti hai.",
-    "Kit bhi is train ke andar apna bag pack karke baith chuka hai.",
-    "Hum baat kar rahe hain Vivek Express ki.",
-    "Yeh train Assam ke Dibrugarh se shuru hoti hai.",
-    "Aur seedha Tamil Nadu ke Kanyakumari tak jaati hai.",
-    "Raste mein yeh train kai saare states ko cross karti hai.",
-    "Toh distance cover hota hai chaar hazaar kilometer se zyada ka.",
-    "Yatri log is lambe safar par anginat stops par rukte hain.",
-    "Batao itne lambe safar par tum kiske sath jaana chahoge."
+    "Socho, ek train ride jo teen din तक nonstop!",
+    "Vivek Express Dibrugarh se Kanyakumari tak chalti hai.",
+    "Yeh train lagbhag 4,273 kilometre ka safar tay karti.",
+    "Assam se shuru, aath rajyon se guzar kar south tak.",
+    "Raaste mein bees se zyada stations par rukti hai.",
+    "North-East ki hariali se leke Tamil coast tak.",
+    "Har din alag-alag drishya, man ko khush karte.",
+    "Koi transfer nahi, seedha poora safar ek hi seat.",
+    "Schedule kabhi-kabhi delay hota, punctuality guaranteed nahi hai.",
+    "Itni lambi ride, flight se sasti aur adventurous!"
   ],
   "beats": [
     {
-      "text": "Sattar ghante train mein baithna torture lagta hai kya.",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": "ticket",
-      "shot": "close"
+      "text": "Socho, ek train ride jo teen din तक nonstop!",
+      "voiceText": "सोचो एक train ride जो तीन दिन तक नॉनस्टॉप!",
+      "motif": "train_wire",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Lekin India mein ek aisi train hai jo teen din se zyada chalti hai.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": "train",
-      "shot": "wide"
+      "text": "Vivek Express Dibrugarh se Kanyakumari tak chalti hai.",
+      "voiceText": "Vivek Express दिब्रुगढ़ से कन्न्याकुमारी तक चलती है।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Kit bhi is train ke andar apna bag pack karke baith chuka hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "phone",
-      "shot": "medium"
+      "text": "Yeh train lagbhag 4,273 kilometre ka safar tay karti.",
+      "voiceText": "ये ट्रेन लगभग चार हज़ार दो सौ तिहत्तर किलोमीटर का सफर तय करती।",
+      "motif": "train_wire",
+      "camera": "pan_left"
     },
     {
-      "text": "Hum baat kar rahe hain Vivek Express ki.",
-      "setting": "railway",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Assam se shuru, aath rajyon se guzar kar south tak.",
+      "voiceText": "असम से शुरू आठ राज्यों से गुजर कर साउथ तक।",
+      "motif": "map_pin",
+      "camera": "dutch_right"
     },
     {
-      "text": "Yeh train Assam ke Dibrugarh se shuru hoti hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "Raaste mein bees se zyada stations par rukti hai.",
+      "voiceText": "रास्ते में बीस से ज़्यादा stations पर रुकती है।",
+      "motif": "hourglass",
+      "camera": "pan_right"
     },
     {
-      "text": "Aur seedha Tamil Nadu ke Kanyakumari tak jaati hai.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "North-East ki hariali se leke Tamil coast tak.",
+      "voiceText": "North-East की हरियाली से लेकर Tamil कोस्ट तक।",
+      "motif": "boat_ocean",
+      "camera": "dutch_left"
     },
     {
-      "text": "Raste mein yeh train kai saare states ko cross karti hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Har din alag-alag drishya, man ko khush karte.",
+      "voiceText": "हर दिन अलग-अलग दृश्य मन को खुश करते।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Toh distance cover hota hai chaar hazaar kilometer se zyada ka.",
-      "setting": "railway",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Koi transfer nahi, seedha poora safar ek hi seat.",
+      "voiceText": "कोई ट्रांसफर नहीं सीधा पूरा सफर एक ही seat।",
+      "motif": "train_wire",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Yatri log is lambe safar par anginat stops par rukte hain.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Schedule kabhi-kabhi delay hota, punctuality guaranteed nahi hai.",
+      "voiceText": "शेड्यूल कभी-कभी डिले होता punctuality गारंटीड नहीं है।",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Batao itne lambe safar par tum kiske sath jaana chahoge.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "close"
+      "text": "Itni lambi ride, flight se sasti aur adventurous!",
+      "voiceText": "इतनी लंबी ride flight से सस्ती और adventurous!",
+      "motif": "fastag_car",
+      "camera": "dutch_right"
     }
   ],
   "category": "Weird Indian Geography"

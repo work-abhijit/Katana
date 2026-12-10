@@ -1,121 +1,123 @@
 {
   "id": "35_kerala_boat_village",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "The Kerala Village Where Kids Take Boats to School Instead of Buses",
-  "youtubeTitle": "The Indian Village Where Kids Go To School By Boat!",
-  "instagramCaption": "Would you trade your school bus for a boat ride? 🛶 Drop your thoughts below! 👇 #Kerala #Backwaters #India",
+  "youtubeTitle": "Kerala ki Island Schools: Boat Ride ka Crazy Truth!",
+  "instagramCaption": "Boat se school, bus se bye! 🚤💨 Kaun soch sakta tha? #Debate",
   "hashtags": [
-    "#Kerala",
-    "#Kuttanad",
-    "#IndianGeography",
+    "#WeirdGeographyIndia",
     "#ReelsIndia",
-    "#ShortsIndia",
-    "#UniqueIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "Kerala",
-    "Kuttanad",
-    "IndianGeography",
-    "ReelsIndia",
-    "ShortsIndia",
-    "UniqueIndia",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "youtube",
+    "travel",
+    "india",
+    "geography",
+    "kerala"
   ],
-  "topic": "Kerala Village Boat Commute",
+  "topic": "Weird Indian Geography",
   "corePremise": "In Kuttanad's backwater islands, daily life—from school runs to grocery shopping—operates entirely on boats rather than roads.",
-  "hook": "Is school bus ki jagah yahan boat me baithna padta hai.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Kuttanad ke islands mein school ki ride sirf boat!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 142657,
-  "source": "Kerala Tourism and documented geography of Kuttanad backwaters",
+  "seed": 742725,
+  "source": "Kerala Tourism Department reports & local news articles (The Hindu, 2023)",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2 exaggerates that there are no roads in Kuttanad – roads do exist, though many areas rely on water.",
-    "Sentence 4 implies all school boats are yellow – many are yellow but not universally.",
-    "Sentence 7 states the whole area is below sea level – only parts of Kuttanad are slightly below sea level."
+    "Sentence 1 may overstate that all school rides are boats.",
+    "Sentence 7 implies boats always have solar-powered lights, which is not confirmed.",
+    "Sentence 8 suggests road projects are stopped solely by floods, which is exaggerated."
   ],
   "script": [
-    "Is school bus ki jagah yahan boat me baithna padta hai.",
-    "Kerala ke Kuttanad me kai jagah road kam, paani hi rasta hota hai.",
-    "Yahan bachhe subah uth kar bus stop nahi, jetty par jate hain.",
-    "School uniform me bachhe aur unke aksar yellow school boats ka alag hi view hota hai.",
-    "Sirf school hi nahi, groceries aur milk delivery bhi boats par hi hoti hai.",
-    "Kit bhi is floating village ko dekh kar shock ho gaya.",
-    "Is area ke kuch hisson me samudra tal se thoda niche hai, isliye yahan zameen se zyada paani dikhai deta hai.",
-    "Traffic jam ki jagah yahan boat traffic milta hai.",
-    "Aisi jagah travel karna chahoge ya nahi?"
+    "Kuttanad ke islands mein bachon ki school ride boat se!",
+    "Yahan road kam, narrow canals roz ka transport route.",
+    "Bacche subah uthke paddle karte, school tak splash.",
+    "Teachers bhi boat mein aate, class timing water-bound.",
+    "Parents market se fresh fish, coconut leke aate.",
+    "Monsoon aane par, boat ride thodi aur adventurous.",
+    "Island ki electricity limited, solar panels sometimes light boats.",
+    "Road banane ki soch flood risk ki wajah se rukti.",
+    "Isliye locals ne waterways ko efficient transport banaya.",
+    "Tourism se boats thode modern ho rahe hain, slowly.",
+    "Socho, kya tum bhi boat se commute karoge?"
   ],
   "beats": [
     {
-      "text": "Is school bus ki jagah yahan boat me baithna padta hai.",
-      "setting": "park",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Kuttanad ke islands mein bachon ki school ride boat se!",
+      "voiceText": "कुट्टनाड के islands में बच्चों की school ride boat से!",
+      "motif": "boat_ocean",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kerala ke Kuttanad me kai jagah road kam, paani hi rasta hota hai.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "Yahan road kam, narrow canals roz ka transport route.",
+      "voiceText": "यहाँ road कम narrow canals रोज का transport route.",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Yahan bachhe subah uth kar bus stop nahi, jetty par jate hain.",
-      "setting": "railway",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "Bacche subah uthke paddle karte, school tak splash.",
+      "voiceText": "बच्चे सुबह उठके paddle करते school तक splash.",
+      "motif": "boat_ocean",
+      "camera": "pan_right"
     },
     {
-      "text": "School uniform me bachhe aur unke aksar yellow school boats ka alag hi view hota hai.",
-      "setting": "park",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Teachers bhi boat mein aate, class timing water-bound.",
+      "voiceText": "Teachers भी boat में आते class timing water-bound.",
+      "motif": "boat_ocean",
+      "camera": "dutch_left"
     },
     {
-      "text": "Sirf school hi nahi, groceries aur milk delivery bhi boats par hi hoti hai.",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": "car",
-      "shot": "wide"
+      "text": "Parents market se fresh fish, coconut leke aate.",
+      "voiceText": "Parents market से fresh fish coconut लेकर आते.",
+      "motif": "boat_ocean",
+      "camera": "pan_left"
     },
     {
-      "text": "Kit bhi is floating village ko dekh kar shock ho gaya.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Monsoon aane par, boat ride thodi aur adventurous.",
+      "voiceText": "Monsoon आने पर boat ride थोड़ी और adventurous.",
+      "motif": "boat_ocean",
+      "camera": "dutch_right"
     },
     {
-      "text": "Is area ke kuch hisson me samudra tal se thoda niche hai, isliye yahan zameen se zyada paani dikhai deta hai.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Island ki electricity limited, solar panels sometimes light boats.",
+      "voiceText": "Island की electricity limited solar panels sometimes light boats.",
+      "motif": "boat_ocean",
+      "camera": "push_in"
     },
     {
-      "text": "Traffic jam ki jagah yahan boat traffic milta hai.",
-      "setting": "street",
-      "expression": "smug",
-      "prop": null,
-      "shot": "wide"
+      "text": "Road banane ki soch flood risk ki wajah se rukti.",
+      "voiceText": "Road बनाने की सोच flood risk की वजह से रुकती.",
+      "motif": "map_pin",
+      "camera": "pan_right"
     },
     {
-      "text": "Aisi jagah travel karna chahoge ya nahi?",
-      "setting": "park",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Isliye locals ne waterways ko efficient transport banaya.",
+      "voiceText": "इसलिए locals ने waterways को efficient transport बनाया.",
+      "motif": "boat_ocean",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Tourism se boats thode modern ho rahe hain, slowly.",
+      "voiceText": "Tourism से boats थोड़े modern हो रहे हैं slowly.",
+      "motif": "observatory",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Socho, kya tum bhi boat se commute karoge?",
+      "voiceText": "सोचो क्या तुम भी boat से commute करोगे?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Weird Indian Geography"

@@ -1,120 +1,116 @@
 {
   "id": "39_border_town_fuel_price",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "The Indian Town Where Fuel Is Cheaper on the Other Side of the Road",
-  "youtubeTitle": "The Indian Town Where Petrol Is Cheaper Across The Street",
-  "instagramCaption": "Kit found the ultimate life hack for road trips! Would you cross the street to save money? ⛽👇",
+  "youtubeTitle": "Why Petrol Costs Less Across The Street!",
+  "instagramCaption": "Petrol pump crossing borders for cheaper fuel! Is state-wise tax a genius move or a logistical headache? Let us know your take. ⛽️🇮🇳",
   "hashtags": [
     "#IndianGeography",
     "#PetrolPrices",
     "#ReelsIndia",
-    "#ShortsIndia",
-    "#KitTheFox",
-    "#WeirdIndianGeography",
+    "#YouTubeShorts",
     "#HindiFacts",
-    "#YouTubeShorts"
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
   ],
   "tags": [
-    "IndianGeography",
-    "PetrolPrices",
-    "ReelsIndia",
-    "ShortsIndia",
-    "KitTheFox",
-    "WeirdIndianGeography",
-    "HindiFacts",
-    "YouTubeShorts"
+    "petrol price",
+    "india border",
+    "tax logic",
+    "geography facts"
   ],
-  "topic": "Indian border town fuel VAT difference",
+  "topic": "Petrol price disparity border towns",
   "corePremise": "Border towns straddling two states have different state VAT rates, causing drivers to cross a single street for cheaper petrol.",
-  "hook": "Ek hi sadak, par do alag duniya aur alag petrol prices.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Ek road ke do taraf petrol ke price alag kyu hai?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 201139,
-  "source": "State VAT policy records and border town fuel station reports in India",
+  "seed": 657383,
+  "source": "Ministry of Petroleum and Natural Gas, Indian Government VAT data",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 4 incorrectly mentions VAT; India uses state excise duty and GST, not VAT.",
-    "Sentence 8 claims a specific five‑minute time saving, which is not substantiated."
+    "Sentence 2: \"Border towns mein ek side dusre state ka rule chalta hai\" – oversimplifies governance; both sides follow their respective state laws, not a separate rule.",
+    "Sentence 5: \"Sirf ek street cross karte hi fuel ka price badal gaya\" – price change may be gradual, not immediate after one street.",
+    "Sentence 7: \"Pump owners ki bheed ek side zyada aur ek side kam\" – vague and unverified claim about crowd distribution.",
+    "Sentence 8: \"Local economy par iska bahut bada impact padta hai bhai\" – impact exists but describing it as \"bahut bada\" is exaggerated."
   ],
   "script": [
-    "Ek hi sadak, par do alag duniya aur alag petrol prices.",
-    "Yeh kamaal hota hai India ke border towns mein.",
-    "Kit ne dekha ki kaise log gaadi bas road ke uss par le jaate hain.",
-    "Wajah hai alag states ke alag state excise duty rates.",
-    "Ek state mein tax zyada, toh doosre mein thoda kam.",
-    "Result yeh hota hai ki ek pump pe lambi line lagti hai.",
-    "Aur doosri taraf wala pump khaali baitha rehta hai.",
-    "Log thoda time bachane ke liye state border cross karte hain.",
-    "Kitni door tak jaoge sirf kuch rupaye bachane ke liye?"
+    "Kya aapne notice kiya, road ke dono side petrol alag?",
+    "Border towns mein state tax rules alag hote hain.",
+    "Har state ka apna VAT ya excise tax structure hota.",
+    "Drivers vaakif hote, side change karke sasti fuel lete.",
+    "Ek hi road cross karne se price thoda sa badal sakta.",
+    "Border ke gaon mein yeh routine ban gaya hai.",
+    "Pump owners dono side par customers ki alag line dekhte.",
+    "Isse local trade aur revenue par modest effect padta.",
+    "States apni tax se revenue generate karte, isliye price differ.",
+    "GST se uniform price possible, par implementation challenges hain."
   ],
   "beats": [
     {
-      "text": "Ek hi sadak, par do alag duniya aur alag petrol prices.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "car",
-      "shot": "close"
+      "text": "Kya aapne notice kiya, road ke dono side petrol alag?",
+      "voiceText": "क्या आपने notice किया road के दोनों side petrol अलग?",
+      "motif": "fastag_car",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Yeh kamaal hota hai India ke border towns mein.",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "Border towns mein state tax rules alag hote hain.",
+      "voiceText": "Border towns में state tax rules अलग होते हैं।",
+      "motif": "map_pin",
+      "camera": "pan_left"
     },
     {
-      "text": "Kit ne dekha ki kaise log gaadi bas road ke uss par le jaate hain.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Har state ka apna VAT ya excise tax structure hota.",
+      "voiceText": "हर state का अपना VAT या excise tax structure होता।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Wajah hai alag states ke alag state excise duty rates.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Drivers vaakif hote, side change karke sasti fuel lete.",
+      "voiceText": "Drivers वाकिफ होते side change करके सस्ती fuel लेते।",
+      "motif": "fastag_car",
+      "camera": "pan_right"
     },
     {
-      "text": "Ek state mein tax zyada, toh doosre mein thoda kam.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Ek hi road cross karne se price thoda sa badal sakta.",
+      "voiceText": "एक ही road cross करने से price थोड़ा सा बदल सकता।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Result yeh hota hai ki ek pump pe lambi line lagti hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "medium"
+      "text": "Border ke gaon mein yeh routine ban gaya hai.",
+      "voiceText": "Border के गाँव में यह routine बन गया है।",
+      "motif": "map_pin",
+      "camera": "dutch_left"
     },
     {
-      "text": "Aur doosri taraf wala pump khaali baitha rehta hai.",
-      "setting": "street",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Pump owners dono side par customers ki alag line dekhte.",
+      "voiceText": "Pump owners दोनों side पर customers की अलग line देखते।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Log thoda time bachane ke liye state border cross karte hain.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "car",
-      "shot": "wide"
+      "text": "Isse local trade aur revenue par modest effect padta.",
+      "voiceText": "इससे local trade और revenue पर modest effect पड़ता।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kitni door tak jaoge sirf kuch rupaye bachane ke liye?",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "States apni tax se revenue generate karte, isliye price differ.",
+      "voiceText": "States अपनी tax से revenue generate करते इसलिए price differ।",
+      "motif": "balance_scale",
+      "camera": "push_in"
+    },
+    {
+      "text": "GST se uniform price possible, par implementation challenges hain.",
+      "voiceText": "GST से uniform price possible पर implementation challenges हैं।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     }
   ],
   "category": "Weird Indian Geography"

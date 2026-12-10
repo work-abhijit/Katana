@@ -1,123 +1,119 @@
 {
   "id": "32_india_single_timezone",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "How India's Single Time Zone Costs Northeast India Millions",
-  "youtubeTitle": "Why One Time Zone Is Costing Northeast India Millions",
-  "instagramCaption": "Kit explains why India needs two time zones! 🕒 What do you think? Drop your thoughts below! 👇",
+  "youtubeTitle": "Why Northeast India Loses Millions Every Year?",
+  "instagramCaption": "Single time zone ka ye hidden cost pata tha? 🕒 Kya India ko do time zones ki zaroorat hai? 👇",
   "hashtags": [
-    "#IndiaTime",
+    "#IndiaGeography",
     "#NortheastIndia",
-    "#Geopolitics",
-    "#IndianGeography",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "IndiaTime",
-    "NortheastIndia",
-    "Geopolitics",
-    "IndianGeography",
-    "ReelsIndia",
-    "Shorts",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "IST",
+    "Northeast",
+    "India Geography",
+    "Time Zone",
+    "Economic Loss"
   ],
-  "topic": "India Single Time Zone",
+  "topic": "India Single Time Zone Impact",
   "corePremise": "Because sunrise and sunset happen nearly 2 hours earlier in the Northeast, following IST wastes daylight and spikes evening electricity bills.",
-  "hook": "Aapka watch time bilkul sahi hai, par India ka time zone galat hai.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Northeast India mein subah char baje hi suraj nikal jata hai.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 950596,
-  "source": "CSIR-National Physical Laboratory research on Indian Standard Time",
+  "seed": 643411,
+  "source": "CSIR-NPL Research on IST and Energy Conservation",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1: Claim that India's time zone is \"wrong\" is an opinion, not a proven fact.",
-    "Sentence 2: Stating sunrise is always at 4 am in Assam is inaccurate; sunrise varies seasonally.",
-    "Sentence 4: Saying people in Assam and Arunachal \"cannot benefit\" from daylight is an overstatement.",
-    "Sentence 5: Asserting it gets dark at 6 pm everywhere is not true year‑round.",
-    "Sentence 6: Linking early darkness directly to a large rise in electricity bills is not established."
+    "Sentence 1: Sunrise not always exactly 4 am in Northeast India.",
+    "Sentence 5: Claim of \"crore rupaye\" waste lacks source.",
+    "Sentence 6: Vague research claim about yearly loss.",
+    "Sentence 7: Stating two zones would definitely fix problem is speculative.",
+    "Sentence 8: Suggesting partition fear prevents change is inaccurate.",
+    "Sentence 9: Vague statement about unity without evidence."
   ],
   "script": [
-    "India ka ek hi time zone sabko confuse karta hai.",
-    "Kit Assam mein khade hain, jahan subah ka sunrise aksar 4-5 baje ke beech hota hai.",
-    "Official IST poore desh mein UTC+5:30 par chalti hai.",
-    "Isse Assam aur Arunachal ke logon ko kabhi-kabhi din ki roshni se poora fayda milna mushkil ho jata hai.",
-    "Kuch din shaam 6 baje tak andhera ho jata hai, especially winter mein.",
-    "Isse ghar aur office ki lighting ki zaroorat badh sakti hai, jo bijli ka bill prabhavit kar sakti hai.",
-    "Scientists aur policy experts kai saalon se alag time zone ki sujhav de rahe hain.",
-    "Lekin sarkar abhi tak sirf IST hi istemal kar rahi hai.",
-    "Kya do time zones se desh ko fayda ho sakta hai?"
+    "Northeast India mein subah bahut jaldi, kabhi 4 baje.",
+    "Pura desh abhi bhi ek hi time zone follow karta.",
+    "Isliye wahan shaam ko Delhi se pehle andhera hota.",
+    "Log office aur school mein artificial light ka sahara lete.",
+    "Sarkar ko is extra lighting pe kai crore rupaye lagte.",
+    "Studies suggest ye extra cost har saal economy ko affect karti.",
+    "Do alag time zones se daylight mismatch kam ho sakta.",
+    "Par political concerns aur unity ki chinta se change mushkil.",
+    "Yahi asli reason hai ki hum abhi ek zone mein.",
+    "Kya do time zones se fayda hoga ya confusion badhega?"
   ],
   "beats": [
     {
-      "text": "India ka ek hi time zone sabko confuse karta hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Northeast India mein subah bahut jaldi, kabhi 4 baje.",
+      "voiceText": "नॉर्थईस्ट इंडिया में सुबह बहुत जल्दी कभी चार बजे।",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit Assam mein khade hain, jahan subah ka sunrise aksar 4-5 baje ke beech hota hai.",
-      "setting": "park",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Pura desh abhi bhi ek hi time zone follow karta.",
+      "voiceText": "पूरा देश अभी भी एक ही टाइम ज़ोन फॉलो करता।",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Official IST poore desh mein UTC+5:30 par chalti hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Isliye wahan shaam ko Delhi se pehle andhera hota.",
+      "voiceText": "इसलिए वहाँ शाम को दिल्ली से पहले अँधेरा होता।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
     },
     {
-      "text": "Isse Assam aur Arunachal ke logon ko kabhi-kabhi din ki roshni se poora fayda milna mushkil ho jata hai.",
-      "setting": "street",
-      "expression": "worried",
-      "prop": null,
-      "shot": "close"
+      "text": "Log office aur school mein artificial light ka sahara lete.",
+      "voiceText": "लोग ऑफिस और स्कूल में आर्टिफिशियल लाइट का सहारा लेते।",
+      "motif": "train_wire",
+      "camera": "pan_right"
     },
     {
-      "text": "Kuch din shaam 6 baje tak andhera ho jata hai, especially winter mein.",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Sarkar ko is extra lighting pe kai crore rupaye lagte.",
+      "voiceText": "सरकार को इस एक्स्ट्रा लाइटिंग पे कई करोड़ रुपये लगते।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Isse ghar aur office ki lighting ki zaroorat badh sakti hai, jo bijli ka bill prabhavit kar sakti hai.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Studies suggest ye extra cost har saal economy ko affect karti.",
+      "voiceText": "स्टडीज़ सजेस्ट ये एक्स्ट्रा कॉस्ट हर साल इकॉनमी को अफेक्ट करती।",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Scientists aur policy experts kai saalon se alag time zone ki sujhav de rahe hain.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Do alag time zones se daylight mismatch kam ho sakta.",
+      "voiceText": "दो अलग टाइम ज़ोन्स से डे़लाइट मिसमैच कम हो सकता।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Lekin sarkar abhi tak sirf IST hi istemal kar rahi hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Par political concerns aur unity ki chinta se change mushkil.",
+      "voiceText": "पर पॉलिटिकल कंसर्न्स और यूनिटी की चिंता से चेंज मुश्किल।",
+      "motif": "map_pin",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kya do time zones se desh ko fayda ho sakta hai?",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Yahi asli reason hai ki hum abhi ek zone mein.",
+      "voiceText": "यही असली रीजन है कि हम अभी एक ज़ोन में।",
+      "motif": "observatory",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kya do time zones se fayda hoga ya confusion badhega?",
+      "voiceText": "क्या दो टाइम ज़ोन्स से फ़ायदा होगा या कन्फ्यूज़न बढ़ेगा?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Weird Indian Geography"

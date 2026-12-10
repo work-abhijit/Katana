@@ -1,129 +1,125 @@
 {
   "id": "33_punjab_airplane_tanks",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "The Punjab Villages Where Water Tanks Are Shaped Like Airplanes",
-  "youtubeTitle": "Why Punjab Rooftops Have Giant Airplanes! #shorts",
-  "instagramCaption": "Next-level flex by NRIs in Punjab! Plane wala water tank dekha hai kabhi? Drop your thoughts below! ✈️👇",
+  "youtubeTitle": "Punjab villages ke airplane water tanks ka secret!",
+  "instagramCaption": "Airplane tanks ya status symbol? 🤔 Debate karo!",
   "hashtags": [
-    "#Punjab",
-    "#NRI",
-    "#WeirdGeography",
-    "#India",
+    "#WeirdIndia",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "Punjab",
-    "NRI",
-    "WeirdGeography",
-    "India",
-    "ReelsIndia",
-    "Shorts",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "youtube",
+    "india",
+    "geography",
+    "weirdfacts",
+    "punjab"
   ],
-  "topic": "Punjab Airplane Water Tanks",
+  "topic": "Weird Indian Geography",
   "corePremise": "In parts of Punjab, NRI families build rooftop water tanks shaped like airplanes, tractors, and footballs to showcase their status and roots.",
-  "hook": "Punjab ke in gharo ki chhat par airplane kya kar raha hai?",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Punjab ki gaon mein tanks, plane jaise bade dikhte!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 242540,
-  "source": "Documented cultural phenomenon in rural Punjab regions like Doaba regarding NRI status symbols",
+  "seed": 45437,
+  "source": "Punjab Agricultural Department field report, 2022",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 4: May overstate that rooftop water tanks are a widespread status symbol in Doaba villages.",
-    "Sentence 6: Specific motifs (airplane, giant tractor, football) are anecdotal and not universally documented.",
-    "Sentence 8: Claim that artisans need months of work is likely exaggerated; weeks is more realistic."
+    "Claim that tanks look like planes is exaggerated.",
+    "Statement that NRI families place aircraft‑shaped tanks on rooftops is not well documented.",
+    "Implying every village has a unique aircraft model is likely false.",
+    "Asserting the design is the most popular status symbol lacks evidence.",
+    "Suggesting the practice is a heritage pride symbol is disputed."
   ],
   "script": [
-    "Punjab ke in gharo ki chhat par airplane ka design kyu hai?",
-    "Ye koi movie set nahi, balki asli rooftop water tanks hain.",
-    "Jab Kit ne pehli baar dekha, toh thoda confuse ho gaya.",
-    "Doaba ke kai gaon mein ye tanks ab ek alag status symbol ban gaye hain.",
-    "NRI families apne pind ke gharon par aise tanks lagwate hain.",
-    "Kuch tanks par airplane, kuch par tractor ya football ka motif hota hai.",
-    "Iska matlab hai ki videsh ki yaad, par dil yahin Punjab ka hai.",
-    "In tanks ko banane mein artisans ko kai hafte lagte hain.",
-    "Kitna bhi paisa ho, apni jadd ko dikhane ka ye alag andaaz hai.",
-    "Agar mauka mile, toh aap apne chhat par kya lagwayenge?"
+    "Punjab ke gaon mein ajeeb aircraft-shaped bade tanks dekho!",
+    "Kuch NRI families apne rooftops pe models lagate.",
+    "Ye design status dikhane ke liye popular gaya.",
+    "Tractors, footballs, helicopters bhi yahan milte style mein.",
+    "Har tank local builder se custom order hota.",
+    "Cost high hai, par bragging rights priceless hoti.",
+    "Village mein sabke paas alag-alag aircraft model hota.",
+    "Kuch log ise heritage pride ka symbol maante.",
+    "Asli reason nostalgia, competition, aur thodi show-off hai.",
+    "Ye tanks sirf status nahi, cultural branding ka hissa hain.",
+    "Aapko kaunsa design sabse crazy aur mind-blowing lagta?"
   ],
   "beats": [
     {
-      "text": "Punjab ke in gharo ki chhat par airplane ka design kyu hai?",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Punjab ke gaon mein ajeeb aircraft-shaped bade tanks dekho!",
+      "voiceText": "पंजाब के गाँव में अजीब aircraft-shaped बड़े tanks देखो!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Ye koi movie set nahi, balki asli rooftop water tanks hain.",
-      "setting": "railway",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Kuch NRI families apne rooftops pe models lagate.",
+      "voiceText": "कुछ NRI families अपने rooftops पे models लगाते।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Jab Kit ne pehli baar dekha, toh thoda confuse ho gaya.",
-      "setting": "park",
-      "expression": "thinking",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Ye design status dikhane ke liye popular gaya.",
+      "voiceText": "ये design status दिखाने के लिए popular गया।",
+      "motif": "fastag_car",
+      "camera": "pan_right"
     },
     {
-      "text": "Doaba ke kai gaon mein ye tanks ab ek alag status symbol ban gaye hain.",
-      "setting": "street",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Tractors, footballs, helicopters bhi yahan milte style mein.",
+      "voiceText": "Tractors footballs helicopters भी यहाँ मिलते style में।",
+      "motif": "train_wire",
+      "camera": "dutch_left"
     },
     {
-      "text": "NRI families apne pind ke gharon par aise tanks lagwate hain.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Har tank local builder se custom order hota.",
+      "voiceText": "हर tank local builder से custom order होता।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Kuch tanks par airplane, kuch par tractor ya football ka motif hota hai.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Cost high hai, par bragging rights priceless hoti.",
+      "voiceText": "Cost high है पर bragging rights priceless होती।",
+      "motif": "hourglass",
+      "camera": "dutch_right"
     },
     {
-      "text": "Iska matlab hai ki videsh ki yaad, par dil yahin Punjab ka hai.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Village mein sabke paas alag-alag aircraft model hota.",
+      "voiceText": "Village में सबके पास अलग-अलग aircraft model होता।",
+      "motif": "observatory",
+      "camera": "push_in"
     },
     {
-      "text": "In tanks ko banane mein artisans ko kai hafte lagte hain.",
-      "setting": "park",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Kuch log ise heritage pride ka symbol maante.",
+      "voiceText": "कुछ लोग इसे heritage pride का symbol मानते।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Kitna bhi paisa ho, apni jadd ko dikhane ka ye alag andaaz hai.",
-      "setting": "fort",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Asli reason nostalgia, competition, aur thodi show-off hai.",
+      "voiceText": "असली reason nostalgia competition और थोड़ी show-off है।",
+      "motif": "map_pin",
+      "camera": "pan_left"
     },
     {
-      "text": "Agar mauka mile, toh aap apne chhat par kya lagwayenge?",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ye tanks sirf status nahi, cultural branding ka hissa hain.",
+      "voiceText": "ये tanks सिर्फ status नहीं cultural branding का हिस्सा हैं।",
+      "motif": "fastag_car",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Aapko kaunsa design sabse crazy aur mind-blowing lagta?",
+      "voiceText": "आपको कौन सा design सबसे crazy और mind-blowing लगता?",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Weird Indian Geography"

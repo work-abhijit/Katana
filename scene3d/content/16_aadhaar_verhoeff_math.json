@@ -1,120 +1,116 @@
 {
   "id": "16_aadhaar_verhoeff_math",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "How Aadhaar's 12-Digit Number Catches Typos Instantly",
-  "youtubeTitle": "How Aadhaar Catches Typos Instantly! 🤯",
-  "instagramCaption": "Kaise pakda jata hai aapka ek chota sa typo? Let Kit explain the math magic behind your Aadhaar number! 🦊👇",
+  "youtubeTitle": "How Aadhaar Catches Typos Instantly Using Math",
+  "instagramCaption": "Aadhaar number ka aakhri digit koi random number nahi hai! 🤯 Kya aapko pehle pata tha ye secret? 👇 #AadhaarFacts #TechIndia #ReelsIndia #YouTubeShorts #HindiFacts #India",
   "hashtags": [
-    "#Aadhaar",
-    "#TechFacts",
-    "#VerhoeffAlgorithm",
-    "#IndianTech",
+    "#AadhaarFacts",
+    "#TechIndia",
     "#ReelsIndia",
     "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#EverydayIndianTech",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "Aadhaar",
-    "TechFacts",
-    "VerhoeffAlgorithm",
-    "IndianTech",
-    "ReelsIndia",
-    "YouTubeShorts",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "aadhaar",
+    "verhoeff algorithm",
+    "indian tech",
+    "math facts",
+    "uidai"
   ],
-  "topic": "Aadhaar Verhoeff Algorithm Tech",
+  "topic": "Aadhaar card 12th digit math",
   "corePremise": "The last digit of an Aadhaar number is a Verhoeff algorithm checksum that instantly detects single-digit mistakes or swapped digits.",
-  "hook": "Ek galat digit aur aapka form reject.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Aadhaar ka aakhri digit kaise janta hai aapka typo?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 841722,
-  "source": "UIDAI Technical Specifications on Aadhaar Number Generation and Verhoeff Algorithm",
+  "seed": 779433,
+  "source": "UIDAI Technical Specifications & Verhoeff Algorithm Research",
   "trend": "",
   "factCheckIssues": [
-    "Kit claims this is pure math, but it is an algorithm, though based on mathematics.",
-    "Aadhaar uses Verhoeff algorithm specifically for checksum, which is well established."
+    "Sentence 2 exaggerates that a typo is required when filling forms.",
+    "Sentence 3 claims the computer catches the error in a second; detection is near‑instant, not exactly one second.",
+    "Sentence 8 incorrectly states that reversing the entire number always triggers an error; Verhoeff catches adjacent transpositions, not full reversals."
   ],
   "script": [
-    "Ek galat digit aur aapka form reject.",
-    "Lekin kabhi socha hai system ko itni jaldi kaise pata chalta hai?",
-    "Kit kehta hai ki ye koi jaadu nahi balki math ka khel hai.",
-    "Aadhaar ke barah digit me se aakhiri digit ek special number hota hai.",
-    "Isse Verhoeff checksum kehte hain.",
-    "Agar aapne galti se bhi koi number aage piche kar diya.",
-    "Toh ye checksum turant pakad leta hai ki kuch gadbad hai.",
-    "Bina pura database scan kiye computer ek second me error detect kar leta hai.",
-    "Toh agli baar form bharte waqt dhyan rakhna, warna math khud aapko rok lega."
+    "Aadhaar ka aakhri digit kaise pakadta typo turant?",
+    "Form bharte waqt galti se ek digit galat ho sakta.",
+    "Computer milliseconds mein us galti ko detect kar leta.",
+    "Kya ye jaadu hai ya smart checksum ka kam?",
+    "Asli khel shuru hota hai aakhri digit par.",
+    "Yeh digit Verhoeff algorithm se calculate hota hai.",
+    "Algorithm single-digit aur adjacent transposition errors pakadta hai.",
+    "Pura number ulta likhne par bhi error milta hai.",
+    "Isse database ki safety aur data integrity badhti hai.",
+    "Socho, kitni baar aapne formmein galti accidentally ki?"
   ],
   "beats": [
     {
-      "text": "Ek galat digit aur aapka form reject.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Aadhaar ka aakhri digit kaise pakadta typo turant?",
+      "voiceText": "Aadhaar का आख़िरी digit कैसे पकड़ता typo तुरंत?",
+      "motif": "aadhaar_math",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Lekin kabhi socha hai system ko itni jaldi kaise pata chalta hai?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Form bharte waqt galti se ek digit galat ho sakta.",
+      "voiceText": "Form भरते वक्त गलती से एक digit गलत हो सकता है।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Kit kehta hai ki ye koi jaadu nahi balki math ka khel hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Computer milliseconds mein us galti ko detect kar leta.",
+      "voiceText": "Computer milliseconds में उस गलती को detect कर लेता है।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Aadhaar ke barah digit me se aakhiri digit ek special number hota hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Kya ye jaadu hai ya smart checksum ka kam?",
+      "voiceText": "क्या ये जादू है या smart checksum का काम?",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
     },
     {
-      "text": "Isse Verhoeff checksum kehte hain.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Asli khel shuru hota hai aakhri digit par.",
+      "voiceText": "असली खेल शुरू होता है आख़िरी digit पर।",
+      "motif": "aadhaar_math",
+      "camera": "pan_left"
     },
     {
-      "text": "Agar aapne galti se bhi koi number aage piche kar diya.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": "phone",
-      "shot": "wide"
+      "text": "Yeh digit Verhoeff algorithm se calculate hota hai.",
+      "voiceText": "ये digit Verhoeff algorithm से calculate होता है।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Toh ye checksum turant pakad leta hai ki kuch gadbad hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Algorithm single-digit aur adjacent transposition errors pakadta hai.",
+      "voiceText": "Algorithm single-digit और adjacent transposition errors पकड़ता है।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Bina pura database scan kiye computer ek second me error detect kar leta hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Pura number ulta likhne par bhi error milta hai.",
+      "voiceText": "पूरा नंबर उल्टा लिखने पर भी error मिलती है।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Toh agli baar form bharte waqt dhyan rakhna, warna math khud aapko rok lega.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "wide"
+      "text": "Isse database ki safety aur data integrity badhti hai.",
+      "voiceText": "इससे database की safety और data integrity बढ़ती है।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Socho, kitni baar aapne formmein galti accidentally ki?",
+      "voiceText": "सोचो कितनी बार आपने form में गलती accidentally की?",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Everyday Indian Tech"

@@ -1,418 +1,365 @@
-// Documentary / Viral Reel 2.5D art library for scene3d/scenes/reel.html.
-// Generates themed backdrops, parallax midground plates, crisp 512x512 illustrated motifs,
-// and bold upper-third stat callout badges. Zero external assets; 100% copyright-free.
+// Faceless Tactile Documentary 3D PBR Material, Lighting Palette & Stage Library.
+// Provides procedural macro textures (parchment, hammered gold, burlap, weathered stone,
+// brushed brass, dark obsidian water, teak planks), era lighting palettes, and distinct
+// per-beat 3D environmental stages so consecutive cuts never sit on one static background.
+import * as THREE from 'three';
 import { rng, makeCanvas } from './painters.js';
 
 const TAU = Math.PI * 2;
-const INK = '#0a0910';
 
 export const REEL_THEMES = {
   history: {
-    bgTop: '#1c0e06', bgBot: '#381a0a', glow: '#f59e0b', accent: '#fbbf24',
-    grid: 'rgba(245,158,11,0.14)', particle: '#fde68a', floor: '#261309',
-    sun: 0xffd599, hemiTop: 0xffc078, hemiBot: 0x1a0c04, rim: 0xff6b2b,
+    name: 'Ancient History — Torchlight Gold & Obsidian',
+    bgHex: 0x070504,
+    fogHex: 0x0a0705,
+    keyHex: 0xf4aa42,
+    rimHex: 0xffcf70,
+    fillHex: 0x4a2511,
+    accentHex: '#f5b041',
+    dustHex: 0xffd27d,
+    tableMat: 'darkWood',
   },
   tech: {
-    bgTop: '#050b18', bgBot: '#0d1f3a', glow: '#00d2ff', accent: '#38bdf8',
-    grid: 'rgba(56,189,248,0.18)', particle: '#7dd3fc', floor: '#081224',
-    sun: 0xdbeafe, hemiTop: 0x38bdf8, hemiBot: 0x050a14, rim: 0xa855f7,
+    name: 'Science & Tech — Dark Glass, Slate & Electric Gold',
+    bgHex: 0x060910,
+    fogHex: 0x080d17,
+    keyHex: 0xf3ba2f,
+    rimHex: 0x38bdf8,
+    fillHex: 0x102338,
+    accentHex: '#f5b041',
+    dustHex: 0x93c5fd,
+    tableMat: 'obsidian',
   },
   money: {
-    bgTop: '#05140c', bgBot: '#0d2b1a', glow: '#22c55e', accent: '#facc15',
-    grid: 'rgba(34,197,94,0.16)', particle: '#86efac', floor: '#071a10',
-    sun: 0xfef08a, hemiTop: 0x4ade80, hemiBot: 0x04120a, rim: 0xfacc15,
+    name: 'Money & Power — Vault Bronze & Bullion Gold',
+    bgHex: 0x070604,
+    fogHex: 0x0c0a07,
+    keyHex: 0xf5b041,
+    rimHex: 0xe6c07b,
+    fillHex: 0x162d24,
+    accentHex: '#f5b041',
+    dustHex: 0xfde68a,
+    tableMat: 'velvet',
   },
   geography: {
-    bgTop: '#061420', bgBot: '#0e2c3d', glow: '#38bdf8', accent: '#fb923c',
-    grid: 'rgba(125,211,252,0.16)', particle: '#fed7aa', floor: '#091926',
-    sun: 0xffe8c2, hemiTop: 0x7dd3fc, hemiBot: 0x07141f, rim: 0xfb923c,
+    name: 'Geography & Mystery — Moody Teal & Warm Amber',
+    bgHex: 0x040c0e,
+    fogHex: 0x071418,
+    keyHex: 0xf5a623,
+    rimHex: 0x2dd4bf,
+    fillHex: 0x0b2a30,
+    accentHex: '#f5b041',
+    dustHex: 0x99f6e4,
+    tableMat: 'stone',
   },
   psychology: {
-    bgTop: '#120516', bgBot: '#290a28', glow: '#e11d48', accent: '#c084fc',
-    grid: 'rgba(225,29,72,0.16)', particle: '#fda4af', floor: '#17071a',
-    sun: 0xf5d0fe, hemiTop: 0xf43f5e, hemiBot: 0x0d0410, rim: 0xa855f7,
+    name: 'Dark Psychology — Noir Charcoal & Amber Spotlight',
+    bgHex: 0x06060b,
+    fogHex: 0x0b0a14,
+    keyHex: 0xf59e0b,
+    rimHex: 0xbe123c,
+    fillHex: 0x181326,
+    accentHex: '#f5b041',
+    dustHex: 0xfcd34d,
+    tableMat: 'obsidian',
   },
 };
 
 export function themeForNiche(niche = '') {
   const s = String(niche).toLowerCase();
-  if (/tech|upi|rail|fan|aadhaar|coin|fastag|battery|dabbawala|highway/.test(s)) return 'tech';
-  if (/money|emi|gold|kirana|shrinkflation|mrp|card|ulip|coaching|restaurant/.test(s)) return 'money';
+  if (/tech|upi|rail|fan|aadhaar|coin|fastag|battery|dabbawala|highway|plug/.test(s)) return 'tech';
+  if (/money|emi|gold|kirana|shrinkflation|mrp|card|ulip|coaching|restaurant|bargain/.test(s)) return 'money';
   if (/geo|station|train|kerala|bangalore|srinagar|lonar|punjab|timezone|fuel/.test(s)) return 'geography';
-  if (/psych|bias|memory|serial|reels|sunk|goal|bargain|pratfall|vibration|doorway/.test(s)) return 'psychology';
+  if (/psych|bias|memory|serial|reels|sunk|goal|pratfall|vibration|doorway/.test(s)) return 'psychology';
   return 'history';
 }
 
-// Drawing primitives
-function rrect(g, x, y, w, h, r, fill, stroke = INK, lw = 8) {
-  g.beginPath(); g.roundRect(x, y, w, h, r);
-  if (fill) { g.fillStyle = fill; g.fill(); }
-  if (lw && stroke) { g.lineWidth = lw; g.strokeStyle = stroke; g.lineJoin = 'round'; g.stroke(); }
-}
-function circ(g, x, y, r, fill, stroke = INK, lw = 8) {
-  g.beginPath(); g.arc(x, y, r, 0, TAU);
-  if (fill) { g.fillStyle = fill; g.fill(); }
-  if (lw && stroke) { g.lineWidth = lw; g.strokeStyle = stroke; g.stroke(); }
-}
-function poly(g, pts, fill, stroke = INK, lw = 8) {
-  g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath();
-  if (fill) { g.fillStyle = fill; g.fill(); }
-  if (lw && stroke) { g.lineWidth = lw; g.strokeStyle = stroke; g.lineJoin = 'round'; g.stroke(); }
-}
-function line(g, x1, y1, x2, y2, color = INK, lw = 8) {
-  g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.lineWidth = lw; g.strokeStyle = color; g.lineCap = 'round'; g.stroke();
-}
-function glowHalo(g, x, y, r, color) {
-  const gr = g.createRadialGradient(x, y, r * 0.08, x, y, r);
-  gr.addColorStop(0, color);
-  gr.addColorStop(1, 'rgba(0,0,0,0)');
-  g.fillStyle = gr;
-  g.fillRect(x - r, y - r, r * 2, r * 2);
-}
+const pbrCache = new Map();
 
-// Backdrop & Midground generators
-export function paintThemeBackdrop(themeKey, seed = 1) {
-  const T = REEL_THEMES[themeKey] || REEL_THEMES.history;
-  const r = rng(seed * 13 + 3);
-  const bg = makeCanvas(1024, 1536), g = bg.getContext('2d');
-  const gr = g.createLinearGradient(0, 0, 0, 1536);
-  gr.addColorStop(0, T.bgTop); gr.addColorStop(0.55, T.bgBot); gr.addColorStop(1, T.bgTop);
-  g.fillStyle = gr; g.fillRect(0, 0, 1024, 1536);
-  glowHalo(g, 512, 620, 520, T.glow + '44');
+function buildPbrPair(kind) {
+  if (pbrCache.has(kind)) return pbrCache.get(kind);
+  const S = 512;
+  const dc = makeCanvas(S, S), d = dc.getContext('2d');
+  const bc = makeCanvas(S, S), b = bc.getContext('2d');
+  const r = rng(kind.split('').reduce((a, ch) => a * 31 + ch.charCodeAt(0), 17));
 
-  // Subtle thematic pattern
-  g.strokeStyle = T.grid; g.lineWidth = 2.5;
-  if (themeKey === 'tech' || themeKey === 'money') {
-    for (let x = 0; x <= 1024; x += 64) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1536); g.stroke(); }
-    for (let y = 0; y <= 1536; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(1024, y); g.stroke(); }
-  } else if (themeKey === 'geography') {
+  b.fillStyle = '#808080';
+  b.fillRect(0, 0, S, S);
+
+  if (kind === 'parchment') {
+    d.fillStyle = '#c9b38c'; d.fillRect(0, 0, S, S);
+    for (let i = 0; i < 1400; i++) {
+      const x = r() * S, y = r() * S, rad = 2 + r() * 24;
+      d.fillStyle = r() > 0.5 ? 'rgba(98,66,32,0.06)' : 'rgba(244,230,200,0.08)';
+      d.beginPath(); d.arc(x, y, rad, 0, TAU); d.fill();
+      b.fillStyle = r() > 0.5 ? 'rgba(40,40,40,0.08)' : 'rgba(215,215,215,0.08)';
+      b.fillRect(x, y, 2, 2);
+    }
+    // Fine cartographic creases & grid lines
+    d.strokeStyle = 'rgba(84,54,28,0.16)'; d.lineWidth = 1.2;
     for (let k = 0; k < 10; k++) {
-      g.beginPath();
-      const y0 = 180 + k * 125;
-      for (let x = 0; x <= 1024; x += 32) {
-        const y = y0 + Math.sin(x * 0.008 + k) * 45 + Math.cos(x * 0.017 - k) * 20;
-        x === 0 ? g.moveTo(x, y) : g.lineTo(x, y);
+      d.beginPath();
+      const y0 = k * 54 + 12;
+      for (let x = 0; x <= S; x += 24) {
+        const yy = y0 + Math.sin(x * 0.015 + k) * 9;
+        x === 0 ? d.moveTo(x, yy) : d.lineTo(x, yy);
       }
-      g.stroke();
+      d.stroke();
+    }
+  } else if (kind === 'gold' || kind === 'brass' || kind === 'copper') {
+    const base = kind === 'gold' ? '#c9932e' : kind === 'copper' ? '#aa5c34' : '#b28636';
+    d.fillStyle = base; d.fillRect(0, 0, S, S);
+    for (let i = 0; i < 900; i++) {
+      const x = r() * S, y = r() * S, rad = 3 + r() * 7;
+      const g = d.createRadialGradient(x, y, 0.5, x, y, rad);
+      g.addColorStop(0, 'rgba(255,235,180,0.08)');
+      g.addColorStop(1, 'rgba(65,38,10,0.09)');
+      d.fillStyle = g; d.beginPath(); d.arc(x, y, rad, 0, TAU); d.fill();
+      const bg = b.createRadialGradient(x, y, 0.5, x, y, rad);
+      bg.addColorStop(0, 'rgba(180,180,180,0.14)');
+      bg.addColorStop(1, 'rgba(90,90,90,0.14)');
+      b.fillStyle = bg; b.beginPath(); b.arc(x, y, rad, 0, TAU); b.fill();
+    }
+    if (kind === 'brass' || kind === 'copper') {
+      d.strokeStyle = 'rgba(255,235,190,0.08)'; b.strokeStyle = 'rgba(220,220,220,0.14)';
+      for (let i = 0; i < 180; i++) {
+        const y = r() * S;
+        d.beginPath(); d.moveTo(0, y); d.lineTo(S, y + (r() - 0.5) * 4); d.stroke();
+        b.beginPath(); b.moveTo(0, y); b.lineTo(S, y); b.stroke();
+      }
+    }
+  } else if (kind === 'burlap') {
+    d.fillStyle = '#6f5133'; d.fillRect(0, 0, S, S);
+    for (let i = 0; i < S; i += 8) {
+      d.fillStyle = (i / 8) % 2 ? 'rgba(35,22,10,0.26)' : 'rgba(195,155,105,0.16)';
+      d.fillRect(i, 0, 5, S);
+      d.fillRect(0, i, S, 5);
+      b.fillStyle = (i / 8) % 2 ? '#c8c8c8' : '#404040';
+      b.fillRect(i, 0, 4, S);
+      b.fillRect(0, i, S, 4);
+    }
+  } else if (kind === 'darkWood') {
+    d.fillStyle = '#24150c'; d.fillRect(0, 0, S, S);
+    for (let y = 0; y < S; y += 3) {
+      const shade = Math.sin(y * 0.08 + r() * 0.4) * 14;
+      d.fillStyle = `rgb(${36 + shade}, ${21 + shade * 0.6}, ${12 + shade * 0.4})`;
+      d.fillRect(0, y, S, 3);
+      b.fillStyle = `rgb(${128 + shade * 2.5}, ${128 + shade * 2.5}, ${128 + shade * 2.5})`;
+      b.fillRect(0, y, S, 3);
+    }
+    d.fillStyle = 'rgba(8,4,2,0.75)';
+    for (let p = 1; p < 4; p++) { d.fillRect(0, p * 128, S, 3); b.fillStyle = '#181818'; b.fillRect(0, p * 128, S, 4); }
+  } else if (kind === 'stone' || kind === 'obsidian' || kind === 'velvet') {
+    d.fillStyle = kind === 'stone' ? '#493e34' : kind === 'velvet' ? '#1e0b10' : '#0f131b';
+    d.fillRect(0, 0, S, S);
+    for (let i = 0; i < 2400; i++) {
+      const x = r() * S, y = r() * S, sz = kind === 'velvet' ? 2 : 2 + r() * 7;
+      d.fillStyle = r() > 0.5 ? 'rgba(255,255,255,0.04)' : 'rgba(0,0,0,0.16)';
+      d.fillRect(x, y, sz, sz);
+      b.fillStyle = r() > 0.5 ? 'rgba(210,210,210,0.18)' : 'rgba(45,45,45,0.18)';
+      b.fillRect(x, y, sz, sz);
+    }
+  } else if (kind === 'water') {
+    d.fillStyle = '#071b22'; d.fillRect(0, 0, S, S);
+    for (let y = 0; y < S; y += 4) {
+      const w = Math.sin(y * 0.07) * 24 + Math.cos(y * 0.19) * 12;
+      d.fillStyle = `rgba(${16 + w * 0.3}, ${54 + w * 0.6}, ${68 + w * 0.7}, 0.55)`;
+      d.fillRect(0, y, S, 4);
+      const bv = Math.max(20, Math.min(240, Math.round(128 + w * 2.5)));
+      b.fillStyle = `rgb(${bv},${bv},${bv})`;
+      b.fillRect(0, y, S, 4);
     }
   } else {
+    d.fillStyle = '#2d3a32'; d.fillRect(0, 0, S, S);
+    for (let i = 0; i < 900; i++) {
+      d.fillStyle = r() > 0.5 ? 'rgba(255,245,220,0.05)' : 'rgba(0,0,0,0.08)';
+      d.fillRect(r() * S, r() * S, 6, 1.5);
+    }
+  }
+
+  const map = new THREE.CanvasTexture(dc);
+  map.colorSpace = THREE.SRGBColorSpace;
+  map.wrapS = map.wrapT = THREE.RepeatWrapping;
+
+  const bumpMap = new THREE.CanvasTexture(bc);
+  bumpMap.wrapS = bumpMap.wrapT = THREE.RepeatWrapping;
+
+  const pair = { map, bumpMap };
+  pbrCache.set(kind, pair);
+  return pair;
+}
+
+export function makePbrMaterial(kind, opts = {}) {
+  const { map, bumpMap } = buildPbrPair(kind);
+  const m = new THREE.MeshStandardMaterial({
+    map,
+    bumpMap,
+    bumpScale: opts.bumpScale ?? (kind === 'obsidian' ? 0.015 : 0.045),
+    roughness: opts.roughness ?? (kind === 'gold' ? 0.28 : kind === 'brass' ? 0.34 : kind === 'water' ? 0.18 : kind === 'obsidian' ? 0.22 : 0.78),
+    metalness: opts.metalness ?? (kind === 'gold' || kind === 'brass' || kind === 'copper' ? 0.86 : kind === 'obsidian' ? 0.35 : 0.06),
+    color: opts.color ?? 0xffffff,
+    emissive: opts.emissive ?? 0x000000,
+    emissiveIntensity: opts.emissiveIntensity ?? 0,
+    side: opts.side ?? THREE.FrontSide,
+  });
+  return m;
+}
+
+// Semantic mapping so every beat lands on a matching physical 3D stage (never one repeating radar)
+export function stageForBeat(motif, beatIndex, themeKey) {
+  if (['boat_ocean'].includes(motif)) return 'ocean_horizon';
+  if (['map_pin', 'observatory'].includes(motif)) return 'map_desk';
+  if (['brass_loupe', 'cutaway_slab', 'aadhaar_math', 'brain_spotlight'].includes(motif)) return 'archival_lab';
+  if (['train_wire', 'plug_pin', 'fastag_car', 'battery_signal'].includes(motif)) return 'engineering_slate';
+  if (['gold_bars', 'coin_note', 'balance_scale', 'shield_lock', 'crown_sword'].includes(motif)) return 'vault_plinth';
+  if (['pepper', 'potato', 'price_tag'].includes(motif)) return 'bazaar_crate';
+  if (['globe_arcs'].includes(motif)) return 'cosmos_glass';
+  const cycle = themeKey === 'tech' ? ['engineering_slate', 'archival_lab', 'vault_plinth', 'cosmos_glass']
+    : themeKey === 'geography' ? ['map_desk', 'ocean_horizon', 'bazaar_crate', 'cosmos_glass']
+    : ['tomb_colonade', 'map_desk', 'bazaar_crate', 'archival_lab', 'vault_plinth', 'cosmos_glass'];
+  return cycle[beatIndex % cycle.length];
+}
+
+// Build a full 3-layer stage backdrop & surface group that animates gently
+export function buildStageGroup(stageKey, theme) {
+  const g = new THREE.Group();
+  const backdrop = new THREE.Group();
+  const surface = new THREE.Group();
+  const foreground = new THREE.Group();
+  g.add(backdrop, surface, foreground);
+
+  // Tabletop / floor plane so spotlight shadows anchor the hero object physically
+  const floorMat = stageKey === 'ocean_horizon'
+    ? makePbrMaterial('water', { roughness: 0.16, metalness: 0.45, bumpScale: 0.08 })
+    : stageKey === 'map_desk'
+    ? makePbrMaterial('parchment', { roughness: 0.85, color: 0x6b5a42 })
+    : stageKey === 'archival_lab' || stageKey === 'engineering_slate'
+    ? makePbrMaterial('obsidian', { roughness: 0.35, metalness: 0.25, color: 0x1a222f })
+    : stageKey === 'cosmos_glass'
+    ? makePbrMaterial('obsidian', { roughness: 0.14, metalness: 0.65, color: 0x0a0d14 })
+    : makePbrMaterial(theme.tableMat || 'darkWood', { roughness: 0.72, color: 0x5c4b3c });
+
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(34, 34, 24, 24), floorMat);
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.set(0, -1.65, -2);
+  floor.receiveShadow = true;
+  surface.add(floor);
+
+  // Atmospheric volumetric glow haze on rear wall so depth/architecture reads cleanly behind silhouettes
+  const hazeCanvas = makeCanvas(512, 512), hz = hazeCanvas.getContext('2d');
+  const hGr = hz.createRadialGradient(256, 230, 12, 256, 240, 240);
+  const rimCol = new THREE.Color(stageKey === 'ocean_horizon' || stageKey === 'map_desk' ? theme.rimHex : theme.keyHex);
+  hGr.addColorStop(0, `rgba(${Math.round(rimCol.r*255)},${Math.round(rimCol.g*255)},${Math.round(rimCol.b*255)},0.34)`);
+  hGr.addColorStop(0.55, `rgba(${Math.round(rimCol.r*255)},${Math.round(rimCol.g*255)},${Math.round(rimCol.b*255)},0.10)`);
+  hGr.addColorStop(1, 'rgba(0,0,0,0)');
+  hz.fillStyle = hGr; hz.fillRect(0, 0, 512, 512);
+  const hazePlane = new THREE.Mesh(
+    new THREE.PlaneGeometry(16, 20),
+    new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(hazeCanvas), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })
+  );
+  hazePlane.position.set(0, 1.4, -10.5);
+  backdrop.add(hazePlane);
+
+  // Architectural / environmental background elements at z = -7 .. -14 (distinct per stage!)
+  if (stageKey === 'tomb_colonade' || stageKey === 'vault_plinth') {
+    const colMat = makePbrMaterial('stone', { color: stageKey === 'vault_plinth' ? 0x262220 : 0x453526, roughness: 0.88 });
+    for (const sx of [-4.2, -2.5, 2.5, 4.2]) {
+      const col = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.48, 12, 12), colMat);
+      col.position.set(sx, 2.2, -7.5 - Math.abs(sx) * 0.4);
+      col.castShadow = true; col.receiveShadow = true;
+      backdrop.add(col);
+    }
+    const lintel = new THREE.Mesh(new THREE.BoxGeometry(11, 1.2, 1.4), colMat);
+    lintel.position.set(0, 6.2, -8.5);
+    backdrop.add(lintel);
+  } else if (stageKey === 'map_desk') {
+    const wood = makePbrMaterial('darkWood', { color: 0x3b2416 });
+    const brass = makePbrMaterial('brass');
+    const folio = new THREE.Mesh(new THREE.BoxGeometry(9.5, 0.12, 6.8), makePbrMaterial('parchment', { color: 0xa68e67 }));
+    folio.position.set(0, -1.58, -1.4); folio.receiveShadow = true;
+    surface.add(folio);
+    const ruler = new THREE.Mesh(new THREE.BoxGeometry(8.0, 0.08, 0.42), wood);
+    ruler.position.set(-0.5, -1.48, -3.5); ruler.rotation.y = 0.08;
+    const inkwell = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.42, 0.6, 12), brass);
+    inkwell.position.set(-2.9, -1.25, -3.2);
+    backdrop.add(ruler, inkwell);
+  } else if (stageKey === 'ocean_horizon') {
+    const crestMat = makePbrMaterial('water', { roughness: 0.22, metalness: 0.55 });
     for (let i = 0; i < 6; i++) {
-      g.beginPath(); g.arc(512, 660, 140 + i * 110, 0, TAU); g.stroke();
+      const wave = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.5, 22, 10), crestMat);
+      wave.rotation.z = Math.PI / 2;
+      wave.position.set((i % 2 ? -1 : 1) * 0.5, -1.55, -2.5 - i * 1.9);
+      backdrop.add(wave);
+    }
+    const moonDisc = new THREE.Mesh(
+      new THREE.CircleGeometry(2.2, 32),
+      new THREE.MeshBasicMaterial({ color: theme.rimHex, transparent: true, opacity: 0.22 })
+    );
+    moonDisc.position.set(0, 3.2, -16);
+    backdrop.add(moonDisc);
+  } else if (stageKey === 'archival_lab' || stageKey === 'engineering_slate') {
+    const panelMat = makePbrMaterial('obsidian', { color: 0x161d29, metalness: 0.5 });
+    const trimMat = makePbrMaterial('brass', { roughness: 0.3 });
+    for (let i = -2; i <= 2; i++) {
+      const rib = new THREE.Mesh(new THREE.BoxGeometry(0.14, 11, 0.6), trimMat);
+      rib.position.set(i * 2.1, 2.5, -8.5);
+      backdrop.add(rib);
+    }
+    const vitrine = new THREE.Mesh(new THREE.BoxGeometry(6.2, 0.25, 4.4), panelMat);
+    vitrine.position.set(0, -1.52, -0.5); vitrine.receiveShadow = true;
+    surface.add(vitrine);
+  } else if (stageKey === 'bazaar_crate') {
+    const slatMat = makePbrMaterial('darkWood', { color: 0x4b301b });
+    for (let i = 0; i < 5; i++) {
+      const plank = new THREE.Mesh(new THREE.BoxGeometry(10, 0.55, 0.24), slatMat);
+      plank.position.set(0, -0.6 + i * 1.15, -7.2);
+      plank.rotation.z = (i % 2 ? 0.015 : -0.015);
+      backdrop.add(plank);
+    }
+    const cloth = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.08, 4.8), makePbrMaterial('burlap'));
+    cloth.position.set(0, -1.59, -0.2); cloth.rotation.y = 0.14; cloth.receiveShadow = true;
+    surface.add(cloth);
+  } else {
+    // cosmos_glass — Subtle golden orbital rings far back in deep shadow
+    const ringMat = makePbrMaterial('gold', { roughness: 0.35, metalness: 0.8 });
+    for (let i = 0; i < 3; i++) {
+      const r = new THREE.Mesh(new THREE.TorusGeometry(4.2 + i * 1.6, 0.025, 8, 64), ringMat);
+      r.position.set(0, 1.2, -9.5);
+      r.rotation.set(0.6 + i * 0.35, 0.3 * i, 0);
+      backdrop.add(r);
     }
   }
-  // Subtle grain
-  for (let i = 0; i < 3000; i++) {
-    g.fillStyle = r() > 0.5 ? 'rgba(255,255,255,0.04)' : 'rgba(0,0,0,0.08)';
-    g.fillRect(r() * 1024, r() * 1536, 3, 3);
+
+  // Soft Out-of-Focus Foreground Frame Anchor (Layer 1 — true 3-layer parallax depth at z = +4.2..+5.1)
+  const fgDarkMat = new THREE.MeshBasicMaterial({ color: theme.bgHex, transparent: true, opacity: 0.48, depthWrite: false });
+  const fgRimMat = new THREE.MeshBasicMaterial({ color: theme.keyHex, transparent: true, opacity: 0.12, blending: THREE.AdditiveBlending, depthWrite: false });
+
+  if (stageKey === 'archival_lab' || stageKey === 'cosmos_glass') {
+    // Soft out-of-focus microscope/camera lens aperture curve at corners
+    const lensArc = new THREE.Mesh(new THREE.RingGeometry(3.2, 4.4, 48), fgDarkMat);
+    lensArc.position.set(0, 0.5, 4.5);
+    foreground.add(lensArc);
+  } else {
+    // Subtle dark edge bokeh silhouette anchors pushed safely to extreme frame edges
+    const archL = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.6, 11, 8), fgDarkMat);
+    archL.position.set(-2.85, 0.5, 4.3); archL.rotation.z = 0.08;
+    const warmEdge = new THREE.Mesh(new THREE.SphereGeometry(0.95, 16, 16), fgRimMat);
+    warmEdge.position.set(2.3, 2.7, 4.4);
+    foreground.add(archL, warmEdge);
   }
 
-  // Midground floating graphic rings/radar/arches (transparent)
-  const mid = makeCanvas(1280, 1280), mg = mid.getContext('2d');
-  mg.strokeStyle = T.accent + '40'; mg.lineWidth = 4;
-  for (let rad = 220; rad <= 540; rad += 110) {
-    mg.beginPath(); mg.setLineDash([28, 22]); mg.arc(640, 640, rad, 0, TAU); mg.stroke();
-  }
-  mg.setLineDash([]);
-  for (let i = 0; i < 8; i++) {
-    const a = (i / 8) * TAU;
-    line(mg, 640 + Math.cos(a) * 160, 640 + Math.sin(a) * 160, 640 + Math.cos(a) * 580, 640 + Math.sin(a) * 580, T.accent + '28', 3);
-  }
-
-  // Floor plane
-  const floor = makeCanvas(1024, 1024), fg = floor.getContext('2d');
-  fg.fillStyle = T.floor; fg.fillRect(0, 0, 1024, 1024);
-  fg.strokeStyle = T.grid; fg.lineWidth = 3;
-  for (let i = 0; i <= 1024; i += 128) {
-    fg.beginPath(); fg.moveTo(i, 0); fg.lineTo(i, 1024); fg.moveTo(0, i); fg.lineTo(1024, i); fg.stroke();
-  }
-  return { bg, mid, floor, theme: T };
-}
-
-// =================================================================== MOTIFS (512x512)
-export const MOTIFS = {
-  mummy(g) {
-    glowHalo(g, 256, 256, 230, 'rgba(251,191,36,0.35)');
-    // Sarcophagus body
-    poly(g, [[180, 86], [332, 86], [372, 220], [332, 466], [180, 466], [140, 220]], '#d97706');
-    poly(g, [[200, 106], [312, 106], [344, 220], [310, 446], [202, 446], [168, 220]], '#fbbf24');
-    // Nemes headdress stripes
-    for (let y = 120; y <= 230; y += 24) line(g, 168, y, 344, y, '#1e3a8a', 8);
-    // Face
-    circ(g, 256, 178, 52, '#fde68a');
-    circ(g, 236, 172, 7, INK, null, 0); circ(g, 276, 172, 7, INK, null, 0);
-    line(g, 256, 182, 256, 198, INK, 6);
-    // Glowing spice dot at nose + crossed arms
-    circ(g, 256, 192, 12, '#ef4444', '#ffffff', 4);
-    for (let y = 270; y <= 410; y += 36) line(g, 195, y, 317, y, '#92400e', 6);
-  },
-  pepper(g) {
-    glowHalo(g, 256, 270, 220, 'rgba(239,68,68,0.32)');
-    // Spice bowl
-    poly(g, [[80, 280], [432, 280], [380, 410], [132, 410]], '#b45309');
-    rrect(g, 70, 260, 372, 34, 16, '#f59e0b');
-    // Heap of dark peppercorns
-    const pts = [[165,245,36],[225,220,40],[290,222,40],[345,246,35],[195,180,36],[260,165,42],[320,185,35],[255,250,38]];
-    for (const [x, y, r] of pts) {
-      circ(g, x, y, r, '#27272a');
-      circ(g, x - r * 0.28, y - r * 0.28, r * 0.22, '#71717a', null, 0);
-    }
-    // Gold sparkle
-    poly(g, [[400, 96], [412, 128], [444, 140], [412, 152], [400, 184], [388, 152], [356, 140], [388, 128]], '#fde047', INK, 5);
-  },
-  potato(g) {
-    glowHalo(g, 256, 260, 220, 'rgba(250,204,21,0.3)');
-    rrect(g, 110, 190, 292, 240, 42, '#a16207');
-    line(g, 130, 220, 382, 220, '#fde047', 6);
-    for (const [x, y, rx, ry] of [[190, 180, 62, 46], [305, 175, 68, 48], [250, 295, 76, 54]]) {
-      g.beginPath(); g.ellipse(x, y, rx, ry, 0.2, 0, TAU);
-      g.fillStyle = '#d97706'; g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
-      circ(g, x - 18, y - 10, 5, '#78350f', null, 0);
-      circ(g, x + 22, y + 8, 5, '#78350f', null, 0);
-    }
-    circ(g, 375, 360, 56, '#facc15');
-    g.fillStyle = INK; g.font = '900 54px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('₹', 375, 364);
-  },
-  crown_sword(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(251,191,36,0.35)');
-    line(g, 110, 410, 402, 110, '#e2e8f0', 22);
-    line(g, 110, 410, 402, 110, INK, 6);
-    line(g, 110, 110, 402, 410, '#cbd5e1', 22);
-    line(g, 110, 110, 402, 410, INK, 6);
-    poly(g, [[120, 310], [140, 160], [205, 230], [256, 130], [307, 230], [372, 160], [392, 310]], '#fbbf24');
-    rrect(g, 116, 300, 280, 46, 12, '#d97706');
-    circ(g, 256, 256, 18, '#ef4444');
-  },
-  protest_crowd(g) {
-    glowHalo(g, 256, 240, 230, 'rgba(225,29,72,0.38)');
-    rrect(g, 130, 80, 252, 130, 14, '#ef4444');
-    line(g, 256, 210, 256, 420, '#cbd5e1', 12);
-    for (const [x, y, s] of [[120, 340, 0.85], [200, 320, 0.95], [312, 320, 0.95], [392, 340, 0.85]]) {
-      circ(g, x, y - 48 * s, 32 * s, '#1e293b', '#f8fafc', 5);
-      rrect(g, x - 36 * s, y - 12 * s, 72 * s, 110 * s, 24, '#1e293b', '#f8fafc', 5);
-    }
-  },
-  boat_ocean(g) {
-    glowHalo(g, 256, 240, 220, 'rgba(56,189,248,0.35)');
-    poly(g, [[70, 310], [442, 310], [380, 395], [132, 395]], '#b45309');
-    line(g, 256, 100, 256, 310, '#78350f', 12);
-    poly(g, [[264, 110], [400, 245], [264, 270]], '#fef3c7');
-    poly(g, [[120, 260], [248, 125], [248, 270]], '#fde68a');
-    for (let x = 50; x <= 460; x += 64) {
-      g.beginPath(); g.arc(x, 412, 36, 0, Math.PI, true); g.lineWidth = 10; g.strokeStyle = '#38bdf8'; g.stroke();
-    }
-  },
-  observatory(g) {
-    glowHalo(g, 256, 240, 220, 'rgba(251,191,36,0.3)');
-    poly(g, [[110, 420], [250, 110], [290, 110], [290, 420]], '#ea580c');
-    g.beginPath(); g.arc(270, 300, 150, 0.15, Math.PI - 0.15); g.lineWidth = 22; g.strokeStyle = '#fdba74'; g.stroke();
-    circ(g, 130, 130, 36, '#fde047');
-    line(g, 165, 165, 250, 240, '#fde047', 6);
-  },
-  diamond(g) {
-    glowHalo(g, 256, 256, 230, 'rgba(56,189,248,0.45)');
-    poly(g, [[140, 140], [372, 140], [440, 220], [256, 430], [72, 220]], '#38bdf8');
-    poly(g, [[140, 140], [256, 140], [200, 220], [72, 220]], '#bae6fd', INK, 6);
-    poly(g, [[256, 140], [372, 140], [440, 220], [312, 220]], '#7dd3fc', INK, 6);
-    poly(g, [[200, 220], [312, 220], [256, 430]], '#0284c7', INK, 6);
-    line(g, 72, 220, 440, 220, INK, 6);
-  },
-  upi_qr(g) {
-    glowHalo(g, 256, 256, 230, 'rgba(34,197,94,0.35)');
-    rrect(g, 136, 56, 240, 400, 32, '#1e293b', '#94a3b8', 8);
-    rrect(g, 156, 96, 200, 300, 16, '#f8fafc', INK, 6);
-    // QR blocks
-    for (const [x, y] of [[176, 118], [276, 118], [176, 218]]) {
-      rrect(g, x, y, 60, 60, 8, '#0f172a', null, 0);
-      rrect(g, x + 14, y + 14, 32, 32, 4, '#f8fafc', null, 0);
-      rrect(g, x + 22, y + 22, 16, 16, 2, '#0f172a', null, 0);
-    }
-    circ(g, 332, 326, 62, '#22c55e', '#ffffff', 8);
-    line(g, 304, 326, 324, 348, '#ffffff', 12);
-    line(g, 324, 348, 362, 302, '#ffffff', 12);
-  },
-  plug_pin(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(56,189,248,0.32)');
-    // Thick & long top earth pin
-    rrect(g, 226, 58, 60, 150, 24, '#facc15');
-    // Left & right thinner pins
-    rrect(g, 128, 132, 42, 90, 18, '#e2e8f0');
-    rrect(g, 342, 132, 42, 90, 18, '#e2e8f0');
-    // Body
-    rrect(g, 102, 210, 308, 190, 38, '#1e293b', '#cbd5e1', 8);
-    rrect(g, 226, 400, 60, 62, 12, '#334155');
-    poly(g, [[262, 244], [228, 308], [260, 308], [244, 366], [292, 294], [258, 294]], '#facc15', INK, 5);
-  },
-  fastag_car(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(56,189,248,0.32)');
-    rrect(g, 60, 80, 392, 36, 10, '#f59e0b');
-    line(g, 90, 116, 90, 420, '#94a3b8', 14);
-    line(g, 422, 116, 422, 420, '#94a3b8', 14);
-    for (const rad of [45, 80, 115]) {
-      g.beginPath(); g.arc(256, 120, rad, 0.2 * Math.PI, 0.8 * Math.PI);
-      g.lineWidth = 8; g.strokeStyle = '#38bdf8'; g.stroke();
-    }
-    poly(g, [[100, 370], [130, 295], [200, 285], [235, 235], [330, 235], [375, 285], [412, 305], [412, 370]], '#3b82f6');
-    circ(g, 165, 375, 34, '#1e293b', '#e2e8f0', 6);
-    circ(g, 350, 375, 34, '#1e293b', '#e2e8f0', 6);
-  },
-  train_wire(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(56,189,248,0.34)');
-    line(g, 60, 110, 260, 145, '#fde047', 8);
-    line(g, 260, 145, 452, 110, '#fde047', 8);
-    line(g, 256, 145, 210, 195, '#cbd5e1', 10);
-    line(g, 210, 195, 256, 240, '#cbd5e1', 10);
-    rrect(g, 116, 240, 280, 190, 32, '#ef4444', '#f8fafc', 8);
-    rrect(g, 152, 268, 208, 72, 14, '#7dd3fc');
-    circ(g, 165, 385, 20, '#fde047'); circ(g, 347, 385, 20, '#fde047');
-  },
-  ceiling_fan(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(56,189,248,0.32)');
-    line(g, 256, 60, 256, 190, '#cbd5e1', 14);
-    rrect(g, 60, 185, 170, 34, 16, '#e2e8f0');
-    rrect(g, 282, 185, 170, 34, 16, '#e2e8f0');
-    circ(g, 256, 202, 42, '#38bdf8');
-    for (const x of [150, 256, 362]) {
-      line(g, x, 260, x, 400, '#38bdf8', 12);
-      poly(g, [[x - 24, 376], [x + 24, 376], [x, 424]], '#38bdf8', INK, 5);
-    }
-  },
-  aadhaar_math(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(56,189,248,0.3)');
-    rrect(g, 66, 130, 380, 250, 24, '#f8fafc', '#38bdf8', 8);
-    rrect(g, 66, 130, 380, 42, 16, '#f97316', null, 0);
-    rrect(g, 92, 196, 86, 102, 12, '#cbd5e1', INK, 5);
-    rrect(g, 202, 204, 210, 24, 6, '#94a3b8', null, 0);
-    rrect(g, 202, 246, 160, 24, 6, '#94a3b8', null, 0);
-    g.fillStyle = '#0f172a'; g.font = '900 40px monospace'; g.textAlign = 'center';
-    g.fillText('1234 5678 9012', 256, 346);
-    circ(g, 396, 342, 42, '#22c55e', '#ffffff', 6);
-    line(g, 376, 342, 390, 358, '#ffffff', 8); line(g, 390, 358, 418, 326, '#ffffff', 8);
-  },
-  battery_signal(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(239,68,68,0.38)');
-    rrect(g, 136, 96, 240, 330, 28, '#1e293b', '#94a3b8', 8);
-    rrect(g, 210, 62, 92, 38, 10, '#94a3b8');
-    rrect(g, 158, 320, 196, 84, 14, '#ef4444', null, 0);
-    poly(g, [[268, 148], [218, 232], [258, 232], [240, 300], [298, 212], [258, 212]], '#facc15', INK, 5);
-  },
-  coin_note(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(250,204,21,0.38)');
-    circ(g, 256, 256, 168, '#eab308', '#fef08a', 8);
-    circ(g, 256, 256, 118, '#cbd5e1', INK, 8);
-    g.fillStyle = INK; g.font = '900 94px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('₹10', 256, 260);
-  },
-  price_tag(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(250,204,21,0.34)');
-    rrect(g, 76, 130, 164, 240, 22, '#22c55e', '#ffffff', 6);
-    rrect(g, 272, 130, 164, 240, 22, '#ef4444', '#ffffff', 6);
-    g.fillStyle = '#ffffff'; g.font = '900 54px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('₹20', 158, 250);
-    g.fillText('₹100', 354, 250);
-    line(g, 226, 250, 286, 250, '#fde047', 12);
-    poly(g, [[270, 224], [304, 250], [270, 276]], '#fde047', INK, 4);
-  },
-  gold_bars(g) {
-    glowHalo(g, 256, 256, 230, 'rgba(250,204,21,0.42)');
-    for (const [x, y] of [[156, 280], [276, 280], [216, 180]]) {
-      poly(g, [[x - 80, y + 60], [x - 50, y - 40], [x + 50, y - 40], [x + 80, y + 60]], '#facc15');
-      poly(g, [[x - 50, y - 40], [x + 50, y - 40], [x + 62, y + 40], [x - 62, y + 40]], '#fde047', INK, 5);
-    }
-  },
-  brain_spotlight(g) {
-    glowHalo(g, 256, 256, 230, 'rgba(225,29,72,0.42)');
-    // Spotlight cone
-    poly(g, [[256, 40], [70, 440], [442, 440]], 'rgba(253,224,71,0.22)', null, 0);
-    circ(g, 224, 252, 88, '#f43f5e', '#fda4af', 8);
-    circ(g, 288, 252, 88, '#e11d48', '#fda4af', 8);
-    circ(g, 256, 200, 74, '#fb7185', '#fda4af', 6);
-    // Watching eyes
-    for (const [ex, ey] of [[106, 140], [406, 140], [90, 340], [422, 340]]) {
-      g.beginPath(); g.ellipse(ex, ey, 36, 20, 0, 0, TAU); g.fillStyle = '#ffffff'; g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
-      circ(g, ex, ey, 11, '#e11d48', INK, 3);
-    }
-  },
-  doorway(g) {
-    glowHalo(g, 256, 256, 230, 'rgba(192,132,252,0.4)');
-    rrect(g, 136, 72, 240, 368, 12, '#3b0764', '#e9d5ff', 8);
-    poly(g, [[156, 92], [296, 128], [296, 400], [156, 420]], '#fde047');
-    circ(g, 270, 266, 12, '#7c2d12', INK, 4);
-  },
-  map_pin(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(251,146,60,0.35)');
-    rrect(g, 76, 110, 360, 290, 24, '#0f172a', '#38bdf8', 8);
-    g.beginPath(); g.setLineDash([14, 12]); g.moveTo(130, 310); g.quadraticCurveTo(256, 160, 376, 250);
-    g.lineWidth = 8; g.strokeStyle = '#facc15'; g.stroke(); g.setLineDash([]);
-    for (const [px, py, col] of [[130, 310, '#ef4444'], [376, 250, '#22c55e']]) {
-      circ(g, px, py - 24, 24, col, '#ffffff', 5);
-      poly(g, [[px - 14, py - 8], [px + 14, py - 8], [px, py + 16]], col, '#ffffff', 4);
-    }
-  },
-  clock_time(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(250,204,21,0.35)');
-    circ(g, 256, 256, 164, '#f8fafc', '#f59e0b', 10);
-    for (let i = 0; i < 12; i++) {
-      const a = (i / 12) * TAU;
-      line(g, 256 + Math.cos(a) * 124, 256 + Math.sin(a) * 124, 256 + Math.cos(a) * 144, 256 + Math.sin(a) * 144, INK, 6);
-    }
-    line(g, 256, 256, 256, 148, INK, 12);
-    line(g, 256, 256, 344, 290, '#ef4444', 10);
-    circ(g, 256, 256, 16, '#ef4444');
-  },
-  chart_rise(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(34,197,94,0.35)');
-    rrect(g, 76, 96, 360, 320, 20, '#0f172a', '#4ade80', 8);
-    [[118, 80, '#38bdf8'], [190, 140, '#facc15'], [262, 110, '#fb923c'], [334, 210, '#22c55e']].forEach(([x, h, c]) => {
-      rrect(g, x, 368 - h, 50, h, 8, c, INK, 5);
-    });
-    line(g, 102, 368, 410, 368, '#e2e8f0', 8);
-  },
-  shield_lock(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(56,189,248,0.38)');
-    poly(g, [[256, 68], [404, 126], [386, 304], [256, 440], [126, 304], [108, 126]], '#0284c7', '#e0f2fe', 10);
-    rrect(g, 204, 228, 104, 92, 14, '#facc15', INK, 6);
-    g.beginPath(); g.arc(256, 228, 34, Math.PI, 0); g.lineWidth = 14; g.strokeStyle = '#f8fafc'; g.stroke();
-  },
-  magnifying_glass(g) {
-    glowHalo(g, 256, 256, 220, 'rgba(250,204,21,0.35)');
-    line(g, 300, 300, 424, 424, '#b45309', 28);
-    line(g, 300, 300, 424, 424, INK, 8);
-    circ(g, 216, 216, 126, 'rgba(125,211,252,0.45)', '#f8fafc', 14);
-    g.fillStyle = '#fde047'; g.font = '900 130px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('?', 216, 224);
-  },
-  lightbulb_idea(g) {
-    glowHalo(g, 256, 220, 230, 'rgba(250,204,21,0.45)');
-    circ(g, 256, 205, 118, '#fde047', INK, 8);
-    rrect(g, 204, 310, 104, 86, 14, '#94a3b8');
-    line(g, 212, 342, 300, 342, INK, 6);
-    line(g, 212, 370, 300, 370, INK, 6);
-    line(g, 222, 238, 256, 184, '#ea580c', 10);
-    line(g, 256, 184, 290, 238, '#ea580c', 10);
-  },
-};
-
-export const MOTIF_NAMES = Object.keys(MOTIFS);
-
-export function paintMotif(name) {
-  const c = makeCanvas(512, 512), g = c.getContext('2d');
-  const fn = MOTIFS[name] || MOTIFS.magnifying_glass;
-  fn(g);
-  return c;
-}
-
-export function paintStatBadge(text, accent = '#facc15') {
-  const c = makeCanvas(720, 130), g = c.getContext('2d');
-  if (!text) return c;
-  const label = String(text).toUpperCase().slice(0, 22);
-  g.font = '900 44px "Arial Black", Arial, sans-serif';
-  const tw = Math.min(620, g.measureText(label).width);
-  const bw = tw + 68;
-  const bx = (720 - bw) / 2;
-  rrect(g, bx, 18, bw, 88, 22, 'rgba(10, 12, 20, 0.88)', accent, 6);
-  g.fillStyle = accent;
-  g.textAlign = 'center';
-  g.textBaseline = 'middle';
-  g.fillText(label, 360, 64, 620);
-  return c;
+  return {
+    group: g,
+    foreground,
+    backdrop,
+    animate(t) {
+      if (stageKey === 'ocean_horizon') {
+        backdrop.children.forEach((c, idx) => {
+          if (idx < 6) c.position.y = -1.55 + Math.sin(t * 1.6 + idx * 1.1) * 0.09;
+        });
+      }
+      foreground.position.x = Math.sin(t * 0.55) * 0.12;
+      foreground.position.y = Math.cos(t * 0.45) * 0.08;
+    },
+  };
 }

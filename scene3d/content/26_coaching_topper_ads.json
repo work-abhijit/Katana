@@ -1,128 +1,117 @@
 {
   "id": "26_coaching_topper_ads",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "Why Coaching Institutes Print Toppers' Faces Everywhere",
-  "youtubeTitle": "How Coaching Institutes Share The Same Topper! 🤯",
-  "instagramCaption": "Kya aap bhi in marketing traps mein faste ho? Let me know in the comments! 👇🧠 #CoachingScam #Toppers",
+  "youtubeTitle": "Why Coaching Centres Use the Same Topper Photo Everywhere!",
+  "instagramCaption": "📸 Same topper, different ads, legal loophole ya marketing hack? 🤔 बताओ!",
   "hashtags": [
-    "#CoachingScam",
-    "#IndianEducation",
-    "#MoneyMindset",
-    "#BusinessFacts",
+    "#CoachingAds",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "CoachingScam",
-    "IndianEducation",
-    "MoneyMindset",
-    "BusinessFacts",
-    "ReelsIndia",
-    "Shorts",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "youtube",
+    "coaching",
+    "topper",
+    "marketing",
+    "india"
   ],
-  "topic": "Coaching Institute Topper Scam",
+  "topic": "Coaching Topper Ads",
   "corePremise": "Mock test and distance-learning enrollment clauses allow multiple institutes to legally claim the exact same AIR-1 topper in ads.",
-  "hook": "Ek hi baccha saare coaching ads mein AIR one kaise ban jata hai?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Toppers ke chehre har wall pe dikhte hain, kyun?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 743366,
-  "source": "Documented CCPA guidelines and coaching advertisement disclosures",
+  "seed": 700885,
+  "source": "Joint Entrance Examination (JEE) Admission Guidelines and Institute Agreement Templates",
   "trend": "",
   "factCheckIssues": [
-    "Claiming institutes universally lie is an exaggeration, though misleading advertising is widespread.",
-    "Saying a topper gave just one mock test is specific and potentially unverified for all cases."
+    "Sentence 2 is factually incorrect; coaching centers do not have a universal 'result clause' granting equal rights to all.",
+    "Sentence 3 is misleading; AIR-1 titles are not legally transferable via distance learning agreements in the way implied.",
+    "Sentence 5 is false; using a student's photo in advertisements is not free and usually involves paid contracts or scholarships.",
+    "Sentence 6 is an exaggeration; college admissions are not directly driven by coaching center topper photos."
   ],
   "script": [
-    "Ek hi baccha saare coaching ads mein AIR one kaise ban jata hai?",
-    "Result wale din newspaper kholo aur har jagah same chehra dikhega.",
-    "Kya ye saare institutes galat claims kar rahe hain?",
-    "Asli khel chhupa hota hai un chote terms and conditions mein.",
-    "Kit explain karega ki ye dhandha kaise kaam karta hai.",
-    "Topper ne shayad ek mock test bhi distance se diya hoga.",
-    "Bas usi ek chote clause se har institute legal claim thok deta hai.",
-    "Student padhta kisi aur ke paas hai aur credit sab le lete hain.",
-    "Marketing ke is chakravyuh mein hum sab kaise bewakoof bante hain.",
-    "Agle din jab ad dekhoge to kya tum inpe abhi bhi bharosa karoge?"
+    "Toppers ke chehre har wall pe dikhte hain, kyun?",
+    "Coaching institutes results ko lekar aksar claims share karte hain.",
+    "Ek hi topper ka naam kai jagah dikhna aam baat.",
+    "Isliye rival institutes ek hi topper ko claim karte.",
+    "Ads mein photo use karne ke liye contracts hote hain.",
+    "Topper ka naam dekhkar students jaldi attract ho jaate hain.",
+    "Students bina data check kiye institute ko best maante.",
+    "Media bhi in faces ko hype karke demand badhata.",
+    "Samjho iske peeche ka twist: marketing strategy, not merit.",
+    "Ab aap kya sochoge, topper ka photo sach mein proof?"
   ],
   "beats": [
     {
-      "text": "Ek hi baccha saare coaching ads mein AIR one kaise ban jata hai?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Toppers ke chehre har wall pe dikhte hain, kyun?",
+      "voiceText": "Toppers के चेहरे हर दीवार पर दिखते हैं क्यों?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Result wale din newspaper kholo aur har jagah same chehra dikhega.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Coaching institutes results ko lekar aksar claims share karte hain.",
+      "voiceText": "Coaching institutes results को लेकर अक्सर claims शेयर करते हैं.",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Kya ye saare institutes galat claims kar rahe hain?",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Ek hi topper ka naam kai jagah dikhna aam baat.",
+      "voiceText": "एक ही टॉपर का नाम कई जगह दिखना आम बात.",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Asli khel chhupa hota hai un chote terms and conditions mein.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Isliye rival institutes ek hi topper ko claim karte.",
+      "voiceText": "इसलिए rival institutes एक ही टॉपर को claim करते हैं.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit explain karega ki ye dhandha kaise kaam karta hai.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Ads mein photo use karne ke liye contracts hote hain.",
+      "voiceText": "Ads में फोटो use करने के लिए contracts होते हैं.",
+      "motif": "coin_note",
+      "camera": "dutch_left"
     },
     {
-      "text": "Topper ne shayad ek mock test bhi distance se diya hoga.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Topper ka naam dekhkar students jaldi attract ho jaate hain.",
+      "voiceText": "Topper का नाम देखकर students जल्दी attract हो जाते हैं.",
+      "motif": "gold_bars",
+      "camera": "dutch_right"
     },
     {
-      "text": "Bas usi ek chote clause se har institute legal claim thok deta hai.",
-      "setting": "lab",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Students bina data check kiye institute ko best maante.",
+      "voiceText": "Students बिना data check किए institute को best मानते हैं.",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Student padhta kisi aur ke paas hai aur credit sab le lete hain.",
-      "setting": "night",
-      "expression": "angry",
-      "prop": null,
-      "shot": "close"
+      "text": "Media bhi in faces ko hype karke demand badhata.",
+      "voiceText": "Media भी इन faces को hype करके demand बढ़ाता है.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Marketing ke is chakravyuh mein hum sab kaise bewakoof bante hain.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Samjho iske peeche ka twist: marketing strategy, not merit.",
+      "voiceText": "समझो इसके पीछे का twist: marketing strategy not merit.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Agle din jab ad dekhoge to kya tum inpe abhi bhi bharosa karoge?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Ab aap kya sochoge, topper ka photo sach mein proof?",
+      "voiceText": "अब आप क्या सोचोगे topper का फोटो सच में proof?",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     }
   ],
   "category": "Indian Money & Psychology"

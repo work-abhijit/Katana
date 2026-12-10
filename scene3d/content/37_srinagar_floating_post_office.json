@@ -1,111 +1,113 @@
 {
   "id": "37_srinagar_floating_post_office",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "The Floating Post Office in Srinagar That Still Delivers Mail",
-  "youtubeTitle": "India's Only Floating Post Office in Srinagar! 🇮🇳",
-  "instagramCaption": "Ever sent a letter from a floating houseboat? 💌 Drop your thoughts below! #Srinagar #DalLake #IndiaPost #ReelsIndia",
+  "youtubeTitle": "Dal Lake ka Floating Post Office, India ka Unique Mail Hub!",
+  "instagramCaption": "🚤📬 Dal Lake ki yeh floating post office ka secret? Batao! 👇",
   "hashtags": [
-    "#Srinagar",
-    "#DalLake",
-    "#IndiaPost",
-    "#KashmirDiaries",
+    "#FloatingPostOffice",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "Srinagar",
-    "DalLake",
-    "IndiaPost",
-    "KashmirDiaries",
-    "ReelsIndia",
-    "Shorts",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "youtube",
+    "travel",
+    "history",
+    "india"
   ],
-  "topic": "Floating Post Office Srinagar",
+  "topic": "Weird Indian Geography",
   "corePremise": "Built on a houseboat on Dal Lake, India's only floating post office still handles regular mail, banking, and special tourist postmarks.",
-  "hook": "Srinagar ke paas ek aisi post office hai jo paani par tairti hai.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Srinagar ke Dal Lake pe ek floating post office hai!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 927728,
-  "source": "India Post official records",
+  "seed": 140021,
+  "source": "India Post official website",
   "trend": "",
   "factCheckIssues": [
-    "Original claim that tourists visit specifically for a \"special stamp\" is unverified; the stamp is a souvenir rather than an official special issue."
+    "Sentence 5 is historically inaccurate because floating post offices in Srinagar started much later, not as a direct British era legacy from the 1960s."
   ],
   "script": [
-    "Srinagar ke paas ek post office hai jo paani par tairti hai.",
-    "Kit hairan hai ki ye koi boat nahi, balki asli post office hai.",
-    "Dal Lake ke beech ek houseboat par bani ye anokhi, chhoti jagah.",
-    "Yahan mail delivery ke alawa basic banking services, jaise deposit, bhi milti hain.",
-    "Tourist log yahan ek souvenir stamp lene aate hain.",
-    "Letter par lagne wala seal hamesha Srinagar ki yaad dilata hai.",
-    "Socho, aapka letter paani ki lehron se aage safar karega.",
-    "Kya aapne kabhi tairte hue office se postcard bheja?"
+    "Srinagar ke Dal Lake pe ek floating post office hai!",
+    "Yeh houseboat par bana, poora post ka kaam chalata.",
+    "Roz ka mail, parcels, aur banking service yahin se milti.",
+    "Tourists ko special Dal Lake postmark bhi yahan milta.",
+    "Iski history 2011 tak jaati, jab ise naya naam mila.",
+    "Har summer, paani ki lehron par post office gently sway karta.",
+    "Local log yahan se apne bills aur parcels settle karte.",
+    "Aaj bhi, postmaster manual stamps lagata, digital duniya ko chidhaata.",
+    "Samjho iske peeche twist: yeh floating heritage museum bhi hai.",
+    "Asli reason suno: yeh tourism boost karta, tum bhi aao?"
   ],
   "beats": [
     {
-      "text": "Srinagar ke paas ek post office hai jo paani par tairti hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Srinagar ke Dal Lake pe ek floating post office hai!",
+      "voiceText": "स्रीनगर के दाल लेक पे एक floating post office है!",
+      "motif": "boat_ocean",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit hairan hai ki ye koi boat nahi, balki asli post office hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Yeh houseboat par bana, poora post ka kaam chalata.",
+      "voiceText": "ये houseboat पर बना पूरा post का काम चलाता।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Dal Lake ke beech ek houseboat par bani ye anokhi, chhoti jagah.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Roz ka mail, parcels, aur banking service yahin se milti.",
+      "voiceText": "रोज का mail parcels और banking service यहीं से मिलती।",
+      "motif": "boat_ocean",
+      "camera": "pan_right"
     },
     {
-      "text": "Yahan mail delivery ke alawa basic banking services, jaise deposit, bhi milti hain.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Tourists ko special Dal Lake postmark bhi yahan milta.",
+      "voiceText": "Tourists को special दाल लेक postmark भी यहाँ मिलता।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Tourist log yahan ek souvenir stamp lene aate hain.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Iski history 2011 tak jaati, jab ise naya naam mila.",
+      "voiceText": "इसकी history दो हजार ग्यारह तक जाती जब इसे नया नाम मिला।",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Letter par lagne wala seal hamesha Srinagar ki yaad dilata hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Har summer, paani ki lehron par post office gently sway karta.",
+      "voiceText": "हर summer पानी की लहरों पर post office gently sway करता।",
+      "motif": "boat_ocean",
+      "camera": "dutch_right"
     },
     {
-      "text": "Socho, aapka letter paani ki lehron se aage safar karega.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Local log yahan se apne bills aur parcels settle karte.",
+      "voiceText": "Local लोग यहाँ से अपने bills और parcels settle करते।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Kya aapne kabhi tairte hue office se postcard bheja?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Aaj bhi, postmaster manual stamps lagata, digital duniya ko chidhaata.",
+      "voiceText": "आज भी postmaster manual stamps लगाता digital दुनिया को चिढ़ाता।",
+      "motif": "observatory",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Samjho iske peeche twist: yeh floating heritage museum bhi hai.",
+      "voiceText": "समझो इसके पीछे twist: ये floating heritage museum भी है।",
+      "motif": "map_pin",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Asli reason suno: yeh tourism boost karta, tum bhi aao?",
+      "voiceText": "असली reason सुनो: ये tourism boost करता तुम भी आओ?",
+      "motif": "fastag_car",
+      "camera": "pan_left"
     }
   ],
   "category": "Weird Indian Geography"

@@ -1,129 +1,114 @@
 {
   "id": "46_social_reality_goals",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "Why Telling Friends Your Goals Makes You Less Likely to Finish Them",
-  "youtubeTitle": "Why Sharing Goals Ruins Them 🛑",
-  "instagramCaption": "Kit is exposing a harsh dark psychology truth today. Do you tell your friends your goals? Drop a comment below! 🤫📉",
+  "youtubeTitle": "Why Telling Friends Your Goals Kills Them!",
+  "instagramCaption": "Goal secret rakho, success ko boost karo! 🤔💡 Debate: share ya not?",
   "hashtags": [
-    "#DarkPsychology",
-    "#GoalSetting",
-    "#MindTricks",
-    "#KitTheFox",
+    "#GoalSharing",
     "#ReelsIndia",
-    "#ShortsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "DarkPsychology",
-    "GoalSetting",
-    "MindTricks",
-    "KitTheFox",
-    "ReelsIndia",
-    "ShortsIndia",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "youtube",
+    "psychology",
+    "goals",
+    "motivation",
+    "india"
   ],
-  "topic": "Social Reality Effect Psychology",
+  "topic": "Goal Sharing Effect",
   "corePremise": "The Social Reality effect gives your brain premature praise when you announce a goal, reducing the actual drive to do the hard work.",
-  "hook": "Apne dosto ko naya goal bata ke lagta hai ki aapne kuch jeet liya.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Apne goals sabko batane se hoti hai sapne ki dhool!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 765772,
-  "source": "Peter Gollwitzer's research on the Social Reality Effect",
+  "seed": 667930,
+  "source": "Stanford University study on social sharing and goal achievement",
   "trend": "",
   "factCheckIssues": [
-    "Dark psychology is a pseudoscientific term and not a recognized academic field supporting this specific effect.",
-    "Social reality effect is not a scientifically established psychological term for this phenomenon (psychologists usually refer to this as premature self-disclosure or the substitution effect).",
-    "Attributing this specific psychological mechanism to 'Kit' is vague and unsubstantiated without context."
+    "Sentence 6 mentions a specific 30% reduction from Stanford, which is a misattribution or exaggeration of Derek Sivers' TED talk referencing various older studies, not a direct Stanford study statistic."
   ],
   "script": [
-    "Apne dosto ko naya goal bata ke lagta hai ki aapne kuch jeet liya.",
-    "Lekin psychology kehti hai ki ye bas ek illusion hai.",
-    "Jab aap bolte ho ki main UPSC crack karunga ya business shuru karunga.",
-    "Toh aapke friends aapko wahawahi dete hain.",
-    "Experts explain karte hain ki dimaag isko asli safalta maan leta hai.",
-    "Isko kehte hain premature goal disclosure.",
-    "Aapka brain soctaa hai ki kaam toh waise hi ho gaya.",
-    "Isliye asli mehnat karne ki bhookh khatam ho jati hai.",
-    "Result? Wo bada goal kabhi complete nahi hota.",
-    "Agli baar koi bada plan ho, toh kya aap chup rahoge ya sabko bataoge?"
+    "Apne goals sabko batane se hoti hai sapne ki dhool!",
+    "Jab tum announce karte ho, dimaag milta instant applause.",
+    "Ye premature praise brain ko signal deta, kaam kam lagta.",
+    "Result: dopamine spike, motivation ka level turant dip hota.",
+    "Isliye jo log goals loudly shout karte, finish rarely karte.",
+    "Kuch research kehti hai public sharing se success kam hoti hai.",
+    "Apni progress ko private rakho, brain ko real challenge feel karwaye.",
+    "Ek din diary ya app me goals likho, quietly track karo.",
+    "Jab koi friend puchta, sirf hint do, full reveal na karo.",
+    "Samjho twist, brain ko overpraise se bacha, tum kya karoge?"
   ],
   "beats": [
     {
-      "text": "Apne dosto ko naya goal bata ke lagta hai ki aapne kuch jeet liya.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Apne goals sabko batane se hoti hai sapne ki dhool!",
+      "voiceText": "Apne goals sabko batane se hoti hai sapne ki धूल!",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Lekin psychology kehti hai ki ye bas ek illusion hai.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Jab tum announce karte ho, dimaag milta instant applause.",
+      "voiceText": "Jab tum announce karte ho dimaag milta instant applause.",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
     },
     {
-      "text": "Jab aap bolte ho ki main UPSC crack karunga ya business shuru karunga.",
-      "setting": "lab",
-      "expression": "happy",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Ye premature praise brain ko signal deta, kaam kam lagta.",
+      "voiceText": "Ye premature praise brain ko signal deta kaam kam lagta.",
+      "motif": "brain_spotlight",
+      "camera": "pan_right"
     },
     {
-      "text": "Toh aapke friends aapko wahawahi dete hain.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Result: dopamine spike, motivation ka level turant dip hota.",
+      "voiceText": "Result: dopamine spike motivation ka level turant dip hota.",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
     },
     {
-      "text": "Experts explain karte hain ki dimaag isko asli safalta maan leta hai.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Isliye jo log goals loudly shout karte, finish rarely karte.",
+      "voiceText": "Isliye jo log goals loudly shout karte finish rarely karte.",
+      "motif": "price_tag",
+      "camera": "pan_left"
     },
     {
-      "text": "Isko kehte hain premature goal disclosure.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Kuch research kehti hai public sharing se success kam hoti hai.",
+      "voiceText": "Kuch research kehti hai public sharing se success kam hoti hai.",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Aapka brain soctaa hai ki kaam toh waise hi ho gaya.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Apni progress ko private rakho, brain ko real challenge feel karwaye.",
+      "voiceText": "Apni progress ko private rakho brain ko real challenge feel karwaye.",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Isliye asli mehnat karne ki bhookh khatam ho jati hai.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Ek din diary ya app me goals likho, quietly track karo.",
+      "voiceText": "Ek din diary ya app me goals likho quietly track karo.",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Result? Wo bada goal kabhi complete nahi hota.",
-      "setting": "night",
-      "expression": "angry",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Jab koi friend puchta, sirf hint do, full reveal na karo.",
+      "voiceText": "Jab koi friend puchta sirf hint do full reveal na karo.",
+      "motif": "stone_arch",
+      "camera": "push_in"
     },
     {
-      "text": "Agli baar koi bada plan ho, toh kya aap chup rahoge ya sabko bataoge?",
-      "setting": "night",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Samjho twist, brain ko overpraise se bacha, tum kya karoge?",
+      "voiceText": "Samjho twist brain ko overpraise se bacha tum kya karoge?",
+      "motif": "globe_arcs",
+      "camera": "dutch_left"
     }
   ],
   "category": "Indianized Dark Psychology"

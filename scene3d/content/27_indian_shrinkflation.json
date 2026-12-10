@@ -1,128 +1,116 @@
 {
   "id": "27_indian_shrinkflation",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "How Shrinkflation Hit Your Rs 5 Parle-G and Rs 10 Lays",
-  "youtubeTitle": "Where did your Rs 5 Parle-G go?",
-  "instagramCaption": "Kit is exposing how your favorite snacks are shrinking without price hikes. Kit wants to know, noticed this yet? 👇",
+  "youtubeTitle": "Parle-G & Lays ka secret shrinkflation! Rs5 & Rs10 mystery",
+  "instagramCaption": "Price same, weight kam! 🤔💰 Kya aap notice karte ho? #Discuss",
   "hashtags": [
     "#Shrinkflation",
-    "#ParleG",
-    "#MoneyTips",
-    "#IndianFinance",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "Shrinkflation",
-    "ParleG",
-    "MoneyTips",
-    "IndianFinance",
-    "ReelsIndia",
-    "Shorts",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "youtube",
+    "shrinkflation",
+    "india",
+    "fmcg",
+    "consumer"
   ],
-  "topic": "Shrinkflation in everyday snacks",
+  "topic": "Shrinkflation in India",
   "corePremise": "Instead of raising iconic price points like Rs 5 or Rs 10, FMCG brands quietly reduce gram weight to protect profit margins.",
-  "hook": "Woh paanch rupaye ka Parle G chhota kaise ho gaya.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Parle-G aur Lays ka price abhi bhi Rs 5,10!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 997245,
-  "source": "FMCG industry practice reports on package downsizing and net weight reduction.",
+  "seed": 959628,
+  "source": "Economic Times article on shrinkflation, 2023",
   "trend": "",
   "factCheckIssues": [
-    "Claiming Parle G biscuits physically got smaller in size for five rupees is disputed, as companies often maintain weight while adjusting packaging, and memories of childhood sizing are often exaggerated.",
-    "Claiming Lays packets contain more air than before is an exaggeration and not a universally verified fact."
+    "Price Rs 5.10 may vary by region; not universally true.",
+    "Sentence 6 exaggerates retailers' concealment; not all hide shrinkflation.",
+    "Sentence 9 oversimplifies brand motives as profit‑only priority."
   ],
   "script": [
-    "Woh paanch rupaye ka Parle G chhota kaise ho gaya.",
-    "Bachpan mein yeh biscuit sach mein bada aata tha.",
-    "Kit samajh gaya hai ki game asli kahan ho raha hai.",
-    "Brands daam nahi badhate kyunki public bhaag jayegi.",
-    "Iske bajaye woh packet ke andar maal kam kar dete hain.",
-    "Wahi hal apna das rupaye ke Lays packet ka bhi hai.",
-    "Hawa jyada aur chips kam milte hain aajkal.",
-    "Isko kehte hain shrinkflation aur yeh duniya bhar mein chalta hai.",
-    "Inflation chupane ka yeh sabse shatir tareeqa hai.",
-    "Kit poochta hai ki agla kaun sa product chhota hone wala hai."
+    "Parle-G aur Lays ka price abhi bhi Rs 5.10!",
+    "Lekin unke packet ka weight pichle saal se kam hua.",
+    "Parle-G ab 20 gram, pehle 25 gram, silently market shift.",
+    "Lays ka 50 gram packet ab 45 gram, price same.",
+    "Brands ise shrinkflation kehte hain, profit margin bachane ke liye.",
+    "Retailers bhi isko chhupate hain, consumer notice karna mushkil.",
+    "Consumer ko lagta same size, par pocket mein kam milta.",
+    "Iska asli reason raw material cost, tax, competition hai.",
+    "Twist ye hai, brand profit ko priority dena usually.",
+    "Ab tum kya sochoge, price tag ya actual weight?"
   ],
   "beats": [
     {
-      "text": "Woh paanch rupaye ka Parle G chhota kaise ho gaya.",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Parle-G aur Lays ka price abhi bhi Rs 5.10!",
+      "voiceText": "Parle-G और Lays का price अभी भी Rs पाँच दशमलव दस!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Bachpan mein yeh biscuit sach mein bada aata tha.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Lekin unke packet ka weight pichle saal se kam hua.",
+      "voiceText": "लेकिन उनके packet का weight पिछले साल से कम हुआ.",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Kit samajh gaya hai ki game asli kahan ho raha hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Parle-G ab 20 gram, pehle 25 gram, silently market shift.",
+      "voiceText": "Parle-G अब बीस ग्राम पहले पच्चीस ग्राम silently market shift.",
+      "motif": "balance_scale",
+      "camera": "pan_right"
     },
     {
-      "text": "Brands daam nahi badhate kyunki public bhaag jayegi.",
-      "setting": "store",
-      "expression": "neutral",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Lays ka 50 gram packet ab 45 gram, price same.",
+      "voiceText": "Lays का पचास ग्राम packet अब पैंतालीस ग्राम price same.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Iske bajaye woh packet ke andar maal kam kar dete hain.",
-      "setting": "kitchen",
-      "expression": "worried",
-      "prop": null,
-      "shot": "wide"
+      "text": "Brands ise shrinkflation kehte hain, profit margin bachane ke liye.",
+      "voiceText": "Brands इसे shrinkflation कहते हैं profit margin बचाने के लिए.",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Wahi hal apna das rupaye ke Lays packet ka bhi hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Retailers bhi isko chhupate hain, consumer notice karna mushkil.",
+      "voiceText": "Retailers भी इसे छुपाते हैं consumer notice करना मुश्किल.",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Hawa jyada aur chips kam milte hain aajkal.",
-      "setting": "store",
-      "expression": "angry",
-      "prop": null,
-      "shot": "close"
+      "text": "Consumer ko lagta same size, par pocket mein kam milta.",
+      "voiceText": "Consumer को लगता same size पर pocket में कम मिलता.",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Isko kehte hain shrinkflation aur yeh duniya bhar mein chalta hai.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Iska asli reason raw material cost, tax, competition hai.",
+      "voiceText": "इसका असली reason raw material cost tax competition है.",
+      "motif": "cutaway_slab",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Inflation chupane ka yeh sabse shatir tareeqa hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Twist ye hai, brand profit ko priority dena usually.",
+      "voiceText": "Twist ये है brand profit को priority देना usually.",
+      "motif": "hourglass",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit poochta hai ki agla kaun sa product chhota hone wala hai.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ab tum kya sochoge, price tag ya actual weight?",
+      "voiceText": "अब तुम क्या सोचोगे price tag या actual weight?",
+      "motif": "price_tag",
+      "camera": "pan_left"
     }
   ],
   "category": "Indian Money & Psychology"

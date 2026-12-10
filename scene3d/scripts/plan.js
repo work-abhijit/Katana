@@ -39,11 +39,11 @@ const VOICES_BY_LANG = {
 };
 
 const MOTIFS_BY_THEME = {
-  history: ['mummy', 'pepper', 'potato', 'crown_sword', 'protest_crowd', 'boat_ocean', 'observatory', 'diamond', 'map_pin', 'coin_note', 'gold_bars', 'clock_time', 'magnifying_glass', 'lightbulb_idea', 'chart_rise', 'shield_lock', 'doorway'],
-  tech: ['upi_qr', 'plug_pin', 'fastag_car', 'train_wire', 'ceiling_fan', 'aadhaar_math', 'battery_signal', 'coin_note', 'shield_lock', 'clock_time', 'chart_rise', 'lightbulb_idea', 'magnifying_glass'],
-  money: ['price_tag', 'coin_note', 'gold_bars', 'chart_rise', 'shield_lock', 'clock_time', 'magnifying_glass', 'lightbulb_idea', 'brain_spotlight'],
-  geography: ['map_pin', 'boat_ocean', 'train_wire', 'fastag_car', 'clock_time', 'chart_rise', 'observatory', 'magnifying_glass'],
-  psychology: ['brain_spotlight', 'doorway', 'clock_time', 'chart_rise', 'price_tag', 'battery_signal', 'magnifying_glass', 'lightbulb_idea', 'shield_lock'],
+  history: ['mummy', 'pepper', 'potato', 'crown_sword', 'protest_crowd', 'boat_ocean', 'observatory', 'diamond', 'map_pin', 'coin_note', 'gold_bars', 'hourglass', 'brass_loupe', 'cutaway_slab', 'balance_scale', 'shield_lock', 'stone_arch', 'globe_arcs'],
+  tech: ['upi_qr', 'plug_pin', 'fastag_car', 'train_wire', 'ceiling_fan', 'aadhaar_math', 'battery_signal', 'coin_note', 'shield_lock', 'hourglass', 'balance_scale', 'cutaway_slab', 'brass_loupe', 'globe_arcs'],
+  money: ['price_tag', 'coin_note', 'gold_bars', 'balance_scale', 'shield_lock', 'hourglass', 'brass_loupe', 'cutaway_slab', 'brain_spotlight', 'globe_arcs'],
+  geography: ['map_pin', 'boat_ocean', 'train_wire', 'fastag_car', 'hourglass', 'balance_scale', 'observatory', 'brass_loupe', 'globe_arcs', 'stone_arch'],
+  psychology: ['brain_spotlight', 'stone_arch', 'hourglass', 'balance_scale', 'price_tag', 'battery_signal', 'brass_loupe', 'cutaway_slab', 'shield_lock', 'globe_arcs'],
 };
 const MOTIFS = [...new Set(Object.values(MOTIFS_BY_THEME).flat())];
 const CAM_MOVES = ['push_in', 'whip_zoom', 'dutch_left', 'dutch_right', 'pan_left', 'pan_right'];
@@ -185,12 +185,11 @@ RETENTION & PACING RULES (STRICT — EXACTLY 10-11 beats, 8-11 words per beat, 9
 4. DUAL-SCRIPT RULE (STRICT FOR NATIVE INDIAN AUDIO + READABLE CAPTIONS):
    - "text": Crisp Roman Hinglish for captions (max 11 words!).
    - "voiceText": Exact same sentence in EVERYDAY SPOKEN Hindi Devanagari + English words in English script (e.g., "British ne Bengal ke farmers ko aloo ugane par tax discount diya!" -> "British ने Bengal के farmers को आलू उगाने पर tax discount दिया!").
-     CRITICAL: Do NOT use stiff textbook Sanskrit words like "उपनिवेशकाल", "प्रशासन", "आपूर्ति", "प्रोत्साहन", "निर्यात", "प्रभावशाली" — keep English loanwords ("British", "tax", "farmers", "export", "researchers", "rule", "market", "discount") in English! Spell numbers in Devanagari words ("तीन हज़ार", "पंद्रह percent").
+     CRITICAL: Do NOT use stiff textbook Sanskrit words like "उपनिवेशकाल", "प्रशासन", "आपूर्ति", "प्रोत्साहन", "निर्यात", "प्रभावशाली" — keep English loanwords ("British", "tax", "farmers", "export", "researchers", "rule", "market", "discount") in English! ALWAYS spell ALL numbers, percentages, and years in spoken words inside voiceText (NEVER write "1800s", "1200", "2000" — write "अठारह सौ के दौर", "बारह सौ", "दो हज़ार", "पंद्रह percent") so the Hindi TTS never reads digits one-by-one.
 - Strictly well-established facts only. No fabricated statistics. No emojis in beat text.
 
-VISUAL STAGING (every beat MUST visually match its sentence):
-- "motif": pick ONE ONLY from ${JSON.stringify(allowedMotifs)} that matches this sentence.
-- "stat": optional 1-3 word uppercase badge (e.g. "1200 BC", "₹20 VS ₹100", "TAX FREE") on 4-5 beats, otherwise null.
+VISUAL STAGING (every beat depicts a real 3D physical artifact/map/object — NO flat charts, NO glowing lightbulbs, NO cartoon icons, NO UI stat badges):
+- "motif": pick ONE ONLY from ${JSON.stringify(allowedMotifs)} that matches this sentence (use "globe_arcs" for modern-day closing beats).
 - "camera": pick ONE from ${JSON.stringify(CAM_MOVES)}; use "whip_zoom" on Beat 1 and vary consecutive beats.
 
 Reply with JSON only:
@@ -204,7 +203,7 @@ Reply with JSON only:
   "instagramCaption": "punchy Reels caption with 1-2 emojis + debate CTA (under 160 chars)",
   "hashtags": ["#SpecificTopicTag", "#NicheIndia", "#ReelsIndia", "#YouTubeShorts", "#HindiFacts", "#India"],
   "tags": ["youtube", "tags", "for", "niche"],
-  "beats": [{"text": "8-11 word Roman Hinglish line", "voiceText": "Everyday Devanagari + English TTS line", "motif": "...", "stat": "..." or null, "camera": "..."}]
+  "beats": [{"text": "8-11 word Roman Hinglish line", "voiceText": "Everyday Devanagari + English TTS line", "motif": "...", "camera": "..."}]
 }`;
 
 const CHECK_PROMPT = (script, extraRule = '') => `Fact-check and tighten this short video script. Flag any claim that is false, exaggerated,
@@ -330,12 +329,19 @@ async function callGroq(prompt, temperature, maxTokens = 1800, maxAttempts = 6) 
   }
 }
 
+const GEMINI_MODELS = [
+  process.env.KATANA_GEMINI_MODEL || 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash',
+  'gemini-3.1-flash-lite',
+];
+
 async function callGemini(prompt, temperature, maxTokens = 2500) {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY is not set');
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(key)}`;
-  const ATTEMPTS = 4;
+  const ATTEMPTS = 6;
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
+    const model = GEMINI_MODELS[(attempt - 1) % GEMINI_MODELS.length];
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`;
     let wait = 4000 * attempt;
     try {
       const res = await fetch(url, {
@@ -353,17 +359,16 @@ async function callGemini(prompt, temperature, maxTokens = 2500) {
       });
       if (!res.ok) {
         const body = await res.text();
-        if (res.status === 404) throw Object.assign(new Error(`Gemini HTTP 404: ${body.slice(0, 160)}`), { noRetry: true });
-        if (res.status === 429 || res.status >= 500) wait = Math.min(45000, 5000 * attempt);
-        throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 160)}`);
+        if (res.status === 429 || res.status >= 500) wait = Math.min(30000, 3000 * attempt);
+        throw new Error(`Gemini (${model}) HTTP ${res.status}: ${body.slice(0, 140)}`);
       }
       const payload = await res.json();
       const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text || '';
       const text = rawText.trim().replace(/^```(?:json)?|```$/gm, '').trim();
       return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
     } catch (e) {
-      console.error(`[plan] Gemini attempt ${attempt} failed: ${e.message}`);
-      if (e.noRetry || attempt === ATTEMPTS) throw e;
+      console.error(`[plan] Gemini attempt ${attempt} (${model}) failed: ${e.message}`);
+      if (attempt === ATTEMPTS) throw e;
       await sleep(wait);
     }
   }

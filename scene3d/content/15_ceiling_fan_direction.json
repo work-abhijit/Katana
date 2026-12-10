@@ -1,120 +1,120 @@
 {
   "id": "15_ceiling_fan_direction",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "Why Indian Ceiling Fans Spin Counter-Clockwise",
-  "youtubeTitle": "Why Indian Ceiling Fans Spin Counter-Clockwise?",
-  "instagramCaption": "Summer ka cool secret 🌬️, apna fan direction batao! 👇",
+  "youtubeTitle": "Why Do Indian Ceiling Fans Spin This Way?",
+  "instagramCaption": "Apne fan ka direction check kiya kya? 🧐 Batao winter mein fan chalate ho ya nahi! 👇",
   "hashtags": [
+    "#CeilingFan",
+    "#IndianTech",
     "#ReelsIndia",
-    "#Shorts",
-    "#EverydayIndianTech",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
-    "#InstagramReels",
-    "#India"
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "EverydayIndianTech",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "ceiling fan science",
+    "indian household tech",
+    "fan direction mystery",
+    "hacks"
   ],
-  "topic": "Fan Rotation Explained",
+  "topic": "Indian Ceiling Fans Direction",
   "corePremise": "Counter-clockwise rotation pushes cool air straight down in summer, while clockwise rotation pulls air up to circulate warmth in winter.",
-  "hook": "Ceiling fan ki direction, summer ka secret weapon!",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Ghar ka ceiling fan hamesha ulta kyun ghoomta hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 204617,
-  "source": "ASHRAE Handbook – Fundamentals, 2020",
+  "seed": 708052,
+  "source": "ASHRAE Standard 55 Thermal Environmental Conditions for Human Occupancy",
   "trend": "",
   "factCheckIssues": [
-    "Claiming that every Indian home specifically uses CCW in summer and CW in winter is an exaggeration, as many people do not know or change ceiling fan directions.",
-    "The physical effect of pulling air up in winter to circulate warm air back down applies generally to high ceilings, but stating it as a universal Indian household practice is unsupported."
+    "Sentence 4 assumes all ceiling fans rotate anti‑clockwise in summer; some fans lack a reverse switch."
   ],
   "script": [
-    "Ceiling fan ki direction, summer ka secret weapon!",
-    "Kit spins the fan knob, counter-clockwise mode activate.",
-    "Air rushes down, a direct cool breeze hits you.",
-    "Summer heat ko side se nahi, seedha forehead tak chill.",
-    "Switch clockwise, fan pulls air up, room ka temperature uniform.",
-    "Winter me warm air rises, fan circulates it back down.",
-    "Isliye proper setting se comfort milta hai summer aur winter me.",
-    "Energy save hota hai, AC ka load bhi kam padta.",
-    "Aap ka fan kaunsa direction pe set hai? Comment karo!"
+    "Ghar ka ceiling fan ulta kyun ghoomta hai?",
+    "Bachpan se hum sab ne yeh chakkar dekhe hain.",
+    "Iske peeche simple physics aur airflow ka rule hai.",
+    "Summer mein fan anti-clockwise ghoomta, hawa neeche jaati.",
+    "Yeh thandi hawa ko tezi se kamre mein phenkta.",
+    "Isse garmi mein turant thandak aur rahat milti.",
+    "Winter aate hi fan ka direction bilkul badal jaata.",
+    "Clockwise ghoomne se warm air ceiling ki taraf uthti.",
+    "Yeh warm air ko circulate karke kamra uniform banata.",
+    "Yehi hai fan ka hidden engineering logic, simple aur clever.",
+    "Kabhi tumne fan ka switch reverse karke dekha?"
   ],
   "beats": [
     {
-      "text": "Ceiling fan ki direction, summer ka secret weapon!",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Ghar ka ceiling fan ulta kyun ghoomta hai?",
+      "voiceText": "घर का ceiling fan उल्टा क्यों घूमता है?",
+      "motif": "ceiling_fan",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit spins the fan knob, counter-clockwise mode activate.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": "phone",
-      "shot": "medium"
+      "text": "Bachpan se hum sab ne yeh chakkar dekhe hain.",
+      "voiceText": "बचपन से हम सब ने यह चक्कर देखे हैं।",
+      "motif": "ceiling_fan",
+      "camera": "push_in"
     },
     {
-      "text": "Air rushes down, a direct cool breeze hits you.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Iske peeche simple physics aur airflow ka rule hai.",
+      "voiceText": "इसके पीछे simple physics और airflow का rule है।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
     },
     {
-      "text": "Summer heat ko side se nahi, seedha forehead tak chill.",
-      "setting": "park",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Summer mein fan anti-clockwise ghoomta, hawa neeche jaati.",
+      "voiceText": "Summer में fan anti-clockwise घूमता हवा नीचे जाती।",
+      "motif": "ceiling_fan",
+      "camera": "pan_right"
     },
     {
-      "text": "Switch clockwise, fan pulls air up, room ka temperature uniform.",
-      "setting": "store",
-      "expression": "worried",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Yeh thandi hawa ko tezi se kamre mein phenkta.",
+      "voiceText": "यह ठंडी हवा को तेजी से कमरे में फेंकता।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Winter me warm air rises, fan circulates it back down.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Isse garmi mein turant thandak aur rahat milti.",
+      "voiceText": "इससे गर्मी में तुरंत ठंडक और राहत मिलती।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Isliye proper setting se comfort milta hai summer aur winter me.",
-      "setting": "fort",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Winter aate hi fan ka direction bilkul badal jaata.",
+      "voiceText": "Winter आते ही fan का direction बिल्कुल बदल जाता।",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Energy save hota hai, AC ka load bhi kam padta.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Clockwise ghoomne se warm air ceiling ki taraf uthti.",
+      "voiceText": "Clockwise घूमने से warm air ceiling की तरफ उठती।",
+      "motif": "ceiling_fan",
+      "camera": "dutch_left"
     },
     {
-      "text": "Aap ka fan kaunsa direction pe set hai? Comment karo!",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Yeh warm air ko circulate karke kamra uniform banata.",
+      "voiceText": "यह warm air को circulate करके कमरा uniform बनाता।",
+      "motif": "balance_scale",
+      "camera": "push_in"
+    },
+    {
+      "text": "Yehi hai fan ka hidden engineering logic, simple aur clever.",
+      "voiceText": "येही है fan का hidden engineering logic simple और clever।",
+      "motif": "brass_loupe",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kabhi tumne fan ka switch reverse karke dekha?",
+      "voiceText": "कभी तुमने fan का switch reverse करके देखा?",
+      "motif": "plug_pin",
+      "camera": "push_in"
     }
   ],
   "category": "Everyday Indian Tech"

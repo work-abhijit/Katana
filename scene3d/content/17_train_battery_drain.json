@@ -1,130 +1,117 @@
 {
   "id": "17_train_battery_drain",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "Why Your Phone Battery Drains 3x Faster on a Moving Indian Train",
-  "youtubeTitle": "Why Train Travel Drains Your Phone Battery So Fast",
-  "instagramCaption": "Train mein battery drain hone ka asli reason pata chala! 🚂🔋 Kit explains why. Drop your thoughts below! 👇",
+  "youtubeTitle": "Why Your Phone Dies Fast on Trains! 🚆🔋",
+  "instagramCaption": "Train mein battery kyu fast khatam hoti hai? 🚆🔋 Train journey ke baad phone 0% pe kyu milta hai? Comment your view! 👇 #TrainJourney #TechFacts #BatteryDrain #ReelsIndia #HindiFacts #India",
   "hashtags": [
+    "#TrainJourney",
     "#TechFacts",
     "#BatteryDrain",
-    "#IndianRailways",
-    "#TechHacks",
     "#ReelsIndia",
-    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#EverydayIndianTech",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "TechFacts",
-    "BatteryDrain",
-    "IndianRailways",
-    "TechHacks",
-    "ReelsIndia",
-    "YouTubeShorts",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "train battery drain",
+    "phone battery science",
+    "cellular handover",
+    "indian railways tech",
+    "smartphone tips"
   ],
-  "topic": "Train Phone Battery Drain",
+  "topic": "Why train journeys drain phone batteries",
   "corePremise": "Constantly switching cell towers at high speed and boosting transmit power through metal train coaches drains smartphone batteries rapidly.",
-  "hook": "Train mein phone ki battery achanak itni jaldi kyun khatam hoti hai?",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Train mein baithte hi phone ki battery achanak khatam kyun hoti hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 488486,
-  "source": "Telecommunications cellular handover and signal attenuation physics",
+  "seed": 771289,
+  "source": "Telecommunications signal propagation and cellular handover physics in high-speed rail",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 3 exaggerates that train speed makes tower switching nonstop.",
-    "Sentence 5 overstates that steel coaches act like a perfect Faraday cage.",
-    "Sentence 6 overstates difficulty of signal entering the coach.",
-    "Sentence 7 claims phone doubles transmit power; actual increase is variable."
+    "Sentence 4: Implies tower switching drastically drains battery – effect is modest.",
+    "Sentence 5: Suggests extra power use is significant – actually minimal.",
+    "Sentence 6: States metal bodies block signals strongly – they only attenuate.",
+    "Sentence 7: Claims phone uses maximum power – phones have limited boost."
   ],
   "script": [
-    "Train mein phone ki battery achanak itni jaldi kyun khatam hoti hai?",
-    "Jab aap train mein safar karte hain, aapka phone lagataar cell towers badalta hai.",
-    "Train ki speed itni hoti hai ki tower switching ka process lagataar hota rehta hai.",
-    "Kit yahan ek aur bada reason highlight karta hai jo metal coaches se juda hai.",
-    "Train ke steel coaches signal ko kuch had tak block kar dete hain.",
-    "Iska matlab hai ki mobile signals andar aane mein kamzor ho jate hain.",
-    "Signal weak hone par phone apni transmit power ko badha kar network pakadne ki koshish karta hai.",
-    "Constant tower handover aur high power boost milkar battery ko tezi se drain karte hain.",
-    "Agli baar train mein airplane mode on karna mat bhulna.",
-    "Kya aap train mein travel karte waqt airplane mode use karte hain ya nahi?"
+    "Train mein baithte hi phone ki battery kyun jalti?",
+    "Jab train tez speed se chalti hai, signal churn shuru hota.",
+    "Smartphone har kuch second mein nearby cell tower se reconnect karta.",
+    "High speed se tower switching tez hota, battery thodi kam.",
+    "Naya tower dhundhne se phone thoda extra power use karta.",
+    "Indian trains ki metal bodies signal ko thoda attenuate karti hain.",
+    "Weak signal par phone power boost karta, lekin limit hoti.",
+    "Yehi technical reason hai battery drain ka main cause.",
+    "Background apps sync karte hain, toh extra drain aur hota.",
+    "Agli baar train mein airplane mode ya low power use karo."
   ],
   "beats": [
     {
-      "text": "Train mein phone ki battery achanak itni jaldi kyun khatam hoti hai?",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Train mein baithte hi phone ki battery kyun jalti?",
+      "voiceText": "Train में बैठते ही फोन की बैटरी क्यों जलती?",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Jab aap train mein safar karte hain, aapka phone lagataar cell towers badalta hai.",
-      "setting": "railway",
-      "expression": "thinking",
-      "prop": "train",
-      "shot": "wide"
+      "text": "Jab train tez speed se chalti hai, signal churn shuru hota.",
+      "voiceText": "जब Train तेज Speed से चलती है Signal चर्न शुरू होता।",
+      "motif": "train_wire",
+      "camera": "push_in"
     },
     {
-      "text": "Train ki speed itni hoti hai ki tower switching ka process lagataar hota rehta hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Smartphone har kuch second mein nearby cell tower se reconnect karta.",
+      "voiceText": "Smartphone हर कुछ Second में Nearby Cell Tower से reconnect करता।",
+      "motif": "battery_signal",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit yahan ek aur bada reason highlight karta hai jo metal coaches se juda hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "High speed se tower switching tez hota, battery thodi kam.",
+      "voiceText": "High Speed से Tower Switching तेज होता बैटरी थोड़ी कम।",
+      "motif": "train_wire",
+      "camera": "dutch_left"
     },
     {
-      "text": "Train ke steel coaches signal ko kuch had tak block kar dete hain.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Naya tower dhundhne se phone thoda extra power use karta.",
+      "voiceText": "नया Tower ढूँढने से फोन थोड़ा Extra Power use करता।",
+      "motif": "battery_signal",
+      "camera": "push_in"
     },
     {
-      "text": "Iska matlab hai ki mobile signals andar aane mein kamzor ho jate hain.",
-      "setting": "lab",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Indian trains ki metal bodies signal ko thoda attenuate karti hain.",
+      "voiceText": "Indian Train की Metal Bodies Signal को थोड़ा Attenuate करती हैं।",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Signal weak hone par phone apni transmit power ko badha kar network pakadne ki koshish karta hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Weak signal par phone power boost karta, lekin limit hoti.",
+      "voiceText": "Weak Signal पर फोन Power Boost करता लेकिन Limit होती।",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Constant tower handover aur high power boost milkar battery ko tezi se drain karte hain.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Yehi technical reason hai battery drain ka main cause.",
+      "voiceText": "यही Technical reason है Battery Drain का Main cause।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
     },
     {
-      "text": "Agli baar train mein airplane mode on karna mat bhulna.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": "ticket",
-      "shot": "medium"
+      "text": "Background apps sync karte hain, toh extra drain aur hota.",
+      "voiceText": "Background apps sync करते हैं तो Extra Drain और होता।",
+      "motif": "plug_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Kya aap train mein travel karte waqt airplane mode use karte hain ya nahi?",
-      "setting": "railway",
-      "expression": "neutral",
-      "prop": "question",
-      "shot": "close"
+      "text": "Agli baar train mein airplane mode ya low power use karo.",
+      "voiceText": "अगली बार Train में Airplane mode या Low Power use करो।",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Everyday Indian Tech"

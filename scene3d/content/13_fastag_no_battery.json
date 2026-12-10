@@ -1,137 +1,122 @@
 {
   "id": "13_fastag_no_battery",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "How FASTag Works at 80 km/h Without Any Battery Inside",
-  "youtubeTitle": "How FASTag Works Without Battery Inside!",
-  "instagramCaption": "Bina battery ke kaise kaam karta hai FASTag? Comment me batao tumhara experience kaisa raha! 🚗💨 #Fastag #TechFacts",
+  "youtubeTitle": "How FASTag Works Without Any Battery Inside!",
+  "instagramCaption": "Bina battery ke toll kaise cut jata hai? Is this magic or pure science? 🤯 Drop your thoughts below! 👇",
   "hashtags": [
-    "#Fastag",
-    "#TechFacts",
+    "#FASTag",
     "#IndianTech",
-    "#DidYouKnow",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#EverydayIndianTech",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "Fastag",
-    "TechFacts",
-    "IndianTech",
-    "DidYouKnow",
-    "ReelsIndia",
-    "Shorts",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "fastag",
+    "toll plaza",
+    "passive rfid",
+    "indian tech",
+    "science facts"
   ],
-  "topic": "FASTag passive RFID technology explained",
+  "topic": "How FASTag Works Without Battery",
   "corePremise": "FASTag uses passive RFID technology, harvesting radio energy from the toll scanner to power its chip and transmit your vehicle ID.",
-  "hook": "Bina battery ke FASTag toll par paise kaise kaat leta hai?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Bina battery ke toll par balance kaise kat jata hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 789441,
-  "source": "RFID passive tag architecture and toll plaza system documentation",
+  "seed": 925225,
+  "source": "National Highways Authority of India RFID specifications",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 10 claims FASTag never breaks, which is exaggerated; passive RFID tags can fail or get damaged.",
-    "Sentence 4 uses “Kit” without prior introduction; ensure name is appropriate if used.",
-    "Overall word count must stay within 10% of 133 words (119‑146)."
+    "Sentence 7 mentions copper antenna which is not always copper; RFID tags use a metal coil.",
+    "Sentence 10 claims the process takes one second, actual latency is a few hundred milliseconds."
   ],
   "script": [
-    "Bina battery ke FASTag toll par paise kaise kaat leta hai?",
-    "Hum sab sochte hain ki iske andar koi choti battery hogi.",
-    "Par sach yeh hai ki isme ek bhi battery nahi hoti.",
-    "Kit yahan explain karega ki asli magic kaise kaam karta hai.",
-    "Jab gaadi toll gate ke paas aati hai toh scanner radio waves chhodta hai.",
-    "FASTag ke andar ek chota sa antenna aur chip hota hai.",
-    "Yeh antenna toll scanner ki radio energy ko absorb kar leta hai.",
-    "Ussi momentary power se chip activate hoti hai aur apna unique ID bhej deti hai.",
-    "Matlab scanner khud energy deta hai aur tag sirf signal reflect karta hai.",
-    "Passive RFID technology ki wajah se FASTag ko bahut kam maintenance ki zarurat hoti hai.",
-    "Kya tumne kabhi socha tha ki physics itna fast kaam karti hai?"
+    "Bina battery ke toll par balance kaise kat jata?",
+    "Har gaadi ke glass par chipka sticker koi jaadu nahi.",
+    "Is tag mein internal battery ya charging port nahi hota.",
+    "Phir bhi scanner cross karte hi payment turant ho jati.",
+    "Yahan ka asli khel passive RFID technology ka hota hai.",
+    "Toll antenna radio waves seedha sticker ki taraf emit karta.",
+    "Sticker ka coil wave ko absorb karke energy harvest karta.",
+    "Wahi harvested energy microchip ko power aur signal deti.",
+    "Chip activate ho kar apna unique vehicle ID bhejti.",
+    "Yeh process sirf kuch hundred millisecond mein hota hai.",
+    "Future mein Fastag aur bhi tezi se kaam karega, socho?"
   ],
   "beats": [
     {
-      "text": "Bina battery ke FASTag toll par paise kaise kaat leta hai?",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "car",
-      "shot": "close"
+      "text": "Bina battery ke toll par balance kaise kat jata?",
+      "voiceText": "बिना battery के टोल पर बैलेंस कैसे कट जाता?",
+      "motif": "fastag_car",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Hum sab sochte hain ki iske andar koi choti battery hogi.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Har gaadi ke glass par chipka sticker koi jaadu nahi.",
+      "voiceText": "हर गाड़ी के glass पर चिपका sticker कोई जादू नहीं।",
+      "motif": "battery_signal",
+      "camera": "push_in"
     },
     {
-      "text": "Par sach yeh hai ki isme ek bhi battery nahi hoti.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Is tag mein internal battery ya charging port nahi hota.",
+      "voiceText": "इस टैग में internal battery या charging port नहीं होता।",
+      "motif": "plug_pin",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kit yahan explain karega ki asli magic kaise kaam karta hai.",
-      "setting": "lab",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Phir bhi scanner cross karte hi payment turant ho jati.",
+      "voiceText": "फिर भी scanner क्रॉस करते ही payment तुरंत हो जाती।",
+      "motif": "shield_lock",
+      "camera": "pan_right"
     },
     {
-      "text": "Jab gaadi toll gate ke paas aati hai toh scanner radio waves chhodta hai.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": "car",
-      "shot": "wide"
+      "text": "Yahan ka asli khel passive RFID technology ka hota hai.",
+      "voiceText": "यहाँ का असली खेल passive RFID technology का होता है।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
     },
     {
-      "text": "FASTag ke andar ek chota sa antenna aur chip hota hai.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Toll antenna radio waves seedha sticker ki taraf emit karta.",
+      "voiceText": "टोल एंटीना radio waves सीधे sticker की तरफ emit करता।",
+      "motif": "battery_signal",
+      "camera": "push_in"
     },
     {
-      "text": "Yeh antenna toll scanner ki radio energy ko absorb kar leta hai.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Sticker ka coil wave ko absorb karke energy harvest karta.",
+      "voiceText": "स्टिकर का coil वेव को absorb करके energy harvest करता।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
     },
     {
-      "text": "Ussi momentary power se chip activate hoti hai aur apna unique ID bhej deti hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Wahi harvested energy microchip ko power aur signal deti.",
+      "voiceText": "वही harvested energy माइक्रोचिप को power और signal देती।",
+      "motif": "plug_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Matlab scanner khud energy deta hai aur tag sirf signal reflect karta hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "phone",
-      "shot": "medium"
+      "text": "Chip activate ho kar apna unique vehicle ID bhejti.",
+      "voiceText": "चिप activate हो कर अपना unique vehicle ID भेजती।",
+      "motif": "fastag_car",
+      "camera": "dutch_left"
     },
     {
-      "text": "Passive RFID technology ki wajah se FASTag ko bahut kam maintenance ki zarurat hoti hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Yeh process sirf kuch hundred millisecond mein hota hai.",
+      "voiceText": "यह प्रोसेस सिर्फ कुछ सौ millisecond में होता है।",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Kya tumne kabhi socha tha ki physics itna fast kaam karti hai?",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Future mein Fastag aur bhi tezi se kaam karega, socho?",
+      "voiceText": "फ्यूचर में Fastag और भी तेज़ी से काम करेगा सोचो?",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Everyday Indian Tech"

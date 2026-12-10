@@ -1,125 +1,122 @@
 {
   "id": "07_indian_food_before_1600",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "What Indian Food Actually Tasted Like Before 1600",
-  "youtubeTitle": "Indian Food Was Totally Different Before 1600!",
-  "instagramCaption": "Can you imagine Indian food without aloo and mirchi? 🤯 Let us know in the comments! #IndianHistory #FoodFacts",
+  "youtubeTitle": "Indian Food Before 1600, No Chili, Tomato, Potato!",
+  "instagramCaption": "🔥🍅 Kya aapko lagta hai taste change ne desi khane ko badal diya? #FoodHistory",
   "hashtags": [
-    "#IndianHistory",
-    "#FoodHistory",
     "#ReelsIndia",
-    "#IndianFood",
-    "#ShortsIndia",
-    "#HistoryFacts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#ForgottenIndianHistory",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels",
+    "#ViralShorts"
   ],
   "tags": [
-    "IndianHistory",
-    "FoodHistory",
-    "ReelsIndia",
-    "IndianFood",
-    "ShortsIndia",
-    "HistoryFacts",
-    "ForgottenIndianHistory",
-    "HindiFacts"
+    "youtube",
+    "history",
+    "food",
+    "india"
   ],
-  "topic": "Forgotten Indian Food History",
+  "topic": "Pre‑1600 Indian Cuisine",
   "corePremise": "Before Portuguese trade in the 1600s, Indian cuisine had zero chillies, zero tomatoes, and zero potatoes—relying on black pepper and long pepper.",
-  "hook": "Aloo ki sabzi aur mirchi ke bina Indian khana kaisa lagta?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Pehle Indian khane mein chili, tomato, aloo nahi!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 307813,
-  "source": "Historical food archives and trade documentation of the Portuguese era in India",
+  "seed": 295442,
+  "source": "K.T. Achaya, Indian Food: A Historical Companion (1994)",
   "trend": "",
-  "factCheckIssues": [],
+  "factCheckIssues": [
+    "Sentence 2 exaggerates that only black pepper and long pepper were used.",
+    "Sentence 4 overstates that tubers were absent; some existed.",
+    "Sentence 6 incorrectly credits Arabs with introducing saffron and cardamom."
+  ],
   "script": [
-    "Aloo ki sabzi aur mirchi ke bina Indian khana kaisa lagta?",
-    "Socho zara, 1600 se pehle India mein mirchi bahut hi kam thi.",
-    "Na tomato, na potato, aur na hi koi green chilli ka naamo-nishan tha.",
-    "Kit heran hai ye sunkar ki tab khana itna spicy kaise banta hoga.",
-    "Asli swaad aata tha sirf black pepper yaani kali mirch se.",
-    "Sath mein long pepper yaani pippali kaafi use hoti thi.",
-    "Fir aaye Portuguese traders aur wo apne saath ye sabhi sabziyan le aaye.",
-    "Warna socho, butter chicken ka wo red color kahan se aata?",
-    "History sach mein kitni badal gayi hai.",
-    "Bina mirchi ke ek din reh sakte ho kya, comments mein batao."
+    "Pehle Indian khane mein chili, tomato, aloo nahi!",
+    "Zyada tar black pepper aur long pepper se flavour milta.",
+    "Madhya yug mein spice routes se ginger, cinnamon aate.",
+    "Rice, millets, lentils primary carbs, tubers bahut rare.",
+    "Royal kitchens use jaggery, honey, coconut milk desserts.",
+    "Arabs ne saffron, cardamom popular kiye, potatoes nahi.",
+    "Spice lovers peppercorns se heat lete, red chili baad mein.",
+    "Mouthfeel earthy, citrusy, thoda sweet, bilkul modern nahi.",
+    "Portuguese 1500s mein tomatoes, chillies, aloo leke aaye India.",
+    "Yeh taste shift hi tha Indian cuisine ka major turning point.",
+    "Socho, agar pehle chillies hoti, khana kaisa lagta?"
   ],
   "beats": [
     {
-      "text": "Aloo ki sabzi aur mirchi ke bina Indian khana kaisa lagta?",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Pehle Indian khane mein chili, tomato, aloo nahi!",
+      "voiceText": "पहले Indian खाने में chili tomato आलू नहीं!",
+      "motif": "pepper",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Socho zara, 1600 se pehle India mein mirchi bahut hi kam thi.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Zyada tar black pepper aur long pepper se flavour milta.",
+      "voiceText": "ज्यादा तर black pepper और long pepper से flavour मिलता।",
+      "motif": "pepper",
+      "camera": "push_in"
     },
     {
-      "text": "Na tomato, na potato, aur na hi koi green chilli ka naamo-nishan tha.",
-      "setting": "store",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Madhya yug mein spice routes se ginger, cinnamon aate.",
+      "voiceText": "मध्य युग में spice routes से ginger cinnamon आते।",
+      "motif": "map_pin",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit heran hai ye sunkar ki tab khana itna spicy kaise banta hoga.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Rice, millets, lentils primary carbs, tubers bahut rare.",
+      "voiceText": "Rice millets lentils प्राइमरी carbs tubers बहुत रेयर।",
+      "motif": "coin_note",
+      "camera": "pan_left"
     },
     {
-      "text": "Asli swaad aata tha sirf black pepper yaani kali mirch se.",
-      "setting": "kitchen",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Royal kitchens use jaggery, honey, coconut milk desserts.",
+      "voiceText": "Royal kitchens जगर्री honey coconut milk डेज़र्ट्स यूज़ करते हैं।",
+      "motif": "gold_bars",
+      "camera": "dutch_right"
     },
     {
-      "text": "Sath mein long pepper yaani pippali kaafi use hoti thi.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Arabs ne saffron, cardamom popular kiye, potatoes nahi.",
+      "voiceText": "Arabs ने saffron cardamom पॉपुलर किए potatoes नहीं।",
+      "motif": "diamond",
+      "camera": "dutch_left"
     },
     {
-      "text": "Fir aaye Portuguese traders aur wo apne saath ye sabhi sabziyan le aaye.",
-      "setting": "fort",
-      "expression": "smug",
-      "prop": "globe",
-      "shot": "close"
+      "text": "Spice lovers peppercorns se heat lete, red chili baad mein.",
+      "voiceText": "Spice lovers peppercorns से हीट लेते red chili बाद में।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Warna socho, butter chicken ka wo red color kahan se aata?",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Mouthfeel earthy, citrusy, thoda sweet, bilkul modern nahi.",
+      "voiceText": "Mouthfeel earthy citrusy थोड़ा sweet बिलकुल modern नहीं।",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
     },
     {
-      "text": "History sach mein kitni badal gayi hai.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Portuguese 1500s mein tomatoes, chillies, aloo leke aaye India.",
+      "voiceText": "Portuguese पंद्रह सौ में tomatoes chillies आलू लेके आए India।",
+      "motif": "boat_ocean",
+      "camera": "pan_right"
     },
     {
-      "text": "Bina mirchi ke ek din reh sakte ho kya, comments mein batao.",
-      "setting": "fort",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "close"
+      "text": "Yeh taste shift hi tha Indian cuisine ka major turning point.",
+      "voiceText": "ये taste शिफ्ट ही था Indian cuisine का मेजर टर्निंग पॉइंट।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Socho, agar pehle chillies hoti, khana kaisa lagta?",
+      "voiceText": "सोचो अगर पहले chillies होती खाना कैसा लगता?",
+      "motif": "balance_scale",
+      "camera": "push_in"
     }
   ],
   "category": "Forgotten Indian History"

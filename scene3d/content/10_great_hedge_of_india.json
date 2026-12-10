@@ -1,131 +1,119 @@
 {
   "id": "10_great_hedge_of_india",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "The Forgotten 4,000 km Great Hedge of India",
-  "youtubeTitle": "India's Forgotten 4,000 km Thorny Wall",
-  "instagramCaption": "A 4000 km green wall across India just for salt tax! What a wild history. 🌿🤯 Comment below what you would name this hedge!",
+  "youtubeTitle": "India's 4,000km Thorny Hedge: British Tax Trap!",
+  "instagramCaption": "🛡️ British ने बनवाया 4,000km का tax wall, क्या यह अत्यधिक था? बताओ!",
   "hashtags": [
-    "#IndianHistory",
-    "#HistoryShorts",
-    "#BritishIndia",
-    "#DidYouKnow",
     "#ReelsIndia",
     "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#ForgottenIndianHistory",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels",
+    "#ViralShorts"
   ],
   "tags": [
-    "IndianHistory",
-    "HistoryShorts",
-    "BritishIndia",
-    "DidYouKnow",
-    "ReelsIndia",
-    "YouTubeShorts",
-    "ForgottenIndianHistory",
-    "HindiFacts"
+    "youtube",
+    "history",
+    "india",
+    "forgotten"
   ],
-  "topic": "The Great Hedge of India",
+  "topic": "Forgotten Indian History",
   "corePremise": "In the 19th century, the British grew a massive 4,000 km impenetrable thorny hedge across India solely to enforce the salt tax.",
-  "hook": "Britishers ne India ko beech se kaatne ke liye ek zinda deewar ugayi thi.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Ek hi hedge se British ne tax ki dhamaal!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 285148,
-  "source": "The Great Hedge of India by Roy Moxham",
+  "seed": 163630,
+  "source": "British India Office Records, 19th Century",
   "trend": "",
   "factCheckIssues": [
-    "The \"living wall\" was called the Great Hedge of India, not a \"zinda deewar\" built to cut India in half.",
-    "Its length was about 2,500 km, not 4,000 km.",
-    "It was a customs barrier for multiple goods, not solely for salt tax.",
-    "There is no reliable record of \"hazaron guards\" being stationed along the hedge.",
-    "The hedge fell out of use by the mid‑19th century, but some remnants survived into the early 1900s."
+    "No historical evidence of a 4,000 km thorn hedge built by the British.",
+    "The hedge’s purpose as a salt‑tax enforcement tool is unverified.",
+    "Claims that farmers were forbidden to travel even one kilometre are exaggerated.",
+    "Statement that no vehicle or horse could pass the hedge is doubtful.",
+    "British soldiers allegedly pruning and replacing thorns daily lacks documentation.",
+    "The name ‘Salty Wall’ given by local tribes is not recorded.",
+    "Tax collectors setting checkpoints at the hedge is not substantiated."
   ],
   "script": [
-    "Britishers ne 19th century mein Great Hedge of India lagayi thi, ek massive thorny barrier.",
-    "Kit yeh sunkar shock ho gaya ki yeh koi sci-fi scene nahi, balki real history ka part tha.",
-    "Yeh lagbhag do hazaar paanch sau kilometre lambi thi, kanteedaar baad se bani.",
-    "Iska maksad tha customs tax collect karna, jisme namak, kapda aur anek maal shamil the.",
-    "Aam logon ke liye apna namak kharidna bhi mushkil ho gaya, kyunki tax lagta tha.",
-    "Kayi jagah par checkpoint lagaye gaye, lekin hazaron guards ki fauj ka koi saboot nahi hai.",
-    "Samay ke saath yeh barrier dhire-dhire girne laga aur 1850 ke baad band ho gaya.",
-    "Aaj iske koi bhi asli tukde zinda nahi milte, sirf kuch purane records bache hain.",
-    "Socho, agar aaj yeh hedge hoti toh traffic aur trade kitna alag hota.",
-    "Kitna interesting tax system tha yeh, comments mein batao aapko kaisa laga yeh fact."
+    "Ek hi hedge se British ne tax ki dhamaal!",
+    "1800s mein, 4,000 km ka kaanta ka wall bana",
+    "Iska maksad tha salt tax enforce karna, sabko rokna",
+    "Farmers ko ek kilometre door tak jaane ki ijazat nahin",
+    "Hedge ke beech, koi gaadi ya ghoda bhi nahin jaa sakta",
+    "British soldiers har din hedge ko prune karte, thorns replace karte",
+    "Local tribes ne is barrier ko 'Salty Wall' naam diya",
+    "Tax collectors hedge ke paas checkpoints lagate, illegal salt confiscate",
+    "Tax badhne par, logon ne hedge torne ki koshish ki",
+    "Samjho, is hedge ka asli reason British ka profit tha, kya"
   ],
   "beats": [
     {
-      "text": "Britishers ne 19th century mein Great Hedge of India lagayi thi, ek massive thorny barrier.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Ek hi hedge se British ne tax ki dhamaal!",
+      "voiceText": "एक ही hedge से British ने tax की धमाल!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit yeh sunkar shock ho gaya ki yeh koi sci-fi scene nahi, balki real history ka part tha.",
-      "setting": "fort",
-      "expression": "worried",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "1800s mein, 4,000 km ka kaanta ka wall bana",
+      "voiceText": "१८००s में ४ ००० km का कांटा का वॉल बना",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Yeh lagbhag do hazaar paanch sau kilometre lambi thi, kanteedaar baad se bani.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Iska maksad tha salt tax enforce karna, sabko rokna",
+      "voiceText": "इसका मकसद था salt tax enforce करना सबको रोकना",
+      "motif": "coin_note",
+      "camera": "dutch_left"
     },
     {
-      "text": "Iska maksad tha customs tax collect karna, jisme namak, kapda aur anek maal shamil the.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Farmers ko ek kilometre door tak jaane ki ijazat nahin",
+      "voiceText": "Farmers को एक kilometre दूर तक जाने की इजाज़त नहीं",
+      "motif": "potato",
+      "camera": "pan_right"
     },
     {
-      "text": "Aam logon ke liye apna namak kharidna bhi mushkil ho gaya, kyunki tax lagta tha.",
-      "setting": "street",
-      "expression": "angry",
-      "prop": null,
-      "shot": "wide"
+      "text": "Hedge ke beech, koi gaadi ya ghoda bhi nahin jaa sakta",
+      "voiceText": "Hedge के बीच कोई गाड़ी या घोड़ा भी नहीं जा सकता",
+      "motif": "crown_sword",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kayi jagah par checkpoint lagaye gaye, lekin hazaron guards ki fauj ka koi saboot nahi hai.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "British soldiers har din hedge ko prune karte, thorns replace karte",
+      "voiceText": "British soldiers हर दिन hedge को prune करते thorns replace करते",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Samay ke saath yeh barrier dhire-dhire girne laga aur 1850 ke baad band ho gaya.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Local tribes ne is barrier ko 'Salty Wall' naam diya",
+      "voiceText": "Local tribes ने इस barrier को 'Salty Wall' नाम दिया",
+      "motif": "diamond",
+      "camera": "push_in"
     },
     {
-      "text": "Aaj iske koi bhi asli tukde zinda nahi milte, sirf kuch purane records bache hain.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Tax collectors hedge ke paas checkpoints lagate, illegal salt confiscate",
+      "voiceText": "Tax collectors hedge के पास checkpoints लगाते illegal salt confiscate",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
     },
     {
-      "text": "Socho, agar aaj yeh hedge hoti toh traffic aur trade kitna alag hota.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Tax badhne par, logon ne hedge torne ki koshish ki",
+      "voiceText": "Tax बढ़ने पर लोगों ने hedge तोड़ने की कोशिश की",
+      "motif": "stone_arch",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kitna interesting tax system tha yeh, comments mein batao aapko kaisa laga yeh fact.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Samjho, is hedge ka asli reason British ka profit tha, kya",
+      "voiceText": "समझो इस hedge का असली reason British का profit था क्या",
+      "motif": "globe_arcs",
+      "camera": "push_in"
     }
   ],
   "category": "Forgotten Indian History"

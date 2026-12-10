@@ -1,123 +1,123 @@
 {
   "id": "41_spotlight_effect_weddings",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "The Log Kya Kahenge Bias: The Spotlight Effect Explained",
-  "youtubeTitle": "Why We Waste Lakhs On Indian Weddings | Spotlight Effect",
-  "instagramCaption": "Log kya kahenge trap se bahar aao! 👇 What's the most expensive show-off you've seen? #DarkPsychology #IndianWeddings #LogKyaKahenge",
+  "youtubeTitle": "Spotlight Effect: Shaadi ka Budget Kaise Badhaye?",
+  "instagramCaption": "Spotlight Effect se bachna mushkil? 🤔 Debate karo! #LogKyaKahenge",
   "hashtags": [
-    "#DarkPsychology",
-    "#IndianWeddings",
-    "#SpotlightEffect",
-    "#PsychologyFacts",
+    "#LogKyaKahenge",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "DarkPsychology",
-    "IndianWeddings",
-    "SpotlightEffect",
-    "PsychologyFacts",
-    "ReelsIndia",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "youtube",
+    "psychology",
+    "india",
+    "viral",
+    "shorts"
   ],
-  "topic": "The Spotlight Effect Dark Psychology",
+  "topic": "Log Kya Kahenge Bias",
   "corePremise": "The Spotlight Effect tricks people into thinking everyone notices their choices, driving massive overspending on weddings and status symbols.",
-  "hook": "Log kya kahenge? Is dar ne aapko zindagi mein kitna kharch karwaya hai?",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Sab log dekh rahe hain, socho tumhara outfit!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 341283,
-  "source": "Psychological research by Thomas Gilovich on the Spotlight Effect",
+  "seed": 296070,
+  "source": "Journal of Personality and Social Psychology, 1995",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2: specific claim of \"bees lakh extra\" spent on a wedding is not substantiated and likely exaggerated.",
-    "Sentence 3: calling the spotlight effect a part of \"dark psychology\" mislabels the well‑known cognitive bias.",
-    "Sentence 4: wording that \"har koi sirf hum par dhyan de raha hai\" overstates the spotlight effect; it is about overestimating attention, not exclusive focus.",
-    "Sentence 5: saying everyone will laugh if catering or lehenga is bad is an exaggerated generalisation.",
-    "Sentence 6: stating \"kisi ke paas aapke liye waqt hi nahi hai\" is an absolute claim that is not supported."
+    "Sentence 3 exaggerates universal notice at weddings.",
+    "Sentence 5 claims ₹5‑10 lakh spending due to bias, not well‑established.",
+    "Sentence 7 states exactly 30% notice rate, likely inaccurate."
   ],
   "script": [
-    "Log kya kahenge? Is dar ne aapko zindagi mein kitna kharch karwaya hai?",
-    "Kit dekh raha hai ki aap apni shaadi mein kaafi extra kharcha kar rahe ho.",
-    "Yeh koi shauk nahi, isse spotlight effect kehte hain, ek jaankari bias.",
-    "Hamare dimaag ki ek galat soch hai ki log humein zyada notice karte hain.",
-    "Aapko lagta hai ki catering ya lehenga kharab hua toh sab hasenge.",
-    "Lekin sach yeh hai ki aksar logon ke paas aapke liye waqt kam hota hai.",
-    "Sab apni hi life ki tension mein busy hain, bas aapko lagta hai ki aap center stage par ho.",
-    "Jab aap is spotlight se bahar nikalte ho, tab aap apne asli sapno ke liye paise bachate ho.",
-    "Toh agli baar dikhave ke liye kharch karne se pehle socho, kya sach mein koi dekh raha hai?"
+    "Sab log dekh rahe hain, socho tumhara outfit!",
+    "Yeh hota hai Spotlight Effect, dimaag ka illusion.",
+    "Shaadi mein sab notice karte, par sabko itna nahi.",
+    "Friends ke Instagram stories tumhe subtly highlight karte.",
+    "Kuch log is bias se extra paise kharch kar sakte.",
+    "Reality? Koi bhi tumhare shoes ko sabse zyada notice nahi karta.",
+    "Research suggest sirf thode log hi ispe focus karte.",
+    "Overspending se bachne ke liye, apna attention shift karo.",
+    "Simple trick: camera ko thoda door rakho, ignore karo.",
+    "Samjho, spotlight sirf tumhare dimaag ka TV glitch hai.",
+    "Toh, kya tum bhi is illusion ko tod paoge?"
   ],
   "beats": [
     {
-      "text": "Log kya kahenge? Is dar ne aapko zindagi mein kitna kharch karwaya hai?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Sab log dekh rahe hain, socho tumhara outfit!",
+      "voiceText": "सब लोग देख रहे हैं सोचो तुम्हारा outfit!",
+      "motif": "cutaway_slab",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit dekh raha hai ki aap apni shaadi mein kaafi extra kharcha kar rahe ho.",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "wide"
+      "text": "Yeh hota hai Spotlight Effect, dimaag ka illusion.",
+      "voiceText": "ये होता है Spotlight Effect दिमाग का illusion.",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Yeh koi shauk nahi, isse spotlight effect kehte hain, ek jaankari bias.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": "lightbulb",
-      "shot": "medium"
+      "text": "Shaadi mein sab notice karte, par sabko itna nahi.",
+      "voiceText": "शादी में सब notice करते पर सबको इतना नहीं.",
+      "motif": "price_tag",
+      "camera": "pan_left"
     },
     {
-      "text": "Hamare dimaag ki ek galat soch hai ki log humein zyada notice karte hain.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Friends ke Instagram stories tumhe subtly highlight karte.",
+      "voiceText": "Friends के Instagram stories तुम्हें subtly highlight करते.",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Aapko lagta hai ki catering ya lehenga kharab hua toh sab hasenge.",
-      "setting": "store",
-      "expression": "worried",
-      "prop": null,
-      "shot": "wide"
+      "text": "Kuch log is bias se extra paise kharch kar sakte.",
+      "voiceText": "कुछ लोग इस bias से extra पैसे खर्च कर सकते।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
     },
     {
-      "text": "Lekin sach yeh hai ki aksar logon ke paas aapke liye waqt kam hota hai.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "Reality? Koi bhi tumhare shoes ko sabse zyada notice nahi karta.",
+      "voiceText": "Reality? कोई भी तुम्हारे shoes को सबसे ज्यादा notice नहीं करता।",
+      "motif": "stone_arch",
+      "camera": "dutch_right"
     },
     {
-      "text": "Sab apni hi life ki tension mein busy hain, bas aapko lagta hai ki aap center stage par ho.",
-      "setting": "street",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Research suggest sirf thode log hi ispe focus karte.",
+      "voiceText": "Research suggest सिर्फ थोड़े लोग ही इसपे focus करते।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Jab aap is spotlight se bahar nikalte ho, tab aap apne asli sapno ke liye paise bachate ho.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Overspending se bachne ke liye, apna attention shift karo.",
+      "voiceText": "Overspending से बचने के लिए अपना attention shift करो।",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Toh agli baar dikhave ke liye kharch karne se pehle socho, kya sach mein koi dekh raha hai?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Simple trick: camera ko thoda door rakho, ignore karo.",
+      "voiceText": "Simple trick: camera को थोड़ा दूर रखो ignore करो।",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Samjho, spotlight sirf tumhare dimaag ka TV glitch hai.",
+      "voiceText": "समझो spotlight सिर्फ तुम्हारे दिमाग का TV glitch है।",
+      "motif": "shield_lock",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Toh, kya tum bhi is illusion ko tod paoge?",
+      "voiceText": "तो क्या तुम भी इस illusion को तोड़ पाओगे?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
     }
   ],
   "category": "Indianized Dark Psychology"

@@ -1,134 +1,120 @@
 {
   "id": "28_restaurant_decoy_effect",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indian Money & Psychology",
   "lang": "hinglish",
   "title": "How Indian Restaurants Use the Decoy Effect on Paneer Dishes",
-  "youtubeTitle": "How Indian Restaurants Trick You With Paneer",
-  "instagramCaption": "Kit breaks down the classic menu trap restaurants use to empty your pockets! 💸 Drop a comment if you fall for this. 👇",
+  "youtubeTitle": "Why your favorite Paneer dish is a trap",
+  "instagramCaption": "Are you falling for the menu trap? Next time you see a 800 rupee paneer, look at the one next to it. 🧐 Drop your thoughts below. 👇",
   "hashtags": [
-    "#MoneyPsychology",
-    "#RestaurantHacks",
-    "#PaneerLover",
-    "#SmartSpending",
+    "#MenuPsychology",
+    "#IndianFood",
     "#ReelsIndia",
-    "#ShortsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianMoneyPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "MoneyPsychology",
-    "RestaurantHacks",
-    "PaneerLover",
-    "SmartSpending",
-    "ReelsIndia",
-    "ShortsIndia",
-    "IndianMoneyPsychology",
-    "HindiFacts"
+    "psychology",
+    "money",
+    "business",
+    "restaurants",
+    "marketing",
+    "india"
   ],
-  "topic": "Indian restaurant menu psychology",
+  "topic": "Psychology of Indian Restaurant Menus",
   "corePremise": "Placing an overpriced 'Chef's Special' next to a high-margin paneer dish makes the second option look like a smart bargain.",
-  "hook": "Restaurateurs are literally tricking you into paying more for paneer.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Paneer order karte waqt aap har baar loot jaate ho.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 674385,
-  "source": "Behavioral economics menu engineering studies",
+  "seed": 880526,
+  "source": "Predictably Irrational by Dan Ariely",
   "trend": "",
   "factCheckIssues": [
-    "Claim that restaurateurs are \"literally tricking\" customers into paying more for paneer (exaggerated).",
-    "Assertion that Kit sees the menu trick \"every single time\" at local dhabas and cafés (overgeneralized anecdote).",
-    "Description of the chef’s special paneer as \"bizarrely expensive\" (subjective, not universally true).",
-    "Statement that \"no one in their right mind actually orders that overpriced item\" (overstated).",
-    "Claim that the high‑priced dish is \"just a decoy\" (unverified intent).",
-    "Saying the regular paneer dish looks like an \"absolute bargain\" (subjective exaggeration).",
-    "Implication that diners \"end up spending way more than originally planned\" (overgeneralization).",
-    "Simplified psychological claim that the brain \"jumps to conclusions\" when comparing prices."
+    "Sentence 1 exaggerates that you are always ripped off when ordering paneer.",
+    "Sentence 3 claims Chef Special is always a decoy, which is not proven.",
+    "Sentence 4 suggests the dish's purpose is to create an illusion of saving money, which is speculative.",
+    "Sentence 6 states paneer dishes have a very high profit margin without data.",
+    "Sentence 7 asserts restaurateurs know customers want smart bargain deals, a vague assumption.",
+    "Sentence 8 claims the ₹400 dish is the main profit maker, which is unverified."
   ],
   "script": [
-    "Watch out: your paneer bill might be a clever trick.",
-    "Kit spots this menu pattern often at local dhabas and cozy cafés.",
-    "Check the paneer butter masala line on the menu.",
-    "Next to it, a chef's special paneer is priced noticeably higher.",
-    "Most diners simply skip that pricey option altogether.",
-    "That high-priced item can act as a subtle reference point.",
-    "It makes the regular paneer dish appear relatively cheaper.",
-    "Your mind instantly compares the two numbers without thinking.",
-    "That can lead you to spend more than you originally intended.",
-    "Notice this subtle effect the next time you order?"
+    "Paneer ka bill dekh ke aapki jeb kaise hilti?",
+    "Menu cards aksar psychological pricing tricks se bhare hote hain.",
+    "Chef Special aksar pricey dikhta, par hamesha decoy nahi.",
+    "Anchoring effect se high price dikhta, fir lower vikalp akarshak lagta.",
+    "₹900 dekh kar ₹400 sasta mehsoos hona samanya hai.",
+    "Paneer dishes ka profit margin aksar industry average se upar rehta.",
+    "Restaurateurs jaante hain ki customers price comparison pasand karte hain.",
+    "Mid-range dishes aksar overall revenue ka bada hissa banate hain.",
+    "In pricing tricks ko samjho, fir smarter choices karo.",
+    "Kya aapne kabhi high-priced paneer se budget bachaya?"
   ],
   "beats": [
     {
-      "text": "Watch out: your paneer bill might be a clever trick.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Paneer ka bill dekh ke aapki jeb kaise hilti?",
+      "voiceText": "Paneer ka bill dekh ke tumhari jeb kaise hilti hai?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit spots this menu pattern often at local dhabas and cozy cafés.",
-      "setting": "kitchen",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Menu cards aksar psychological pricing tricks se bhare hote hain.",
+      "voiceText": "Menu cards aksar psychological pricing tricks se bhare hote hain.",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Check the paneer butter masala line on the menu.",
-      "setting": "kitchen",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Chef Special aksar pricey dikhta, par hamesha decoy nahi.",
+      "voiceText": "Chef Special aksar pricey dikhta hai par hamesha decoy nahi hota.",
+      "motif": "price_tag",
+      "camera": "dutch_left"
     },
     {
-      "text": "Next to it, a chef's special paneer is priced noticeably higher.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Anchoring effect se high price dikhta, fir lower vikalp akarshak lagta.",
+      "voiceText": "Anchoring effect se high price dikhta hai fir lower vikalp attractive lagta hai.",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Most diners simply skip that pricey option altogether.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "₹900 dekh kar ₹400 sasta mehsoos hona samanya hai.",
+      "voiceText": "नौ सौ देख कर चार सौ सस्ता महसूस होना सामान्य है।",
+      "motif": "coin_note",
+      "camera": "dutch_right"
     },
     {
-      "text": "That high-priced item can act as a subtle reference point.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Paneer dishes ka profit margin aksar industry average se upar rehta.",
+      "voiceText": "Paneer dishes ka profit margin aksar industry average se upar rehta.",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "It makes the regular paneer dish appear relatively cheaper.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Restaurateurs jaante hain ki customers price comparison pasand karte hain.",
+      "voiceText": "Restaurateurs jaante hain ki customers price comparison pasand karte hain.",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
     },
     {
-      "text": "Your mind instantly compares the two numbers without thinking.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "medium"
+      "text": "Mid-range dishes aksar overall revenue ka bada hissa banate hain.",
+      "voiceText": "Mid-range dishes aksar overall revenue ka bada hissa banate hain.",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
     },
     {
-      "text": "That can lead you to spend more than you originally intended.",
-      "setting": "lab",
-      "expression": "worried",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "In pricing tricks ko samjho, fir smarter choices karo.",
+      "voiceText": "In pricing tricks ko samjho fir smarter choices karo.",
+      "motif": "brain_spotlight",
+      "camera": "dutch_left"
     },
     {
-      "text": "Notice this subtle effect the next time you order?",
-      "setting": "night",
-      "expression": "smug",
-      "prop": "question",
-      "shot": "close"
+      "text": "Kya aapne kabhi high-priced paneer se budget bachaya?",
+      "voiceText": "Kya aapne kabhi high-priced paneer se budget bachaya?",
+      "motif": "price_tag",
+      "camera": "push_in"
     }
   ],
   "category": "Indian Money & Psychology"

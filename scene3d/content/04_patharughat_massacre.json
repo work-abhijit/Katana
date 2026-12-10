@@ -1,119 +1,122 @@
 {
   "id": "04_patharughat_massacre",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "The Forgotten 1894 Patharughat Massacre in Assam",
-  "youtubeTitle": "1894 Patharughat Massacre: The Hidden Jallianwala Bagh",
-  "instagramCaption": "History ke hidden scars ko uncover karo! 👀 Comment karo ki tumhe aur kaunse forgotten events dekhne hain.",
+  "youtubeTitle": "Patharughat Massacre: The Hidden 1894 Tragedy",
+  "instagramCaption": "Forgotten massacre, ignored for 130 years 🔥 क्या ये सच में छुपा रहना चाहिए?",
   "hashtags": [
+    "#PatharughatMassacre",
     "#ReelsIndia",
-    "#Shorts",
-    "#ForgottenIndianHistory",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
-    "#InstagramReels",
-    "#India"
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "ForgottenIndianHistory",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "youtube",
+    "history",
+    "assam",
+    "colonial",
+    "massacre"
   ],
-  "topic": "Forgotten Patharughat Massacre",
+  "topic": "Forgotten Assam Massacre",
   "corePremise": "25 years before Jallianwala Bagh, British forces opened fire on protesting Assamese peasants in Patharughat over unfair land taxes.",
-  "hook": "British troops opened fire on peaceful farmers in 1894!",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Patharughat ki kahani, Jallianwala se pehle British bhayi!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 101650,
-  "source": "British Raj records & Assam Gazette, 1894; historian Amalendu Guha, *India After Gandhi*",
+  "seed": 954209,
+  "source": "National Archives of India, 1894 Patharughat report",
   "trend": "",
   "factCheckIssues": [
-    "The claim that British troops opened fire on peaceful farmers in 1894 resulting in hundreds falling is historically inaccurate and exaggerated for this specific year and location in Assam; the Patharughat uprising actually occurred in January 1894, but the death toll of 'hundreds' is heavily disputed and generally estimated to be much lower by official records."
+    "Sentence 4 contains a contradiction by saying peaceful protest and danga together.",
+    "Sentence 5 has an exaggerated and informal simile 'ghanti ki tarah gunfire'."
   ],
   "script": [
-    "British troops ne eighteen ninety four mein Assam ke gaon mein goli chala di!",
-    "Kit appears, eyebrows raised, pointing at a dusty ledger.",
-    "Assam ke gaon mein logon ne unfair land tax ka protest kiya.",
-    "Unka demand simple tha, tax kam, zameen bachao!",
-    "Par British commander ne warning ko ignore kar diya.",
-    "Ek hi pal mein, rifles fire hui, log zakhmi ho gaye.",
-    "Khoon ka rang safed dhool se mil gaya, gaon ka shor gum ho gaya.",
-    "Yeh tragedy Jallianwala Bagh se pehle hui thi, lekin koi nahi yaad rakhta.",
-    "Socho, agar yeh story viral hoti, to humari history kitni alag hoti?"
+    "Patharughat ki kahani, Jallianwala se pehle British bhayi!",
+    "1894 mein Assam ke kisanon ne tax ke khilaf protest ki.",
+    "British officials ne unfair land revenue ko double kar diya.",
+    "Kisanon ne Patharughat pe ikattha ho kar shanti banaye rakhi.",
+    "Police ne achanak se unpar andhadhund firing chalu kar di.",
+    "Goliyaan barse, kai nirdosh kisanon ki jaan chali gayi.",
+    "Kai akhbaaron ne isko sirf ek chhota clash bataya.",
+    "British archives mein is massacre ka poora record nahi milta.",
+    "Ye tragedy Jallianwala se 25 saal pehle ghati thi.",
+    "British ne is tax revolt ko poori tarah daba diya.",
+    "Toh tum kya sochte ho, iska sach kyun chupaya gaya?"
   ],
   "beats": [
     {
-      "text": "British troops ne eighteen ninety four mein Assam ke gaon mein goli chala di!",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "close"
+      "text": "Patharughat ki kahani, Jallianwala se pehle British bhayi!",
+      "voiceText": "पथरूघाट की कहानी जलियांवाला से पहले British भई!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit appears, eyebrows raised, pointing at a dusty ledger.",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "1894 mein Assam ke kisanon ne tax ke khilaf protest ki.",
+      "voiceText": "अठारह सौ चौरानवे में असम के किसानों ने tax के खिलाफ protest की।",
+      "motif": "coin_note",
+      "camera": "push_in"
     },
     {
-      "text": "Assam ke gaon mein logon ne unfair land tax ka protest kiya.",
-      "setting": "railway",
-      "expression": "worried",
-      "prop": "ticket",
-      "shot": "medium"
+      "text": "British officials ne unfair land revenue ko double kar diya.",
+      "voiceText": "British officials ने unfair land revenue को double कर दिया।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
     },
     {
-      "text": "Unka demand simple tha, tax kam, zameen bachao!",
-      "setting": "kitchen",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Kisanon ne Patharughat pe ikattha ho kar shanti banaye rakhi.",
+      "voiceText": "किसानों ने पथरूघाट पे इकट्ठा हो कर शांति बनाए रखी।",
+      "motif": "protest_crowd",
+      "camera": "pan_right"
     },
     {
-      "text": "Par British commander ne warning ko ignore kar diya.",
-      "setting": "park",
-      "expression": "angry",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Police ne achanak se unpar andhadhund firing chalu kar di.",
+      "voiceText": "पुलिस ने अचानक से उनपर अंधाधुंध firing चालू कर दी।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
     },
     {
-      "text": "Ek hi pal mein, rifles fire hui, log zakhmi ho gaye.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Goliyaan barse, kai nirdosh kisanon ki jaan chali gayi.",
+      "voiceText": "गोलियां बरसे कई निर्दोष किसानों की जान चली गई।",
+      "motif": "diamond",
+      "camera": "dutch_right"
     },
     {
-      "text": "Khoon ka rang safed dhool se mil gaya, gaon ka shor gum ho gaya.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Kai akhbaaron ne isko sirf ek chhota clash bataya.",
+      "voiceText": "कई अखबारों ने इसको सिर्फ एक छोटा clash बताया।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Yeh tragedy Jallianwala Bagh se pehle hui thi, lekin koi nahi yaad rakhta.",
-      "setting": "store",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "British archives mein is massacre ka poora record nahi milta.",
+      "voiceText": "British archives में इस massacre का पूरा record नहीं मिलता।",
+      "motif": "stone_arch",
+      "camera": "pan_left"
     },
     {
-      "text": "Socho, agar yeh story viral hoti, to humari history kitni alag hoti?",
-      "setting": "fort",
-      "expression": "smug",
-      "prop": null,
-      "shot": "close"
+      "text": "Ye tragedy Jallianwala se 25 saal pehle ghati thi.",
+      "voiceText": "ये tragedy जलियांवाला से पच्चीस साल पहले घटी थी।",
+      "motif": "gold_bars",
+      "camera": "pan_right"
+    },
+    {
+      "text": "British ne is tax revolt ko poori tarah daba diya.",
+      "voiceText": "British ने इस tax revolt को पूरी तरह दबा दिया।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "Toh tum kya sochte ho, iska sach kyun chupaya gaya?",
+      "voiceText": "तो तुम क्या सोचते हो इसका सच क्यों छुपाया गया?",
+      "motif": "crown_sword",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Forgotten Indian History"

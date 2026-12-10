@@ -148,120 +148,118 @@ function buildDocumentaryBedWav(outWav, duration, cutTimes, content = {}) {
   const buf = new Float32Array(n);
   const beats = Array.isArray(content.beats) ? content.beats : [];
 
-  // RicksClips3000 3-Act Music Arc (114 BPM = 0.5263s per quarter beat)
-  // Act 1 & 2 (0 -> 70%): Bouncy staccato pizzicato bass + playful marimba + brushed woodblock
-  // Act 3 Pivot (70% -> 92%): Curious explainer synth pulse + crisp clockwork tick + staccato piano
-  // Ending (last ~1.2s): Cheeky staccato button / descending plink (no long fade-out tail)
+  // Dark Tactile Documentary Score (104 BPM = 0.5769s per quarter beat)
+  // Act 1 & 2 (0 -> 70%): Pulsing dark cello/sub-bass + light ticking clockwork + subtle ethnic string plucks
+  // Act 3 (70% -> 94%): Warm resonant string chord swell + building low tension riser
+  // Ending (last ~0.9s): Deep resonant low percussion climax hit (zero fade-out tail)
   const act3Start = duration * 0.70;
-  const endStart = Math.max(act3Start + 1.5, duration - 1.1);
-  const beatLen = 60 / 114; // 0.5263s
+  const endStart = Math.max(act3Start + 1.4, duration - 0.9);
+  const beatLen = 60 / 104;
 
-  const bassProgression = [130.81, 196.0, 116.54, 174.61]; // C3-G3-Bb2-F3
-  const marimbaNotes = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.0, 783.99];
-  const pianoPivot = [261.63, 311.13, 392.0]; // Cm curious triad
+  const bassProg = [73.42, 65.41, 58.27, 55.0]; // D2 - C2 - Bb1 - A1 (moody documentary minor)
+  const pluckNotes = [293.66, 329.63, 349.23, 440.0, 293.66, 261.63]; // Dm folk/tanpura plucks
+  const triadAct3 = [146.83, 174.61, 220.0]; // Dm warm resonant chord
 
   let seed = 4242;
   const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return (seed / 4294967296) * 2 - 1; };
 
+  let lpNoise = 0;
   for (let i = 0; i < n; i++) {
     const t = i / sr;
-    const step = Math.floor(t / (beatLen / 2)); // 8th-note grid (~0.263s)
+    const step = Math.floor(t / (beatLen / 2));
     const subT = t - step * (beatLen / 2);
+    lpNoise = lpNoise * 0.78 + rand() * 0.22;
     let s = 0;
 
     if (t < act3Start) {
-      // Act 1 & 2: Bouncy pizzicato bass on quarter notes + marimba 8th-note plucks + woodblock
       const qStep = Math.floor(t / beatLen);
       const qT = t - qStep * beatLen;
-      const bassF = bassProgression[Math.floor(qStep / 2) % bassProgression.length];
-      s += Math.sin(2 * Math.PI * bassF * qT) * Math.exp(-10 * qT) * 0.24;
+      const bf = bassProg[Math.floor(qStep / 4) % bassProg.length];
+      // Pulsing dark sub-cello drone + warm 2nd harmonic
+      const pulseEnv = Math.exp(-3.4 * qT);
+      s += (Math.sin(2 * Math.PI * bf * t) + 0.35 * Math.sin(2 * Math.PI * bf * 2 * t)) * (0.14 + 0.10 * pulseEnv);
 
-      const mF = marimbaNotes[step % marimbaNotes.length];
-      s += (Math.sin(2 * Math.PI * mF * subT) + 0.3 * Math.sin(2 * Math.PI * mF * 3 * subT)) * Math.exp(-20 * subT) * 0.11;
+      // Light cinematic ticking clockwork percussion on 8th-note grid
+      s += Math.sin(2 * Math.PI * (step % 2 === 0 ? 1320 : 980) * subT) * Math.exp(-62 * subT) * (step % 2 === 0 ? 0.08 : 0.045);
 
-      if (step % 2 === 1) {
-        // Light woodblock + shaker off-beat
-        s += Math.sin(2 * Math.PI * 980 * subT) * Math.exp(-42 * subT) * 0.08 + rand() * Math.exp(-38 * subT) * 0.04;
+      // Soft historical plucked string harmonics every bar (open midrange)
+      if (step % 4 === 0) {
+        const pf = pluckNotes[Math.floor(step / 4) % pluckNotes.length];
+        s += (Math.sin(2 * Math.PI * pf * subT) + 0.25 * Math.sin(2 * Math.PI * pf * 1.5 * subT)) * Math.exp(-5.5 * subT) * 0.07;
       }
     } else if (t < endStart) {
-      // Act 3 Pivot ("The You See Reveal"): brief 0.2s dip then curious synth pulse + clockwork tick + piano
       const dtPivot = t - act3Start;
-      const dip = dtPivot < 0.22 ? 0.15 : Math.min(1, (dtPivot - 0.22) / 0.2);
-      const pulse = 0.65 + 0.35 * Math.sin(2 * Math.PI * 2.0 * t);
-      s += Math.sin(2 * Math.PI * 130.81 * t) * 0.16 * pulse * dip;
-      // Clockwork tick every 0.5s
+      const dip = dtPivot < 0.2 ? 0.18 : Math.min(1, (dtPivot - 0.2) / 0.35);
+      const swell = 0.55 + 0.45 * Math.min(1, dtPivot / Math.max(1, endStart - act3Start));
+      // Warm resonant minor string swell + low pulsing bass
+      for (const pf of triadAct3) {
+        s += Math.sin(2 * Math.PI * pf * t) * 0.065 * swell * dip;
+      }
+      s += Math.sin(2 * Math.PI * 73.42 * t) * 0.20 * dip;
+      // Steady forensic pulse tick
       const tickT = t % 0.5;
-      s += Math.sin(2 * Math.PI * 1450 * tickT) * Math.exp(-55 * tickT) * 0.12 * dip;
-      // Minimal staccato piano chord every 2s
-      const pT = dtPivot % 2.0;
-      for (const pf of pianoPivot) s += Math.sin(2 * Math.PI * pf * pT) * Math.exp(-6.5 * pT) * 0.055 * dip;
+      s += Math.sin(2 * Math.PI * 1180 * tickT) * Math.exp(-58 * tickT) * 0.09 * dip;
     } else {
-      // Ending button: crisp playful staccato descending plink right near the end
+      // Final deep low percussion climax button right at the end
       const bt = t - endStart;
-      if (bt > 0.4 && bt < 0.85) {
-        const pt = bt - 0.4;
-        const nF = pt < 0.14 ? 783.99 : 523.25;
-        const lt = pt < 0.14 ? pt : pt - 0.14;
-        s += Math.sin(2 * Math.PI * nF * lt) * Math.exp(-16 * lt) * 0.22;
+      if (bt < 0.72) {
+        s += Math.sin(2 * Math.PI * (74 * Math.exp(-5.5 * bt) + 36) * bt) * Math.exp(-4.8 * bt) * 0.42;
+        s += lpNoise * Math.exp(-12 * bt) * 0.14;
       }
     }
     buf[i] = s;
   }
 
-  // Hyper-synced SFX layer:
-  // 1) Hook 0.0s whip-pan whoosh + sub-bass impact thud
-  const hookLen = Math.min(n, Math.floor(0.45 * sr));
+  // Tactile Foley & Documentary SFX layer (NO UI bloops):
+  // 1) Hook 0.0s deep sub-bass impact + crisp air/cloth whoosh
+  const hookLen = Math.min(n, Math.floor(0.48 * sr));
+  let hLp = 0;
   for (let i = 0; i < hookLen; i++) {
     const t = i / sr;
-    buf[i] += Math.sin(2 * Math.PI * (76 * Math.exp(-6 * t) + 34) * t) * Math.exp(-7 * t) * 0.45;
-    if (t < 0.22) buf[i] += rand() * Math.sin(Math.PI * t / 0.22) * 0.16;
+    hLp = hLp * 0.8 + rand() * 0.2;
+    buf[i] += Math.sin(2 * Math.PI * (70 * Math.exp(-6.5 * t) + 32) * t) * Math.exp(-6.5 * t) * 0.46;
+    if (t < 0.24) buf[i] += hLp * Math.sin(Math.PI * t / 0.24) * 0.22;
   }
 
-  // 2) Act 3 pivot whoosh reset
-  const pivStart = Math.max(0, Math.floor((act3Start - 0.12) * sr));
-  const pivEnd = Math.min(n, Math.floor((act3Start + 0.18) * sr));
+  // 2) Act 3 riser breath before reveal
+  const pivStart = Math.max(0, Math.floor((act3Start - 0.35) * sr));
+  const pivEnd = Math.min(n, Math.floor((act3Start + 0.1) * sr));
+  let pLp = 0;
   for (let i = pivStart; i < pivEnd; i++) {
     const u = (i - pivStart) / Math.max(1, pivEnd - pivStart);
-    buf[i] += rand() * Math.sin(Math.PI * u) * 0.14;
+    pLp = pLp * 0.72 + rand() * 0.28;
+    buf[i] += pLp * Math.pow(u, 1.5) * 0.18;
   }
 
-  // 3) Per-beat cut SFX (~every 2.5-3.5s): airy whip whoosh + wooden bubble pop + topic chime/cha-ching
+  // 3) Per-beat tactile SFX: low whip-pan air whoosh + parchment/grain rustle OR metallic bronze click/clank
   cutTimes.forEach((tc, idx) => {
-    if (tc <= 0.25 || tc >= duration - 0.25) return;
+    if (tc <= 0.25 || tc >= duration - 0.35) return;
     const beat = beats[idx] || {};
     const motif = String(beat.motif || '');
     const txt = String(beat.text || '');
 
-    // Pre-cut airy whip-pan whoosh (-0.14s .. +0.04s)
-    const w0 = Math.max(0, Math.floor((tc - 0.14) * sr));
-    const w1 = Math.min(n, Math.floor((tc + 0.04) * sr));
+    // Low-pass air whip-pan whoosh (-0.15s .. +0.06s)
+    const w0 = Math.max(0, Math.floor((tc - 0.15) * sr));
+    const w1 = Math.min(n, Math.floor((tc + 0.06) * sr));
+    let wLp = 0;
     for (let i = w0; i < w1; i++) {
       const u = (i - w0) / Math.max(1, w1 - w0);
-      buf[i] += rand() * Math.sin(Math.PI * u) * 0.11;
+      wLp = wLp * 0.82 + rand() * 0.18;
+      buf[i] += wLp * Math.sin(Math.PI * u) * 0.22;
     }
 
-    // Bright wooden bubble pop (+0.0s .. +0.11s)
-    const p0 = Math.max(0, Math.floor(tc * sr));
-    const p1 = Math.min(n, Math.floor((tc + 0.11) * sr));
-    for (let i = p0; i < p1; i++) {
+    // Tactile texture at cut: brass/metallic click-clank vs parchment/spice dry grain rustle
+    const isMetal = /coin_note|gold_bars|balance_scale|shield_lock|crown_sword|brass_loupe|plug_pin|train_wire/.test(motif) || /\b(gold|coin|iron|metal|scale|lock|tax|rs|₹)\b/i.test(txt);
+    const f0 = Math.max(0, Math.floor(tc * sr));
+    const f1 = Math.min(n, Math.floor((tc + (isMetal ? 0.24 : 0.18)) * sr));
+    for (let i = f0; i < f1; i++) {
       const dt = i / sr - tc;
-      const f = 320 + 480 * Math.exp(-22 * dt);
-      buf[i] += Math.sin(2 * Math.PI * f * dt) * Math.exp(-28 * dt) * 0.22;
-    }
-
-    // Accent stinger: Cha-ching for money/tax beats OR glockenspiel ding for insight/stat beats
-    const isMoney = /coin_note|price_tag|gold_bars/.test(motif) || /\b(tax|bribe|paisa|rupee|rs|₹|gold|emi|price|discount)\b/i.test(txt);
-    const isInsight = /lightbulb_idea|magnifying_glass|brain_spotlight|observatory/.test(motif) || Boolean(beat.stat);
-    if (isMoney || isInsight) {
-      const c0 = Math.max(0, Math.floor((tc + 0.03) * sr));
-      const c1 = Math.min(n, Math.floor((tc + 0.35) * sr));
-      for (let i = c0; i < c1; i++) {
-        const dt = i / sr - (tc + 0.03);
-        if (isMoney) {
-          buf[i] += (Math.sin(2 * Math.PI * 2489 * dt) + 0.6 * Math.sin(2 * Math.PI * 3729 * dt)) * Math.exp(-13 * dt) * 0.10;
-        } else {
-          buf[i] += (Math.sin(2 * Math.PI * 1568 * dt) + 0.4 * Math.sin(2 * Math.PI * 3136 * dt)) * Math.exp(-14 * dt) * 0.09;
-        }
+      if (isMetal) {
+        buf[i] += (Math.sin(2 * Math.PI * 1140 * dt) + 0.55 * Math.sin(2 * Math.PI * 2280 * dt)) * Math.exp(-22 * dt) * 0.14
+          + Math.sin(2 * Math.PI * 165 * dt) * Math.exp(-18 * dt) * 0.12;
+      } else {
+        // Dry crisp parchment unroll / spice grain texture
+        buf[i] += rand() * Math.exp(-20 * dt) * (0.12 + 0.06 * Math.sin(2 * Math.PI * 24 * dt));
       }
     }
   });

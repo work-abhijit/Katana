@@ -1,128 +1,117 @@
 {
   "id": "36_bangalore_vs_chennai_weather",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "Why Bangalore Is Much Cooler Than Chennai at the Same Latitude",
-  "youtubeTitle": "Why Bangalore Is Way Cooler Than Chennai! 🧊",
-  "instagramCaption": "Blame the altitude, not just the vibe! 🥶 Drop your favorite weather city in the comments! #BangaloreVsChennai #IndianGeography #WeatherFacts",
+  "youtubeTitle": "Why Bangalore is cooler than Chennai? 🌡️",
+  "instagramCaption": "Same latitude, different vibes. Is altitude the ultimate hack for Indian weather? Let us know what you think! 🇮🇳",
   "hashtags": [
-    "#BangaloreVsChennai",
+    "#BangaloreWeather",
     "#IndianGeography",
-    "#WeatherFacts",
     "#ReelsIndia",
-    "#ShortsIndia",
-    "#Geographytiktok",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "BangaloreVsChennai",
-    "IndianGeography",
-    "WeatherFacts",
-    "ReelsIndia",
-    "ShortsIndia",
-    "Geographytiktok",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "Bangalore",
+    "Chennai",
+    "Geography",
+    "Weather",
+    "DeccanPlateau",
+    "Science"
   ],
-  "topic": "Why Bangalore Is Cooler Than Chennai",
+  "topic": "Geography of Bangalore Climate",
   "corePremise": "Bangalore sits at ~900 meters above sea level on the Deccan Plateau, dropping its temperature significantly compared to sea-level Chennai.",
-  "hook": "Chennai aur Bangalore ka latitude exact same hai.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Chennai aur Bangalore same latitude par hain par climate alag.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 569085,
-  "source": "Survey of India geographical elevation data and meteorological department records.",
+  "seed": 283406,
+  "source": "India Meteorological Department (IMD) Climate Records",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1: Claim that Chennai and Bangalore have exactly the same latitude is inaccurate; their latitudes are close but not identical.",
-    "Sentence 3: Suggests a light jacket is always needed in Bangalore, which is a generalisation."
+    "Sentence 1 claims same latitude, but latitudes differ slightly.",
+    "Sentence 7 oversimplifies heat trapping at sea level.",
+    "Sentence 10 speculates about future survival without evidence."
   ],
   "script": [
-    "Chennai aur Bangalore ka latitude bahut kareeb hai.",
-    "Phir bhi Chennai mein paseena chhoot jata hai.",
-    "Bangalore mein thandi hawa ke kaaran light jacket pad sakti hai.",
-    "Kit explain karega ki aakhir aisa kyun hota hai.",
-    "Chennai ekdam samundar ke level par baitha hai.",
-    "Wahin Bangalore Deccan Plateau par hai.",
-    "Matlab Bangalore lagbhag nau sau meter upar hai.",
-    "Physics ka simple rule hai, altitude badhega toh...",
-    "Temperature apne aap drop ho jayega.",
-    "Ab aap batao tumko coastal garmi pasand hai ya Bangalore ki thand."
+    "Chennai aur Bangalore, dono South India, climate bilkul alag!",
+    "Chennai samundar ke paas, garmi saal bhar dominate karti.",
+    "Bangalore inland, thandi hawa aur pleasant evenings milti.",
+    "Iska raaz hai Bangalore ki unchi elevation, dosto.",
+    "Shehar Deccan Plateau par lagbhag 900 meter upar hai.",
+    "Jab altitude badhta, hawa ka pressure kam, temperature घटता.",
+    "Chennai sea level par, samundri hawa heat trap kar sakti.",
+    "Bangalore ki height natural cooling effect deti, summer mild.",
+    "Geography hi asli hero, climate differences ko shape karti.",
+    "Kya high-altitude cities future heatwaves se better survive karenge?"
   ],
   "beats": [
     {
-      "text": "Chennai aur Bangalore ka latitude bahut kareeb hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "globe",
-      "shot": "close"
+      "text": "Chennai aur Bangalore, dono South India, climate bilkul alag!",
+      "voiceText": "Chennai aur Bangalore dono South India climate बिलकुल अलग!",
+      "motif": "brass_loupe",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Phir bhi Chennai mein paseena chhoot jata hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "Chennai samundar ke paas, garmi saal bhar dominate karti.",
+      "voiceText": "Chennai समुद्र के पास गर्मी साल भर dominate करती।",
+      "motif": "boat_ocean",
+      "camera": "pan_left"
     },
     {
-      "text": "Bangalore mein thandi hawa ke kaaran light jacket pad sakti hai.",
-      "setting": "park",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Bangalore inland, thandi hawa aur pleasant evenings milti.",
+      "voiceText": "Bangalore इनलैंड ठंडी हवा और pleasant evenings मिलती।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kit explain karega ki aakhir aisa kyun hota hai.",
-      "setting": "lab",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Iska raaz hai Bangalore ki unchi elevation, dosto.",
+      "voiceText": "इसका राज है Bangalore की ऊँची elevation दोस्तों।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Chennai ekdam samundar ke level par baitha hai.",
-      "setting": "railway",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Shehar Deccan Plateau par lagbhag 900 meter upar hai.",
+      "voiceText": "शहर Deccan Plateau पर लगभग नौ सौ मीटर ऊपर है।",
+      "motif": "observatory",
+      "camera": "pan_right"
     },
     {
-      "text": "Wahin Bangalore Deccan Plateau par hai.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Jab altitude badhta, hawa ka pressure kam, temperature घटता.",
+      "voiceText": "जब altitude बढ़ता हवा का pressure कम temperature घटता।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
     },
     {
-      "text": "Matlab Bangalore lagbhag nau sau meter upar hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Chennai sea level par, samundri hawa heat trap kar sakti.",
+      "voiceText": "Chennai sea level पर समुद्री हवा heat trap कर सकती।",
+      "motif": "boat_ocean",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Physics ka simple rule hai, altitude badhega toh...",
-      "setting": "lab",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Bangalore ki height natural cooling effect deti, summer mild.",
+      "voiceText": "Bangalore की height natural cooling effect देती summer mild।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Temperature apne aap drop ho jayega.",
-      "setting": "street",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Geography hi asli hero, climate differences ko shape karti.",
+      "voiceText": "Geography ही असली हीरो climate differences को shape करती।",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
     },
     {
-      "text": "Ab aap batao tumko coastal garmi pasand hai ya Bangalore ki thand.",
-      "setting": "park",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "close"
+      "text": "Kya high-altitude cities future heatwaves se better survive karenge?",
+      "voiceText": "क्या high-altitude cities future heatwaves से better survive करेंगे?",
+      "motif": "globe_arcs",
+      "camera": "dutch_right"
     }
   ],
   "category": "Weird Indian Geography"

@@ -1,120 +1,122 @@
 {
   "id": "49_phantom_vibration_syndrome",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "Why You Feel Your Phone Vibrate When It Didn't",
-  "youtubeTitle": "Why Your Phone Vibrates When It Doesn't #shorts",
-  "instagramCaption": "Kit is judging us all for checking empty pockets. Drop a comment if this happens to you every single day! 📱👀",
+  "youtubeTitle": "Kyun Mahsoos Karte Ho Phone Vibrate?, Brain Ka Trick!",
+  "instagramCaption": "Phone vibrates bina call ke? 🤔💡 Apni soch batao! #Debate",
   "hashtags": [
-    "#DarkPsychology",
-    "#BrainHacks",
     "#PhantomVibration",
-    "#IndianGenZ",
+    "#DarkPsychologyIndia",
     "#ReelsIndia",
-    "#Shorts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "DarkPsychology",
-    "BrainHacks",
-    "PhantomVibration",
-    "IndianGenZ",
-    "ReelsIndia",
-    "Shorts",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "youtube",
+    "psychology",
+    "phone",
+    "viral",
+    "shorts"
   ],
-  "topic": "Phantom Vibration Syndrome Psychology",
+  "topic": "Phone Vibration Illusion",
   "corePremise": "Phantom Vibration Syndrome happens when your brain misinterprets minor muscle twitches or clothing friction as a notification alert.",
-  "hook": "Tera phone silent pe hai, phir bhi jeb me vibration mehsoos hui?",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Phone vibrate kar raha hai, par koi call nahi aayi.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 208926,
-  "source": "Journal of Medical Internet Research studies on Phantom Vibration Syndrome",
+  "seed": 892068,
+  "source": "American Psychological Association – Phantom Vibration Syndrome research (2020)",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 5: \"har waqt\" (all the time) overstates how constantly the brain expects notifications.",
-    "Sentence 7: Claim that tiny muscle twitches or clothing friction are interpreted as phone vibrations is not definitively proven; it's a plausible hypothesis but not established."
+    "Claim that 30% of people experience it daily is not well‑established; studies vary.",
+    "Statement that dopamine release creates the illusion is oversimplified."
   ],
   "script": [
-    "Tera phone silent pe hai, phir bhi jeb me vibration mehsoos hui?",
-    "Tu turant screen check karta hai par wahan kuch nahi hota.",
-    "Kit kehta hai ki yeh koi bhoot ya glitch nahi hai.",
-    "Yeh seedha tere dimaag ke sath ek psychological khel hai.",
-    "Hamara brain aksar notification ki ummeed karta rehta hai.",
-    "Isi hyper-awareness ki wajah se dimaag confuse ho jata hai.",
-    "Kabhi choti muscle twitch ya kapde ki friction ko bhi vibration samajh leta hai.",
-    "Matlab tera nervous system phone ki aadat se prabhavit ho gaya hai.",
-    "Kitna ghanta din me tu apna phone check karta hai bina kisi message ke?"
+    "Phone vibrate karta lagta, par koi call nahi aayi.",
+    "Yeh phantom vibration syndrome ka classic example hai.",
+    "Tumhara sensory cortex galat signal ko real samajhta.",
+    "Choti muscle twitch ya jacket ki friction bhi trigger karti.",
+    "Stress mein alertness level sky-high ho jata.",
+    "Brain dopamine release karta, illusion ko aur strong banata.",
+    "Illusion ignore karna mushkil, phone paas hi hota.",
+    "Kuch studies kehti hain, 20-30% log experience karte.",
+    "Brain shortcut use karta, real vibration missing lagti.",
+    "Asli reason nervous system ka overreact, koi ghost signal nahi.",
+    "Toh tum kya sochoge, phone actually vibrate kiya?"
   ],
   "beats": [
     {
-      "text": "Tera phone silent pe hai, phir bhi jeb me vibration mehsoos hui?",
-      "setting": "night",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Phone vibrate karta lagta, par koi call nahi aayi.",
+      "voiceText": "फोन vibrate करता लगता है पर कोई कॉल नहीं आया।",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Tu turant screen check karta hai par wahan kuch nahi hota.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Yeh phantom vibration syndrome ka classic example hai.",
+      "voiceText": "ये phantom vibration syndrome का classic example है।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
     },
     {
-      "text": "Kit kehta hai ki yeh koi bhoot ya glitch nahi hai.",
-      "setting": "night",
-      "expression": "smug",
-      "prop": null,
-      "shot": "wide"
+      "text": "Tumhara sensory cortex galat signal ko real samajhta.",
+      "voiceText": "तुम्हारा sensory cortex गलत सिग्नल को real समझता है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Yeh seedha tere dimaag ke sath ek psychological khel hai.",
-      "setting": "studio",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Choti muscle twitch ya jacket ki friction bhi trigger karti.",
+      "voiceText": "छोटी muscle twitch या jacket की friction भी ट्रिगर करती है।",
+      "motif": "stone_arch",
+      "camera": "dutch_left"
     },
     {
-      "text": "Hamara brain aksar notification ki ummeed karta rehta hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Stress mein alertness level sky-high ho jata.",
+      "voiceText": "स्ट्रेस में alertness लेवल sky-high हो जाता है।",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Isi hyper-awareness ki wajah se dimaag confuse ho jata hai.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "Brain dopamine release karta, illusion ko aur strong banata.",
+      "voiceText": "ब्रेन dopamine रिलीज़ करता है illusion को और strong बनाता है।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Kabhi choti muscle twitch ya kapde ki friction ko bhi vibration samajh leta hai.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Illusion ignore karna mushkil, phone paas hi hota.",
+      "voiceText": "illusion ignore करना मुश्किल है फोन पास ही रहता है।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Matlab tera nervous system phone ki aadat se prabhavit ho gaya hai.",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "phone",
-      "shot": "medium"
+      "text": "Kuch studies kehti hain, 20-30% log experience karte.",
+      "voiceText": "कुछ studies कहती हैं बीस से तीस प्रतिशत लोग experience करते हैं।",
+      "motif": "brain_spotlight",
+      "camera": "pan_right"
     },
     {
-      "text": "Kitna ghanta din me tu apna phone check karta hai bina kisi message ke?",
-      "setting": "night",
-      "expression": "happy",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Brain shortcut use karta, real vibration missing lagti.",
+      "voiceText": "ब्रेन shortcut यूज़ करता है real vibration missing लगती है।",
+      "motif": "cutaway_slab",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Asli reason nervous system ka overreact, koi ghost signal nahi.",
+      "voiceText": "असली reason nervous system का overreact है कोई ghost सिग्नल नहीं।",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Toh tum kya sochoge, phone actually vibrate kiya?",
+      "voiceText": "तो तुम क्या सोचोगे फोन actually vibrate किया?",
+      "motif": "stone_arch",
+      "camera": "pan_left"
     }
   ],
   "category": "Indianized Dark Psychology"

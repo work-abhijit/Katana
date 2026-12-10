@@ -1,129 +1,116 @@
 {
   "id": "47_anchoring_bargaining",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Indianized Dark Psychology",
   "lang": "hinglish",
   "title": "How Street Vendors Use Anchoring to Win Every Bargain",
-  "youtubeTitle": "How Street Vendors Hack Your Brain With Anchoring",
-  "instagramCaption": "Kit reveals how street vendors make you pay double and still feel like a winner. Drop your bargaining stories below! 🛍️👇",
+  "youtubeTitle": "The Dark Psychology of Street Bargaining in India",
+  "instagramCaption": "Kitni baar katvaya hai aapne? Drop your worst bargaining story below! 💸📉",
   "hashtags": [
     "#DarkPsychology",
-    "#Bargaining",
-    "#StreetSmart",
-    "#IndianShorts",
+    "#BargainingHacks",
     "#ReelsIndia",
-    "#HumanBehavior",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#IndianizedDarkPsychology",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "DarkPsychology",
-    "Bargaining",
-    "StreetSmart",
-    "IndianShorts",
-    "ReelsIndia",
-    "HumanBehavior",
-    "IndianizedDarkPsychology",
-    "HindiFacts"
+    "dark psychology",
+    "street shopping",
+    "bargaining tips",
+    "pricing tricks",
+    "hindi psychology facts"
   ],
-  "topic": "Indian Street Vendor Bargain Anchoring",
+  "topic": "Indian Street Bargaining Psychology",
   "corePremise": "Starting at Rs 1,200 for a Rs 250 item sets a high mental anchor so you feel victorious paying Rs 600.",
-  "hook": "Aap baarish mein bhi bargaining jeet nahi paate.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Sarojini Nagar ya local market mein yeh dhokha roz hota hai.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 820147,
-  "source": "Behaviors and negotiation anchoring psychology principles by Daniel Kahneman",
+  "seed": 714031,
+  "source": "Behavioral Economics Pricing Anchoring Principle",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1 makes an absolute claim that you never win bargaining even in rain, which is unverified.",
-    "Sentence 3 suggests vendors always quote twelve hundred rupees for a regular shirt, which is not universally true.",
-    "Sentence 9 states the shirt’s true price is exactly two fifty rupees, which is likely inaccurate."
+    "Sentence 2: Claim that a ₹250 item is routinely advertised as ₹1200 may be exaggerated.",
+    "Sentence 5: Suggesting anchoring bias always empties your wallet overstates its effect.",
+    "Sentence 9: Stating the shopkeeper never incurs loss is false."
   ],
   "script": [
-    "Baarish mein bhi bargaining mushkil lag sakti hai.",
-    "Jab aap sarojini ya local market mein kapde kharidne jaate hain.",
-    "Vendor aksar ek aam shirt ke liye around twelve hundred rupees bolta hai.",
-    "Kit yahan dark psychology ka ek dangerous trick spot karta hai.",
-    "Ise anchoring bias kehte hain jo aapke dimag ko hijack karta hai.",
-    "Pehla number itna bada hota hai ki aapka standard reset ho jata hai.",
-    "Jab aap six hundred rupees mein deal finalize karte hain.",
-    "Aapko lagta hai ki aapne vendor ko buri tarah hara diya.",
-    "Asal mein us shirt ki market price lagbhag two fifty rupees hoti hai.",
-    "Toh agli baar aap kitna discount lenge ya fir trap mein phas jayenge?"
+    "Sarojini Nagar ya local market mein yeh dhokha roz hota.",
+    "Do sau pachaas ki cheez ko barah rupaye dikhaya jata.",
+    "Aapko lagta hai ki aapne badi discount jeeti.",
+    "Asal mein dukaandar ne aapke dimaag ke saath khela.",
+    "Isko anchoring bias kehte hain, jo jeb khali kar sakta.",
+    "Pehla daam itna bada hota, baaki sab sasta lagta.",
+    "Aap chhe sau rupaye dekar khush ho kar wapas jaate.",
+    "Par asal product ki keemat sirf do sau pachaas thi.",
+    "Dukaandar ka fayda hota, lekin kabhi kabhi nuksan bhi.",
+    "Agli baar bargain karte, pehla daam khud set karo."
   ],
   "beats": [
     {
-      "text": "Baarish mein bhi bargaining mushkil lag sakti hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "close"
+      "text": "Sarojini Nagar ya local market mein yeh dhokha roz hota.",
+      "voiceText": "सरोजिनी नगर या local market में ये धोखा रोज़ होता।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Jab aap sarojini ya local market mein kapde kharidne jaate hain.",
-      "setting": "street",
-      "expression": "neutral",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Do sau pachaas ki cheez ko barah rupaye dikhaya jata.",
+      "voiceText": "ढाई सौ रुपए की चीज़ को बारह रुपए दिखाया जाता।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Vendor aksar ek aam shirt ke liye around twelve hundred rupees bolta hai.",
-      "setting": "street",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Aapko lagta hai ki aapne badi discount jeeti.",
+      "voiceText": "आपको लगता है कि आपने बड़ा discount जीता।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kit yahan dark psychology ka ek dangerous trick spot karta hai.",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Asal mein dukaandar ne aapke dimaag ke saath khela.",
+      "voiceText": "असल में दुकानदार ने आपके दिमाग के साथ खेला।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Ise anchoring bias kehte hain jo aapke dimag ko hijack karta hai.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "wide"
+      "text": "Isko anchoring bias kehte hain, jo jeb khali kar sakta.",
+      "voiceText": "इसको anchoring bias कहते हैं जो जेब खाली कर सकता।",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
     },
     {
-      "text": "Pehla number itna bada hota hai ki aapka standard reset ho jata hai.",
-      "setting": "store",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "medium"
+      "text": "Pehla daam itna bada hota, baaki sab sasta lagta.",
+      "voiceText": "पहला दाम इतना बड़ा होता बाकी सब सस्ता लगता।",
+      "motif": "hourglass",
+      "camera": "push_in"
     },
     {
-      "text": "Jab aap six hundred rupees mein deal finalize karte hain.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Aap chhe sau rupaye dekar khush ho kar wapas jaate.",
+      "voiceText": "आप छह सौ रुपए देकर खुश हो कर वापस जाते।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
     },
     {
-      "text": "Aapko lagta hai ki aapne vendor ko buri tarah hara diya.",
-      "setting": "street",
-      "expression": "smug",
-      "prop": null,
-      "shot": "wide"
+      "text": "Par asal product ki keemat sirf do sau pachaas thi.",
+      "voiceText": "पर असल product की कीमत सिर्फ ढाई सौ थी।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Asal mein us shirt ki market price lagbhag two fifty rupees hoti hai.",
-      "setting": "street",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "medium"
+      "text": "Dukaandar ka fayda hota, lekin kabhi kabhi nuksan bhi.",
+      "voiceText": "दुकानदार का फायदा होता लेकिन कभी-कभी नुकसान भी।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_left"
     },
     {
-      "text": "Toh agli baar aap kitna discount lenge ya fir trap mein phas jayenge?",
-      "setting": "night",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "close"
+      "text": "Agli baar bargain karte, pehla daam khud set karo.",
+      "voiceText": "अगली बार bargain करते पहला दाम खुद सेट करो।",
+      "motif": "globe_arcs",
+      "camera": "push_in"
     }
   ],
   "category": "Indianized Dark Psychology"

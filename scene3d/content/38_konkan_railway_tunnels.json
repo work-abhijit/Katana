@@ -1,129 +1,117 @@
 {
   "id": "38_konkan_railway_tunnels",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Weird Indian Geography",
   "lang": "hinglish",
   "title": "Why the Konkan Railway Needed 91 Tunnels Through Hard Rock",
-  "youtubeTitle": "India's Toughest Train Route: 91 Tunnels Challenge",
-  "instagramCaption": "Kit breaks down the insane engineering behind Konkan Railway! 🚂⛰️ Drop your thoughts in the comments!",
+  "youtubeTitle": "Why Konkan Railway Needed 91 Tunnels!",
+  "instagramCaption": "Western Ghats ke beech train chalana aasan nahi tha! 🚂⛰️ What's the toughest route you've traveled on?",
   "hashtags": [
     "#KonkanRailway",
     "#IndianRailways",
-    "#EngineeringMarvel",
-    "#WeirdGeography",
-    "#ReelsIndia",
-    "#Shorts",
+    "#EngineeringFeat",
+    "#WesternGhats",
+    "#HindiFacts",
+    "#India",
     "#WeirdIndianGeography",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "KonkanRailway",
-    "IndianRailways",
-    "EngineeringMarvel",
-    "WeirdGeography",
-    "ReelsIndia",
-    "Shorts",
-    "WeirdIndianGeography",
-    "HindiFacts"
+    "konkan railway",
+    "western ghats",
+    "indian railways engineering",
+    "tunnels in india",
+    "geography facts"
   ],
-  "topic": "Konkan Railway Western Ghats",
+  "topic": "Weird Indian Geography",
   "corePremise": "Cutting through the rugged Western Ghats required 91 tunnels and 2,000+ bridges, making it one of India's toughest engineering feats.",
-  "hook": "Western Ghats ke pahad train ke raste me diwaar ban kar khade the.",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Western Ghats ke pahaad train ke raste me diwaar bankar khade the.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 502993,
-  "source": "Konkan Railway Corporation Limited historical archives and engineering reports",
+  "seed": 100675,
+  "source": "Konkan Railway Corporation Official Records",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 5 states an exact number of tunnels (91) which may not be precisely accurate for this specific route and context.",
-    "Sentence 6 mentions over two thousand bridges, which is a massive exaggeration for the Konkan Railway mountain section.",
-    "Sentence 10 starts with a cliché engagement question format."
+    "Sentence 1: Western Ghats are mountains, not walls.",
+    "Sentence 4: There were multiple tunnel sections, not just one stretch.",
+    "Sentence 6: Sudden ground collapses were occasional, not constant.",
+    "Sentence 9: Railway mainly reduces travel time, not distance."
   ],
   "script": [
-    "Western Ghats ke pahad train ke raste me diwaar ban kar khade the.",
-    "Engineers ke paas sirf ek hi option tha, in bade pahado ko beech se cheer dena.",
-    "Kit yahan pahunch kar souch me pad gaya ki yahan patri kaise bichi hogi.",
-    "Ye rasta seedha nahi tha kyunki raste me khari chattane aur geeli mitti thi.",
-    "Yahan train ke raste ke liye kai lambi tunnels banane padi.",
-    "Sath hi kai bade bridges bhi pahado ke beech khade karne pade.",
-    "Kaam itna khatarnak tha ki kai jagah workers ko jaan bhi deni padi.",
-    "Lekin saalo ki mehnat ke baad yeh impossible project poora ho gaya.",
-    "Aaj Mumbai se Goa ka safar isiliye itna smooth ho paaya hai.",
-    "Is shandar train route ka anubhav kaisa laga, comments me batao."
+    "Western Ghats ki ghatiyon mein railway ne kar diya जादू!",
+    "Seedha rasta mushkil tha, pahaad ne roka रास्ता.",
+    "Engineers ko घना जंगल और तेज़ नदियों को पार करना पड़ा.",
+    "Ek hi हिस्से में कई टनल बनाना पड़ा, चुनौती बड़ी.",
+    "Hard rock तोड़ने के लिए बहुत सारा dynamite इस्तेमाल किया गया.",
+    "कभी-कभी जमीन अचानक फिसलती, काम रुक जाता था.",
+    "लोक कहते थे, प्रोजेक्ट कभी पूरा नहीं होगा.",
+    "पर इंजीनियर्स ने हार नहीं मानी, दिन-रात मेहनत की.",
+    "इस लाइन से मुंबई-गोवा यात्रा समय में काफी बचत होती है.",
+    "क्या तुम इस रोमांचक, खतरनाक रास्ते पर सवारी करोगे?"
   ],
   "beats": [
     {
-      "text": "Western Ghats ke pahad train ke raste me diwaar ban kar khade the.",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": "train",
-      "shot": "close"
+      "text": "Western Ghats ki ghatiyon mein railway ne kar diya जादू!",
+      "voiceText": "Western Ghats ki ghatiyon mein railway ne kar diya जादू!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Engineers ke paas sirf ek hi option tha, in bade pahado ko beech se cheer dena.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Seedha rasta mushkil tha, pahaad ne roka रास्ता.",
+      "voiceText": "Seedha rasta mushkil tha pahaad ne roka रास्ता.",
+      "motif": "train_wire",
+      "camera": "push_in"
     },
     {
-      "text": "Kit yahan pahunch kar souch me pad gaya ki yahan patri kaise bichi hogi.",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "Engineers ko घना जंगल और तेज़ नदियों को पार करना पड़ा.",
+      "voiceText": "Engineers ko घना जंगल और तेज़ नदियों को पार करना पड़ा.",
+      "motif": "boat_ocean",
+      "camera": "dutch_left"
     },
     {
-      "text": "Ye rasta seedha nahi tha kyunki raste me khari chattane aur geeli mitti thi.",
-      "setting": "studio",
-      "expression": "worried",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Ek hi हिस्से में कई टनल बनाना पड़ा, चुनौती बड़ी.",
+      "voiceText": "Ek hi हिस्से में कई टनल बनाना पड़ा चुनौती बड़ी.",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Yahan train ke raste ke liye kai lambi tunnels banane padi.",
-      "setting": "railway",
-      "expression": "happy",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Hard rock तोड़ने के लिए बहुत सारा dynamite इस्तेमाल किया गया.",
+      "voiceText": "Hard rock तोड़ने के लिए बहुत सारा dynamite इस्तेमाल किया गया.",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
     },
     {
-      "text": "Sath hi kai bade bridges bhi pahado ke beech khade karne pade.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": "train",
-      "shot": "wide"
+      "text": "कभी-कभी जमीन अचानक फिसलती, काम रुक जाता था.",
+      "voiceText": "कभी-कभी जमीन अचानक फिसलती काम रुक जाता था.",
+      "motif": "hourglass",
+      "camera": "pan_left"
     },
     {
-      "text": "Kaam itna khatarnak tha ki kai jagah workers ko jaan bhi deni padi.",
-      "setting": "railway",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "लोक कहते थे, प्रोजेक्ट कभी पूरा नहीं होगा.",
+      "voiceText": "लोक कहते थे प्रोजेक्ट कभी पूरा नहीं होगा.",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Lekin saalo ki mehnat ke baad yeh impossible project poora ho gaya.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": "clock",
-      "shot": "close"
+      "text": "पर इंजीनियर्स ने हार नहीं मानी, दिन-रात मेहनत की.",
+      "voiceText": "पर इंजीनियर्स ने हार नहीं मानी दिन-रात मेहनत की.",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Aaj Mumbai se Goa ka safar isiliye itna smooth ho paaya hai.",
-      "setting": "railway",
-      "expression": "smug",
-      "prop": "ticket",
-      "shot": "wide"
+      "text": "इस लाइन से मुंबई-गोवा यात्रा समय में काफी बचत होती है.",
+      "voiceText": "इस लाइन से मुंबई-गोवा यात्रा समय में काफी बचत होती है.",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Is shandar train route ka anubhav kaisa laga, comments me batao.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "क्या तुम इस रोमांचक, खतरनाक रास्ते पर सवारी करोगे?",
+      "voiceText": "क्या तुम इस रोमांचक खतरनाक रास्ते पर सवारी करोगे?",
+      "motif": "train_wire",
+      "camera": "push_in"
     }
   ],
   "category": "Weird Indian Geography"

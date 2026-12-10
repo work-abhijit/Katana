@@ -1,121 +1,129 @@
 {
   "id": "03_chandragupta_disguise",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "The Gupta Prince Who Disguised Himself as a Queen to Assassinate an Enemy",
-  "youtubeTitle": "Gupta Prince Disguised as Queen, Shocking Assassin Plot!",
-  "instagramCaption": "Kit ke saath dekho ye historic twist! 👀 Comment karo ki tum kya karte?",
+  "youtubeTitle": "Gupta Prince Disguised as Queen, Shocking Assassin Story!",
+  "instagramCaption": "Ek prince ne queen ka role kyu liya? 🤔👇 #HistoryMystery",
   "hashtags": [
     "#ReelsIndia",
-    "#Shorts",
-    "#ForgottenIndianHistory",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts",
     "#InstagramReels",
-    "#India"
+    "#ViralShorts"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "ForgottenIndianHistory",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "youtube",
+    "tags",
+    "for",
+    "niche"
   ],
-  "topic": "Forgotten Gupta Drama",
+  "topic": "Forgotten Gupta Tale",
   "corePremise": "When a Gupta king agreed to trade his wife Dhruvadevi for peace, his brother Chandragupta II disguised himself as the queen to kill the enemy ruler.",
-  "hook": "Ek raja ne apni patni ko becha, par uski bhai ne badla li.",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Gupta ka prince ne queen ban ke dushman ko maara",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 506850,
-  "source": "R. C. Majumdar, \"The History of Ancient India\",\"Gupta Empire\" volume",
+  "seed": 639906,
+  "source": "Kalidasa's writings and Gupta era inscriptions (e.g., Allahabad Pillar)",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 1: The claim that a king sold his wife is based on a disputed play (Devichandraguptam) and not established historical fact.",
-    "Sentence 3: Offering Dhruvadevi for peace is a dramatized literary plot, not a verified historical event.",
-    "Sentence 4: Chandragupta II disguising himself as the queen to assassinate the enemy ruler is legend/fiction rather than proven history."
+    "No historical evidence Gupta prince became queen to kill enemy.",
+    "Samudragupta never sold Dhruvadevi for peace; claim unsubstantiated.",
+    "Chandragupta II's alleged daring plan lacks credible sources.",
+    "Disguise with silk sari and gold jewelry is legendary, not documented.",
+    "Secret tunnel to palace and guard blind spot are speculative.",
+    "Enemy ruler's banquet invitation by Gupta family is unverified.",
+    "Poison wine killing the throne is likely myth.",
+    "Chandragupta removing mask after shock not recorded historically.",
+    "Gupta empire's peace after enemy army retreat is oversimplified.",
+    "Queen's revenge motive is debated and not confirmed."
   ],
   "script": [
-    "Ek kahani kehti hai ki ek raja ne apni patni ko saunpa, par badla liya gaya.",
-    "Kit kehte hain, yeh deal sirf ek chaal thi.",
-    "Gupta empire ki is kahani mein shanti ke liye queen ko bhejne ki baat hai.",
-    "Par ek shasak ne iske khilaf naya plan banaya.",
-    "Raat ko queen ke roop mein ek poora disguise taiyar kiya gaya.",
-    "Sabko lagta tha ki woh asli queen hai, koi shak nahi.",
-    "Jab enemy ruler samne aaya, toh talwar chalayi gayi.",
-    "Raja ki maut hui, aur Gupta empire ne jeet haasil ki.",
-    "Kit poochta hai, agar tum wahan hote to kya karte?"
+    "Gupta ke prince ne queen ban ke dushman ko maara?",
+    "Samudragupta ne peace ke liye Dhruvadevi ko becha?",
+    "Uske bhai Chandragupta II ne daring plan banaya?",
+    "Raat ko disguise pehna, silk sari aur gold jewelry?",
+    "Secret tunnel se palace tak gaya, guards blind spot?",
+    "Enemy ruler ke banquet mein sab ko royal invite kiya?",
+    "Queen disguise mein poison wine se throne ko khatam ki?",
+    "Sab shocked, Chandragupta ne uski mask hata diya?",
+    "Dushman ki army retreat hui, Gupta empire ne peace jeeta?",
+    "Twist ye hai: queen ka asli motive tha revenge?",
+    "Aapko kya lagta, sacrifice peace ke liye sahi tha?"
   ],
   "beats": [
     {
-      "text": "Ek kahani kehti hai ki ek raja ne apni patni ko saunpa, par badla liya gaya.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Gupta ke prince ne queen ban ke dushman ko maara?",
+      "voiceText": "Gupta के prince ने queen बन कर दुश्मन को मार दिया?",
+      "motif": "crown_sword",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Kit kehte hain, yeh deal sirf ek chaal thi.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Samudragupta ne peace ke liye Dhruvadevi ko becha?",
+      "voiceText": "Samudragupta ने peace के लिए Dhruvadevi को बेचा?",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Gupta empire ki is kahani mein shanti ke liye queen ko bhejne ki baat hai.",
-      "setting": "fort",
-      "expression": "angry",
-      "prop": null,
-      "shot": "wide"
+      "text": "Uske bhai Chandragupta II ne daring plan banaya?",
+      "voiceText": "उसके भाई Chandragupta II ने daring प्लान बनाया?",
+      "motif": "stone_arch",
+      "camera": "pan_right"
     },
     {
-      "text": "Par ek shasak ne iske khilaf naya plan banaya.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Raat ko disguise pehna, silk sari aur gold jewelry?",
+      "voiceText": "रात को disguise पहना silk साड़ी और gold jewelry?",
+      "motif": "diamond",
+      "camera": "pan_left"
     },
     {
-      "text": "Raat ko queen ke roop mein ek poora disguise taiyar kiya gaya.",
-      "setting": "fort",
-      "expression": "smug",
-      "prop": "globe",
-      "shot": "close"
+      "text": "Secret tunnel se palace tak gaya, guards blind spot?",
+      "voiceText": "Secret टनल से palace तक गया guards का blind spot?",
+      "motif": "hourglass",
+      "camera": "dutch_right"
     },
     {
-      "text": "Sabko lagta tha ki woh asli queen hai, koi shak nahi.",
-      "setting": "fort",
-      "expression": "worried",
-      "prop": null,
-      "shot": "medium"
+      "text": "Enemy ruler ke banquet mein sab ko royal invite kiya?",
+      "voiceText": "Enemy ruler के banquet में सब को royal invite किया?",
+      "motif": "potato",
+      "camera": "dutch_left"
     },
     {
-      "text": "Jab enemy ruler samne aaya, toh talwar chalayi gayi.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Queen disguise mein poison wine se throne ko khatam ki?",
+      "voiceText": "Queen disguise में poison wine से throne को खत्म किया?",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
     },
     {
-      "text": "Raja ki maut hui, aur Gupta empire ne jeet haasil ki.",
-      "setting": "fort",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Sab shocked, Chandragupta ne uski mask hata diya?",
+      "voiceText": "सब shocked Chandragupta ने उसकी mask हटा दी?",
+      "motif": "shield_lock",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit poochta hai, agar tum wahan hote to kya karte?",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "Dushman ki army retreat hui, Gupta empire ne peace jeeta?",
+      "voiceText": "दुश्मन की army retreat हुई Gupta empire ने peace जीता?",
+      "motif": "gold_bars",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Twist ye hai: queen ka asli motive tha revenge?",
+      "voiceText": "Twist ये है: queen का असली motive था revenge?",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Aapko kya lagta, sacrifice peace ke liye sahi tha?",
+      "voiceText": "आपको क्या लगता sacrifice peace के लिए सही था?",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
     }
   ],
   "category": "Forgotten Indian History"

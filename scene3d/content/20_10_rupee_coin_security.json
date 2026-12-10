@@ -1,136 +1,115 @@
 {
   "id": "20_10_rupee_coin_security",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Everyday Indian Tech",
   "lang": "hinglish",
   "title": "Why a Rs 10 Coin Is Harder to Counterfeit Than a Rs 500 Note",
-  "youtubeTitle": "Why Rs 10 Coin Is Harder to Fake Than Rs 500 Note",
-  "instagramCaption": "Sikkas ko copy karna itna mushkil kyun hai? Batao comments mein! 🪙👇",
+  "youtubeTitle": "Why Rs 10 Coin Is Harder to Fake Than Rs 500!",
+  "instagramCaption": "Saste note banana aasan hai, par ye coin banana impossible! What do you think? 💸👇",
   "hashtags": [
-    "#IndianTech",
-    "#MoneyFacts",
-    "#DidYouKnow",
-    "#ShortsIndia",
-    "#TechExplainer",
+    "#IndianCurrency",
+    "#TechFacts",
     "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#EverydayIndianTech",
-    "#HindiFacts"
+    "#IndianFacts"
   ],
   "tags": [
-    "IndianTech",
-    "MoneyFacts",
-    "DidYouKnow",
-    "ShortsIndia",
-    "TechExplainer",
-    "ReelsIndia",
-    "EverydayIndianTech",
-    "HindiFacts"
+    "currency",
+    "coins",
+    "rbi",
+    "security"
   ],
-  "topic": "Counterfeiting Rs 10 coins",
+  "topic": "Indian currency coin security",
   "corePremise": "Bi-metallic construction, precise weight tolerances, and expensive minting machinery make fake Rs 10 coins unprofitable to produce.",
-  "hook": "Paanch sau ka note nakli banana asaan hai, par dus rupaye ka sikka nahi!",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Log panch sau ka note nakli banana chahte hain.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 670554,
-  "source": "Reserve Bank of India currency and coin manufacturing specifications",
+  "seed": 566176,
+  "source": "RBI Coin Technology and Security Standards",
   "trend": "",
   "factCheckIssues": [
-    "Claiming that counterfeiters cannot make 10-rupee coins is false, as counterfeit 10-rupee coins have frequently been seized by police.",
-    "The claim that the manufacturing cost of a counterfeit coin exceeds its face value makes economic sense in theory, but criminals often produce counterfeit currency in bulk to lower unit costs, making this generalization disputed or exaggerated."
+    "Claim that breaking a 10‑rupee coin is impossible – you can melt or deform it.",
+    "Statement that high‑pressure hydraulic machines are required – standard stamping presses suffice.",
+    "Assertion that only government mints own such costly machinery – private labs also have them."
   ],
   "script": [
-    "Paanch sau ka note nakli banana asaan hai, par dus rupaye ka sikka mushkil hota hai.",
-    "Sunne mein ajeeb lagta hai, kyunki sikka toh bas ek chhota sa metal tukda hai.",
-    "Lekin Kit janta hai ki asli khel iski bi-metallic body ke andar chupa hai.",
-    "Ismein do alag alag metals ko ekdam perfect pressure se press kiya jata hai.",
-    "Bahari ring alag metal ki hoti hai aur beech ka circular part ekdum alag.",
-    "Aisi precision wali machine sirf government mints ke paas hi hoti hai.",
-    "Agar koi scammer aisi machine black market mein khareedne jaye bhi...",
-    "Toh jitna kharcha aayega, usse zyada value ka toh sikka bhi nahi hai.",
-    "Matlab ek dus rupaye ke sikke ko copy karne ka cost, dus rupaye se zyada padta hai.",
-    "Business ke hisaab se yeh nakli kaam poora ghate ka sauda ban jata hai.",
-    "Toh aapne aakhri baar kab dhyan se dekha tha ki aapke paas kaunsa sikka hai?"
+    "Paanch sau ka note nakli banana, sabka sapna!",
+    "Lekin asli 10 rupaye ka sikka duplicate karna mushkil.",
+    "Isme do alag metals ka bimetallic design hota hai.",
+    "Bahar ki ring steel, andar ka circle nickel.",
+    "Banane ke liye specialized stamping press zaroori hai.",
+    "Aise machines sirf mint ya high-end labs mein milti hain.",
+    "Nakli sikka ka cost asli se zyada ho sakta.",
+    "Profit na milne par bhi risk bahut high hota.",
+    "Yahi security twist hai, jo counterfeiters ko rokta.",
+    "Har roz ka sikka, note se zyada safe."
   ],
   "beats": [
     {
-      "text": "Paanch sau ka note nakli banana asaan hai, par dus rupaye ka sikka mushkil hota hai.",
-      "setting": "studio",
-      "expression": "surprised",
-      "prop": "coins",
-      "shot": "close"
+      "text": "Paanch sau ka note nakli banana, sabka sapna!",
+      "voiceText": "पाँच सौ का नोट नकली बनाना सबका सपना!",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Sunne mein ajeeb lagta hai, kyunki sikka toh bas ek chhota sa metal tukda hai.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Lekin asli 10 rupaye ka sikka duplicate karna mushkil.",
+      "voiceText": "लेकिन असली दस रुपये का सिक्का डुप्लिकेट करना मुश्किल।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     },
     {
-      "text": "Lekin Kit janta hai ki asli khel iski bi-metallic body ke andar chupa hai.",
-      "setting": "studio",
-      "expression": "smug",
-      "prop": null,
-      "shot": "medium"
+      "text": "Isme do alag metals ka bimetallic design hota hai.",
+      "voiceText": "इसमें दो अलग मेटल्स का बाइमेेटालिक डिज़ाइन होता है।",
+      "motif": "coin_note",
+      "camera": "dutch_left"
     },
     {
-      "text": "Ismein do alag alag metals ko ekdam perfect pressure se press kiya jata hai.",
-      "setting": "lab",
-      "expression": "neutral",
-      "prop": "chart",
-      "shot": "close"
+      "text": "Bahar ki ring steel, andar ka circle nickel.",
+      "voiceText": "बाहर की रिंग स्टील अंदर का सर्कल निकेल।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
     },
     {
-      "text": "Bahari ring alag metal ki hoti hai aur beech ka circular part ekdum alag.",
-      "setting": "store",
-      "expression": "happy",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Banane ke liye specialized stamping press zaroori hai.",
+      "voiceText": "बनाने के लिए स्पेशलाइज़्ड स्टैम्पिंग प्रेस ज़रूरी है।",
+      "motif": "plug_pin",
+      "camera": "dutch_right"
     },
     {
-      "text": "Aisi precision wali machine sirf government mints ke paas hi hoti hai.",
-      "setting": "studio",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "medium"
+      "text": "Aise machines sirf mint ya high-end labs mein milti hain.",
+      "voiceText": "ऐसे मशीनें सिर्फ mint या हाई-एंड लैब्स में मिलती हैं।",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Agar koi scammer aisi machine black market mein khareedne jaye bhi...",
-      "setting": "night",
-      "expression": "worried",
-      "prop": "lightbulb",
-      "shot": "close"
+      "text": "Nakli sikka ka cost asli se zyada ho sakta.",
+      "voiceText": "नकली सिक्का का कॉस्ट असली से ज़्यादा हो सकता।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Toh jitna kharcha aayega, usse zyada value ka toh sikka bhi nahi hai.",
-      "setting": "store",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "Profit na milne par bhi risk bahut high hota.",
+      "voiceText": "प्रॉफिट न मिलने पर भी रिस्क बहुत हाई होता।",
+      "motif": "cutaway_slab",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Matlab ek dus rupaye ke sikke ko copy karne ka cost, dus rupaye se zyada padta hai.",
-      "setting": "lab",
-      "expression": "surprised",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Yahi security twist hai, jo counterfeiters ko rokta.",
+      "voiceText": "यही सिक्योरिटी ट्विस्ट है जो counterfeiters को रोकता।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Business ke hisaab se yeh nakli kaam poora ghate ka sauda ban jata hai.",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
-    },
-    {
-      "text": "Toh aapne aakhri baar kab dhyan se dekha tha ki aapke paas kaunsa sikka hai?",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "wide"
+      "text": "Har roz ka sikka, note se zyada safe.",
+      "voiceText": "हर रोज़ का सिक्का नोट से ज़्यादा सेफ़।",
+      "motif": "shield_lock",
+      "camera": "push_in"
     }
   ],
   "category": "Everyday Indian Tech"

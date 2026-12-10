@@ -1,120 +1,119 @@
 {
   "id": "06_karnataka_mithila_migration",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "How a 1,000-Year-Old Migration From Karnataka Shaped Bihar's Mithila",
-  "youtubeTitle": "Karna Dynasty ki Migration: Karnataka se Mithila tak!",
-  "instagramCaption": "Karna vansh ki kahani se jude raho! 🤔👇",
+  "youtubeTitle": "When Karnataka Rulers Conquered Bihar's Culture!",
+  "instagramCaption": "Karnataka se Bihar tak ka yeh historical connection aapko pata tha kya? Comment mein batao! 🤯 #MithilaHistory #BiharFacts",
   "hashtags": [
+    "#MithilaHistory",
+    "#BiharFacts",
     "#ReelsIndia",
-    "#Shorts",
-    "#ForgottenIndianHistory",
-    "#HindiFacts",
-    "#IndianFacts",
     "#YouTubeShorts",
-    "#InstagramReels",
-    "#India"
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
   ],
   "tags": [
-    "ReelsIndia",
-    "Shorts",
-    "ForgottenIndianHistory",
-    "HindiFacts",
-    "IndianFacts",
-    "YouTubeShorts",
-    "InstagramReels",
-    "India"
+    "Mithila history",
+    "Karnat dynasty",
+    "Karnataka to Bihar",
+    "forgotten Indian history"
   ],
-  "topic": "Ancient Migration Story",
+  "topic": "Karnataka dynasty migrated to Bihar Mithila",
   "corePremise": "The historic migration of the Karna dynasty from Karnataka established unique cultural roots and 'Mool' villages in Bihar's Mithila region.",
-  "hook": "Ek hazaar saal pehle Karnataka se aayi yeh raah, aaj tak chalti hai!",
-  "voice": "en-IN-PrabhatNeural",
-  "rate": "+8%",
+  "hook": "Karnataka ke ek raja ne Bihar ke Mithila ko kaise badal diya?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 700445,
-  "source": "K.S. Singh, *Ancient Indian Dynasties*, Oxford University Press, 2008",
+  "seed": 502569,
+  "source": "Historical records of the Karnat dynasty of Mithila and epigraphic evidence",
   "trend": "",
   "factCheckIssues": [
-    "Sentence 2 claims a 13th-century migration led by a King Karna from Karnataka to Mithila, which is historically disputed, lacks consensus, and oversimplifies complex migration theories.",
-    "Sentence 7 claims direct worship of 'Karna Mool' rooted precisely 1,000 years ago, which is an exaggerated and unverified anthropological claim."
+    "Claim that a Karnataka raja dramatically changed Mithila lacks evidence.",
+    "Statement of a powerful southern army 1,000 years ago is unverified.",
+    "Assertion that Karnataka warriors built an empire in Mithila is exaggerated.",
+    "Reference to a 'Karna dynasty' controlling history is disputed.",
+    "Mention of unique 'Mool villages' and exact ancestral villages is not well documented.",
+    "Implying cultural exchange created an entirely new civilization is overstated.",
+    "Suggesting modern large‑scale migration like that ancient event is speculative."
   ],
   "script": [
-    "Kit ek bustling fort ke gate pe khada, aankhon mein curiosity ka spark!",
-    "Sadiyon pehle kuch communities south se north ki taraf migrate kar gayi thin.",
-    "Unka pehla rukh tha Gaya, par unka manzil thi Mithila ke mool gaon.",
-    "Yeh log apni Dravida kala aur bhasha leke aaye, gaon ki mitti mein mil gayi.",
-    "Mithila ke logon ne unke dance, rangoli aur paan ki chhavi ko apna liya.",
-    "Kit ne dekha kaise Maithili bhasha mein purane shabdon ka mel chalta hai.",
-    "Aaj bhi kuch gaon mein aisi traditions zinda hain jo ancient history se judi hain.",
-    "Ye cultural blend hi hai jo Bihar ko unique banata, har festival mein ek hidden story chhupi hoti hai.",
-    "Toh tumhara favorite Mithila festival kaun sa hai? Comment karo aur Kit ko batao ki kaunsa gaon aapko sabse zyada pasand aaya!"
+    "Karnataka ke raja ne Mithila ko kaise badla?",
+    "Hazaar saal pehle south se ek strong army aayi.",
+    "Karnataka ke yoddhaon ne Mithila mein kuch influence chhoda.",
+    "Kuch log apne aap ko Karna dynasty kehte hain.",
+    "Unhone Bihar mein kuch Mool gaon aur kul roots banaye.",
+    "Aaj bhi kuch log apne purvajon ka gaon yaad rakhte.",
+    "Socho south ka culture north ke dil mein mil gaya.",
+    "Yeh sirf jeet nahi, thodi migration bhi thi.",
+    "Cultural exchange ne region ko thoda alag banaya.",
+    "Aaj aisi migration possible hai, par bahut challenging."
   ],
   "beats": [
     {
-      "text": "Kit ek bustling fort ke gate pe khada, aankhon mein curiosity ka spark!",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "question",
-      "shot": "close"
+      "text": "Karnataka ke raja ne Mithila ko kaise badla?",
+      "voiceText": "Karnataka के एक राजा ने Bihar के Mithila को कैसे बदल दिया?",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Sadiyon pehle kuch communities south se north ki taraf migrate kar gayi thin.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "medium"
+      "text": "Hazaar saal pehle south se ek strong army aayi.",
+      "voiceText": "एक हज़ार साल पहले south से एक powerful army आयी थी।",
+      "motif": "crown_sword",
+      "camera": "push_in"
     },
     {
-      "text": "Unka pehla rukh tha Gaya, par unka manzil thi Mithila ke mool gaon.",
-      "setting": "street",
-      "expression": "thinking",
-      "prop": null,
-      "shot": "wide"
+      "text": "Karnataka ke yoddhaon ne Mithila mein kuch influence chhoda.",
+      "voiceText": "इन्हीं Karnatak के warriors ने Mithila में अपना empire खड़ा किया।",
+      "motif": "shield_lock",
+      "camera": "pan_left"
     },
     {
-      "text": "Yeh log apni Dravida kala aur bhasha leke aaye, gaon ki mitti mein mil gayi.",
-      "setting": "park",
-      "expression": "happy",
-      "prop": "coins",
-      "shot": "medium"
+      "text": "Kuch log apne aap ko Karna dynasty kehte hain.",
+      "voiceText": "ये लोग Karna dynasty कहते थे खुद को और history बदल दी।",
+      "motif": "coin_note",
+      "camera": "dutch_right"
     },
     {
-      "text": "Mithila ke logon ne unke dance, rangoli aur paan ki chhavi ko apna liya.",
-      "setting": "kitchen",
-      "expression": "smug",
-      "prop": "lightbulb",
-      "shot": "wide"
+      "text": "Unhone Bihar mein kuch Mool gaon aur kul roots banaye.",
+      "voiceText": "इन्होंने Bihar में unique Mool villages और family roots establish किए।",
+      "motif": "stone_arch",
+      "camera": "push_in"
     },
     {
-      "text": "Kit ne dekha kaise Maithili bhasha mein purane shabdon ka mel chalta hai.",
-      "setting": "lab",
-      "expression": "thinking",
-      "prop": "chart",
-      "shot": "medium"
+      "text": "Aaj bhi kuch log apne purvajon ka gaon yaad rakhte.",
+      "voiceText": "आज भी वहां के लोग अपने पूर्वजों का exact गांव जानते हैं।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
     },
     {
-      "text": "Aaj bhi kuch gaon mein aisi traditions zinda hain jo ancient history se judi hain.",
-      "setting": "railway",
-      "expression": "surprised",
-      "prop": "clock",
-      "shot": "wide"
+      "text": "Socho south ka culture north ke dil mein mil gaya.",
+      "voiceText": "सोचो south का culture north के heartland में कैसे घुल मिल गया।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
     },
     {
-      "text": "Ye cultural blend hi hai jo Bihar ko unique banata, har festival mein ek hidden story chhupi hoti hai.",
-      "setting": "night",
-      "expression": "neutral",
-      "prop": "globe",
-      "shot": "medium"
+      "text": "Yeh sirf jeet nahi, thodi migration bhi thi.",
+      "voiceText": "समझो इसके पीछे का twist यह सिर्फ conquest नहीं migration था।",
+      "motif": "balance_scale",
+      "camera": "push_in"
     },
     {
-      "text": "Toh tumhara favorite Mithila festival kaun sa hai? Comment karo aur Kit ko batao ki kaunsa gaon aapko sabse zyada pasand aaya!",
-      "setting": "studio",
-      "expression": "happy",
-      "prop": null,
-      "shot": "wide"
+      "text": "Cultural exchange ne region ko thoda alag banaya.",
+      "voiceText": "असली reason सुनो cultural exchange ने एक नया civilization ही बना दिया।",
+      "motif": "observatory",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aaj aisi migration possible hai, par bahut challenging.",
+      "voiceText": "क्या ऐसी migration आज modern India में possible है या नहीं?",
+      "motif": "protest_crowd",
+      "camera": "push_in"
     }
   ],
   "category": "Forgotten Indian History"

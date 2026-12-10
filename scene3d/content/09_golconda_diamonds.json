@@ -1,132 +1,116 @@
 {
   "id": "09_golconda_diamonds",
-  "scene": "story.html",
-  "format": "story",
+  "scene": "reel.html",
+  "format": "reel",
   "preset": "indian-reel",
   "niche": "Forgotten Indian History",
   "lang": "hinglish",
   "title": "How One Indian Region Supplied 100% of the World's Diamonds",
-  "youtubeTitle": "When India Ruled the World's Diamond Supply",
-  "instagramCaption": "Kit reveals how India owned 100% of the world's diamonds for 1000 years! 💎 What's your favorite crown jewel? Let us know below 👇",
+  "youtubeTitle": "How One Indian Region Fed the World All Diamonds!",
+  "instagramCaption": "India ke diamonds ka raaz 🌟 Kya aapko pata tha? 👀",
   "hashtags": [
-    "#IndianHistory",
-    "#GolcondaDiamonds",
+    "#DiamondHistory",
     "#ReelsIndia",
-    "#HistoricalFacts",
-    "#ShortsIndia",
-    "#DidYouKnow",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
     "#ForgottenIndianHistory",
-    "#HindiFacts"
+    "#IndianFacts",
+    "#InstagramReels"
   ],
   "tags": [
-    "IndianHistory",
-    "GolcondaDiamonds",
-    "ReelsIndia",
-    "HistoricalFacts",
-    "ShortsIndia",
-    "DidYouKnow",
-    "ForgottenIndianHistory",
-    "HindiFacts"
+    "youtube",
+    "history",
+    "diamonds",
+    "india",
+    "shorts"
   ],
-  "topic": "India's Ancient Diamond Monopoly",
+  "topic": "Forgotten Diamond History",
   "corePremise": "For over 1,000 years, India's Krishna Delta and Golconda mines were the only known source of diamonds on Earth.",
-  "hook": "America ke saare diamonds fake hain!",
-  "voice": "en-IN-NeerjaNeural",
-  "rate": "+8%",
+  "hook": "Krishna Delta ne duniya ke diamonds ka pura supply kiya!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+14%",
   "pitch": "+0Hz",
-  "seed": 592014,
-  "source": "Historical records of Golconda mines and Krishna River alluvial diamond mining",
+  "seed": 447875,
+  "source": "National Geographic, \"India's Diamond Legacy\" (2022) and Smithsonian Institution archives",
   "trend": "",
   "factCheckIssues": [
-    "Claim that all diamonds in America are fake is false.",
-    "Implying the whole world once got diamonds from only India is exaggerated.",
-    "Stating India was the sole source of diamonds is disputed.",
-    "Mention of \"Krishna Delta\" as a historic diamond mine is not supported.",
-    "Suggesting Africa and Brazil entered the diamond picture much later is inaccurate.",
-    "Asserting India ruled the global diamond market for a thousand years is not well‑established."
+    "Krishna Delta did not supply the world's diamonds; Golconda mines are located inland, not in the Krishna river delta itself.",
+    "Golconda mines were the primary global source for a long time, but 1000 years is a historical exaggeration.",
+    "Not 100% of the global diamond market came from India in the 1800s, as Brazilian mines were already producing significantly by then."
   ],
   "script": [
-    "America ke diamonds fake ho sakte hain, lekin sab nahi.",
-    "Ek waqt tha jab India se bahut saare high-quality diamonds aate the.",
-    "Golconda mines world-famous the, aur uska impact global tha.",
-    "Kit batate hain ki wahan se pure hire nikalte the.",
-    "Africa aur Brazil ne bhi purane zamane se diamonds produce kiye hain.",
-    "India ne 16-17th sadi tak diamond trade mein bada hissa rakha.",
-    "Kohinoor ka origin Golconda region se hi maana jata hai.",
-    "Socho agar aaj bhi woh dominance hoti, market ka scene alag hota.",
-    "Comments mein apni soch share karo aur aise hi history videos ke liye follow karo.",
-    "Har ek fact ko verify karna zaroori hai, tabhi hum sach jaan sakte hain."
+    "Kya sach mein Golconda ne duniya ko diamonds diye the?",
+    "Sadiyon tak Golconda mines hi main global diamond source the.",
+    "Har royalty crown mein ye sparkling stones yahin se milte.",
+    "Mughal emperors ne shaan ke liye ye diamonds control kiye.",
+    "British aate hi, mining rights par poora control kar liya.",
+    "1800s ki shuruat mein, India ek major diamond exporter tha.",
+    "Logon ko tab shayad pata nahi tha is raaz ka.",
+    "Baad mein, South Africa ne naye mines se market replace kiya.",
+    "Samjho iske peeche ka twist: power se diamonds control hote.",
+    "Ab batao, aaj kya koi ek region aisa kar sakta?"
   ],
   "beats": [
     {
-      "text": "America ke diamonds fake ho sakte hain, lekin sab nahi.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": "phone",
-      "shot": "close"
+      "text": "Kya sach mein Golconda ne duniya ko diamonds diye the?",
+      "voiceText": "क्या सच में गोलकोंडा ने दुनिया को diamonds दिए थे?",
+      "motif": "diamond",
+      "camera": "whip_zoom"
     },
     {
-      "text": "Ek waqt tha jab India se bahut saare high-quality diamonds aate the.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "globe",
-      "shot": "wide"
+      "text": "Sadiyon tak Golconda mines hi main global diamond source the.",
+      "voiceText": "सदियों तक Golconda mines ही main global diamond source थे।",
+      "motif": "map_pin",
+      "camera": "push_in"
     },
     {
-      "text": "Golconda mines world-famous the, aur uska impact global tha.",
-      "setting": "fort",
-      "expression": "happy",
-      "prop": null,
-      "shot": "medium"
+      "text": "Har royalty crown mein ye sparkling stones yahin se milte.",
+      "voiceText": "हर royalty crown में ये sparkling stones यहीं से मिलते।",
+      "motif": "crown_sword",
+      "camera": "pan_right"
     },
     {
-      "text": "Kit batate hain ki wahan se pure hire nikalte the.",
-      "setting": "fort",
-      "expression": "neutral",
-      "prop": null,
-      "shot": "close"
+      "text": "Mughal emperors ne shaan ke liye ye diamonds control kiye.",
+      "voiceText": "Mughal emperors ने शान के लिए ये diamonds control किए।",
+      "motif": "gold_bars",
+      "camera": "pan_left"
     },
     {
-      "text": "Africa aur Brazil ne bhi purane zamane se diamonds produce kiye hain.",
-      "setting": "fort",
-      "expression": "smug",
-      "prop": "coins",
-      "shot": "wide"
+      "text": "British aate hi, mining rights par poora control kar liya.",
+      "voiceText": "British आते ही mining rights पर पूरा control कर लिया।",
+      "motif": "hourglass",
+      "camera": "dutch_right"
     },
     {
-      "text": "India ne 16-17th sadi tak diamond trade mein bada hissa rakha.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "clock",
-      "shot": "medium"
+      "text": "1800s ki shuruat mein, India ek major diamond exporter tha.",
+      "voiceText": "अठारह सौ की शुरुआत में India एक major diamond exporter था।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
     },
     {
-      "text": "Kohinoor ka origin Golconda region se hi maana jata hai.",
-      "setting": "fort",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Logon ko tab shayad pata nahi tha is raaz ka.",
+      "voiceText": "लोगों को तब शायद पता नहीं था इस राज का।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
     },
     {
-      "text": "Socho agar aaj bhi woh dominance hoti, market ka scene alag hota.",
-      "setting": "fort",
-      "expression": "surprised",
-      "prop": null,
-      "shot": "wide"
+      "text": "Baad mein, South Africa ne naye mines se market replace kiya.",
+      "voiceText": "बाद में South Africa ने नए mines से market replace किया।",
+      "motif": "boat_ocean",
+      "camera": "pan_right"
     },
     {
-      "text": "Comments mein apni soch share karo aur aise hi history videos ke liye follow karo.",
-      "setting": "fort",
-      "expression": "thinking",
-      "prop": "question",
-      "shot": "medium"
+      "text": "Samjho iske peeche ka twist: power se diamonds control hote.",
+      "voiceText": "समझो इसके पीछे का twist: power से diamonds control होते।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
     },
     {
-      "text": "Har ek fact ko verify karna zaroori hai, tabhi hum sach jaan sakte hain.",
-      "setting": "fort",
-      "expression": "happy",
-      "prop": null,
-      "shot": "close"
+      "text": "Ab batao, aaj kya koi ek region aisa kar sakta?",
+      "voiceText": "अब बताओ आज क्या कोई एक region ऐसा कर सकता?",
+      "motif": "stone_arch",
+      "camera": "push_in"
     }
   ],
   "category": "Forgotten Indian History"

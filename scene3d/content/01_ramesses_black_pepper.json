@@ -59,70 +59,60 @@
       "text": "Ek secret spice ne badla Pharaoh ka legendary look!",
       "voiceText": "एक secret spice ने बदला Pharaoh का legendary look!",
       "motif": "pepper",
-      "stat": null,
       "camera": "whip_zoom"
     },
     {
       "text": "1200 BC mein Malabar se Egypt tak spice trade shuru hua.",
       "voiceText": "एक हज़ार दो सौ BC में Malabar से Egypt तक spice trade शुरू हुआ।",
       "motif": "map_pin",
-      "stat": "1200 BC",
       "camera": "push_in"
     },
     {
       "text": "Egyptian traders ne pepper ko chhupa kar ships mein bheja.",
       "voiceText": "Egyptian traders ने pepper को छुपा कर ships में भेजा।",
       "motif": "boat_ocean",
-      "stat": null,
       "camera": "pan_left"
     },
     {
       "text": "Ramesses II ko strong flavor pasand tha, isliye order kiya.",
-      "voiceText": "Ramesses II को strong flavor पसंद था, इसलिए order किया।",
+      "voiceText": "Ramesses II को strong flavor पसंद था इसलिए order किया।",
       "motif": "crown_sword",
-      "stat": null,
       "camera": "pan_right"
     },
     {
       "text": "Kuch mummification theories suggest nose cavity mein spices rakhe.",
       "voiceText": "कुछ mummification theories suggest nose cavity में spices रखे।",
       "motif": "mummy",
-      "stat": null,
       "camera": "dutch_left"
     },
     {
       "text": "Spice ki aroma supposedly preserve karti thi body after death.",
       "voiceText": "Spice की aroma supposedly preserve करती थी body after death।",
-      "motif": "clock_time",
-      "stat": null,
+      "motif": "hourglass",
       "camera": "dutch_right"
     },
     {
       "text": "Archaeologists ne kuch mummy samples mein pepper residue paaya.",
       "voiceText": "Archaeologists ने कुछ mummy samples में pepper residue पाया।",
-      "motif": "magnifying_glass",
-      "stat": null,
+      "motif": "brass_loupe",
       "camera": "push_in"
     },
     {
       "text": "Yeh findings Indo-Egypt trade ki purani connection hint karti hain.",
       "voiceText": "ये findings Indo-Egypt trade की पुरानी connection hint करती हैं।",
-      "motif": "chart_rise",
-      "stat": null,
+      "motif": "balance_scale",
       "camera": "pan_left"
     },
     {
       "text": "Spice trade ne power aur prestige dono ko boost kiya.",
       "voiceText": "Spice trade ने power और prestige दोनों को boost किया।",
-      "motif": "lightbulb_idea",
-      "stat": null,
+      "motif": "cutaway_slab",
       "camera": "pan_right"
     },
     {
       "text": "Aaj ka spice war kaun jeetega, tum kya sochte ho?",
-      "voiceText": "आज का spice war कौन जीतेगा, तुम क्या सोचते हो?",
-      "motif": "doorway",
-      "stat": null,
+      "voiceText": "आज का spice war कौन जीतेगा तुम क्या सोचते हो?",
+      "motif": "stone_arch",
       "camera": "whip_zoom"
     }
   ]
