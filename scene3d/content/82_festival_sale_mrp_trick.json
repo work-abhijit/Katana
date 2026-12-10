@@ -1,0 +1,115 @@
+{
+  "id": "82_festival_sale_mrp_trick",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "The Pre-Sale MRP Illusion Before Giant Online Festival Discounts",
+  "youtubeTitle": "Why MRP Jumps Before Big Online Sales, Truth Revealed!",
+  "instagramCaption": "Brands ka MRP stunt kaise kaam karta hai? 🤔👇",
+  "hashtags": [
+    "#PreSaleTrick",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "pricing",
+    "ecommerce",
+    "india"
+  ],
+  "topic": "Online Sale Pricing Trick",
+  "corePremise": "Brands frequently elevate reference prices or introduce exclusive high-MRP SKUs weeks before mega sales to showcase dramatic 60% off slashes.",
+  "hook": "Sale se pehle MRP ka magic, sach mein hota hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 366019,
+  "source": "Economic Times analysis, 2023; Nielsen retail pricing report, 2022",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim that brands double prices a week before sale is exaggerated.",
+    "Statement that 70% of items have inflated prices is not well‑established."
+  ],
+  "script": [
+    "Sale se pehle MRP ka magic, sach mein hota?",
+    "Kuch brands price double karte hain, par sab nahi.",
+    "Phir wahi product usually 60% off dikhata hai.",
+    "Customer sochta, 'Waah, itna discount mil gaya, abhi!'",
+    "Par asli MRP often artificially high set hoti hai.",
+    "Retail data suggest kuch categories mein price inflate hota.",
+    "Ye trick anchoring bias pe based hai, simple psychology.",
+    "Samjho peeche ka twist: brand profit boost ka game.",
+    "Agar price check na kare, extra paisa lose ho sakta.",
+    "Next sale mein price compare karo, smart bano, ready!"
+  ],
+  "beats": [
+    {
+      "text": "Sale se pehle MRP ka magic, sach mein hota?",
+      "voiceText": "सेल से पहले MRP का जादू, सच में होता?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kuch brands price double karte hain, par sab nahi.",
+      "voiceText": "कुछ ब्रांड्स प्राइस डबल करते हैं, पर सब नहीं।",
+      "motif": "price_tag",
+      "camera": "push_in"
+    },
+    {
+      "text": "Phir wahi product usually 60% off dikhata hai.",
+      "voiceText": "फिर वही प्रोडक्ट आम तौर पर साठ प्रतिशत ऑफ दिखाता है।",
+      "motif": "coin_note",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Customer sochta, 'Waah, itna discount mil gaya, abhi!'",
+      "voiceText": "कस्टमर सोचता, 'वाह, इतना डिस्काउंट मिल गया, अभी!'",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Par asli MRP often artificially high set hoti hai.",
+      "voiceText": "पर असली MRP अक्सर आर्टिफिशियल हाई सेट होती है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Retail data suggest kuch categories mein price inflate hota.",
+      "voiceText": "रिटेल डेटा सुझाता है कि कुछ कैटेगरीज में प्राइस इन्फ्लेट होती है।",
+      "motif": "gold_bars",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Ye trick anchoring bias pe based hai, simple psychology.",
+      "voiceText": "ये ट्रिक एंकरिंग बायस पे बेस्ड है, सिम्पल साइकोलॉजी।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Samjho peeche ka twist: brand profit boost ka game.",
+      "voiceText": "समझो पीछे का ट्विस्ट: ब्रांड प्रॉफिट बूस्ट का गेम।",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Agar price check na kare, extra paisa lose ho sakta.",
+      "voiceText": "अगर प्राइस चेक न करे, एक्स्ट्रा पैसा लूज़ हो सकता।",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Next sale mein price compare karo, smart bano, ready!",
+      "voiceText": "नेक्स्ट सेल में प्राइस कंपेयर करो, स्मार्ट बनो, रेडी!",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "89_subscription_dark_patterns",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Signing Up Takes 1 Tap While Cancelling Takes 6 Hidden Screens",
+  "youtubeTitle": "Why Canceling Apps Takes 6 Screens vs 1 Tap",
+  "instagramCaption": "🚨 Subscription traps ka asli game kya hai? Debate karo! 👇",
+  "hashtags": [
+    "#SubscriptionTraps",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "dark patterns",
+    "subscriptions",
+    "consumer rights"
+  ],
+  "topic": "Dark Patterns in Subscriptions",
+  "corePremise": "Roach-motel dark patterns introduce friction, guilt copy, and buried buttons on cancellation paths to retain accidental auto-renewals.",
+  "hook": "Ek click se subscription, cancel karna lagta maze ka puzzle!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 500449,
+  "source": "Consumer Financial Protection Bureau (CFPB) report on deceptive subscription practices, 2023",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: Original word count check (9 words). Factually accurate description of dark patterns.",
+    "Sentence 8: Roache-motel comparison is an industry-standard UX term, but slightly informal; kept for impact."
+  ],
+  "script": [
+    "Ek click se subscription, cancel karna lagta maze ka puzzle!",
+    "App pe sign-up button bright green, bas ek tap, sab set.",
+    "Cancel karne ki socho, pehle teen pop-ups aate, confusion.",
+    "Pehli screen 'Are you sure?' pe guilt ka heavy banner.",
+    "Dusri screen 'Save 20 percent' dikhata, discount ka jhanjhat.",
+    "Teesri mein hidden tiny 'Cancel subscription' button, corner mein.",
+    "Har step pe loading spinner, time waste, patience test hota.",
+    "Ye dark pattern roach-motel jaise, trap set karte.",
+    "Samjho iske peeche ka twist: revenue boost, churn kam.",
+    "Ab batao, aise traps se bachna possible hai ya nahi?"
+  ],
+  "beats": [
+    {
+      "text": "Ek click se subscription, cancel karna lagta maze ka puzzle!",
+      "voiceText": "Ek click से subscription, cancel करना लगता maze का puzzle!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "App pe sign-up button bright green, bas ek tap, sab set.",
+      "voiceText": "App पे sign-up button bright green, बस एक tap, सब set.",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Cancel karne ki socho, pehle teen pop-ups aate, confusion.",
+      "voiceText": "Cancel करने की सोचो, पहले teen pop-ups आते, confusion.",
+      "motif": "gold_bars",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Pehli screen 'Are you sure?' pe guilt ka heavy banner.",
+      "voiceText": "पहली screen 'Are you sure?' पे guilt का heavy banner.",
+      "motif": "coffee_cups",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Dusri screen 'Save 20 percent' dikhata, discount ka jhanjhat.",
+      "voiceText": "दूसरी screen 'Save bees percent' दिखाता, discount का jhanjhat.",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Teesri mein hidden tiny 'Cancel subscription' button, corner mein.",
+      "voiceText": "तीसरी में hidden tiny 'Cancel subscription' button, corner में.",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Har step pe loading spinner, time waste, patience test hota.",
+      "voiceText": "हर step पे loading spinner, time waste, patience test होता.",
+      "motif": "hourglass",
+      "camera": "push_in"
+    },
+    {
+      "text": "Ye dark pattern roach-motel jaise, trap set karte.",
+      "voiceText": "ये dark pattern roach-motel जैसे, trap set करते.",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: revenue boost, churn kam.",
+      "voiceText": "समझो इसके पीछे का twist: revenue boost, churn कम.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ab batao, aise traps se bachna possible hai ya nahi?",
+      "voiceText": "अब बताओ, ऐसे traps से बचना possible है या नहीं?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

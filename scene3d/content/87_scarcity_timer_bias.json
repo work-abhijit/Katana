@@ -1,0 +1,117 @@
+{
+  "id": "87_scarcity_timer_bias",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "How 'Only 2 Left' Scarcity Timers Hijack Rational Shopping",
+  "youtubeTitle": "Why You Fall For 'Only 2 Left' Scarcity Traps",
+  "instagramCaption": "Sasta mil raha hai ya bas scam ho raha hai? 💸 Samjho is marketing ka asli game aur apne paise bachao! 👇",
+  "hashtags": [
+    "#MoneyPsychology",
+    "#ConsumerBehavior",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "psychology",
+    "money",
+    "marketing",
+    "shopping",
+    "scams",
+    "india"
+  ],
+  "topic": "Psychology of Artificial Scarcity in Shopping",
+  "corePremise": "Artificial countdown clocks and low-stock warnings trigger loss aversion, pushing shoppers to check out before comparing real alternatives.",
+  "hook": "Woh Only Two Left wala timer aapko loot raha hai.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 165781,
+  "source": "Cialdini, R. B. (2006). Influence: The Psychology of Persuasion.",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 exaggerates the timer as a theft.",
+    "Sentence 8 claims real stock never gets that low, which is false."
+  ],
+  "script": [
+    "Only Two Left timer aapko dhokha de raha hai.",
+    "Online shopping sites aksar fake urgency create karti hain.",
+    "Dimag sochta hai product jaldi khatam ho jayega.",
+    "Iske peeche ka logic hamari loss aversion tendency hai.",
+    "Hum quality se zyada availability par dhyan dete hain.",
+    "Countdown dekhte hi logical thinking thodi si ruk jati.",
+    "Tab bina compare kiye seedha checkout button dabate hain.",
+    "Real stock itna kam nahi hota, aksar extra hota.",
+    "Asli reason yeh hai, aapko jaldi kharidne ka trap.",
+    "Agli baar timer dekh kar thoda sochna zaroori hai."
+  ],
+  "beats": [
+    {
+      "text": "Only Two Left timer aapko dhokha de raha hai.",
+      "voiceText": "Only दो Left timer aapko dhokha de raha hai.",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Online shopping sites aksar fake urgency create karti hain.",
+      "voiceText": "Online shopping sites aksar fake urgency create karti hain.",
+      "motif": "price_tag",
+      "camera": "push_in"
+    },
+    {
+      "text": "Dimag sochta hai product jaldi khatam ho jayega.",
+      "voiceText": "Dimag sochta hai product jaldi khatam ho jayega.",
+      "motif": "brain_spotlight",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Iske peeche ka logic hamari loss aversion tendency hai.",
+      "voiceText": "Iske peeche ka logic hamari loss aversion tendency hai.",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Hum quality se zyada availability par dhyan dete hain.",
+      "voiceText": "Hum quality se zyada availability par dhyan dete hain.",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Countdown dekhte hi logical thinking thodi si ruk jati.",
+      "voiceText": "Countdown dekhte hi logical thinking thodi si ruk jati.",
+      "motif": "hourglass",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Tab bina compare kiye seedha checkout button dabate hain.",
+      "voiceText": "Tab bina compare kiye seedha checkout button dabate hain.",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Real stock itna kam nahi hota, aksar extra hota.",
+      "voiceText": "Real stock itna kam nahi hota, aksar extra hota.",
+      "motif": "shield_lock",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Asli reason yeh hai, aapko jaldi kharidne ka trap.",
+      "voiceText": "Asli reason yeh hai, aapko jaldi kharidne ka trap.",
+      "motif": "brain_spotlight",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Agli baar timer dekh kar thoda sochna zaroori hai.",
+      "voiceText": "Agli baar timer dekh kar thoda sochna zaroori hai.",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

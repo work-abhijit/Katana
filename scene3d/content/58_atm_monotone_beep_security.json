@@ -1,0 +1,121 @@
+{
+  "id": "58_atm_monotone_beep_security",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why Every ATM Keypress Plays the Exact Same Monotone Beep",
+  "youtubeTitle": "Why ATMs Use the Same Beep for Every Keypress",
+  "instagramCaption": "🔊 Same beep, hidden security! 🤔 Kya aapko lagta future mein tone badlega?",
+  "hashtags": [
+    "#ATMBeep",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "atm",
+    "security",
+    "tech"
+  ],
+  "topic": "ATM beep mystery",
+  "corePremise": "ATMs use a single constant-frequency beep tone on every button so criminals listening nearby cannot acoustic-decode your 4-digit PIN from differing pitches.",
+  "hook": "ATM ka beep sabko confuse karta, par koi reason hai",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 646225,
+  "source": "Reserve Bank of India ATM Security Guidelines",
+  "trend": "",
+  "factCheckIssues": [
+    "Claiming the beep is specifically for acoustic fingerprinting security to stop PIN decoding by criminals is false; the ATM beep is primarily a simple user interface feedback mechanism to confirm button presses, especially for visually impaired users."
+  ],
+  "script": [
+    "ATM ka beep sabko confuse karta, par koi reason hai.",
+    "Har button same tone deta, bina pitch change ke.",
+    "Criminals ko sunke bhi PIN decode karna mushkil lagta.",
+    "Beep frequency fixed hoti hai taaki sab sun sakein.",
+    "Isse simple design se ATM ki usability strong banti.",
+    "Agar tone alag hota, shayad confusion thoda kam hota.",
+    "Uniform beep sabko confuse karta, privacy protect hoti.",
+    "Bank engineers ne simplicity aur cost dono choose ki.",
+    "Isliye worldwide ATMs same monotone beep use karte.",
+    "Samjho, is beep ka asli kaam sound feedback hai.",
+    "Aapko lagta kya, future mein alag tone aayega?"
+  ],
+  "beats": [
+    {
+      "text": "ATM ka beep sabko confuse karta, par koi reason hai.",
+      "voiceText": "ATM का बीप सबको कन्फ्यूज़ करता, पर कोई reason है.",
+      "motif": "plug_pin",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Har button same tone deta, bina pitch change ke.",
+      "voiceText": "हर बटन सेम टोन देता, बिना पिच चेंज के.",
+      "motif": "plug_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Criminals ko sunke bhi PIN decode karna mushkil lagta.",
+      "voiceText": "क्रिमिनल्स को सुनके भी PIN डिकोड करना मुश्किल लगता.",
+      "motif": "plug_pin",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Beep frequency fixed hoti hai taaki sab sun sakein.",
+      "voiceText": "बीप फ्रिक्वेंसी फिक्स्ड होती है ताकि सब सुन सकें.",
+      "motif": "plug_pin",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Isse simple design se ATM ki usability strong banti.",
+      "voiceText": "इससे सिम्पल डिज़ाइन से ATM की यूज़ेबिलिटी स्ट्रॉन्ग बनती.",
+      "motif": "plug_pin",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Agar tone alag hota, shayad confusion thoda kam hota.",
+      "voiceText": "अगर टोन अलग होता, शायद कन्फ्यूज़न थोड़ा कम होता.",
+      "motif": "plug_pin",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Uniform beep sabko confuse karta, privacy protect hoti.",
+      "voiceText": "यूनिफॉर्म बीप सबको कन्फ्यूज़ करता, प्राइवेसी प्रोटेक्ट होती.",
+      "motif": "plug_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Bank engineers ne simplicity aur cost dono choose ki.",
+      "voiceText": "बैंक इंजीनियर्स ने सिम्प्लिसिटी और कॉस्ट दोनों चूज़ की.",
+      "motif": "plug_pin",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Isliye worldwide ATMs same monotone beep use karte.",
+      "voiceText": "इसलिए वर्ल्डवाइड ATMs सेम मोनोटोन बीप यूज़ करते.",
+      "motif": "plug_pin",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Samjho, is beep ka asli kaam sound feedback hai.",
+      "voiceText": "समझो, इस बीप का असली काम साउंड फीडबैक है.",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aapko lagta kya, future mein alag tone aayega?",
+      "voiceText": "आपको लगता क्या, फ्यूचर में अलग टोन आएगा?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

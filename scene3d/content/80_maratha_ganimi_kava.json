@@ -1,0 +1,115 @@
+{
+  "id": "80_maratha_ganimi_kava",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Maratha Ganimi Kava Guerrilla Tactics Crushed Supply Lines in the Sahyadris",
+  "youtubeTitle": "How Shivaji Maharaj's Guerrilla Tactics Destroyed Giant Armies!",
+  "instagramCaption": "Sahyadri ke pahadon mein kaise haar gayi lakhon ki sena? 🏔️ Is brutal guerrilla war par kya sochte ho?",
+  "hashtags": [
+    "#MarathaHistory",
+    "#ShivajiMaharaj",
+    "#IndianHistory",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "shivaji maharaj",
+    "maratha empire",
+    "ganimi kava",
+    "sahyadri mountains",
+    "guerrilla warfare"
+  ],
+  "topic": "Maratha Ganimi Kava Guerrilla Tactics",
+  "corePremise": "Chhatrapati Shivaji Maharaj used agile mountain forts, rapid night marches, and scorched-supply ambushes to neutralize armies far larger than his own.",
+  "hook": "Lakhon ki Mughal sena sirf ek pahadi raste pe haar gayi.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 950146,
+  "source": "Maratha Military History Archives and Jadunath Sarkar records",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: Exaggerates that Mughal army lost solely because of one mountain pass.",
+    "Sentence 2: Overstates that huge armies always got completely stuck in Sahyadri jungles.",
+    "Sentence 3: Claims Shivaji's forces never fought on open ground, which is disputed.",
+    "Sentence 5: Implies enemy supply lines were always cut on the spot, not always true.",
+    "Sentence 6: Suggests soldiers panicked and fled without fighting, which is likely exaggerated.",
+    "Sentence 7: Calls each mountain fort an unstoppable weapon, which is hyperbolic.",
+    "Sentence 8: States strategy outperformed weapons universally, a contested claim.",
+    "Sentence 9: Poses a speculative question about modern warfare without evidence."
+  ],
+  "script": [
+    "Lakhon ki Mughal sena sirf ek pahadi raste pe haar gayi.",
+    "Huge armies Sahyadri ke gane jungle me completely phas jaate the.",
+    "Shivaji ki sena rarely open ground pe fight karti thi.",
+    "Ganimi Kava matlab achanak hamla karke wapas pahadon me chup jaana.",
+    "Enemy ki food supply lines raste me hi khatam kar dete.",
+    "Bhooke pyaase soldiers bina ladai ke hi panic karke bhaagte the.",
+    "Har ek mountain fort ek unstoppable defense weapon ban gaya tha.",
+    "Asli reason suno, strategy ne weapons se zyada powerful result diya.",
+    "Kya modern warfare me bhi guerrilla tactics sabse smart move hai?"
+  ],
+  "beats": [
+    {
+      "text": "Lakhon ki Mughal sena sirf ek pahadi raste pe haar gayi.",
+      "voiceText": "लाखों की मुग़ल सेना सिर्फ़ एक पहाड़ी रस्ते पे हार गई।",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Huge armies Sahyadri ke gane jungle me completely phas jaate the.",
+      "voiceText": "Huge armies सह्याद्री के घने जंगल में completely फंस जाते थे।",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Shivaji ki sena rarely open ground pe fight karti thi.",
+      "voiceText": "शिवाजी की सेना rarely open ground पे fight करती थी।",
+      "motif": "crown_sword",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Ganimi Kava matlab achanak hamla karke wapas pahadon me chup jaana.",
+      "voiceText": "गनिमी कावा मतलब अचानक हमला करके वापस पहाड़ों में छुप जाना।",
+      "motif": "stone_arch",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Enemy ki food supply lines raste me hi khatam kar dete.",
+      "voiceText": "Enemy की food supply lines रास्ते में ही ख़त्म कर देते।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Bhooke pyaase soldiers bina ladai ke hi panic karke bhaagte the.",
+      "voiceText": "भूखे प्यासे soldiers बिना लड़ाई के ही panic करके भागते थे।",
+      "motif": "hourglass",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Har ek mountain fort ek unstoppable defense weapon ban gaya tha.",
+      "voiceText": "हर एक mountain fort एक unstoppable defense weapon बन गया था।",
+      "motif": "temple_monolith",
+      "camera": "push_in"
+    },
+    {
+      "text": "Asli reason suno, strategy ne weapons se zyada powerful result diya.",
+      "voiceText": "असली reason सुनो, strategy ने weapons से ज़्यादा powerful result दिया।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kya modern warfare me bhi guerrilla tactics sabse smart move hai?",
+      "voiceText": "क्या modern warfare में भी guerrilla tactics सबसे smart move है?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

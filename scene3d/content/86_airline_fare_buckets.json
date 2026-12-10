@@ -1,0 +1,115 @@
+{
+  "id": "86_airline_fare_buckets",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Checking the Same Flight Ticket Price Twice Makes It Jump",
+  "youtubeTitle": "Why Flight Prices Jump When You Refresh, Explained!",
+  "instagramCaption": "Ticket price upar-chadh gaya? 🤔 Real reason kya hai, batao! #MoneyMindset",
+  "hashtags": [
+    "#AirfareMystery",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "airline",
+    "fare",
+    "psychology",
+    "india"
+  ],
+  "topic": "Airline Fare Dynamics",
+  "corePremise": "Airline fare buckets dynamically lock inventory as seats fill or temporary holds clear—rather than simply punishing individual browser cookies.",
+  "hook": "Ticket price upar-chadh gaya? Dekho kaise!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 180469,
+  "source": "IATA Revenue Management Guidelines",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 7 claims cookies or IP tracking are never used, but some dynamic pricing models and OTAs do use tracking for personalization or price discrimination."
+  ],
+  "script": [
+    "Ticket price upar-chadh gaya? Dekho kaise!",
+    "Airlines apni seats ko buckets mein divide karte hain.",
+    "Har bucket ka ek fixed price hota hai, sab alag.",
+    "Jab koi seat booking hoti, us bucket ka inventory lock hota.",
+    "Agar aap refresh karte, system dusri bucket ki demand check karta.",
+    "Demand badhne se price bucket upar shift ho jata hai.",
+    "Zyadatar cookies ya IP tracking nahi, sirf real-time seat fill.",
+    "Jab seats kam hoti, airlines higher fare bucket activate karti.",
+    "Samjho iske peeche ka twist: inventory lock hi price jhatka deta.",
+    "Ab aap kya sochenge, price fix karna chahiye ya market?"
+  ],
+  "beats": [
+    {
+      "text": "Ticket price upar-chadh gaya? Dekho kaise!",
+      "voiceText": "टiket प्राइस ऊपर-चढ़ गया? देखो कैसे!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Airlines apni seats ko buckets mein divide karte hain.",
+      "voiceText": "Airlines अपनी seats को buckets में divide करते हैं.",
+      "motif": "balance_scale",
+      "camera": "push_in"
+    },
+    {
+      "text": "Har bucket ka ek fixed price hota hai, sab alag.",
+      "voiceText": "हर bucket का एक fixed price होता है, सब अलग.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Jab koi seat booking hoti, us bucket ka inventory lock hota.",
+      "voiceText": "जब कोई seat booking होती, उस bucket का inventory lock होता.",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Agar aap refresh karte, system dusri bucket ki demand check karta.",
+      "voiceText": "अगर आप refresh करते, system दूसरी bucket की demand चेक करता.",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Demand badhne se price bucket upar shift ho jata hai.",
+      "voiceText": "Demand बढ़ने से price bucket ऊपर shift हो जाता है.",
+      "motif": "brain_spotlight",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Zyadatar cookies ya IP tracking nahi, sirf real-time seat fill.",
+      "voiceText": "ज़्यादातर cookies या IP tracking नहीं, सिर्फ real-time seat fill.",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Jab seats kam hoti, airlines higher fare bucket activate karti.",
+      "voiceText": "जब seats कम होती, airlines higher fare bucket activate करती.",
+      "motif": "gold_bars",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: inventory lock hi price jhatka deta.",
+      "voiceText": "समझो इसके पीछे का twist: inventory lock ही price झटका देता.",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ab aap kya sochenge, price fix karna chahiye ya market?",
+      "voiceText": "अब आप क्या सोचेंगे, price fix करना चाहिए या market?",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

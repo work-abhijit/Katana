@@ -1,0 +1,110 @@
+{
+  "id": "74_indus_valley_sewer_drains",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Indus Valley Cities Built Covered Sewer Drains 4,000 Years Ago",
+  "youtubeTitle": "Ancient India's Ultra-Modern Underground Drainage System",
+  "instagramCaption": "Char hazaar saal pehle India ke paas world ka best drainage system tha! 🤯 Yeh genius engineering dekh kar kya lagta hai? 👇",
+  "hashtags": [
+    "#IndusValley",
+    "#ForgottenIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#AncientHistory",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#HindiFacts"
+  ],
+  "tags": [
+    "indus valley civilization",
+    "mohenjo daro drainage",
+    "dholavira ancient engineering",
+    "ancient indian history"
+  ],
+  "topic": "Ancient Indus Valley Drainage System",
+  "corePremise": "Dholavira and Mohenjo-daro homes connected baked-brick bathing rooms directly into sloped municipal underground brick channels with inspection sumps.",
+  "hook": "Aaj ke modern toilets se behtar drainage system char hazaar saal pehle tha.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 328372,
+  "source": "Archaeological Survey of India excavations at Mohenjo-daro and Dholavira",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim that ancient drainage was better than modern toilets is exaggerated.",
+    "Statement that every house had private bathing rooms is inaccurate.",
+    "Implying municipal pipes were perfectly sloped is overstated.",
+    "Assertion that smart cities directly copy this ancient network is unverified."
+  ],
+  "script": [
+    "Aaj ke modern toilets se pehle, 4000 saal purana drainage tha.",
+    "Mohenjo-daro aur Dholavira mein kuch gharon mein private baths milte.",
+    "Pani brick-lined channels se niche underground flow hota tha.",
+    "Drainage slope aisa tha ki paani rukta ya block nahi hota.",
+    "Raste mein bade sumps banaye gaye safai ke liye.",
+    "Naali ke upar stone slabs rakhe jaate, badbu kam hoti.",
+    "Kuch smart city projects ab ancient drainage se inspire hote hain.",
+    "Bina modern machines ke, ye engineering kaam karti thi.",
+    "Kya aaj ki cities is purane system se compete kar sakti?"
+  ],
+  "beats": [
+    {
+      "text": "Aaj ke modern toilets se pehle, 4000 saal purana drainage tha.",
+      "voiceText": "आज के modern toilets से पहले, चार हज़ार साल पुराना drainage था।",
+      "motif": "mummy",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Mohenjo-daro aur Dholavira mein kuch gharon mein private baths milte.",
+      "voiceText": "Mohenjo-daro और Dholavira में कुछ घरों में private baths मिलते।",
+      "motif": "mummy",
+      "camera": "push_in"
+    },
+    {
+      "text": "Pani brick-lined channels se niche underground flow hota tha.",
+      "voiceText": "पानी brick-lined channels से नीचे underground flow होता था।",
+      "motif": "mummy",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Drainage slope aisa tha ki paani rukta ya block nahi hota.",
+      "voiceText": "Drainage slope ऐसा था कि पानी रुकता या block नहीं होता।",
+      "motif": "mummy",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Raste mein bade sumps banaye gaye safai ke liye.",
+      "voiceText": "रास्ते में बड़े sumps बनाए गए सफ़ाई के लिए।",
+      "motif": "mummy",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Naali ke upar stone slabs rakhe jaate, badbu kam hoti.",
+      "voiceText": "नाली के ऊपर stone slabs रखे जाते, बदबू कम होती।",
+      "motif": "mummy",
+      "camera": "push_in"
+    },
+    {
+      "text": "Kuch smart city projects ab ancient drainage se inspire hote hain.",
+      "voiceText": "कुछ smart city projects अब ancient drainage से inspire होते हैं।",
+      "motif": "mummy",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Bina modern machines ke, ye engineering kaam karti thi.",
+      "voiceText": "बिना modern machines के, ये engineering काम करती थी।",
+      "motif": "mummy",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kya aaj ki cities is purane system se compete kar sakti?",
+      "voiceText": "क्या आज की cities इस पुराने system से compete कर सकती?",
+      "motif": "mummy",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

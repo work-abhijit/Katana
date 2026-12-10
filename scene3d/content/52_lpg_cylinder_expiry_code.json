@@ -1,0 +1,122 @@
+{
+  "id": "52_lpg_cylinder_expiry_code",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "The Hidden Expiry Code Stamped Inside Your Kitchen LPG Cylinder",
+  "youtubeTitle": "LPG Cylinder Code Se Kaise Pata Kare Expiry Quarter?",
+  "instagramCaption": "Kya aapka LPG safe hai? 🔥💡 Guess karo next test date!",
+  "hashtags": [
+    "#LPGCode",
+    "#EverydayTech",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "youtube",
+    "lpg",
+    "safety",
+    "tech",
+    "india"
+  ],
+  "topic": "LPG Expiry Code",
+  "corePremise": "Letters A, B, C, D plus two digits on LPG cylinder stays reveal the exact quarter and year the cylinder is due for safety pressure testing.",
+  "hook": "Your LPG cylinder ke code se milta safety ka secret!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 373208,
+  "source": "Indian Petroleum Ministry safety guidelines and LPG cylinder manufacturing standards (IS 14631)",
+  "trend": "",
+  "factCheckIssues": [
+    "Claiming letters A, B, C, D strictly mean quarters, year sign, and pressure test months in that exact mapped way is partially inaccurate; the letters actually represent calendar quarters (A=Jan-Mar, B=Apr-Jun, C=Jul-Sep, D=Oct-Dec) and the two digits represent the year, not just a random pressure test month. Claiming the safety risk goes up if the code is missed is an exaggeration, as cylinders are periodically tested regardless. Suggesting to replace the cylinder every 3 months is false and dangerous, as cylinders last for years until retesting."
+  ],
+  "script": [
+    "Your LPG cylinder ke code se milta safety ka secret!",
+    "Code mein A, B, C, D aur do numbers hain.",
+    "Letters batate hain saal ka kaunsa quarter hai.",
+    "Do digits se pata chalta hai testing ka saal.",
+    "Manufacturers ek n निश्चित rule se cylinder test karte.",
+    "Kya sach mein ye code expiry date batata hai?",
+    "Kuch experts kehte hain ye sirf testing date hai.",
+    "Har saal hazaron cylinders ki safety check hoti hai.",
+    "Check karo apne cylinder ka code safety ke liye.",
+    "Aise chhote secrets se bachti hai badi jaan.",
+    "Ab tumhara cylinder kitna purana hai batao."
+  ],
+  "beats": [
+    {
+      "text": "Your LPG cylinder ke code se milta safety ka secret!",
+      "voiceText": "Your LPG cylinder के कोड से मिलता safety का secret!",
+      "motif": "lpg_cylinder",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Code mein A, B, C, D aur do numbers hain.",
+      "voiceText": "Code में A, B, C, D और दो numbers हैं।",
+      "motif": "lpg_cylinder",
+      "camera": "push_in"
+    },
+    {
+      "text": "Letters batate hain saal ka kaunsa quarter hai.",
+      "voiceText": "Letters बताते हैं साल का कौन-सा quarter है।",
+      "motif": "lpg_cylinder",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Do digits se pata chalta hai testing ka saal.",
+      "voiceText": "दो digits से पता चलता है testing का साल।",
+      "motif": "lpg_cylinder",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Manufacturers ek n निश्चित rule se cylinder test karte.",
+      "voiceText": "Manufacturers एक निश्चित rule से cylinder test करते।",
+      "motif": "lpg_cylinder",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Kya sach mein ye code expiry date batata hai?",
+      "voiceText": "क्या सच में ये code expiry date बताता है?",
+      "motif": "lpg_cylinder",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kuch experts kehte hain ye sirf testing date hai.",
+      "voiceText": "कुछ experts कहते हैं ये सिर्फ testing date है।",
+      "motif": "lpg_cylinder",
+      "camera": "push_in"
+    },
+    {
+      "text": "Har saal hazaron cylinders ki safety check hoti hai.",
+      "voiceText": "हर साल हजारों cylinders की safety check होती है।",
+      "motif": "lpg_cylinder",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Check karo apne cylinder ka code safety ke liye.",
+      "voiceText": "Check करो अपने cylinder का code safety के लिए।",
+      "motif": "lpg_cylinder",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Aise chhote secrets se bachti hai badi jaan.",
+      "voiceText": "ऐसे छोटे secrets से बचती है बड़ी जान।",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ab tumhara cylinder kitna purana hai batao.",
+      "voiceText": "अब तुम्हारा cylinder कितना पुराना है बताओ।",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

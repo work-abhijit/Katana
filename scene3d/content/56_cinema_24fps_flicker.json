@@ -1,0 +1,119 @@
+{
+  "id": "56_cinema_24fps_flicker",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why Cinema Projectors Flash Every Movie Frame Twice at 48 Hz",
+  "youtubeTitle": "Why Movie Projectors Flash Every Frame Twice!",
+  "instagramCaption": "Kabhi socha hai theater ki screen blink kyun nahi karti? Drop your thoughts below! 🎬👇",
+  "hashtags": [
+    "#CinemaTech",
+    "#MovieFacts",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "cinema projector",
+    "movie frames",
+    "24 fps",
+    "flicker fusion",
+    "film projection"
+  ],
+  "topic": "Why cinema projectors flash frames twice",
+  "corePremise": "Traditional film is shot at 24 fps, so theater shutters flash each frame twice or thrice to pass human flicker fusion threshold without speeding up the movie.",
+  "hook": "Theatre ki screen par film twenty four fps par chalti hai.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 664296,
+  "source": "Motion Picture Industry Standards and ANSI Projection Guidelines",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 oversimplifies flicker cause.",
+    "Sentence 4 misstates shutter action; it blocks light between frames, not cuts each frame twice.",
+    "Sentence 5 incorrect flash count; actual rate ~48 flashes per second, not 40.",
+    "Sentence 6 wrong flicker frequency claim; human flicker fusion threshold around 60 Hz, not 40 Hz.",
+    "Sentence 8 exaggerated headache claim."
+  ],
+  "script": [
+    "Theatre ki screen par film aam tor par 24 fps chalti.",
+    "Ek frame dikhne ke baad dark gap se flicker hota.",
+    "Human eye ko lagataar image chahiye, bina interruption ke.",
+    "Mechanical shutter frames ke beech light ko block karta hai.",
+    "Projector lamp har second lagbhag 48 baar flash hota.",
+    "Ye 48 Hz flicker human brain ki detection se upar hota.",
+    "Film reel ki speed maintain karne ke liye ye method use.",
+    "Agar flicker zyada ho, to sir dard ho sakta.",
+    "Yahi hai us engineering ka hidden twist, samajh lo.",
+    "Digital projectors mein mechanical shutter ab bilkul nahi hota."
+  ],
+  "beats": [
+    {
+      "text": "Theatre ki screen par film aam tor par 24 fps chalti.",
+      "voiceText": "थिएटर की स्क्रीन पर फिल्म आम तौर पर चौबीस fps चलती।",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ek frame dikhne ke baad dark gap se flicker hota.",
+      "voiceText": "एक फ्रेम दिखने के बाद डार्क गैप से फ्लिकर होता।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Human eye ko lagataar image chahiye, bina interruption ke.",
+      "voiceText": "Human eye को लगातार इमेज चाहिए, बिना interruption के।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Mechanical shutter frames ke beech light ko block karta hai.",
+      "voiceText": "Mechanical shutter फ्रेम्स के बीच लाइट को ब्लॉक करता है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Projector lamp har second lagbhag 48 baar flash hota.",
+      "voiceText": "प्रोजैक्टर लैंप हर सेकंड लगभग अड़तालीस बार फ्लैश होता।",
+      "motif": "plug_pin",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ye 48 Hz flicker human brain ki detection se upar hota.",
+      "voiceText": "ये अड़तालीस Hz फ्लिकर human brain की डिटेक्शन से ऊपर होता।",
+      "motif": "battery_signal",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Film reel ki speed maintain karne ke liye ye method use.",
+      "voiceText": "फिल्म रील की स्पीड मेंटेन करने के लिए ये मेथड यूज़।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Agar flicker zyada ho, to sir dard ho sakta.",
+      "voiceText": "अगर फ्लिकर ज़्यादा हो, तो सिर दर्द हो सकता।",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yahi hai us engineering ka hidden twist, samajh lo.",
+      "voiceText": "यही है उस इंजीनियरिंग का हिडन ट्विस्ट, समझ लो।",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Digital projectors mein mechanical shutter ab bilkul nahi hota.",
+      "voiceText": "Digital projectors में mechanical shutter अब बिल्कुल नहीं होता।",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

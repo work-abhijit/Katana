@@ -1,0 +1,114 @@
+{
+  "id": "68_illusory_truth_forwards",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "How Seeing a Fake Forward 3 Times Tricks Your Brain Into Believing It",
+  "youtubeTitle": "Why 3 Repeats Make Fake News Feel True!",
+  "instagramCaption": "Kya aap bhi repeat se dhokha kha rahe ho? 🤔👇",
+  "hashtags": [
+    "#IllusoryTruth",
+    "#DarkPsychologyIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "youtube",
+    "psychology",
+    "illusions",
+    "repetition"
+  ],
+  "topic": "Illusory Truth Effect",
+  "corePremise": "The Illusory Truth Effect causes brains to mistake processing familiarity from repetition for factual accuracy—even when a claim lacks proof.",
+  "hook": "Ek fake news baar baar dekh kar, dimag dhokha khaata!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 26877,
+  "source": "Robert F. Potter et al., 2009 study on Illusory Truth Effect, Journal of Personality and Social Psychology",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5 claims studies show belief doubles after three repeats – exaggerated and not well‑established."
+  ],
+  "script": [
+    "Ek fake news baar baar dekh, dimag bilkul dhokha khaata!",
+    "Pehli baar curiosity spark hoti, brain novelty note karta.",
+    "Doosri baar familiar lagta, hum automatically trust karte.",
+    "Teesri repeat se illusion truth effect dheere dheere activate hota.",
+    "Kuch studies kehti hain, teen repeats se belief badh sakta.",
+    "Yeh bias political memes, ads, aur WhatsApp forwards mein chalti.",
+    "Brain familiarity ko shortcut samajhta, proof ko nazarandaaz karta.",
+    "Isliye, teen baar sunne par fake claim sach lagne lagti.",
+    "Twist ye hai: repetition hi dimag ko cheat karta.",
+    "Ab socho, kitni baar repeat sunoge, sach maan loge?"
+  ],
+  "beats": [
+    {
+      "text": "Ek fake news baar baar dekh, dimag bilkul dhokha khaata!",
+      "voiceText": "एक fake news बार-बार देख, दिमाग बिलकुल धोखा खाता!",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Pehli baar curiosity spark hoti, brain novelty note karta.",
+      "voiceText": "पहली बार curiosity spark होती, दिमाग novelty नोट करता।",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Doosri baar familiar lagta, hum automatically trust karte.",
+      "voiceText": "दूसरी बार familiar लगता, हम automatically trust करते।",
+      "motif": "coffee_cups",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Teesri repeat se illusion truth effect dheere dheere activate hota.",
+      "voiceText": "तीसरी repeat से illusion truth effect धीरे-धीरे activate होता।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kuch studies kehti hain, teen repeats se belief badh sakta.",
+      "voiceText": "कुछ studies कहती हैं, तीन repeats से belief बढ़ सकता।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Yeh bias political memes, ads, aur WhatsApp forwards mein chalti.",
+      "voiceText": "ये bias political memes, ads, और WhatsApp forwards में चलती।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Brain familiarity ko shortcut samajhta, proof ko nazarandaaz karta.",
+      "voiceText": "दिमाग familiarity को shortcut समझता, proof को नजरअंदाज़ करता।",
+      "motif": "battery_signal",
+      "camera": "push_in"
+    },
+    {
+      "text": "Isliye, teen baar sunne par fake claim sach lagne lagti.",
+      "voiceText": "इसलिए, तीन बार सुनने पर fake claim सच लगने लगती।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Twist ye hai: repetition hi dimag ko cheat karta.",
+      "voiceText": "ट्विस्ट ये है: repetition ही दिमाग को cheat करता।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ab socho, kitni baar repeat sunoge, sach maan loge?",
+      "voiceText": "अब सोचो, कितनी बार repeat सुनोगे, सच मान लोगे?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

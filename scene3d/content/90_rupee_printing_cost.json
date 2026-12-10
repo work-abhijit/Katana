@@ -1,0 +1,109 @@
+{
+  "id": "90_rupee_printing_cost",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "What Printing a Single Rs 500 Note Actually Costs vs Its Face Value",
+  "youtubeTitle": "The Secret Cost Of Rs 500 Note Revealed! 🤯",
+  "instagramCaption": "Kitna aata hai ek Rs 500 note ko chapne ka asli kharcha? 💸 Batao comment section mein! 👇 #MoneyFacts #India",
+  "hashtags": [
+    "#CurrencyFacts",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "rbi notes",
+    "indian currency",
+    "money facts",
+    "500 rupee note"
+  ],
+  "topic": "Printing cost of Indian currency",
+  "corePremise": "RBI data reveals printing each cotton-linen Rs 500 banknote with advanced security threads and intaglio ink costs only around Rs 2.2 to Rs 2.6.",
+  "hook": "Paanch sau rupaye ka asli kharcha jaan kar shock lag jayega.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 528024,
+  "source": "RBI Annual Report and RTI Disclosures",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 claims each note costs exactly two rupees to print – likely inaccurate.",
+    "Sentence 3 cites RBI data as \"cost sirf do point do\" – unclear and possibly wrong.",
+    "Sentence 7 says government gets \"bhari profit\" – profit magnitude is disputed."
+  ],
+  "script": [
+    "Paanch sau rupaye ka asli kharcha jaan kar shock lag jayega.",
+    "Har ek note ki printing cost bahut kam, lagbhag do rupaye.",
+    "RBI ke estimates ke mutabik, cost do-teen rupaye.",
+    "Is cotton-linen paper par security threads aur features hote hain.",
+    "Intaglio ink aur watermarks ka kharcha bhi isme shamil hai.",
+    "Phir bhi dukaan par note ki keemat poore paanch sau rupaye.",
+    "Government ko isse thoda seigniorage profit milta hai.",
+    "Iske peeche ka twist aur economics samajhna zaroori hai.",
+    "Agar cost itni kam, to notes free kyun nahi?"
+  ],
+  "beats": [
+    {
+      "text": "Paanch sau rupaye ka asli kharcha jaan kar shock lag jayega.",
+      "voiceText": "पाँच सौ रुपये का असली खर्चा जान कर शॉक लग जाएगा।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Har ek note ki printing cost bahut kam, lagbhag do rupaye.",
+      "voiceText": "हर एक नोट की printing कॉस्ट बहुत कम, लगभग दो रुपये।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "RBI ke estimates ke mutabik, cost do-teen rupaye.",
+      "voiceText": "RBI के estimates के मुताबिक, कॉस्ट दो-तीन रुपये।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Is cotton-linen paper par security threads aur features hote hain.",
+      "voiceText": "इस cotton-linen पेपर पर security threads और features होते हैं।",
+      "motif": "shield_lock",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Intaglio ink aur watermarks ka kharcha bhi isme shamil hai.",
+      "voiceText": "Intaglio ink और watermarks का खर्चा भी इसमें शामिल है।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Phir bhi dukaan par note ki keemat poore paanch sau rupaye.",
+      "voiceText": "फिर भी दुकान पर नोट की कीमत पूरे पाँच सौ रुपये।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Government ko isse thoda seigniorage profit milta hai.",
+      "voiceText": "Government को इससे थोड़ा seigniorage profit मिलता है।",
+      "motif": "gold_bars",
+      "camera": "push_in"
+    },
+    {
+      "text": "Iske peeche ka twist aur economics samajhna zaroori hai.",
+      "voiceText": "इसके पीछे का ट्विस्ट और economics समझना ज़रूरी है।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Agar cost itni kam, to notes free kyun nahi?",
+      "voiceText": "अगर कॉस्ट इतनी कम, तो notes फ्री क्यों नहीं?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

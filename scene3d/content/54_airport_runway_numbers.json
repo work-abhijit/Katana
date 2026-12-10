@@ -1,0 +1,115 @@
+{
+  "id": "54_airport_runway_numbers",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why Runway Numbers at Indian Airports Quietly Change Every Few Decades",
+  "youtubeTitle": "Why Airport Runways Keep Changing Their Numbers! ✈️",
+  "instagramCaption": "Airport ke numbers badalne ke peeche ka asli science kya hai? ✈️🤔 Airport par kabhi dhyan diya hai? 👇",
+  "hashtags": [
+    "#AirportFacts",
+    "#EverydayTech",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "runway numbers",
+    "aviation science",
+    "magnetic north",
+    "airport facts",
+    "india tech"
+  ],
+  "topic": "Runway Magnetic Heading Science",
+  "corePremise": "Runway numbers match magnetic compass headings divided by 10, so Earth's drifting magnetic North pole forces airports to repaint runway numbers.",
+  "hook": "Airport ke runway numbers har kuch saal baad badal jate hain.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 960159,
+  "source": "Federal Aviation Administration - Runway Numbering System",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 implies runway numbers change every few years, which is not always true; they change only when magnetic heading shifts enough (≈5°)."
+  ],
+  "script": [
+    "Runway numbers kabhi kabhi magnetic shift se badalte hain.",
+    "Kya aapne runway ke start mein bade numbers dekhe?",
+    "Ye numbers random nahi, balki magnetic heading par based hain.",
+    "Agar runway heading 090° ho, number 09 likha jata.",
+    "Earth ka magnetic north pole har saal thoda drift karta.",
+    "Is drift ki wajah se runway heading thodi badalti hai.",
+    "Jab change 5° se zyada ho, paint update hota.",
+    "Airport authorities purane number ko mita kar naya likhte hain.",
+    "Runway khud physically kabhi move nahi hota, sirf number badalta.",
+    "Kya aapko lagta magnetic pole shift dangerous ho sakta?"
+  ],
+  "beats": [
+    {
+      "text": "Runway numbers kabhi kabhi magnetic shift se badalte hain.",
+      "voiceText": "Runway numbers कभी कभी magnetic shift से बदलते हैं।",
+      "motif": "airplane_window",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kya aapne runway ke start mein bade numbers dekhe?",
+      "voiceText": "क्या आपने runway के स्टार्ट में बड़े numbers देखे?",
+      "motif": "airplane_window",
+      "camera": "push_in"
+    },
+    {
+      "text": "Ye numbers random nahi, balki magnetic heading par based hain.",
+      "voiceText": "ये numbers रैंडम नहीं, बल्कि magnetic heading पर based हैं।",
+      "motif": "globe_arcs",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Agar runway heading 090° ho, number 09 likha jata.",
+      "voiceText": "अगर runway heading नब्बे डिग्री हो, number नौ लिखा जाता।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Earth ka magnetic north pole har saal thoda drift karta.",
+      "voiceText": "Earth का magnetic north pole हर साल थोड़ा drift करता।",
+      "motif": "globe_arcs",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Is drift ki wajah se runway heading thodi badalti hai.",
+      "voiceText": "इस drift की वजह से runway heading थोड़ी बदलती है।",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Jab change 5° se zyada ho, paint update hota.",
+      "voiceText": "जब change पाँच डिग्री से ज़्यादा हो, paint update होता।",
+      "motif": "airplane_window",
+      "camera": "push_in"
+    },
+    {
+      "text": "Airport authorities purane number ko mita kar naya likhte hain.",
+      "voiceText": "Airport authorities पुराने number को मिटा कर नया लिखते हैं।",
+      "motif": "airplane_window",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Runway khud physically kabhi move nahi hota, sirf number badalta.",
+      "voiceText": "Runway खुद physically कभी move नहीं होता, सिर्फ number बदलता।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya aapko lagta magnetic pole shift dangerous ho sakta?",
+      "voiceText": "क्या आपको लगता magnetic pole shift dangerous हो सकता?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

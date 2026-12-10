@@ -1,0 +1,115 @@
+{
+  "id": "63_free_sample_reciprocity",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "How Supermarket Free Samples Wire Your Brain to Buy",
+  "youtubeTitle": "Why Free Samples Are A Trap",
+  "instagramCaption": "Supermarket mein free sample lete waqt yeh kabhi socha hai? 🛒 Asli game toh aapke brain ke sath khela ja raha hai! Kya aap kabhi sample lene ke baad product khareedne par majboor huye ho? 👇",
+  "hashtags": [
+    "#DarkPsychology",
+    "#ConsumerBehavior",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "dark psychology",
+    "marketing tricks",
+    "consumer behavior",
+    "shopping hacks"
+  ],
+  "topic": "The Reciprocity Bias in Marketing",
+  "corePremise": "Accepting even a bite-sized sample triggers the reciprocity bias—an unconscious social obligation to return the favor by adding the full pack to your cart.",
+  "hook": "Supermarket free samples are not just food, they are traps.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 484779,
+  "source": "Robert Cialdini's Influence: The Psychology of Persuasion",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 exaggerates free samples as \"traps\".",
+    "Sentence 10 claims free samples are always a loss, which is disputed."
+  ],
+  "script": [
+    "Supermarket free samples lure you, not just tasty treats.",
+    "Jab aap wo chhota piece free mein kha lete ho.",
+    "Aapka dimaag subtle social debt feel karne lagta.",
+    "Psychology ise reciprocity bias ke naam se jaanti hai.",
+    "Free mein kuch lene se return karne ka pressure banta.",
+    "Isliye aap bina zaroorat ke packet ko cart mein daalte.",
+    "Bade brands ko pata hai ki yeh trick kaam karti.",
+    "Aapki willpower ka fayda utha kar sales badhte hain.",
+    "Asli twist yeh hai ki aap poori tarah control nahi.",
+    "Free sample lena hamesha shopper ke liye loss nahi."
+  ],
+  "beats": [
+    {
+      "text": "Supermarket free samples lure you, not just tasty treats.",
+      "voiceText": "Supermarket के free samples आपको आकर्षित करते हैं, सिर्फ़ स्वादिष्ट चीज़ों के लिए नहीं।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Jab aap wo chhota piece free mein kha lete ho.",
+      "voiceText": "जब आप वो छोटा पीस free में खा लेते हो।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "Aapka dimaag subtle social debt feel karne lagta.",
+      "voiceText": "आपका दिमाग subtle social debt महसूस करने लगता है।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Psychology ise reciprocity bias ke naam se jaanti hai.",
+      "voiceText": "Psychology इसे reciprocity bias के नाम से जानती है।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Free mein kuch lene se return karne ka pressure banta.",
+      "voiceText": "Free में कुछ लेने से return करने का pressure बनता है।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Isliye aap bina zaroorat ke packet ko cart mein daalte.",
+      "voiceText": "इसलिए आप बिना ज़रूरत के पैकेट को cart में डालते।",
+      "motif": "price_tag",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Bade brands ko pata hai ki yeh trick kaam karti.",
+      "voiceText": "बड़े brands को पता है कि ये trick काम करती।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Aapki willpower ka fayda utha kar sales badhte hain.",
+      "voiceText": "आपकी willpower का फायदा उठाकर sales बढ़ते हैं।",
+      "motif": "shield_lock",
+      "camera": "push_in"
+    },
+    {
+      "text": "Asli twist yeh hai ki aap poori tarah control nahi.",
+      "voiceText": "असली twist यह है कि आप पूरी तरह control नहीं।",
+      "motif": "brain_spotlight",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Free sample lena hamesha shopper ke liye loss nahi.",
+      "voiceText": "Free sample लेना हमेशा shopper के लिए loss नहीं।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

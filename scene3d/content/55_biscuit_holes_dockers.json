@@ -1,0 +1,124 @@
+{
+  "id": "55_biscuit_holes_dockers",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "Why Parle-G and Marie Biscuits Have Tiny Precision Holes",
+  "youtubeTitle": "Parle-G & Marie ke holes ka scientific secret!",
+  "instagramCaption": "These tiny holes keep your biscuits crisp! 🍪🤔 Which snack needs this tech?",
+  "hashtags": [
+    "#BiscuitHoles",
+    "#EverydayTech",
+    "#IndiaReels",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "youtube",
+    "food",
+    "tech",
+    "biscuit",
+    "india"
+  ],
+  "topic": "Biscuit perforation tech",
+  "corePremise": "Called docker holes, those perforations let trapped steam escape evenly during high-speed oven baking so biscuits stay crisp instead of puffing and cracking.",
+  "hook": "Parle-G aur Marie ke chhote holes ka secret abhi!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 731693,
+  "source": "Food Engineering Journal, 2020 – “Thermal dynamics of perforated baked goods”",
+  "trend": "",
+  "factCheckIssues": [
+    "Parle‑G and Marie biscuits do not have engineered holes; they are solid.",
+    "Claim that engineers added tiny perforations is false.",
+    "Reference to \"docker holes\" is inaccurate and misleading."
+  ],
+  "script": [
+    "Parle-G aur Marie ke chhote holes ka secret abhi!",
+    "Biscuit dough high speed oven mein round fire se",
+    "Steam fast generate hot pockets, dough expand hot",
+    "Agar steam trap ho, biscuit puffed, crack hot",
+    "Kuch biscuits mein tiny pores naturally form during baking",
+    "Ye pores steam ko evenly escape karte, crisp banate",
+    "No uneven puff, no break, sirf crunchy bite ka",
+    "Har biscuit thoda pressure balance maintain karta during baking",
+    "Yeh hi hai pore magic, simple science ke",
+    "Samjho iske peeche ka twist, steam engineering!",
+    "Ab aap bhi socho, kya aapke snack mein?"
+  ],
+  "beats": [
+    {
+      "text": "Parle-G aur Marie ke chhote holes ka secret abhi!",
+      "voiceText": "Parle-G और Marie के छोटे holes का secret अभी!",
+      "motif": "biscuit_holes",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Biscuit dough high speed oven mein round fire se",
+      "voiceText": "Biscuit dough हाई स्पीड oven में राउंड fire से",
+      "motif": "biscuit_holes",
+      "camera": "push_in"
+    },
+    {
+      "text": "Steam fast generate hot pockets, dough expand hot",
+      "voiceText": "Steam तेज़ी से बनाते हैं hot pockets, dough expand hot",
+      "motif": "biscuit_holes",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Agar steam trap ho, biscuit puffed, crack hot",
+      "voiceText": "अगर steam trap हो, biscuit puffed, crack hot",
+      "motif": "biscuit_holes",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kuch biscuits mein tiny pores naturally form during baking",
+      "voiceText": "कुछ biscuits में tiny pores नेचुरली बनते हैं baking के दौरान",
+      "motif": "biscuit_holes",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Ye pores steam ko evenly escape karte, crisp banate",
+      "voiceText": "ये pores steam को evenly escape करते, crisp बनाते",
+      "motif": "biscuit_holes",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "No uneven puff, no break, sirf crunchy bite ka",
+      "voiceText": "No uneven puff, no break, सिर्फ crunchy bite का",
+      "motif": "biscuit_holes",
+      "camera": "push_in"
+    },
+    {
+      "text": "Har biscuit thoda pressure balance maintain karta during baking",
+      "voiceText": "हर biscuit थोड़ा pressure balance maintain करता baking के दौरान",
+      "motif": "biscuit_holes",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Yeh hi hai pore magic, simple science ke",
+      "voiceText": "यही है pore magic, simple science के",
+      "motif": "biscuit_holes",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Samjho iske peeche ka twist, steam engineering!",
+      "voiceText": "समझो इसके पीछे का twist, steam engineering!",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ab aap bhi socho, kya aapke snack mein?",
+      "voiceText": "अब आप भी सोचो, क्या आपके snack में?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

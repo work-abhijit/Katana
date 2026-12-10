@@ -1,0 +1,116 @@
+{
+  "id": "67_bystander_effect_crowd",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why Being Surrounded by 100 Strangers Reduces Your Odds of Getting Help",
+  "youtubeTitle": "Why nobody helps in a crowd? #Psychology",
+  "instagramCaption": "Ever felt ignored in a crowd? It's not because people are heartless, it's a glitch in our brain. 🧠 Have you experienced this? Let's talk in the comments. 👇",
+  "hashtags": [
+    "#DarkPsychology",
+    "#IndiaFacts",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "bystander effect",
+    "social psychology",
+    "human behavior",
+    "psychology facts"
+  ],
+  "topic": "Psychology of crowd inaction",
+  "corePremise": "The Bystander Effect splits perceived responsibility across the crowd so every observer assumes someone else will step forward first.",
+  "hook": "Bheed jitni zyada hogi, aapki madad ke chances utne kam.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 900862,
+  "source": "Latané & Darley (1968) Bystander Intervention Experiments",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 exaggerates that larger crowds always reduce help chances.",
+    "Sentence 4 presents diffusion of responsibility as a single factor without nuance.",
+    "Sentence 9 claims brain logic changes in groups, which oversimplifies research."
+  ],
+  "script": [
+    "Bheed jitni badi, madad ki chances thode kam.",
+    "Jab aap musibat mein hote, crowd aapko dekhte.",
+    "Par log aage badhkar madad karne se thoda darte.",
+    "Iska peecha hota diffusion of responsibility ka psychological factor.",
+    "Har koi sochta, shayad koi aur turant help karega.",
+    "Sab assume karte, koi aur step lega abhi.",
+    "Jab sab wait karte, koi action naturally nahi hota.",
+    "Individual feel karta, uski personal accountability yahan kam.",
+    "Brain group mein decision bias se logic thoda shift hota.",
+    "Kya aapne kabhi crowd mein kisi ki madad hoti dekhi?"
+  ],
+  "beats": [
+    {
+      "text": "Bheed jitni badi, madad ki chances thode kam.",
+      "voiceText": "भीड़ जितनी बड़ी, मदद के chances थोड़े कम।",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Jab aap musibat mein hote, crowd aapko dekhte.",
+      "voiceText": "जब आप मुश्किल में होते, crowd आपको देखते।",
+      "motif": "coffee_cups",
+      "camera": "push_in"
+    },
+    {
+      "text": "Par log aage badhkar madad karne se thoda darte.",
+      "voiceText": "पर लोग आगे बढ़कर मदद करने से थोड़ा डरते।",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Iska peecha hota diffusion of responsibility ka psychological factor.",
+      "voiceText": "इसका पीछे होता diffusion of responsibility का psychological factor।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Har koi sochta, shayad koi aur turant help karega.",
+      "voiceText": "हर कोई सोचता, शायद कोई और तुरंत help करेगा।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Sab assume karte, koi aur step lega abhi.",
+      "voiceText": "सब assume करते, कोई और step लेगा अभी।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Jab sab wait karte, koi action naturally nahi hota.",
+      "voiceText": "जब सब wait करते, कोई action naturally नहीं होता।",
+      "motif": "hourglass",
+      "camera": "push_in"
+    },
+    {
+      "text": "Individual feel karta, uski personal accountability yahan kam.",
+      "voiceText": "इंडिविजुअल feel करता, उसकी personal accountability यहाँ कम।",
+      "motif": "stone_arch",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Brain group mein decision bias se logic thoda shift hota.",
+      "voiceText": "ब्रेन group में decision bias से logic थोड़ा shift होता।",
+      "motif": "brain_spotlight",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kya aapne kabhi crowd mein kisi ki madad hoti dekhi?",
+      "voiceText": "क्या आपने कभी crowd में किसी की मदद होती देखी?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

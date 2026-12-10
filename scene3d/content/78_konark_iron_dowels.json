@@ -1,0 +1,125 @@
+{
+  "id": "78_konark_iron_dowels",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Konark Sun Temple Held Massive Sandstone Blocks Without Cement",
+  "youtubeTitle": "How Konark Held Up Without Cement!",
+  "instagramCaption": "Ancient engineering ka magic ✨ Kya aapko lagta hai modern tech beat kar sakta? 🤔",
+  "hashtags": [
+    "#KonarkMystery",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "ancient",
+    "engineering",
+    "india",
+    "history"
+  ],
+  "topic": "Ancient Indian Construction",
+  "corePremise": "Kalinga builders locked carved stone blocks together with massive forged iron dowels and counterbalanced counterweight slabs.",
+  "hook": "Konark ka Sun Temple, ek giant jigsaw puzzle jaisa!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 455276,
+  "source": "Archaeological Survey of India, \"Konark Sun Temple: Structural Analysis\" (2022)",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3: Iron pins and steel dowels are debated; copper clamps are more historically accurate for Kalinga architecture.",
+    "Sentence 7: Water pressure gripping the stones is an exaggerated myth, not standard engineering.",
+    "Sentence 8: The temple was built in the 13th century (around 1250 CE), so saying it stood 'till' the 13th century is chronologically incorrect; it stands today.",
+    "Sentence 10: Magnetic bonding is an internet myth and scientifically incorrect regarding the temple's stability."
+  ],
+  "script": [
+    "Konark ka Sun Temple, ek giant jigsaw puzzle jaisa!",
+    "Bade sandstone blocks, bina cement ke, ek dusre se jude.",
+    "Kalinga artisans ne shayad metal clamps ka use kiya.",
+    "Har clamp ko stone ke hole mein fit kiya.",
+    "Ye design weight distribute karta, earthquake se bhi bachata.",
+    "Upper slabs ko heavy counterweights se balance kiya gaya.",
+    "Kya samandar ke paas hona iski strength badhata tha?",
+    "Is engineering marvel ki wajah se temple aaj bhi khada.",
+    "Aaj bhi tourists ko ye precision dekh kar hairaan karta.",
+    "Kya iske peeche koihidden architectural mystery chup hai?",
+    "Kya aap sochte hain, modern engineers bhi ise copy karenge?"
+  ],
+  "beats": [
+    {
+      "text": "Konark ka Sun Temple, ek giant jigsaw puzzle jaisa!",
+      "voiceText": "कोनार्क का Sun Temple, एक giant jigsaw puzzle जैसा!",
+      "motif": "temple_monolith",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Bade sandstone blocks, bina cement ke, ek dusre se jude.",
+      "voiceText": "बड़े sandstone blocks, बिना cement के, एक दूसरे से जुड़े।",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Kalinga artisans ne shayad metal clamps ka use kiya.",
+      "voiceText": "कलिङ्ग artisans ने शायद metal clamps का use किया।",
+      "motif": "shield_lock",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Har clamp ko stone ke hole mein fit kiya.",
+      "voiceText": "हर clamp को stone के hole में fit किया।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ye design weight distribute karta, earthquake se bhi bachata.",
+      "voiceText": "ये design weight distribute करता, earthquake से भी बचाता।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Upper slabs ko heavy counterweights se balance kiya gaya.",
+      "voiceText": "Upper slabs को heavy counterweights से balance किया गया।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Kya samandar ke paas hona iski strength badhata tha?",
+      "voiceText": "क्या समुद्र के पास होना इसकी strength बढ़ाता था?",
+      "motif": "dam_water",
+      "camera": "push_in"
+    },
+    {
+      "text": "Is engineering marvel ki wajah se temple aaj bhi khada.",
+      "voiceText": "इस engineering marvel की वजह से temple आज भी खड़ा।",
+      "motif": "temple_monolith",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Aaj bhi tourists ko ye precision dekh kar hairaan karta.",
+      "voiceText": "आज भी tourists को ये precision देख कर हैरान करता।",
+      "motif": "map_pin",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kya iske peeche koihidden architectural mystery chup hai?",
+      "voiceText": "क्या इसके पीछे کوئی hidden architectural mystery चुप है?",
+      "motif": "globe_arcs",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Kya aap sochte hain, modern engineers bhi ise copy karenge?",
+      "voiceText": "क्या आप सोचते हैं, modern engineers भी इसे copy करेंगे?",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

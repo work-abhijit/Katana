@@ -1,0 +1,117 @@
+{
+  "id": "66_earworm_unfinished_song",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why One Catchy Song Loops in Your Head for Hours (And How to Stop It)",
+  "youtubeTitle": "Why Songs Get Stuck In Your Head (Brain Hack)",
+  "instagramCaption": "Konsa song abhi loop pe chal raha hai? Batao comments mein! 🎧👇 #Earworm #BrainHacks #ReelsIndia #HindiFacts #India",
+  "hashtags": [
+    "#Earworm",
+    "#BrainHacks",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "earworms",
+    "brain hack",
+    "psychology",
+    "music loops",
+    "hinglish facts"
+  ],
+  "topic": "Psychology of catchy songs",
+  "corePremise": "Earworms happen when your auditory cortex replays an incomplete musical loop; chewing gum or finishing the song breaks the working-memory loop.",
+  "hook": "Wahi ek ganna poore din dimaag mein kyun ghumta hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 486940,
+  "source": "Journal of Experimental Psychology and Cognitive Science",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4 oversimplifies brain activity; auditory cortex alone doesn't repeat loop.",
+    "Sentence 5 claims incomplete song ending causes earworm; not always true.",
+    "Sentence 8 suggests chewing gum or listening to full song reliably stops earworms; evidence is limited."
+  ],
+  "script": [
+    "Wahi ek ganna poore din dimaag mein kyun ghoomta?",
+    "Achanak koi purana catchy track yaad aata hai.",
+    "Scientists ise earworm ya involuntary musical imagery kehte hain.",
+    "Auditory cortex bina rukhe short loop ko amplify karta.",
+    "Kabhi song ka ending incomplete rehne se loop chipak jaata.",
+    "Dimaag ko closure chahiye, par adhoora part reh jaata.",
+    "Ab socho, is phenomenon ka real scientific twist kya hai?",
+    "Kuch log chewing gum ya poora gaana sunke try karte.",
+    "Ye distraction working memory ko shift karta, loop thoda fade.",
+    "Toh bata, aaj teri head mein kaunsa track stuck hai?"
+  ],
+  "beats": [
+    {
+      "text": "Wahi ek ganna poore din dimaag mein kyun ghoomta?",
+      "voiceText": "वही एक गाना पूरे दिन दिमाग में क्यों घूमता?",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Achanak koi purana catchy track yaad aata hai.",
+      "voiceText": "अचानक कोई पुराना catchy track याद आता है.",
+      "motif": "battery_signal",
+      "camera": "push_in"
+    },
+    {
+      "text": "Scientists ise earworm ya involuntary musical imagery kehte hain.",
+      "voiceText": "Scientists इसे earworm या involuntary musical imagery कहते हैं.",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Auditory cortex bina rukhe short loop ko amplify karta.",
+      "voiceText": "Auditory cortex बिना रुके short loop को amplify करता.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kabhi song ka ending incomplete rehne se loop chipak jaata.",
+      "voiceText": "कभी song का ending incomplete रहने से loop चिपक जाता.",
+      "motif": "hourglass",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Dimaag ko closure chahiye, par adhoora part reh jaata.",
+      "voiceText": "दिमाग को closure चाहिए, पर अधूरा part रह जाता.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ab socho, is phenomenon ka real scientific twist kya hai?",
+      "voiceText": "अब सोचो, इस phenomenon का real scientific twist क्या है?",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Kuch log chewing gum ya poora gaana sunke try karte.",
+      "voiceText": "कुछ लोग chewing gum या पूरा गाना सुनके try करते.",
+      "motif": "coffee_cups",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ye distraction working memory ko shift karta, loop thoda fade.",
+      "voiceText": "ये distraction working memory को shift करता, loop थोड़ा fade.",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Toh bata, aaj teri head mein kaunsa track stuck hai?",
+      "voiceText": "तो बता, आज तेरी head में कौन सा track stuck है?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "91_magnetic_hill_ladakh_illusion",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Parked Cars Appear to Roll Uphill on Ladakh's Magnetic Hill",
+  "youtubeTitle": "The Truth Behind Ladakh's Mysterious Magnetic Hill! 🚗",
+  "instagramCaption": "Is Ladakh's Magnetic Hill actually magnetic or just a crazy mind trick? 🚗 Mountain horizons confuse your brain! Tell us below!",
+  "hashtags": [
+    "#LadakhGeography",
+    "#MagneticHill",
+    "#IndiaFacts",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "ladakh magnetic hill",
+    "weird indian geography",
+    "optical illusion india",
+    "hinglish facts"
+  ],
+  "topic": "Ladakh Magnetic Hill Mystery Explained",
+  "corePremise": "The surrounding obstructed horizon tricks human balance perception so a slight downward slope looks steep uphill.",
+  "hook": "Ladakh ke iss highway par gaadi bina engine chalne lagti hai.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 623438,
+  "source": "National Geographic & Scientific American Optical Physics Studies",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: cars cannot move without engine – false claim.",
+    "Sentence 2: magnetic force pulling cars up the hill – unproven.",
+    "Sentence 3: neutral gear causing uphill slide – misleading.",
+    "Sentence 4: Indian Army aircraft gaining altitude there – unverified.",
+    "Sentence 7: mountains completely block horizontal skyline – exaggerated."
+  ],
+  "script": [
+    "Ladakh ki highway par gaadi engine bina chalti nazar aati.",
+    "Log kehte hain magnetic force gaadi ko kheenchta hai.",
+    "Neutral gear mein rakhne par gaadi uphill slide karti.",
+    "Indian Army ke aircrafts bhi yahan altitude quickly gain karte.",
+    "Par asal mein yahan koi magnetic power maujood nahi.",
+    "Yeh sab hamari aankhon ka optical illusion hai.",
+    "Pahadon ki bhari siluet skyline ko poori tarah block karti.",
+    "Isliye slight downhill road steep uphill jaisa lagta.",
+    "Asal mein gravity hi gaadi ko niche kheenchti hai.",
+    "Kya aapko laga Ladakh mein koi real magnet hai?"
+  ],
+  "beats": [
+    {
+      "text": "Ladakh ki highway par gaadi engine bina chalti nazar aati.",
+      "voiceText": "Ladakh ki highway par gaadi engine bina chalti दिखती है।",
+      "motif": "fastag_car",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Log kehte hain magnetic force gaadi ko kheenchta hai.",
+      "voiceText": "Log kehte hain magnetic force gaadi ko kheenchता है।",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Neutral gear mein rakhne par gaadi uphill slide karti.",
+      "voiceText": "Neutral gear mein rakhne par gaadi uphill slide करती है।",
+      "motif": "fastag_car",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Indian Army ke aircrafts bhi yahan altitude quickly gain karte.",
+      "voiceText": "Indian Army ke aircrafts bhi yahan altitude quickly gain करते हैं।",
+      "motif": "observatory",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Par asal mein yahan koi magnetic power maujood nahi.",
+      "voiceText": "Par asal mein yahan koi magnetic power मौजूद नहीं है।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Yeh sab hamari aankhon ka optical illusion hai.",
+      "voiceText": "Yeh sab hamari aankhon ka optical illusion है।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Pahadon ki bhari siluet skyline ko poori tarah block karti.",
+      "voiceText": "Pahadon ki bhari silhouette skyline को पूरी तरह block करती है।",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Isliye slight downhill road steep uphill jaisa lagta.",
+      "voiceText": "Isliye slight downhill road steep uphill जैसा लगता है।",
+      "motif": "fastag_car",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Asal mein gravity hi gaadi ko niche kheenchti hai.",
+      "voiceText": "Asal mein gravity ही gaadi को नीचे kheenchती है।",
+      "motif": "hourglass",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kya aapko laga Ladakh mein koi real magnet hai?",
+      "voiceText": "Kya aapko laga Ladakh mein koi real magnet है?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

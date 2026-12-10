@@ -1,0 +1,121 @@
+{
+  "id": "98_chilika_lagoon_ecosystem",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "How Odisha's Chilika Lagoon Sustains Rare Brackish Irrawaddy Dolphins",
+  "youtubeTitle": "Asia's Weirdest Lagoon That Defies Ocean Science!",
+  "instagramCaption": "Samundar aur rivers ka yeh deadly fusion dekho! Is mega lagoon ka secret kya hai? 🐬🌊 #ChilikaLake #IncredibleIndia",
+  "hashtags": [
+    "#ChilikaLake",
+    "#OdishaTourism",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "chilika lagoon",
+    "irrawaddy dolphins",
+    "odisha geography",
+    "brackish water",
+    "indian wildlife",
+    "facttechz style"
+  ],
+  "topic": "Weird Indian Geography Chilika Lagoon",
+  "corePremise": "Separating coastal sea from 52 freshwater rivers by a narrow sandbar creates Asia's largest brackish lagoon teeming with unique wildlife.",
+  "hook": "Samundar aur pachaas rivers ka yeh deadly fusion dekho!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 863979,
+  "source": "Chilika Development Authority / Zoological Survey of India",
+  "trend": "",
+  "factCheckIssues": [
+    "Number of rivers (pachaas/fifty‑two) not precisely established.",
+    "Calling the waterbody a \"geographic glitch\" is subjective.",
+    "Claim that it is Asia's largest brackish lagoon may be disputed.",
+    "Describing Irrawaddy dolphins as \"rare\" and \"happy\" is exaggerated.",
+    "Anthropomorphic description of dolphins' faces and smiles is not factual.",
+    "Statement that the ecosystem is a \"pure nature masterpiece\" is subjective."
+  ],
+  "script": [
+    "Samundar aur pachaas nadiyon ka yeh deadly fusion dekho!",
+    "Odisha ka yeh massive waterbody ek ajeeb geographic quirk hai.",
+    "Ek patli sandbar sea water ko freshwater se alag karti hai.",
+    "Yahan lagbhag pachaas nadiyan apna paani dheere se dump karti hain.",
+    "Ye mixture Asia ka sabse bada brackish lagoon banata hai.",
+    "Yahan salt aur fresh water ki species ek saath milti hain.",
+    "Is extreme habitat mein rare Irrawaddy dolphins khushi se rehte hain.",
+    "Unke round faces aur smiles tourists ko attract karte hain.",
+    "Ye ecosystem nature ka unique masterpiece hai, suno asli reason.",
+    "Kya aisi geography India ke kisi aur state mein milti hai?"
+  ],
+  "beats": [
+    {
+      "text": "Samundar aur pachaas nadiyon ka yeh deadly fusion dekho!",
+      "voiceText": "समुंदर और पचास नदियों का यह deadly fusion देखो!",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Odisha ka yeh massive waterbody ek ajeeb geographic quirk hai.",
+      "voiceText": "ओडिशा का यह massive waterbody एक अजीब geographic quirk है।",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Ek patli sandbar sea water ko freshwater se alag karti hai.",
+      "voiceText": "एक पतली sandbar sea water को freshwater से अलग करती है।",
+      "motif": "stone_arch",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Yahan lagbhag pachaas nadiyan apna paani dheere se dump karti hain.",
+      "voiceText": "यहाँ लगभग पचास नदियाँ अपना पानी धीरे से dump करती हैं।",
+      "motif": "dam_water",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Ye mixture Asia ka sabse bada brackish lagoon banata hai.",
+      "voiceText": "ये mixture Asia का सबसे बड़ा brackish lagoon बनाता है।",
+      "motif": "boat_ocean",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Yahan salt aur fresh water ki species ek saath milti hain.",
+      "voiceText": "यहाँ salt और fresh water की species एक साथ मिलती हैं।",
+      "motif": "fossil_ammonite",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Is extreme habitat mein rare Irrawaddy dolphins khushi se rehte hain.",
+      "voiceText": "इस extreme habitat में rare Irrawaddy dolphins खुशी से रहते हैं।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Unke round faces aur smiles tourists ko attract karte hain.",
+      "voiceText": "उनके round faces और smiles tourists को attract करते हैं।",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ye ecosystem nature ka unique masterpiece hai, suno asli reason.",
+      "voiceText": "ये ecosystem nature का unique masterpiece है, सुनो asli reason।",
+      "motif": "observatory",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya aisi geography India ke kisi aur state mein milti hai?",
+      "voiceText": "क्या ऐसी geography India के किसी और state में मिलती है?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "62_baader_meinhof_cars",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why You Spot the Same Car Everywhere Right After Thinking About Buying It",
+  "youtubeTitle": "Why You See That Car Everywhere After Wanting It!",
+  "instagramCaption": "🚗💭 Tumhari next car obsession kaun si? Comment karo!",
+  "hashtags": [
+    "#CarIllusion",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "psychology",
+    "frequency",
+    "illusion",
+    "cars"
+  ],
+  "topic": "Baader-Meinhof Car Illusion",
+  "corePremise": "The Baader-Meinhof frequency illusion primes selective attention so cars that were always on the road suddenly leap out to your conscious mind.",
+  "hook": "Kal socha gaadi kharidni, aaj har jagah wahi!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 72693,
+  "source": "Psychology Today – Frequency Illusion (Baader-Meinhof Phenomenon)",
+  "trend": "",
+  "factCheckIssues": [
+    "Baader-Meinhof is called a frequency illusion, not an \"illusion\".",
+    "\"Psychology ke hisaab se, hum selective attention ka master\" is exaggerated.",
+    "\"Market research bhi bolta, notice karna product ko\" is vague and unverified."
+  ],
+  "script": [
+    "Kal socha gaadi kharidni, aaj har jagah wahi!",
+    "Brain set karta pattern, attention filter turbo mode activate.",
+    "Road pe pehle bhi woh gaadi thi, unnoticed.",
+    "Ab jab socha, dimaag usko spotlight mein daalta.",
+    "Har billboard, parking, traffic light pe woh hi dikhayi.",
+    "Ye Baader-Meinhof effect, frequency illusion ka example hai.",
+    "Psychology ke mutabik, hum selective attention se cheeze notice karte.",
+    "Market research bhi kehti hai, product visibility badhane ki zaroorat.",
+    "Iske peeche brain ka reward system thoda trigger hota.",
+    "Ab socho, kaunsi gaadi tumhe abhi attract karegi?",
+    "Tumhara next car obsession kya hoga, guess karo!"
+  ],
+  "beats": [
+    {
+      "text": "Kal socha gaadi kharidni, aaj har jagah wahi!",
+      "voiceText": "कल सोचा गाड़ी खरीदनी, आज हर जगह वही!",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Brain set karta pattern, attention filter turbo mode activate.",
+      "voiceText": "Brain set करता pattern, attention filter turbo mode activate.",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Road pe pehle bhi woh gaadi thi, unnoticed.",
+      "voiceText": "Road पे पहले भी वो गाड़ी थी, unnoticed.",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ab jab socha, dimaag usko spotlight mein daalta.",
+      "voiceText": "अब जब सोचा, दिमाग उसको spotlight में डालता।",
+      "motif": "hourglass",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Har billboard, parking, traffic light pe woh hi dikhayi.",
+      "voiceText": "हर billboard, parking, traffic light पे वो ही दिखाई।",
+      "motif": "price_tag",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Ye Baader-Meinhof effect, frequency illusion ka example hai.",
+      "voiceText": "ये Baader-Meinhof effect, frequency illusion का example है।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Psychology ke mutabik, hum selective attention se cheeze notice karte.",
+      "voiceText": "Psychology के मुताबिक, हम selective attention से चीज़ें नोटिस करते।",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Market research bhi kehti hai, product visibility badhane ki zaroorat.",
+      "voiceText": "Market research भी कहती है, product visibility बढ़ाने की ज़रूरत।",
+      "motif": "coffee_cups",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Iske peeche brain ka reward system thoda trigger hota.",
+      "voiceText": "इसके पीछे brain का reward system थोड़ा trigger होता।",
+      "motif": "battery_signal",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ab socho, kaunsi gaadi tumhe abhi attract karegi?",
+      "voiceText": "अब सोचो, कौनसी गाड़ी तुम्हें अभी attract करेगी?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Tumhara next car obsession kya hoga, guess karo!",
+      "voiceText": "Tumhara next car obsession क्या होगा, guess karo!",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

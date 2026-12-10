@@ -1,0 +1,112 @@
+{
+  "id": "73_stepwell_rani_ki_vav",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "Why Ancient Gujarat Built Seven-Story Underground Palaces Just for Water",
+  "youtubeTitle": "Why Gujarat Built Seven-Story Underground Palaces!",
+  "instagramCaption": "Zameen ke neeche banaye gaye yeh saat manzila mahal dekh kar dimaag hil jayega! What is your favorite ancient Indian architecture? 🤯 #History #India",
+  "hashtags": [
+    "#AncientIndia",
+    "#GujaratHistory",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "gujarat",
+    "stepwells",
+    "rani ki vav",
+    "ancient architecture",
+    "indian history"
+  ],
+  "topic": "ancient gujarat underground stepwells architecture",
+  "corePremise": "Stepwells like Rani Ki Vav inverted temple architecture deep into arid earth to harvest monsoon water, cool surrounding stone, and host travelers.",
+  "hook": "Gujarat ke registaan mein zameen ke neeche saat manzila mahal bane hain.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 14806,
+  "source": "Archaeological Survey of India historical records on stepwells",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim of seven‑storey underground palace in Gujarat likely exaggerated or unverified.",
+    "Statement that structures were designed like an upside‑down temple lacks evidence.",
+    "Assertion that they stayed cool even in summer is not well documented.",
+    "Description of these palaces as traveler rest stops is speculative.",
+    "Claim that each rain drop was stored there is not substantiated."
+  ],
+  "script": [
+    "Gujarat ke zameen ke neeche kuch ajeeb structures maujood hain.",
+    "Log kehte hain ye sirf paani ke kuen hain.",
+    "Sach sunke aapka dimaag poori tarah hil jayega.",
+    "Kuch log kehte hain ye ulte mandir jaise banaye.",
+    "Garamiyon mein bhi unki gehraiyon mein thandi mehsoos hoti.",
+    "Kaha jata hai ki ye underground palaces travelers ko aaram dete.",
+    "Purane records dikhate hain ki barish ki boondein yahan rakhi jati.",
+    "Socho, iske peeche ka engineering ka asli kamaal kya hai?",
+    "Aaj ki modern tech is purane design ko beat kar sakti?"
+  ],
+  "beats": [
+    {
+      "text": "Gujarat ke zameen ke neeche kuch ajeeb structures maujood hain.",
+      "voiceText": "गुजरात की ज़मीन के नीचे कुछ अजीब स्ट्रक्चर मौजूद हैं।",
+      "motif": "stone_arch",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Log kehte hain ye sirf paani ke kuen hain.",
+      "voiceText": "लोग कहते हैं ये सिर्फ़ पानी के कुएँ हैं।",
+      "motif": "dam_water",
+      "camera": "push_in"
+    },
+    {
+      "text": "Sach sunke aapka dimaag poori tarah hil jayega.",
+      "voiceText": "सच सुनके आपका दिमाग पूरी तरह हिल जाएगा।",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kuch log kehte hain ye ulte mandir jaise banaye.",
+      "voiceText": "कुछ लोग कहते हैं ये उल्टे मंदिर जैसे बनाये।",
+      "motif": "temple_monolith",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Garamiyon mein bhi unki gehraiyon mein thandi mehsoos hoti.",
+      "voiceText": "गर्मियों में भी उनकी गहराइयों में ठंडी महसूस होती।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Kaha jata hai ki ye underground palaces travelers ko aaram dete.",
+      "voiceText": "कहा जाता है कि ये अंडरग्राउंड पैलेस ट्रैवलर्स को आराम देते।",
+      "motif": "stone_arch",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Purane records dikhate hain ki barish ki boondein yahan rakhi jati.",
+      "voiceText": "पुराने रिकॉर्ड दिखाते हैं कि बारिश की बूंदें यहाँ रखी जाती।",
+      "motif": "dam_water",
+      "camera": "push_in"
+    },
+    {
+      "text": "Socho, iske peeche ka engineering ka asli kamaal kya hai?",
+      "voiceText": "सोचो, इसके पीछे का इंजीनियरिंग का असली कमाल क्या है?",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Aaj ki modern tech is purane design ko beat kar sakti?",
+      "voiceText": "आज की मॉडर्न टेक इस पुराने डिज़ाइन को बीट कर सकती?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "69_paradox_of_choice_ott",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why 40 Minutes on Streaming Apps Leaves You Picking Nothing",
+  "youtubeTitle": "Why You Never Choose A Movie On Netflix",
+  "instagramCaption": "Kitna time waste karte ho scroll karne me? 😭 Batao kaunsa comfort show dekhte ho jab kuch samajh nahi aata! 👇",
+  "hashtags": [
+    "#DarkPsychology",
+    "#NetflixIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "choice overload",
+    "netflix paradox",
+    "decision fatigue",
+    "psychology facts"
+  ],
+  "topic": "Decision fatigue on streaming apps",
+  "corePremise": "Choice overload exhausts working memory and amplifies anticipated regret, causing viewers to abandon picking altogether or rewatch old comfort shows.",
+  "hook": "Chaalis minute spend karne ke baad bhi show select nahi hota.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 879354,
+  "source": "Barry Schwartz The Paradox of Choice psychological research",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4 exaggerates working memory fatigue.",
+    "Sentence 7 makes an unverified claim about repeating old shows after failure.",
+    "Sentence 9 overstates influence of entertainment systems on the brain."
+  ],
+  "script": [
+    "Chaalis minute scroll karne ke baad bhi show select nahi hota.",
+    "Screen par hazaron options dekh kar dimag thoda overload ho jata.",
+    "Psychology kehti hai, zyada choices logon ko decision paralysis deti hain.",
+    "Working memory limited hoti, sab posters ek saath process mushkil hota.",
+    "Lagta hai behtar option sirf ek swipe door hai.",
+    "Galat show chunne ki dar, anjaane mein decision anxiety badhata.",
+    "Har baar fail hone par hum wahi purane shows repeat karte.",
+    "Toh samjho, is psychological trap ka asli reason kya hai?",
+    "Entertainment apps roz humare dimaag ko subtle cues se influence karte.",
+    "Agli baar kya dekhenge, ya phir wahi purana season?"
+  ],
+  "beats": [
+    {
+      "text": "Chaalis minute scroll karne ke baad bhi show select nahi hota.",
+      "voiceText": "چالیس منٹ سکرول کرنے کے بعد بھی شو سلیکٹ نہیں ہوتا۔",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Screen par hazaron options dekh kar dimag thoda overload ho jata.",
+      "voiceText": "اسکرین پر ہزاروں آپشنز دیکھ کر دماغ تھوڑا اوورلوڈ ہو جاتا۔",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Psychology kehti hai, zyada choices logon ko decision paralysis deti hain.",
+      "voiceText": "سائکالوجی کہتی ہے، زیادہ چوائسز لوگوں کو ڈیسیژن پیرالیسس دیتی ہیں۔",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Working memory limited hoti, sab posters ek saath process mushkil hota.",
+      "voiceText": "ورکنگ میموری لمیٹڈ ہوتی، سب پوسٹرز ایک ساتھ پروسیس مشکل ہوتا۔",
+      "motif": "hourglass",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Lagta hai behtar option sirf ek swipe door hai.",
+      "voiceText": "लगता है बेहतर option सिर्फ एक swipe دور है।",
+      "motif": "price_tag",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Galat show chunne ki dar, anjaane mein decision anxiety badhata.",
+      "voiceText": "गलत show चुनने की dar, अनजाने में decision anxiety बढ़ाता।",
+      "motif": "shield_lock",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Har baar fail hone par hum wahi purane shows repeat karte.",
+      "voiceText": "हर बार fail होने पर हम वही पुराने shows repeat करते।",
+      "motif": "coffee_cups",
+      "camera": "push_in"
+    },
+    {
+      "text": "Toh samjho, is psychological trap ka asli reason kya hai?",
+      "voiceText": "Toh samjho, इस psychological trap का asli reason क्या है?",
+      "motif": "brass_loupe",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Entertainment apps roz humare dimaag ko subtle cues se influence karte.",
+      "voiceText": "Entertainment apps रोज़ humare dimaag को subtle cues से influence करते।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Agli baar kya dekhenge, ya phir wahi purana season?",
+      "voiceText": "اگلی بار کیا دیکھیں گے، یا پھر وہی پرانا سیزن؟",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

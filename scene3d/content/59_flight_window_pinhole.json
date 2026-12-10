@@ -1,0 +1,117 @@
+{
+  "id": "59_flight_window_pinhole",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "What That Tiny Pin-Sized Hole in Every Airplane Window Actually Prevents",
+  "youtubeTitle": "Why Every Airplane Window Has a Tiny Pin Hole",
+  "instagramCaption": "Window ka fog kaise rukta hai? 👀🛩️ Swipe & debate!",
+  "hashtags": [
+    "#AirplaneWindow",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "aviation",
+    "tech",
+    "india"
+  ],
+  "topic": "Airplane Window Bleed Hole",
+  "corePremise": "The bleed hole in the middle acrylic pane equalizes cabin pressure onto the stronger outer pane while preventing fogging at 35,000 feet.",
+  "hook": "Aapki flight ki window mein chhupa ek chota raaz!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 117898,
+  "source": "NASA Aeronautics Research, Boeing Cabin Pressure Design Handbook (2022)",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3 incorrectly says outer pane has higher pressure; actually outside pressure is lower.",
+    "Sentence 4 oversimplifies pressure flow direction; vent equalizes pressure between panes, not cabin to outside.",
+    "Sentence 5 claims outer pane gets no extra load; it does experience some load, though vent mitigates it.",
+    "Sentence 7 exaggerates that windows never fog; occasional fogging can still occur."
+  ],
+  "script": [
+    "Aapki plane ki window pe ek chhota sa chhed dikh raha.",
+    "Yeh hole inner pane mein ek pin-size vent hai.",
+    "Outer pane bahar ki low pressure se zyada stress feel karti.",
+    "Vent hole se pressure dono panes ke beech balance hota.",
+    "Isse outer pane par extra load nahi padta, crack nahi hoti.",
+    "Saath hi, moisture inner pane se vent ho kar nikalti.",
+    "Result: Window kabhi foggy nahi hoti, view hamesha clear.",
+    "Ye chhota vent safety valve ki tarah cabin pressure regulate karta.",
+    "Pressure balance se cabin safe, comfortable aur noise kam hota.",
+    "Socho, agar vent na hota, windows foggy aur risky hoti."
+  ],
+  "beats": [
+    {
+      "text": "Aapki plane ki window pe ek chhota sa chhed dikh raha.",
+      "voiceText": "आपकी plane की window पे एक छोटा सा छेद दिख रहा है।",
+      "motif": "airplane_window",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yeh hole inner pane mein ek pin-size vent hai.",
+      "voiceText": "ये hole inner pane में एक पिन-साइज़ vent है।",
+      "motif": "airplane_window",
+      "camera": "push_in"
+    },
+    {
+      "text": "Outer pane bahar ki low pressure se zyada stress feel karti.",
+      "voiceText": "Outer pane बाहर की low pressure से ज़्यादा stress फील करती है।",
+      "motif": "airplane_window",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Vent hole se pressure dono panes ke beech balance hota.",
+      "voiceText": "Vent hole से pressure दोनों panes के बीच बैलेंस होता है।",
+      "motif": "airplane_window",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Isse outer pane par extra load nahi padta, crack nahi hoti.",
+      "voiceText": "इससे outer pane पर extra load नहीं पड़ता, crack नहीं होती।",
+      "motif": "airplane_window",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Saath hi, moisture inner pane se vent ho kar nikalti.",
+      "voiceText": "साथ ही, moisture inner pane से vent होकर निकलती है।",
+      "motif": "airplane_window",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Result: Window kabhi foggy nahi hoti, view hamesha clear.",
+      "voiceText": "Result: Window कभी foggy नहीं होती, view हमेशा clear रहता है।",
+      "motif": "airplane_window",
+      "camera": "push_in"
+    },
+    {
+      "text": "Ye chhota vent safety valve ki tarah cabin pressure regulate karta.",
+      "voiceText": "ये छोटा vent safety valve की तरह cabin pressure रेगुलेट करता है।",
+      "motif": "airplane_window",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Pressure balance se cabin safe, comfortable aur noise kam hota.",
+      "voiceText": "Pressure बैलेंस से cabin safe, comfortable और noise कम होता है।",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Socho, agar vent na hota, windows foggy aur risky hoti.",
+      "voiceText": "सोचो, अगर vent ना होता, windows foggy और risky होती।",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "61_ikea_effect_diy",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why Self-Cooked Maggi Tastes Better Than Takeout (The IKEA Effect)",
+  "youtubeTitle": "Why your Maggi tastes better than restaurant food! #Psychology",
+  "instagramCaption": "Apni banayi Maggi ka taste alag hi level par hota hai. Iske peeche ka science samajh lo. 🍜🧠 Do you agree or is it just hunger? #PsychologyFacts #MaggiLovers #DarkPsychology #HindiFacts #India #ReelsIndia",
+  "hashtags": [
+    "#IKEAEffect",
+    "#DarkPsychologyIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "psychology",
+    "maggi",
+    "lifehacks",
+    "science",
+    "hindi",
+    "shorts"
+  ],
+  "topic": "The IKEA Effect Psychology",
+  "corePremise": "When you put minor effort into building or cooking something yourself, cognitive bias disproportionately boosts how much value and flavor your brain assigns to it.",
+  "hook": "Ghar ki banayi Maggi bahar ke restaurant se tastier kyun hai?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 818967,
+  "source": "Norton, Mochon, and Ariely (2012) - The IKEA Effect: When Labor Leads to Love",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 claims home‑made Maggi is tastier – subjective, not proven.",
+    "Sentence 2 suggests a deception without evidence.",
+    "Sentence 3 calls the IKEA Effect \"pagal banata\" – exaggerated.",
+    "Sentence 9 says the bias makes you \"bewakoof\" – overstated."
+  ],
+  "script": [
+    "Ghar ki Maggi, restaurant ki Maggi se zyada tasty lagti?",
+    "Shayad taste farq lagta, par science isse confirm nahi karti.",
+    "Psychology mein ise IKEA Effect kehte hain, bias ka example.",
+    "Jab hum khud mehnat karte, dimag value badhata.",
+    "Effort se banaya khana, dimaag usse zyada tasty samajhta.",
+    "Restaurant ki same recipe, tumhare liye utni special nahi lagti.",
+    "Brain ka bias, mehngi cheez ko behtar aur valuable dikhata.",
+    "Kyun? Effort se dimaag ka attachment, taste perception ko boost karta.",
+    "Par yeh bias kabhi kabhi humein apne aap ko fool banata.",
+    "Mehnat bina taste badhna possible? Ya sab sirf perception ka illusion?"
+  ],
+  "beats": [
+    {
+      "text": "Ghar ki Maggi, restaurant ki Maggi se zyada tasty lagti?",
+      "voiceText": "घर की Maggi, restaurant की Maggi से ज़्यादा tasty लगती?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Shayad taste farq lagta, par science isse confirm nahi karti.",
+      "voiceText": "शायद taste फ़रक लगता, पर science इससे confirm नहीं करती.",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Psychology mein ise IKEA Effect kehte hain, bias ka example.",
+      "voiceText": "Psychology में इसे IKEA Effect कहते हैं, bias का example.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Jab hum khud mehnat karte, dimag value badhata.",
+      "voiceText": "जब हम खुद मेहनत करते, दिमाग वैल्यू बढ़ाता।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Effort se banaya khana, dimaag usse zyada tasty samajhta.",
+      "voiceText": "Effort से बनाया खाना, दिमाग उसे ज़्यादा tasty समझता।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Restaurant ki same recipe, tumhare liye utni special nahi lagti.",
+      "voiceText": "Restaurant की same recipe, तुम्हारे लिए उतनी special नहीं लगती।",
+      "motif": "coffee_cups",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Brain ka bias, mehngi cheez ko behtar aur valuable dikhata.",
+      "voiceText": "Brain का bias, महँगी चीज़ को बेहतर और valuable दिखाता।",
+      "motif": "price_tag",
+      "camera": "push_in"
+    },
+    {
+      "text": "Kyun? Effort se dimaag ka attachment, taste perception ko boost karta.",
+      "voiceText": "क्यों? Effort से दिमाग का attachment, taste perception को boost करता।",
+      "motif": "brain_spotlight",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Par yeh bias kabhi kabhi humein apne aap ko fool banata.",
+      "voiceText": "पर ये bias कभी कभी हमें अपने आप को fool बनाता।",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Mehnat bina taste badhna possible? Ya sab sirf perception ka illusion?",
+      "voiceText": "मेहनत बिना taste बढ़ना possible? या सब सिर्फ perception का illusion।",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

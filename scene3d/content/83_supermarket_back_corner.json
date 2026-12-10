@@ -1,0 +1,117 @@
+{
+  "id": "83_supermarket_back_corner",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Bread, Milk, and Eggs Sit at the Back of Every Indian Supermarket",
+  "youtubeTitle": "The Secret Trap Behind Supermarket Layouts",
+  "instagramCaption": "Aapka dimaag aise hi control hota hai! Aisa kyu hota hai? 👇",
+  "hashtags": [
+    "#SupermarketSecrets",
+    "#IndianMoney",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "supermarket",
+    "grocery",
+    "retail",
+    "consumer psychology",
+    "indian money"
+  ],
+  "topic": "Supermarket Layout Psychology",
+  "corePremise": "Placing daily staples farthest from the entrance forces shoppers down high-margin snack and impulse aisles twice per trip.",
+  "hook": "Doodh aur bread hamesha supermarket ke sabse aakhri kone mein kyun hote hain?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 952896,
+  "source": "Retail Consumer Behavior and Store Layout Studies",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5: \"Company jaanti hai...\" assumes retailer intent without proof.",
+    "Sentence 6: Claims design deliberately pushes high‑margin items; not definitively proven.",
+    "Sentence 8: Retailers saying average bill value triples is likely exaggerated."
+  ],
+  "script": [
+    "Doodh aur bread supermarket ke aakhri kone mein kyun?",
+    "Space ki kami nahi, yeh ek psychological trap hai.",
+    "Jab aap zaroori cheezein lete, poora rasta chalna padta.",
+    "Raste mein chips, chocolates, fancy drinks aapko khichte hain.",
+    "Company jaanti hai aap doodh ke liye aaye, basket bhar jaata.",
+    "Design aapko high-margin impulse items ke paas le jaata.",
+    "Wapas billing counter tak aane mein poora chakkar lagta.",
+    "Retailers claim isse average bill value kaafi badh jaati hai.",
+    "Yahi hai is business secret ka asli raaz.",
+    "Aap grocery shopping mein har baar kitna extra kharidte?"
+  ],
+  "beats": [
+    {
+      "text": "Doodh aur bread supermarket ke aakhri kone mein kyun?",
+      "voiceText": "दूध और ब्रेड supermarket के आख़िरी कोने में क्यों?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Space ki kami nahi, yeh ek psychological trap hai.",
+      "voiceText": "Space की कमी नहीं, ये एक psychological trap है।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Jab aap zaroori cheezein lete, poora rasta chalna padta.",
+      "voiceText": "जब आप ज़रूरी चीज़ें लेते, पूरा रास्ता चलना पड़ता।",
+      "motif": "coin_note",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Raste mein chips, chocolates, fancy drinks aapko khichte hain.",
+      "voiceText": "रास्ते में chips, chocolates, fancy drinks आपको खींचते हैं।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Company jaanti hai aap doodh ke liye aaye, basket bhar jaata.",
+      "voiceText": "Company जानती है आप दूध के लिए आए, basket भर जाता।",
+      "motif": "balance_scale",
+      "camera": "push_in"
+    },
+    {
+      "text": "Design aapko high-margin impulse items ke paas le jaata.",
+      "voiceText": "Design आपको high-margin impulse items के पास ले जाता।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Wapas billing counter tak aane mein poora chakkar lagta.",
+      "voiceText": "वापस billing counter तक आने में पूरा चक्कर लगता।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Retailers claim isse average bill value kaafi badh jaati hai.",
+      "voiceText": "Retailers claim इससे average bill value काफ़ी बढ़ जाती है।",
+      "motif": "gold_bars",
+      "camera": "push_in"
+    },
+    {
+      "text": "Yahi hai is business secret ka asli raaz.",
+      "voiceText": "यही है इस business secret का असली राज़।",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aap grocery shopping mein har baar kitna extra kharidte?",
+      "voiceText": "आप grocery shopping में हर बार कितना extra खरीदते?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

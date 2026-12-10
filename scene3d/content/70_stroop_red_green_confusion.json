@@ -1,0 +1,115 @@
+{
+  "id": "70_stroop_red_green_confusion",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why Your Brain Glitches Reading RED Written in Green Ink",
+  "youtubeTitle": "Red Ink vs Green Brain: Stroop Effect in 40 Seconds!",
+  "instagramCaption": "Brain ko hack karo! 🤯 Kya aapko pata tha? #StroopChallenge",
+  "hashtags": [
+    "#StroopEffect",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "psychology",
+    "brainhack",
+    "india"
+  ],
+  "topic": "Stroop Effect Explained",
+  "corePremise": "The Stroop Effect exposes automatic reading speed clashing against deliberate color naming, creating measurable millisecond neural bottlenecks.",
+  "hook": "Red ink green background, brain ka reaction kaun samjhega?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 477922,
+  "source": "Stroop, J.R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology.",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3: The exact metric of milliseconds as a bottleneck is slightly jargon-heavy for casual short videos.",
+    "Sentence 7: The exact 200 to 300 milliseconds delay is a specific lab measurement that varies by individual and can be framed more casually."
+  ],
+  "script": [
+    "Red ink green background, brain ka reaction kaun samjhega?",
+    "Hum sab automatically word ko read karte, color ignore karte.",
+    "Stroop test mein, yeh clash ek chota bottleneck banata.",
+    "Red likha green ink mein, brain do signals process karta.",
+    "Ek signal word meaning ka, doosra color ka, fight hoti.",
+    "Neurons reading ke liye tez fire karte, delay create hota.",
+    "Result yeh hota hai ki reaction time badh jata.",
+    "Samjho iske peeche ka twist: prefrontal cortex control lose karta.",
+    "Asli reason yeh hai ki reading pathways strong hote hain.",
+    "Ab aap batao, kya aapka brain bhi kabhi glitch karta?"
+  ],
+  "beats": [
+    {
+      "text": "Red ink green background, brain ka reaction kaun samjhega?",
+      "voiceText": "Red इंक green background, brain का reaction कौन समझेगा?",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Hum sab automatically word ko read karte, color ignore karte.",
+      "voiceText": "हम सब automatically word को read करते, color ignore करते।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "Stroop test mein, yeh clash ek chota bottleneck banata.",
+      "voiceText": "Stroop test में, ये clash एक छोटा bottleneck बनाता।",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Red likha green ink mein, brain do signals process karta.",
+      "voiceText": "Red लिखा green ink में, brain दो signals process करता।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Ek signal word meaning ka, doosra color ka, fight hoti.",
+      "voiceText": "एक signal word meaning का, दूसरा color का, fight होती।",
+      "motif": "price_tag",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Neurons reading ke liye tez fire karte, delay create hota.",
+      "voiceText": "Neurons reading के लिए तेज़ fire करते, delay create होता।",
+      "motif": "battery_signal",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Result yeh hota hai ki reaction time badh jata.",
+      "voiceText": "Result ये होता है कि reaction time बढ़ जाता।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: prefrontal cortex control lose karta.",
+      "voiceText": "समझो इसके पीछे का twist: prefrontal cortex control lose करता।",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Asli reason yeh hai ki reading pathways strong hote hain.",
+      "voiceText": "असली reason ये है कि reading pathways strong होते हैं।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ab aap batao, kya aapka brain bhi kabhi glitch karta?",
+      "voiceText": "अब आप बताओ, क्या आपका brain भी कभी glitch करता?",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

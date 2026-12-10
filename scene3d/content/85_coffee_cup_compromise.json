@@ -1,0 +1,118 @@
+{
+  "id": "85_coffee_cup_compromise",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "The 3-Cup Pricing Trick That Makes Medium Coffee Look Smart",
+  "youtubeTitle": "The Coffee Pricing Scam That Fools Everyone",
+  "instagramCaption": "Kaunsi coffee order karte ho aap? ☕ Paison ka khel samajhlo! 👇",
+  "hashtags": [
+    "#PricingPsychology",
+    "#MoneyIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "pricing psychology",
+    "business tricks",
+    "decoy effect",
+    "coffee pricing"
+  ],
+  "topic": "Decoy Pricing Psychology India",
+  "corePremise": "Setting Small just Rs 30 below Medium but Large slightly higher makes Medium deliver the highest profit volume through Goldilocks compromise framing.",
+  "hook": "Starbucks tumko jaan buch kar mehangi coffee bech raha hai.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 3321,
+  "source": "Predictably Irrational by Dan Ariely",
+  "trend": "",
+  "factCheckIssues": [
+    "Starbucks \"jaan buch kar\" overpriced claim is exaggerated.",
+    "Exact price difference of \"₹30\" for small cup is not verified.",
+    "Statement that large cup price \"bahut zyada\" jumps is vague.",
+    "\"Decoy pricing\" doubling profit is overstated and unproven.",
+    "Implying shop owner always sells most profit is a generalization."
+  ],
+  "script": [
+    "Starbucks ki coffee mehngi lagti, par kya sach?",
+    "Unke menu mein teen alag cup sizes dikhte hain.",
+    "Chhoti size ki keemat medium se lagbhag ₹30 kam hoti.",
+    "Large cup ki price medium se thodi zyada hoti hai.",
+    "Dimaag sochta, medium size best value deti hai.",
+    "Ye decoy pricing ka trick hai, profit thoda badhata.",
+    "Customer ko lagta, usne kuch paise sahi bachaye.",
+    "Par shop owner bhi apni margin pe dhyan rakhta.",
+    "Game actually tumhare perception ko manipulate karta hai.",
+    "Socho, kya tum bhi is pricing trap mein ho?"
+  ],
+  "beats": [
+    {
+      "text": "Starbucks ki coffee mehngi lagti, par kya sach?",
+      "voiceText": "स्टारबक्स की कॉफ़ी महँगी लगती, पर क्या सच?",
+      "motif": "coffee_cups",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Unke menu mein teen alag cup sizes dikhte hain.",
+      "voiceText": "उनके मेनू में तीन अलग कप साइज़ दिखते हैं।",
+      "motif": "coffee_cups",
+      "camera": "push_in"
+    },
+    {
+      "text": "Chhoti size ki keemat medium se lagbhag ₹30 kam hoti.",
+      "voiceText": "छोटी साइज़ की कीमत मीडियम से लगभग ₹tees कम होती।",
+      "motif": "price_tag",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Large cup ki price medium se thodi zyada hoti hai.",
+      "voiceText": "लार्ज कप की प्राइस मीडियम से थोड़ी ज़्यादा होती है।",
+      "motif": "price_tag",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Dimaag sochta, medium size best value deti hai.",
+      "voiceText": "दिमाग़ सोचता, मीडियम साइज़ बेस्ट वैल्यू देती है।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Ye decoy pricing ka trick hai, profit thoda badhata.",
+      "voiceText": "ये decoy pricing का ट्रिक है, प्रॉफ़िट थोड़ा बढ़ाता।",
+      "motif": "coin_note",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Customer ko lagta, usne kuch paise sahi bachaye.",
+      "voiceText": "कस्टमर को लगता, उसने कुछ पैसे सही बचाए।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Par shop owner bhi apni margin pe dhyan rakhta.",
+      "voiceText": "पर शॉप ओनर भी अपनी margin पे ध्यान रखता।",
+      "motif": "coffee_cups",
+      "camera": "push_in"
+    },
+    {
+      "text": "Game actually tumhare perception ko manipulate karta hai.",
+      "voiceText": "गेम actually तुम्हारे perception को manipulate करता है।",
+      "motif": "brain_spotlight",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Socho, kya tum bhi is pricing trap mein ho?",
+      "voiceText": "सोचो, क्या तुम भी इस pricing trap में हो?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

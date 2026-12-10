@@ -1,0 +1,116 @@
+{
+  "id": "92_loktak_floating_park",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Loktak Lake: The Only Floating National Park on Earth in Manipur",
+  "youtubeTitle": "Loktak Lake: The Floating National Park You Must See!",
+  "instagramCaption": "Floating park ka future kaun decide karega? 🌊🤔",
+  "hashtags": [
+    "#LoktakLake",
+    "#WeirdIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "youtube",
+    "loktak",
+    "floating",
+    "national park",
+    "india"
+  ],
+  "topic": "Floating National Park",
+  "corePremise": "Thick mats of living organic soil and grass called phumdis float naturally across Loktak Lake, supporting an entire national park ecosystem.",
+  "hook": "Loktak Lake ka floating park sabko hairaan kar dega!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 339551,
+  "source": "World Wildlife Fund report on Loktak Lake (2023)",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5 is historically and factually inaccurate; Keibul Lamjao National Park was established in 1977, not around 2000 by Ismail Khan.",
+    "Sentence 6 exaggerates the area and claim; the park is about 40 square kilometers (4,000 hectares), not 40,000 hectares."
+  ],
+  "script": [
+    "Loktak Lake ka floating park sabko hairaan kar dega!",
+    "Yahan ke phumdis sirf kude nahi, living soil hain.",
+    "Inke upar chhote jungle, machhli, aur rare birds rehte.",
+    "Phumdis natural tarike se float karte, lake ka surface banate.",
+    "Sarkar ne isko saal 1977 mein national park banaya.",
+    "Ye duniya ka ekmatra aur sabse bada floating ecosystem hai.",
+    "Log yahan houseboat pe raat guzarate, sunrise ka maza lete.",
+    "Par phumdis ki samasya se local water flow affect hota.",
+    "Iska solution hai controlled cutting aur community-led floating management.",
+    "Samjho iske peeche ka twist: ye ecosystem climate change se ladta!"
+  ],
+  "beats": [
+    {
+      "text": "Loktak Lake ka floating park sabko hairaan kar dega!",
+      "voiceText": "लोकटक लेक का floating park सबको हैरान कर देगा!",
+      "motif": "boat_ocean",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yahan ke phumdis sirf kude nahi, living soil hain.",
+      "voiceText": "यहाँ के phumdis सिर्फ कूड़े नहीं, living soil हैं.",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Inke upar chhote jungle, machhli, aur rare birds rehte.",
+      "voiceText": "इनके ऊपर छोटे जंगल, मछली, और rare birds रहते.",
+      "motif": "temple_monolith",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Phumdis natural tarike se float karte, lake ka surface banate.",
+      "voiceText": "Phumdis natural तरीके से float करते, लेक का surface बनाते.",
+      "motif": "dam_water",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Sarkar ne isko saal 1977 mein national park banaya.",
+      "voiceText": "सरकार ने इसको साल उन्नीस सौ सतहत्तर mein national park बनाया.",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ye duniya ka ekmatra aur sabse bada floating ecosystem hai.",
+      "voiceText": "ये दुनिया का एकमात्र और सबसे बड़ा floating ecosystem है.",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Log yahan houseboat pe raat guzarate, sunrise ka maza lete.",
+      "voiceText": "लोग यहाँ houseboat पे रात गुज़ारते, sunrise का मज़ा लेते.",
+      "motif": "boat_ocean",
+      "camera": "push_in"
+    },
+    {
+      "text": "Par phumdis ki samasya se local water flow affect hota.",
+      "voiceText": "पर phumdis की समस्या से local water flow affect होता.",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Iska solution hai controlled cutting aur community-led floating management.",
+      "voiceText": "इसका solution है controlled cutting और community-led floating management.",
+      "motif": "globe_arcs",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: ye ecosystem climate change se ladta!",
+      "voiceText": "समझो इसके पीछे का twist: ये ecosystem climate change से लड़ता!",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

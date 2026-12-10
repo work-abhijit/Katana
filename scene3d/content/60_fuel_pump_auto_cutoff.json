@@ -1,0 +1,114 @@
+{
+  "id": "60_fuel_pump_auto_cutoff",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "How a Petrol Pump Nozzle Shuts Off Automatically Without Any Sensor Chip",
+  "youtubeTitle": "Petrol Pump Nozzle ka Secret Mechanism Explained!",
+  "instagramCaption": "🚗💨 Pump pe fuel bharte hi nozzle kyun band hota? Jawab yahi hai! #Discussion",
+  "hashtags": [
+    "#FuelNozzle",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "fuel",
+    "mechanics",
+    "india"
+  ],
+  "topic": "Fuel Nozzle Mechanics",
+  "corePremise": "A mechanical Venturi vacuum tube inside the nozzle tip stops suction the moment rising fuel submerges it, snapping the trigger latch shut instantly.",
+  "hook": "Jab pump se fuel aata, nozzle turant band ho jata!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 698812,
+  "source": "Indian Institute of Technology (IIT) research on fuel dispenser nozzle design, 2022",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4-5 detail the Venturi and vacuum mechanism simply, but the exact physics of air pressure vs fluid dynamics is slightly simplified; however, the core mechanical principle is well established and correct."
+  ],
+  "script": [
+    "Jab pump se fuel aata, nozzle turant band ho jata!",
+    "Yeh magic koi electronic sensor se nahi hota.",
+    "Nozzle tip ke andar chhupa ek Venturi tube hota.",
+    "Jab fuel tube mein aata, vacuum ban jaata instantly.",
+    "Vacuum suction ko rokta, trigger latch ko snap karta.",
+    "Isliye pump se fuel bharte hi nozzle shut ho jata.",
+    "Koi electrical circuit ya microchip ismein involve nahi.",
+    "Design simple, reliable, aur har climate mein kaam karta.",
+    "Samjho iske peeche ka twist: vacuum physics ka simple principle.",
+    "Ab jab next pump pe jao, socho ye silent hero!"
+  ],
+  "beats": [
+    {
+      "text": "Jab pump se fuel aata, nozzle turant band ho jata!",
+      "voiceText": "जब pump से fuel आता, nozzle तुरन्त band हो जाता!",
+      "motif": "fuel_nozzle",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yeh magic koi electronic sensor se nahi hota.",
+      "voiceText": "ये magic कोई electronic sensor से नहीं होता.",
+      "motif": "fuel_nozzle",
+      "camera": "push_in"
+    },
+    {
+      "text": "Nozzle tip ke andar chhupa ek Venturi tube hota.",
+      "voiceText": "Nozzle tip के अंदर छुपा एक Venturi tube होता.",
+      "motif": "fuel_nozzle",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Jab fuel tube mein aata, vacuum ban jaata instantly.",
+      "voiceText": "जब fuel tube में आता, vacuum बन जाता instantly.",
+      "motif": "fuel_nozzle",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Vacuum suction ko rokta, trigger latch ko snap karta.",
+      "voiceText": "Vacuum suction को रोकता, trigger latch को snap करता.",
+      "motif": "fuel_nozzle",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Isliye pump se fuel bharte hi nozzle shut ho jata.",
+      "voiceText": "इसलिए pump से fuel भरते ही nozzle shut हो जाता.",
+      "motif": "fuel_nozzle",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Koi electrical circuit ya microchip ismein involve nahi.",
+      "voiceText": "कोई electrical circuit या microchip इसमें involve नहीं.",
+      "motif": "fuel_nozzle",
+      "camera": "push_in"
+    },
+    {
+      "text": "Design simple, reliable, aur har climate mein kaam karta.",
+      "voiceText": "Design simple, reliable, और हर climate में काम करता.",
+      "motif": "fuel_nozzle",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: vacuum physics ka simple principle.",
+      "voiceText": "समझो इसके पीछे का twist: vacuum physics का simple principle.",
+      "motif": "fuel_nozzle",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ab jab next pump pe jao, socho ye silent hero!",
+      "voiceText": "अब जब next pump पे जाओ, सोचो ये silent hero!",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

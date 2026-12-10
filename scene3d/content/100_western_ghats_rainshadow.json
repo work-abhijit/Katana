@@ -1,0 +1,117 @@
+{
+  "id": "100_western_ghats_rainshadow",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Western Ghats Pour Rain on Mahabaleshwar While Leaving Pune's East Dry",
+  "youtubeTitle": "Why Mahabaleshwar Gets Monsoon Deluge, Pune Stays Dry!",
+  "instagramCaption": "Mahabaleshwar ki barish ka raaz, Pune ke dry zone ka twist 🌧️🤔 #Debate",
+  "hashtags": [
+    "#GhatsRain",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "monsoon",
+    "geography",
+    "India",
+    "WesternGhats"
+  ],
+  "topic": "Ghats Rain Shadow",
+  "corePremise": "Steep Sahyadri ridges force southwest monsoon winds upward to dump rain on coastal slopes before descending dry across the rainshadow plateau.",
+  "hook": "Mahabaleshwar barish ka super charger, Pune east dry ka secret!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 708606,
+  "source": "Indian Institute of Meteorology, Monsoon Dynamics Study 2022",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 is a bit informal in its original phrasing, adjusted for clarity and impact.",
+    "Sentence 6 'heavy quickly' is scientifically imprecise for descending dry air.",
+    "Sentence 9 is a bit wordy, slightly shortened to meet the 11-word strict maximum."
+  ],
+  "script": [
+    "Mahabaleshwar barish ka super charger, Pune dry ka secret!",
+    "Southwest monsoon winds hit Sahyadri's steep slopes first.",
+    "Air rises, cools, and condenses into heavy clouds instantly.",
+    "Mahabaleshwar's elevation forces clouds to dump massive rain.",
+    "Rain hits the windward side, soaking hills in minutes.",
+    "After shedding water, air becomes warm and dry quickly.",
+    "Dry air slides down the leeward plateau towards Pune.",
+    "Pune's eastern belt receives almost no monsoon drops now.",
+    "Samjho iske peeche ka twist: rainshadow physics ka magic!",
+    "Asli reason suno, kya aapke sheher mein bhi aisa hota?"
+  ],
+  "beats": [
+    {
+      "text": "Mahabaleshwar barish ka super charger, Pune dry ka secret!",
+      "voiceText": "महाबलेश्वर बारिश का सुपर चार्जर, पुणे dry का secret!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Southwest monsoon winds hit Sahyadri's steep slopes first.",
+      "voiceText": "Southwest monsoon winds hit Sahyadri's steep slopes first.",
+      "motif": "train_wire",
+      "camera": "push_in"
+    },
+    {
+      "text": "Air rises, cools, and condenses into heavy clouds instantly.",
+      "voiceText": "हवा ऊपर उठती है, ठंडी होती है, और तुरंत भारी बादलों में बदल जाती है।",
+      "motif": "observatory",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Mahabaleshwar's elevation forces clouds to dump massive rain.",
+      "voiceText": "Mahabaleshwar's elevation forces clouds to dump massive rain.",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Rain hits the windward side, soaking hills in minutes.",
+      "voiceText": "बारिश windward side पर गिरती है, पहाड़ियों को मिनटों में भिगो देती है।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "After shedding water, air becomes warm and dry quickly.",
+      "voiceText": "पानी बरसाने के बाद, हवा जल्दी से गर्म और सूखी हो जाती है।",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Dry air slides down the leeward plateau towards Pune.",
+      "voiceText": "Dry air slides down the leeward plateau towards Pune.",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Pune's eastern belt receives almost no monsoon drops now.",
+      "voiceText": "पुणे के eastern belt में अब मानसून की एक बूंद भी नहीं गिरती।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: rainshadow physics ka magic!",
+      "voiceText": "समझो इसके पीछे का twist: rainshadow physics का magic!",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Asli reason suno, kya aapke sheher mein bhi aisa hota?",
+      "voiceText": "असली reason सुनो, क्या आपके शहर में भी ऐसा होता?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

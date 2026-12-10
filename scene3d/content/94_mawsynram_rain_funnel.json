@@ -1,0 +1,108 @@
+{
+  "id": "94_mawsynram_rain_funnel",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Mawsynram Gets Over 11,000 mm of Rain Every Year",
+  "youtubeTitle": "India Ka Yeh Gaon Baarish Se Doob Jata Hai",
+  "instagramCaption": "Kya tum yahan ek din bhi survive kar paoge? Batao comments mein! 🌧️👇",
+  "hashtags": [
+    "#Mawsynram",
+    "#IndianGeography",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "mawsynram",
+    "meghalaya",
+    "highest rainfall",
+    "indian geography",
+    "facttechz style"
+  ],
+  "topic": "Weird Indian Geography",
+  "corePremise": "Funnel-shaped Khasi hills trap warm moisture blowing straight up from the Bay of Bengal, forcing sudden intense orographic cloudbursts.",
+  "hook": "Yahan ki baarish dekh kar tum apna chhata fekh doge.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 415522,
+  "source": "IMD Meteorological Records and Geological Survey of India",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 7 claims 'khatarnak cloudburst shuru hota hai'. Calling Mawsynram's rainfall 'cloudbursts' is meteorologically inaccurate. Mawsynram experiences intense continuous orographic (relief) monsoon rainfall, not sudden localized cloudburst events."
+  ],
+  "script": [
+    "Itni tez baarish dekh kar tum apna chhata fekh doge!",
+    "Meghalaya ka chhota gaon duniya mein sabse zyaada bheegta hai.",
+    "Har saal yahan 11,000 millimeter se zyaada baarish hoti hai.",
+    "Bay of Bengal se aane waali hawayein seedhe upar uthti hain.",
+    "Khasi hills raste mein ek bada natural funnel banati hain.",
+    "Yeh pahaad badalon ko trap karke aage badhne nahi dete.",
+    "Is wajah se yahan lagataar bhayanak monsoon baarish hoti hai.",
+    "Yeh koi chamatkar nahi, balki ek unique geographical system hai.",
+    "Batao, kya tum itne paani mein ek din reh paoge?"
+  ],
+  "beats": [
+    {
+      "text": "Itni tez baarish dekh kar tum apna chhata fekh doge!",
+      "voiceText": "इतनी तेज़ बारिश देख कर तुम अपना छाता फेंक दोगे!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Meghalaya ka chhota gaon duniya mein sabse zyaada bheegta hai.",
+      "voiceText": "Meghalaya का छोटा गाँव दुनिया में सबसे ज़्यादा भीगता है।",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    },
+    {
+      "text": "Har saal yahan 11,000 millimeter se zyaada baarish hoti hai.",
+      "voiceText": "हर साल यहाँ ग्यारह हजार मिलिमीटर से ज़्यादा बारिश होती है।",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Bay of Bengal se aane waali hawayein seedhe upar uthti hain.",
+      "voiceText": "Bay of Bengal से आने वाली हवाएँ सीधे ऊपर उठती हैं।",
+      "motif": "boat_ocean",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Khasi hills raste mein ek bada natural funnel banati hain.",
+      "voiceText": "Khasi hills रास्ते में एक बड़ा natural funnel बनाती हैं।",
+      "motif": "stone_arch",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Yeh pahaad badalon ko trap karke aage badhne nahi dete.",
+      "voiceText": "ये पहाड़ बादलों को trap करके आगे बढ़ने नहीं देते।",
+      "motif": "observatory",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Is wajah se yahan lagataar bhayanak monsoon baarish hoti hai.",
+      "voiceText": "इस वजह से यहाँ लगातार भयानक monsoon बारिश होती है।",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Yeh koi chamatkar nahi, balki ek unique geographical system hai.",
+      "voiceText": "ये कोई चमत्कार नहीं, बल्कि एक unique geographical system है।",
+      "motif": "balance_scale",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Batao, kya tum itne paani mein ek din reh paoge?",
+      "voiceText": "बताओ, क्या तुम इतने पानी में एक दिन रह पाओगे?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

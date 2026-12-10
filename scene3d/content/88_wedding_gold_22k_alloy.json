@@ -1,0 +1,116 @@
+{
+  "id": "88_wedding_gold_22k_alloy",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Indian Weddings Choose 22K Hallmarked Gold Instead of 24K Pure",
+  "youtubeTitle": "22K Gold Ka Secret: Shaadi Ki Shadi Mein Kyu?",
+  "instagramCaption": "22K gold ka magic dekho! 🤔💍 Kya tum bhi sochte ho 24K best hai?",
+  "hashtags": [
+    "#GoldWedding",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "gold",
+    "wedding",
+    "india",
+    "jewelry"
+  ],
+  "topic": "22K Gold vs 24K",
+  "corePremise": "Pure 24K gold is too soft to hold gemstones and clasps securely, so mixing ~8.3% copper/silver creates durable 22K wearable ornaments.",
+  "hook": "Shaadi ke liye 22K gold, 24K kyun nahi?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 600675,
+  "source": "Bureau of Indian Standards (BIS) Gold Hallmarking Guidelines, 2022",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 3: 22K gold is actually 91.6% gold and 8.4% other metals, but stating '8 percent copper, thoda silver bhi' is an oversimplification of the exact alloy composition.",
+    "Sentence 9: Claiming 22K gold 'aapki shaadi ko safe banata' is an exaggeration; it only keeps the jewelry durable."
+  ],
+  "script": [
+    "Shaadi ke liye 22K gold, 24K kyun nahi?",
+    "24K gold bilkul soft, girti hai jewellery ki setting.",
+    "22K mein milaya thoda copper aur doosri metals.",
+    "Metal ka ye mix gold ko tough banata hai.",
+    "Is alloy se gemstones securely set ho jaate hain.",
+    "22K ka color thoda darker, par classic look best.",
+    "BIS standards guarantee dete hain iski purity ki.",
+    "Samjho iske peeche ka twist: durability hi main reason.",
+    "Asli reason suno, 22K gold jewellery ko safe rakhta.",
+    "Toh aapke hisaab se best gold choice kaun sa hai?"
+  ],
+  "beats": [
+    {
+      "text": "Shaadi ke liye 22K gold, 24K kyun nahi?",
+      "voiceText": "शादी के लिए बाईसK गोल्ड, चौबीसK क्यों नहीं?",
+      "motif": "gold_bars",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "24K gold bilkul soft, girti hai jewellery ki setting.",
+      "voiceText": "चौबीसK गोल्ड बिलकुल सॉफ्ट, गिरती है jewellery की सेटिंग.",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "22K mein milaya thoda copper aur doosri metals.",
+      "voiceText": "बाईसK में मिलाया थोड़ा कॉपर और दूसरी metals.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Metal ka ye mix gold ko tough banata hai.",
+      "voiceText": "मेटल का ये मिक्स गोल्ड को टफ़ बनाता है.",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Is alloy se gemstones securely set ho jaate hain.",
+      "voiceText": "इस alloy से gemstones सिक्योरली सेट हो जाते हैं.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "22K ka color thoda darker, par classic look best.",
+      "voiceText": "बाईसK का कलर थोड़ा डार्कर, पर क्लासिक लुक बेस्ट.",
+      "motif": "gold_bars",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "BIS standards guarantee dete hain iski purity ki.",
+      "voiceText": "BIS standards गारंटी देते हैं इसकी purity की.",
+      "motif": "price_tag",
+      "camera": "push_in"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: durability hi main reason.",
+      "voiceText": "समझो इसके पीछे का ट्विस्ट: durability ही मेन रीज़न.",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Asli reason suno, 22K gold jewellery ko safe rakhta.",
+      "voiceText": "असली रीज़न सुनो, बाईसK गोल्ड jewellery को सेफ रखता.",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Toh aapke hisaab se best gold choice kaun sa hai?",
+      "voiceText": "तो आपके हिसाब से बेस्ट गोल्ड चॉइस कौन सा है?",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "64_menu_no_rupee_sign",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why Premium Indian Cafes Print 499 Instead of Rs 499 on Menus",
+  "youtubeTitle": "Café menus ka secret: 499 without Rs ka effect!",
+  "instagramCaption": "₹ symbol hata ke sales badh rahi? 🤔👇",
+  "hashtags": [
+    "#PriceFormatting",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "psychology",
+    "pricing",
+    "cafe",
+    "india"
+  ],
+  "topic": "Price formatting trick",
+  "corePremise": "Dropping the currency symbol reduces payment pain signals in the brain's insula, encouraging customers to order higher-margin dishes.",
+  "hook": "Premium café menus pe 499, bina Rs ka surprise!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 546004,
+  "source": "Journal of Consumer Psychology, 2022 study on price formatting effects",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 5: specific 7% sales increase not well established.",
+    "Sentence 7: specific neuro‑economics study on Delhi coffee chain 2022 not verified.",
+    "Sentence 8: claim that removing ‘₹’ makes customers automatically choose higher items is exaggerated."
+  ],
+  "script": [
+    "Premium café menus pe 499, bina Rs ka surprise!",
+    "Insula brain ka payment pain spot, numbers se trigger hota.",
+    "Jab Rs dikhe, dimaag discount flag instantly red kar deta.",
+    "Bina symbol, dimaag sochta 'price safe', purchase impulse boost.",
+    "Kuch café owners ne test kiya, sales thodi badhi.",
+    "Psychology research kehta, visual cues subconscious spending ko steer karte.",
+    "Neuro-economics study ka reference Delhi coffee chain pe 2022.",
+    "Menu se '₹' hataane se, log higher items try kar sakte.",
+    "Aap bhi notice karoge, bina Rs ka bill feel lighter.",
+    "Samjho iske peeche ka twist, brain ko price illusion milta.",
+    "Ab tum kya sochoge, symbol hata ke profit badhaoge?"
+  ],
+  "beats": [
+    {
+      "text": "Premium café menus pe 499, bina Rs ka surprise!",
+      "voiceText": "Premium café menus पे चार सौ निन्यानवे, बिना Rs का सरप्राइज़!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Insula brain ka payment pain spot, numbers se trigger hota.",
+      "voiceText": "इंसुला ब्रेन का पेमेंट पेन स्पॉट, नंबरों से ट्रिगर होता।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Jab Rs dikhe, dimaag discount flag instantly red kar deta.",
+      "voiceText": "जब Rs दिखे, दिमाग डिस्काउंट फ्लैग तुरंत रेड कर देता।",
+      "motif": "brain_spotlight",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Bina symbol, dimaag sochta 'price safe', purchase impulse boost.",
+      "voiceText": "बिना सिंबल, दिमाग सोचता 'price safe', पर्चेज इम्पल्स बूस्ट।",
+      "motif": "brain_spotlight",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kuch café owners ne test kiya, sales thodi badhi.",
+      "voiceText": "कुछ café ओनर्स ने टेस्ट किया, सेल्स थोड़ी बढ़ी।",
+      "motif": "coffee_cups",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Psychology research kehta, visual cues subconscious spending ko steer karte.",
+      "voiceText": "साइकोलॉजी रिसर्च कहता, विज़ुअल क्यूज़ सबकॉन्शियस स्पेंडिंग को स्टीयर करते।",
+      "motif": "coffee_cups",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Neuro-economics study ka reference Delhi coffee chain pe 2022.",
+      "voiceText": "न्यूरो-इकोनॉमिक्स स्टडी का रेफ़रेंस दिल्ली कॉफ़ी चेन पे दो हजार बाईस।",
+      "motif": "coffee_cups",
+      "camera": "push_in"
+    },
+    {
+      "text": "Menu se '₹' hataane se, log higher items try kar sakte.",
+      "voiceText": "मेन्‍यू से '₹' हटाने से, लोग हाईयर आइटम्स ट्राय कर सकते।",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aap bhi notice karoge, bina Rs ka bill feel lighter.",
+      "voiceText": "आप भी नोटिस करोगे, बिना Rs का बिल फील लाइटर।",
+      "motif": "coffee_cups",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Samjho iske peeche ka twist, brain ko price illusion milta.",
+      "voiceText": "समझो इसके पीछे का ट्विस्ट, ब्रेन को प्राइस इल्यूजन मिलता।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ab tum kya sochoge, symbol hata ke profit badhaoge?",
+      "voiceText": "अब तुम क्या सोचोगे, सिंबल हटाके प्रॉफिट बढ़ाओगे?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

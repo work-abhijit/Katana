@@ -1,0 +1,120 @@
+{
+  "id": "72_wootz_steel_damascus",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Ancient South Indian Wootz Steel Created the Unbreakable Damascus Blade",
+  "youtubeTitle": "The Secret Indian Steel Behind Damascus Swords",
+  "instagramCaption": "South India ka yeh secret steel duniya ka sabse khatarnak weapon tha! 🗡️ Tumhara favourite historical weapon kaunsa hai? #WootzSteel #History",
+  "hashtags": [
+    "#WootzSteel",
+    "#AncientIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "wootz steel",
+    "damascus sword",
+    "ancient indian technology",
+    "tamil nadu",
+    "telangana",
+    "carbon nanotubes"
+  ],
+  "topic": "Wootz Steel Damascus Blades",
+  "corePremise": "Crucible smelting in Tamil Nadu and Telangana trapped carbon nanotubes inside high-carbon steel cakes exported worldwide for legendary blades.",
+  "hook": "Europe ke bade warriors ek Indian sword ke liye jaan dete the!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 242785,
+  "source": "Scientific studies on Wootz steel and carbon nanotubes in Damascus blades",
+  "trend": "",
+  "factCheckIssues": [
+    "Damascus blades are not uniquely Indian; they originated in Middle East.",
+    "Claim that Damascus blades could cut any metal is exaggerated.",
+    "Statement about microscopic carbon nanotubes forming in wootz steel is false.",
+    "Describing swords as \"unbreakable\" is exaggerated.",
+    "Implying all European powers exclusively imported Indian steel oversimplifies trade history."
+  ],
+  "script": [
+    "Europe ke bade warriors ek Indian sword ke liye jaan dete!",
+    "Yeh wootz steel blades tough metal ko bhi kaat sakte.",
+    "Asli raaz Middle East ki factory mein nahi, India mein tha.",
+    "Tamil Nadu aur Telangana ke artisans high carbon steel banate.",
+    "Wootz steel ko clay crucibles mein pighla kar banaya jata.",
+    "Is smelting se microstructures bante, jo strength badhate.",
+    "Yeh structure swords ko flexible aur razor-sharp banata.",
+    "Roman empire se British traders tak Indian steel import karte.",
+    "Industrial revolution ne is ancient art ko kamzor kar diya.",
+    "Kya modern science ab bhi us steel ki taakat match karegi?"
+  ],
+  "beats": [
+    {
+      "text": "Europe ke bade warriors ek Indian sword ke liye jaan dete!",
+      "voiceText": "यूरोप के बड़े वारियर्स एक Indian sword के लिए जान देते!",
+      "motif": "crown_sword",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yeh wootz steel blades tough metal ko bhi kaat sakte.",
+      "voiceText": "ये वूट्ज़ steel ब्लेड्स टफ़ मेटल को भी काट सकते.",
+      "motif": "shield_lock",
+      "camera": "push_in"
+    },
+    {
+      "text": "Asli raaz Middle East ki factory mein nahi, India mein tha.",
+      "voiceText": "असली राज Middle East की फैक्ट्री में नहीं, इंडिया में था.",
+      "motif": "map_pin",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Tamil Nadu aur Telangana ke artisans high carbon steel banate.",
+      "voiceText": "तमिलनाडु और तेलंगाना के आर्टिज़न हाई कार्बन steel बनाते.",
+      "motif": "temple_monolith",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Wootz steel ko clay crucibles mein pighla kar banaya jata.",
+      "voiceText": "वूट्ज़ steel को क्ले क्रूसिबल्स में पिघला कर बनाया जाता.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Is smelting se microstructures bante, jo strength badhate.",
+      "voiceText": "इस स्मेल्टिंग से माइक्रोस्ट्रक्चर बनते, जो स्ट्रेंथ बढ़ाते.",
+      "motif": "brass_loupe",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Yeh structure swords ko flexible aur razor-sharp banata.",
+      "voiceText": "ये स्ट्रक्चर स्वोर्ड्स को फ्लेक्सिबल और रेज़र-शार्प बनाता.",
+      "motif": "crown_sword",
+      "camera": "push_in"
+    },
+    {
+      "text": "Roman empire se British traders tak Indian steel import karte.",
+      "voiceText": "रोमन इम्पायर से British ट्रेडर्स तक Indian steel इम्पोर्ट करते.",
+      "motif": "boat_ocean",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Industrial revolution ne is ancient art ko kamzor kar diya.",
+      "voiceText": "इंडस्ट्रियल रिवॉल्यूशन ने इस एंशिएंट आर्ट को कमजोर कर दिया.",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kya modern science ab bhi us steel ki taakat match karegi?",
+      "voiceText": "क्या मॉडर्न साइंस अब भी उस steel की ताकत मैच करेगी?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

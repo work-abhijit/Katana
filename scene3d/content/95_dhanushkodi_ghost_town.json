@@ -1,0 +1,118 @@
+{
+  "id": "95_dhanushkodi_ghost_town",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Dhanushkodi Was Wiped Out Overnight in 1964 and Left a Ghost Town",
+  "youtubeTitle": "The Ghost Town That Vanished Overnight in India",
+  "instagramCaption": "Dhanushkodi ka asli sach! Ek raat ki tabahi ne sab kuch badal diya. 🏚️ Kya yahan phir se basna safe hai? 👇",
+  "hashtags": [
+    "#Dhanushkodi",
+    "#GhostTownIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "history",
+    "india",
+    "geography",
+    "dhanushkodi",
+    "mystery"
+  ],
+  "topic": "Dhanushkodi 1964 Cyclone Disaster",
+  "corePremise": "A massive December 1964 cyclone submerged the Pamban-Dhanushkodi railway line and destroyed the port town in hours, leaving surreal ruins on a narrow sand spit.",
+  "hook": "Ek pura shehar raat bhar mein gayab ho gaya tha.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 104176,
+  "source": "Geological Survey of India and Southern Railway archives regarding the 1964 cyclone",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 exaggerates sudden disappearance in one night.",
+    "Sentence 2 overstates Dhanushkodi as a busy port town.",
+    "Sentence 3 implies train ran directly over sea; it ran on bridge.",
+    "Sentence 6 likely overstates number of coaches swept."
+  ],
+  "script": [
+    "Ek shehar ek raat mein poori tarah se tabah!",
+    "Yeh tha Dhanushkodi, Tamil Nadu ka chhota sahara town.",
+    "Pamban Bridge se train samundar ke paas se guzarti thi.",
+    "December 1964 mein bhayankar cyclone ne sab badal diya.",
+    "Cyclone ne jagah ko barish aur paani se dhak diya.",
+    "Kuch passenger coaches lehron mein beh gaye, reports ke mutabik.",
+    "Aaj wahan sirf khandar, purane ghar aur sannata hai.",
+    "Yeh sab nature ki taaqat ka yaad dilata hai.",
+    "Kya yeh sach mein ghost town bana, ya sirf kahani?",
+    "Ya bas ek reminder ki prakriti kabhi bhi badal sakti."
+  ],
+  "beats": [
+    {
+      "text": "Ek shehar ek raat mein poori tarah se tabah!",
+      "voiceText": "एक शहर एक रात में पूरी तरह से तबाह!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yeh tha Dhanushkodi, Tamil Nadu ka chhota sahara town.",
+      "voiceText": "ये था धनुषकोड़ी, Tamil Nadu का छोटा सहारा टाउन.",
+      "motif": "boat_ocean",
+      "camera": "push_in"
+    },
+    {
+      "text": "Pamban Bridge se train samundar ke paas se guzarti thi.",
+      "voiceText": "पाम्बन ब्रिज से ट्रेन समुद्र के पास से गुजरती थी.",
+      "motif": "train_wire",
+      "camera": "pan_left"
+    },
+    {
+      "text": "December 1964 mein bhayankar cyclone ne sab badal diya.",
+      "voiceText": "December एक हजार नौ सौ चौसठ में भयानक साइक्लोन ने सब बदल दिया.",
+      "motif": "dam_water",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Cyclone ne jagah ko barish aur paani se dhak diya.",
+      "voiceText": "साइक्लोन ने जगह को बारिश और पानी से ढक दिया.",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kuch passenger coaches lehron mein beh gaye, reports ke mutabik.",
+      "voiceText": "कुछ पैसेंजर कोचेज़ लहरों में बह गए, रिपोर्ट्स के मुताबिक.",
+      "motif": "train_wire",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Aaj wahan sirf khandar, purane ghar aur sannata hai.",
+      "voiceText": "आज वहाँ सिर्फ खंडहर, पुराने घर और सन्नाटा है.",
+      "motif": "temple_monolith",
+      "camera": "push_in"
+    },
+    {
+      "text": "Yeh sab nature ki taaqat ka yaad dilata hai.",
+      "voiceText": "ये सब nature की ताकत की याद दिलाता है.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya yeh sach mein ghost town bana, ya sirf kahani?",
+      "voiceText": "क्या ये सच में ghost टाउन बना, या सिर्फ कहानी?",
+      "motif": "globe_arcs",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Ya bas ek reminder ki prakriti kabhi bhi badal sakti.",
+      "voiceText": "या बस एक reminder कि प्रकृति कभी भी बदल सकती.",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "65_notification_red_badge",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indianized Dark Psychology",
+  "lang": "hinglish",
+  "title": "Why App Notification Badges Are Bright Red Instead of Calming Blue",
+  "youtubeTitle": "Why Are All Phone Badges Bright Red?",
+  "instagramCaption": "Woh red dot dekh kar tap kiye bina raha nahi jaata na? 🤔 Kya yeh tumhara dimaag hack kar rahe hain? 👇",
+  "hashtags": [
+    "#DarkPsychology",
+    "#AppDesign",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianizedDarkPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "dark psychology",
+    "app notifications",
+    "ui design",
+    "human behavior",
+    "red color"
+  ],
+  "topic": "Psychology of red notification badges",
+  "corePremise": "Red triggers high-arousal urgency circuits in human visual processing, driving compulsive taps even when notifications are meaningless.",
+  "hook": "Phone ka har red notification dot ek silent hijack hai.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 702762,
+  "source": "Evolutionary visual processing and human-computer interaction studies on color arousal",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4: Evolution linking red strictly to danger is scientifically debated as human color vision evolved mainly for foraging fruits.",
+    "Sentence 8: Assuming designers exclusively avoided blue to exploit red is a simplification of UI/UX branding choices."
+  ],
+  "script": [
+    "Phone ka har red notification dot ek silent hijack hai.",
+    "Tumhein lagta hai tum marzi se app open karte ho.",
+    "Lekin dimaag ka alarm system turant trigger ho jata hai.",
+    "Evolution ke mutabiq red color danger bhi represent karta hai.",
+    "Purane zamane mein ye color blood ke liye tha.",
+    "Aaj wahi instinct humein social media apps par khinchti hai.",
+    "Chahe message kitna bhi chhota ho, tap karna padta hai.",
+    "Designers jaan booch kar aisi addictive tricks use karte hain.",
+    "Samjho iske peeche ka asal business model aur psychology.",
+    "Kya tum bina red dots ke ek din rah paoge?"
+  ],
+  "beats": [
+    {
+      "text": "Phone ka har red notification dot ek silent hijack hai.",
+      "voiceText": "Phone का हर red notification dot एक silent hijack है।",
+      "motif": "battery_signal",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Tumhein lagta hai tum marzi se app open karte ho.",
+      "voiceText": "तुम्हें लगता है तुम मर्ज़ी से app खोलते हो।",
+      "motif": "brain_spotlight",
+      "camera": "push_in"
+    },
+    {
+      "text": "Lekin dimaag ka alarm system turant trigger ho jata hai.",
+      "voiceText": "लेकिन दिमाग का alarm system तुरंत trigger हो जाता है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Evolution ke mutabiq red color danger bhi represent karta hai.",
+      "voiceText": "Evolution के मुताबिक red color danger भी represent करता है।",
+      "motif": "price_tag",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Purane zamane mein ye color blood ke liye tha.",
+      "voiceText": "पुराने ज़माने में ये color blood के लिए था।",
+      "motif": "brass_loupe",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Aaj wahi instinct humein social media apps par khinchti hai.",
+      "voiceText": "आज वही instinct हमें social media apps पर खींचती है।",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Chahe message kitna bhi chhota ho, tap karna padta hai.",
+      "voiceText": "चाहे message कितना भी छोटा हो, tap करना पड़ता है।",
+      "motif": "coffee_cups",
+      "camera": "push_in"
+    },
+    {
+      "text": "Designers jaan booch kar aisi addictive tricks use karte hain.",
+      "voiceText": "Designers जान-बूझ कर ऐसी addictive tricks यूज़ करते हैं।",
+      "motif": "shield_lock",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Samjho iske peeche ka asal business model aur psychology.",
+      "voiceText": "समझो इसके पीछे का असली business model और psychology।",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya tum bina red dots ke ek din rah paoge?",
+      "voiceText": "क्या तुम बिना red dots के एक दिन रह पाओगे?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Indianized Dark Psychology"
+}

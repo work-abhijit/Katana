@@ -1,0 +1,117 @@
+{
+  "id": "97_spiti_ocean_fossils",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Ancient Ocean Fossils Sit 14,000 Feet Up in Spiti Valley",
+  "youtubeTitle": "Why Fossils Sit 14000 Feet Up In Spiti!",
+  "instagramCaption": "Pahado ki choti par samandar ke rahasya! 🌊 What's your wildest geographical conspiracy? Let me know below! 👇",
+  "hashtags": [
+    "#SpitiValley",
+    "#IndianGeography",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "spiti valley",
+    "fossils",
+    "tethys sea",
+    "himalayas",
+    "geology facts"
+  ],
+  "topic": "Spiti Valley Tethys Sea Fossils",
+  "corePremise": "Before India collided with Eurasia 50 million years ago, Spiti was the floor of the ancient Tethys Sea, pushing marine ammonites skyward.",
+  "hook": "Chaudah hazaar feet upar pahado me seashells kya kar rahe hain?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 587275,
+  "source": "Geological Survey of India scientific findings on the Tethys Himalaya",
+  "trend": "",
+  "factCheckIssues": [
+    "Seashells at 14,000 ft are rare; fossils are more plausible.",
+    "Statement that plates thrust \"earth skyward\" is exaggerated.",
+    "Claim that the ancient sea directly became the Himalayas oversimplifies complex geology."
+  ],
+  "script": [
+    "14,000 feet upar pahaadon mein seashells ka raaz?",
+    "Spiti ki chattanon mein prachin samundari jeevon ke avashesh milte.",
+    "Par yahan aas-paas aaj koi samundar nazar nahi aata.",
+    "Kayi million saal pehle yahan ek bada inland sea tha.",
+    "Us samundar ko geologists Tethys Ocean ke hissa maante hain.",
+    "Indian plate dhire-dhire north ki taraf move kar rahi thi.",
+    "Jab ye plate Himalaya ki boundary se takraayi, uplift shuru.",
+    "Uplift se purane seabed dhire-dhire pahaadi rang le gayi.",
+    "Yahi geological twist samundar ko pahaad mein badal deta.",
+    "Aaj ke Himalaya kal ke samundar ki kahani sunate."
+  ],
+  "beats": [
+    {
+      "text": "14,000 feet upar pahaadon mein seashells ka raaz?",
+      "voiceText": "चौदह हजार फीट ऊपर पहाड़ों में seashells का राज?",
+      "motif": "fossil_ammonite",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Spiti ki chattanon mein prachin samundari jeevon ke avashesh milte.",
+      "voiceText": "Spiti की चट्टानों में प्राचीन समुद्री जीवों के अवशेष मिलते.",
+      "motif": "fossil_ammonite",
+      "camera": "push_in"
+    },
+    {
+      "text": "Par yahan aas-paas aaj koi samundar nazar nahi aata.",
+      "voiceText": "पर यहाँ आस-पास आज कोई समुद्र नजर नहीं आता.",
+      "motif": "map_pin",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kayi million saal pehle yahan ek bada inland sea tha.",
+      "voiceText": "कई million साल पहले यहाँ एक बड़ा inland sea था.",
+      "motif": "globe_arcs",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Us samundar ko geologists Tethys Ocean ke hissa maante hain.",
+      "voiceText": "उस समुद्र को geologists Tethys Ocean के हिस्सा मानते हैं.",
+      "motif": "boat_ocean",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Indian plate dhire-dhire north ki taraf move kar rahi thi.",
+      "voiceText": "Indian plate धीरे-धीरे north की तरफ मूव कर रही थी.",
+      "motif": "train_wire",
+      "camera": "push_in"
+    },
+    {
+      "text": "Jab ye plate Himalaya ki boundary se takraayi, uplift shuru.",
+      "voiceText": "जब ये plate हिमालय की बाउंडरी से टकराई, uplift शुरू.",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Uplift se purane seabed dhire-dhire pahaadi rang le gayi.",
+      "voiceText": "Uplift से पुराने seabed धीरे-धीरे पहाड़ी रंग ले गई.",
+      "motif": "stone_arch",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Yahi geological twist samundar ko pahaad mein badal deta.",
+      "voiceText": "यही geological twist समुद्र को पहाड़ में बदल देता.",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Aaj ke Himalaya kal ke samundar ki kahani sunate.",
+      "voiceText": "आज के हिमालय कल के समुद्र की कहानी सुनाते.",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

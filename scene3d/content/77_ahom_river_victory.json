@@ -1,0 +1,125 @@
+{
+  "id": "77_ahom_river_victory",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Assam's Ahom Kingdom Defeated Mughal Invasions 17 Times",
+  "youtubeTitle": "How Ahom Turned Brahmaputra Into a Death Trap for Mughals!",
+  "instagramCaption": "River ki power se Mughal cavalry ka downfall! 🌊⚔️ Kya aapko pata tha? #HistoryDebate",
+  "hashtags": [
+    "#AhomMughal",
+    "#ForgottenIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "history",
+    "india",
+    "ahom",
+    "mughal",
+    "battle"
+  ],
+  "topic": "Ahom Mughal Battles",
+  "corePremise": "Led by Lachit Borphukan, Ahom forces turned Brahmaputra river narrows and bamboo mud embankments into fatal choke points against cavalry.",
+  "hook": "Brahmaputra ki gaddi pe Ahom ne Mughals ko dhool!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 780184,
+  "source": "Sir Edward Gait, \"A History of Assam\" (1906) and Assam State Archives battle records",
+  "trend": "",
+  "factCheckIssues": [
+    "Lachit ki strategy ne ek hi din mein war end (exaggerated).",
+    "Bamboo embankments se paani ki wave cavalry ko roki (uncertain).",
+    "Mughals ka artillery water ke beech bekaar pad gaya (overstated).",
+    "river ne khud defence banaya (mythical)."
+  ],
+  "script": [
+    "Brahmaputra ki gaddi pe Ahom ne Mughals ko dhool!",
+    "Lachit Borphukan ne narrow pass ko cunning trap banaya.",
+    "Bamboo embankments se paani ki lehron ko thoda roka.",
+    "Mughal ghode slip hue, paani mein dhool bikhar gayi.",
+    "Ahom ke archers side se teer chalaye, thodi panic.",
+    "Har ek boat ko block kiya, supply line thodi cut.",
+    "Mughal artillery paani ke beech kamzor sabit hui.",
+    "Lachit ki strategy ne battle ko kuch din mein thama.",
+    "Aaj bhi locals kahte, Ahom ki yeh chatur yudh.",
+    "Twist ye hai: river ki flow ne defence help ki.",
+    "Kya aap sochte hain, aaj bhi aise tricks possible?"
+  ],
+  "beats": [
+    {
+      "text": "Brahmaputra ki gaddi pe Ahom ne Mughals ko dhool!",
+      "voiceText": "ब्रह्मपुत्र की गद्दी पे Ahom ने Mughals को धूल!",
+      "motif": "map_pin",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Lachit Borphukan ne narrow pass ko cunning trap banaya.",
+      "voiceText": "लचित बोरफुकन ने narrow pass को cunning trap बनाया।",
+      "motif": "shield_lock",
+      "camera": "push_in"
+    },
+    {
+      "text": "Bamboo embankments se paani ki lehron ko thoda roka.",
+      "voiceText": "बांस के embankments से पानी की लहरों को थोड़ा रोका।",
+      "motif": "boat_ocean",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Mughal ghode slip hue, paani mein dhool bikhar gayi.",
+      "voiceText": "Mughal घोड़े slip हुए, पानी में धूल बिखर गयी।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ahom ke archers side se teer chalaye, thodi panic.",
+      "voiceText": "Ahom के archers साइड से तीर चलाए, थोड़ी panic।",
+      "motif": "crown_sword",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Har ek boat ko block kiya, supply line thodi cut.",
+      "voiceText": "हर एक boat को block किया, supply line थोड़ी cut।",
+      "motif": "dam_water",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Mughal artillery paani ke beech kamzor sabit hui.",
+      "voiceText": "Mughal artillery पानी के बीच कमज़ोर साबित हुई।",
+      "motif": "hourglass",
+      "camera": "push_in"
+    },
+    {
+      "text": "Lachit ki strategy ne battle ko kuch din mein thama.",
+      "voiceText": "लचित की strategy ने battle को कुछ दिन में थाम दिया।",
+      "motif": "temple_monolith",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Aaj bhi locals kahte, Ahom ki yeh chatur yudh.",
+      "voiceText": "आज भी locals कहते, Ahom की यह चतुर युद्ध।",
+      "motif": "coin_note",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Twist ye hai: river ki flow ne defence help ki.",
+      "voiceText": "Twist ये है: river की flow ने defence help की।",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    },
+    {
+      "text": "Kya aap sochte hain, aaj bhi aise tricks possible?",
+      "voiceText": "क्या आप सोचते हैं, आज भी ऐसे tricks possible?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

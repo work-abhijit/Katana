@@ -1,0 +1,115 @@
+{
+  "id": "53_currency_note_angled_lines",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "What the Raised Angled Lines on a Rs 500 Note Were Actually Built For",
+  "youtubeTitle": "Why Are These Lines On Your Rs 500 Note?",
+  "instagramCaption": "Kya aapne kabhi 500 ke note ki yeh lines notice ki hain? 🇮🇳 Dekhiye iska asli reason! 🤔",
+  "hashtags": [
+    "#CurrencyFacts",
+    "#IndianCurrency",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "currency",
+    "rbi",
+    "500rupee",
+    "facts"
+  ],
+  "topic": "Indian currency tactile lines purpose",
+  "corePremise": "Those tactile bleed lines along the left and right edges of Indian currency notes vary in count by denomination so visually impaired users can identify notes by touch.",
+  "hook": "Paanch sau ke note ke kinare yeh lines kyu hoti hain?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 580752,
+  "source": "Reserve Bank of India Currency Design Guidelines",
+  "trend": "",
+  "factCheckIssues": [
+    "Term \"tactile bleed lines\" is not standard; correct term is \"tactile lines\".",
+    "Claim that the detail gives \"independence\" to the note is exaggerated and unclear."
+  ],
+  "script": [
+    "Paanch sau ke note ke kinare yeh lines kyun hoti hain?",
+    "Har Indian currency note par kuch khaas nishaan hote hain.",
+    "Inhe tactile lines kehte hain, jo kinare par ubhre hote hain.",
+    "Kya aapko pata hai yeh design kis kaam aata hai?",
+    "Inka asli maqsad visually-impaired logon ki madad karna hota hai.",
+    "Aankh band karke bhi touch se note pehchana ja sakta hai.",
+    "Alag-alag denominations par in lines ki sankhya thodi badalti hai.",
+    "Jaise paanch sau ke note par paanch lines dono taraf hoti.",
+    "Yeh choti si detail note ko thoda aur secure banati hai.",
+    "Aapne kaunse note par sabse pehle yeh lines notice ki?"
+  ],
+  "beats": [
+    {
+      "text": "Paanch sau ke note ke kinare yeh lines kyun hoti hain?",
+      "voiceText": "पाँच सौ के नोट के किनारे ये लाइन्स क्यों होती हैं?",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Har Indian currency note par kuch khaas nishaan hote hain.",
+      "voiceText": "हर Indian currency नोट पर कुछ खास निशान होते हैं।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Inhe tactile lines kehte hain, jo kinare par ubhre hote hain.",
+      "voiceText": "इन्हें tactile लाइन्स कहते हैं, जो किनारे पर उभरे होते हैं।",
+      "motif": "coin_note",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya aapko pata hai yeh design kis kaam aata hai?",
+      "voiceText": "क्या आपको पता है ये डिजाइन किस काम आता है?",
+      "motif": "coin_note",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Inka asli maqsad visually-impaired logon ki madad karna hota hai.",
+      "voiceText": "इनका असली मकसद visual-impaired लोगों की मदद करना होता है।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Aankh band karke bhi touch se note pehchana ja sakta hai.",
+      "voiceText": "आँख बंद करके भी touch से नोट पहचान लिया जा सकता है।",
+      "motif": "coin_note",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Alag-alag denominations par in lines ki sankhya thodi badalti hai.",
+      "voiceText": "अलग-अलग denominations पर इन लाइन्स की संख्या थोड़ी बदलती है।",
+      "motif": "coin_note",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Jaise paanch sau ke note par paanch lines dono taraf hoti.",
+      "voiceText": "जैसे पाँच सौ के नोट पर पाँच लाइन्स दोनों तरफ होती हैं।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Yeh choti si detail note ko thoda aur secure banati hai.",
+      "voiceText": "ये छोटी सी detail नोट को थोड़ा और secure बनाती है।",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aapne kaunse note par sabse pehle yeh lines notice ki?",
+      "voiceText": "आपने कौनसे नोट पर सबसे पहले ये लाइन्स notice की?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

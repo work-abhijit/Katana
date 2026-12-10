@@ -1,0 +1,118 @@
+{
+  "id": "99_rann_kutch_salt_desert",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why Gujarat's Rann of Kutch Switches From Sea to Glowing White Salt Mirror",
+  "youtubeTitle": "Why Gujarat Turns Into A Giant Salt Mirror",
+  "instagramCaption": "Ye jagah har saal samandar se safed desert ban jaati hai! Tumhe yahan white rann dekhne kab jaana hai? #RannOfKutch #Gujarat #IncredibleIndia",
+  "hashtags": [
+    "#RannOfKutch",
+    "#GujaratTourism",
+    "#IncredibleIndia",
+    "#GeologyFacts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "rann of kutch",
+    "gujarat desert",
+    "white desert",
+    "geography of india",
+    "indian facts"
+  ],
+  "topic": "Weird Indian Geography Rann of Kutch",
+  "corePremise": "Shallow monsoon tides flood the flat mud marsh every summer and evaporate completely by winter, leaving crisp blinding salt polygons.",
+  "hook": "Gujarat ke beech ek aisa samandar hai jo gayab ho jata hai.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 767598,
+  "source": "Geological Survey of India documentation on the Great Rann of Kutch marshlands",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1 exaggerates a \"samandar\" that disappears; it's a seasonal salt marsh, not a sea.",
+    "Sentence 6 overstates area as \"Bees hazaar square kilometer\"; actual area ~7,500 km².",
+    "Sentence 7 suggests large visible hexagonal salt patterns; crystal shapes are much smaller and not obvious.",
+    "Sentence 9 attributes phenomenon to tectonic plates, which is inaccurate; it's driven by monsoon and evaporation."
+  ],
+  "script": [
+    "Gujarat ke beech ek ajeeb salty desert har season badalta.",
+    "Summer mein Arabian Sea ka paani kuch dinon tak aata.",
+    "Woh paani shallow lagoon bana ke thoda sa spread hota.",
+    "Monsoon ke baad tez dhoop sab paani ko evaporate karti.",
+    "Paani gayab hone par zameen sukhi, cracky lagti hai.",
+    "Is area ka lagbhag 7,500 km² sirf namak se bhara.",
+    "Sukhe paani se namak ke crystal banate polygonal patterns.",
+    "Winter aane par yeh white salt crust ek mirror banata.",
+    "Iska reason bas monsoon-evaporation cycle, tectonics directly nahi.",
+    "Kya tumne raat ko is chamakdar white desert dekha?"
+  ],
+  "beats": [
+    {
+      "text": "Gujarat ke beech ek ajeeb salty desert har season badalta.",
+      "voiceText": "गुजरात के बीच एक अजीब salty desert हर season बदलता।",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Summer mein Arabian Sea ka paani kuch dinon tak aata.",
+      "voiceText": "Summer में Arabian Sea का पानी कुछ दिनों तक आता।",
+      "motif": "boat_ocean",
+      "camera": "push_in"
+    },
+    {
+      "text": "Woh paani shallow lagoon bana ke thoda sa spread hota.",
+      "voiceText": "वो पानी shallow lagoon बना के थोड़ा सा spread होता।",
+      "motif": "map_pin",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Monsoon ke baad tez dhoop sab paani ko evaporate karti.",
+      "voiceText": "Monsoon के बाद तेज़ धूप सब पानी को evaporate करती।",
+      "motif": "hourglass",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Paani gayab hone par zameen sukhi, cracky lagti hai.",
+      "voiceText": "पानी गायब होने पर ज़मीन सूखी, cracky लगती है।",
+      "motif": "stone_arch",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Is area ka lagbhag 7,500 km² sirf namak se bhara.",
+      "voiceText": "इस area का लगभग सात हज़ार पाँच सौ km² सिर्फ नमक से भरा।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Sukhe paani se namak ke crystal banate polygonal patterns.",
+      "voiceText": "सूखे पानी से नमक के crystal बनाते polygonal patterns।",
+      "motif": "observatory",
+      "camera": "push_in"
+    },
+    {
+      "text": "Winter aane par yeh white salt crust ek mirror banata.",
+      "voiceText": "Winter आने पर ये white salt crust एक mirror बनाता।",
+      "motif": "brass_loupe",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Iska reason bas monsoon-evaporation cycle, tectonics directly nahi.",
+      "voiceText": "इसका reason बस monsoon-evaporation cycle, tectonics directly नहीं।",
+      "motif": "map_pin",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kya tumne raat ko is chamakdar white desert dekha?",
+      "voiceText": "क्या तुमने रात को इस चमकदार white desert देखा?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

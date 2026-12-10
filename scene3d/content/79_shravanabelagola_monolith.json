@@ -1,0 +1,114 @@
+{
+  "id": "79_shravanabelagola_monolith",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "Why Shravanabelagola's 57-Foot Granite Statue Never Cracked Over a Millennium",
+  "youtubeTitle": "The 1000-Year-Old Statue That Never Cracked!",
+  "instagramCaption": "Ancient Indian engineering level: one solid mountain! 🤯 What ancient mystery blows your mind? 👇",
+  "hashtags": [
+    "#Shravanabelagola",
+    "#AncientIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "bahubali statue",
+    "shravanabelagola",
+    "ancient indian engineering",
+    "karnataka history",
+    "monolithic statues"
+  ],
+  "topic": "Shravanabelagola Bahubali Statue Engineering",
+  "corePremise": "Carved in situ from a single monolithic granite peak in Karnataka, the Bahubali statue survived earthquakes and monsoons intact since 981 CE.",
+  "hook": "Ek hazaar saal se ek bhi darar nahi aayi is murti mein.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 993761,
+  "source": "Epigraphia Carnatica and Archaeological Survey of India records on Shravanabelagola",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim of no cracks for a thousand years is likely exaggerated.",
+    "Exact location description may be inaccurate or vague.",
+    "Statement that it wasn't fitted from elsewhere is unverified.",
+    "Idea that the whole hill was cut to make it is doubtful.",
+    "Assertion that rain or wind never moved the stone is overstated.",
+    "Date \"Noo eighty one CE\" and attribution to Chamundaraya are uncertain.",
+    "Mystery phrasing about why it doesn't break is vague."
+  ],
+  "script": [
+    "Ek hazaar saal se is murti par koi darar nahi.",
+    "Karnataka ke Vindhyagiri hill par khadi hai yeh unchi murti.",
+    "Yeh murti yahin se hi kaati, kahin se nahi laya.",
+    "Pahaadi ki chattan se hi iski shilp kala nikli.",
+    "Barish ya tez hawa ne ab tak isko hilaaya nahi.",
+    "Lagbhag 800 CE ke aas-paas Chamundaraya ne isse banwaya.",
+    "Granite ki majbooti se hi yeh aaj bhi sthir hai.",
+    "Iske bina tutne ka raaz, geology aur design mein.",
+    "Aaj ki technology se aisi pahaadi building banana mushkil hai."
+  ],
+  "beats": [
+    {
+      "text": "Ek hazaar saal se is murti par koi darar nahi.",
+      "voiceText": "एक हजार साल से इस मूर्ति पर कोई दरार नहीं।",
+      "motif": "temple_monolith",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Karnataka ke Vindhyagiri hill par khadi hai yeh unchi murti.",
+      "voiceText": "कर्नाटक के विंध्यागिरी hill पर खड़ी है ये ऊँची मूर्ति।",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Yeh murti yahin se hi kaati, kahin se nahi laya.",
+      "voiceText": "ये मूर्ति यहीं से ही कटी, कहीं से नहीं लाई।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Pahaadi ki chattan se hi iski shilp kala nikli.",
+      "voiceText": "पहाड़ी की चट्टान से ही इसकी शिल्प कला निकली।",
+      "motif": "stone_arch",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Barish ya tez hawa ne ab tak isko hilaaya nahi.",
+      "voiceText": "बारिश या तेज़ हवा ने अब तक इसे हिलाया नहीं।",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Lagbhag 800 CE ke aas-paas Chamundaraya ne isse banwaya.",
+      "voiceText": "लगभग आठ सौ CE के आस-पास चामुंदराया ने इसे बनवाया।",
+      "motif": "coin_note",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Granite ki majbooti se hi yeh aaj bhi sthir hai.",
+      "voiceText": "ग्रेनाइट की मजबूती से ही ये आज भी स्थिर है।",
+      "motif": "gold_bars",
+      "camera": "push_in"
+    },
+    {
+      "text": "Iske bina tutne ka raaz, geology aur design mein.",
+      "voiceText": "इसके बिना टूटने का राज, geology और design में।",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aaj ki technology se aisi pahaadi building banana mushkil hai.",
+      "voiceText": "आज की technology से ऐसी पहाड़ी building बनाना मुश्किल है।",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

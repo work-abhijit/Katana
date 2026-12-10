@@ -1,0 +1,120 @@
+{
+  "id": "75_sushruta_nose_surgery",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Ancient Indian Surgeon Sushruta Performed Nose Reconstruction 2,600 Years Ago",
+  "youtubeTitle": "The 2,600-Year-Old Nose Job That Shocked The World",
+  "instagramCaption": "Modern plastic surgery ka asli raaz chhupa hai ek ancient Indian text mein! Ispe kya vichar hain? 👃✨ #Sushruta #AncientIndia",
+  "hashtags": [
+    "#SushrutaSamhita",
+    "#AncientIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "sushruta",
+    "plastic surgery",
+    "ancient india",
+    "sushruta samhita",
+    "indian history"
+  ],
+  "topic": "Ancient Indian Plastic Surgery",
+  "corePremise": "Described in the Sushruta Samhita, the pedicled forehead-flap rhinoplasty technique survived centuries and inspired modern plastic surgery.",
+  "hook": "Modern plastic surgery ki jadon mein ek ancient Indian vaidya hai.",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 549140,
+  "source": "Sushruta Samhita (Ancient Ayurvedic Medical Treatise)",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 4: Claim that nose reconstruction was a specialty for battlefield or punishment injuries is debated.",
+    "Sentence 5: Specific method of taking forehead skin flap may not be historically documented.",
+    "Sentence 6: Details of live tissue grafting process are not well established.",
+    "Sentence 7: Exact timing and location of British doctors observing the technique is uncertain.",
+    "Sentence 8: Stating that this directly started modern rhinoplasty in the West oversimplifies history.",
+    "Sentence 9: Assertion that Western textbooks rarely credit Sushruta is exaggerated."
+  ],
+  "script": [
+    "Modern plastic surgery ki jadon mein ek ancient Indian vaidya.",
+    "Do hazar chhe sau saal pehle Sushruta ne ye technique.",
+    "Sushruta Samhita mein naak reconstruction ka detailed description hai.",
+    "Kuch kahte hain ki yeh battlefield ya punishment injuries ke liye.",
+    "Unhone patient ke forehead se skin flap nikal kar lagaya.",
+    "Live tissue ko safai se nose par graft kiya jata.",
+    "British doctors ne 1800s mein Pune mein ye method dekhi.",
+    "West ne us technique ko adopt karke rhinoplasty modern banaya.",
+    "Lekin Western textbooks aksar Sushruta ko credit nahi dete.",
+    "Kya aaj bhi modern science ancient Indian wisdom ka karz chukata?"
+  ],
+  "beats": [
+    {
+      "text": "Modern plastic surgery ki jadon mein ek ancient Indian vaidya.",
+      "voiceText": "मॉडर्न प्लास्टिक सर्जरी की जड़ों में एक ancient Indian वैद्य।",
+      "motif": "brass_loupe",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Do hazar chhe sau saal pehle Sushruta ne ye technique.",
+      "voiceText": "दो हजार छः सौ साल पहले सुश्रुता ने ये technique।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "Sushruta Samhita mein naak reconstruction ka detailed description hai.",
+      "voiceText": "सुश्रुता संहिता में नाक reconstruction का detailed description है।",
+      "motif": "temple_monolith",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kuch kahte hain ki yeh battlefield ya punishment injuries ke liye.",
+      "voiceText": "कुछ कहते हैं कि ये battlefield या punishment injuries के लिए।",
+      "motif": "shield_lock",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Unhone patient ke forehead se skin flap nikal kar lagaya.",
+      "voiceText": "उनहोंने patient के forehead से skin flap निकाल कर लगाया।",
+      "motif": "mummy",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Live tissue ko safai se nose par graft kiya jata.",
+      "voiceText": "Live tissue को सफ़ाई से nose पर graft किया जाता।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
+    },
+    {
+      "text": "British doctors ne 1800s mein Pune mein ye method dekhi.",
+      "voiceText": "British doctors ने अठारह सौ के दशक में पुणे में ये method देखी।",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "West ne us technique ko adopt karke rhinoplasty modern banaya.",
+      "voiceText": "West ने उस technique को adopt करके rhinoplasty modern बनाया।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Lekin Western textbooks aksar Sushruta ko credit nahi dete.",
+      "voiceText": "लेकिन Western textbooks अक्सर सुश्रुता को credit नहीं देते।",
+      "motif": "coin_note",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kya aaj bhi modern science ancient Indian wisdom ka karz chukata?",
+      "voiceText": "क्या आज भी modern science ancient Indian wisdom का करज़ चुकाता?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

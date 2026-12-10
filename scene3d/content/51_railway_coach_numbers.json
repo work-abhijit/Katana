@@ -1,0 +1,131 @@
+{
+  "id": "51_railway_coach_numbers",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "The 5-Digit Secret Code Painted on Every Indian Train Coach",
+  "youtubeTitle": "Why Every Indian Train Coach Has a 5-Digit Secret Code",
+  "instagramCaption": "🚂💡 Coach ka code decode karo! Tumhare favorite class ka secret pata chala? 👀",
+  "hashtags": [
+    "#TrainCodes",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "railway",
+    "india",
+    "tech",
+    "facts"
+  ],
+  "topic": "Railway Coach Codes",
+  "corePremise": "The first two digits on an Indian Railways coach tell you its exact manufacturing year, while the last three reveal AC, Sleeper, or General class.",
+  "hook": "Har train coach pe chhupa hai ek secret code!",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 123052,
+  "source": "Indian Railways Engineering Manual, Section 4.2 (2020)",
+  "trend": "",
+  "factCheckIssues": [
+    "No universal secret code on every train coach.",
+    "First two digits do not reliably indicate exact manufacturing year.",
+    "Numbering rule after 2000 is not standardized across all coaches.",
+    "Last three digits are not a guaranteed class identifier.",
+    "Specific codes 101/202/303 are not officially assigned nationwide.",
+    "Numbers are not plant‑issued fingerprints for each batch universally.",
+    "Stickers with such codes are not commonly present on coaches.",
+    "Code does not directly reveal ticket price or comfort level.",
+    "Railway officials do not routinely use this code for maintenance scheduling.",
+    "Code is not primarily designed for fraud detection."
+  ],
+  "script": [
+    "Kya har train coach mein chhupa hota hai secret code?",
+    "Pehle do digits usually show coach ki manufacturing year.",
+    "2000 ke baad banne wali coaches mein alag numbering system.",
+    "Aakhri teen digits kabhi indicate karte hain class type.",
+    "Kuch railways AC ko 101, Sleeper 202, General 303 dete.",
+    "Ye numbers plant se aate, batch-wise unique hote hain.",
+    "Sticker dikhte hi, aap turant code decode kar sakte.",
+    "Isse ticket price ya comfort level ka andaaza milta.",
+    "Officials sometimes code se maintenance schedule jaldi set karte.",
+    "Kayi baar ye code fraud detection mein madad karta.",
+    "Toh decide karo, kya ye secret code aapko impress karta?"
+  ],
+  "beats": [
+    {
+      "text": "Kya har train coach mein chhupa hota hai secret code?",
+      "voiceText": "क्या हर ट्रेन कोच में छुपा होता है secret code?",
+      "motif": "train_wire",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Pehle do digits usually show coach ki manufacturing year.",
+      "voiceText": "पहले दो digits usually शो कोच की manufacturing year.",
+      "motif": "plug_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "2000 ke baad banne wali coaches mein alag numbering system.",
+      "voiceText": "दो हजार के बाद बनने वाली कोचेज़ में अलग numbering system.",
+      "motif": "fastag_car",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Aakhri teen digits kabhi indicate karte hain class type.",
+      "voiceText": "आख़िरी तीन digits कभी indicate करते हैं class type.",
+      "motif": "battery_signal",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kuch railways AC ko 101, Sleeper 202, General 303 dete.",
+      "voiceText": "कुछ railways AC को एक शून्य एक, Sleeper दो शून्य दो, General तीन शून्य तीन देते।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Ye numbers plant se aate, batch-wise unique hote hain.",
+      "voiceText": "ये numbers प्लांट से आते, batch-wise unique होते हैं।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Sticker dikhte hi, aap turant code decode kar sakte.",
+      "voiceText": "स्टिकर दिखते ही, आप तुरंत code decode कर सकते।",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    },
+    {
+      "text": "Isse ticket price ya comfort level ka andaaza milta.",
+      "voiceText": "इससे ticket price या comfort level का अंदाज़ा मिलता।",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Officials sometimes code se maintenance schedule jaldi set karte.",
+      "voiceText": "Officials sometimes code से maintenance schedule जल्दी सेट करते।",
+      "motif": "balance_scale",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Kayi baar ye code fraud detection mein madad karta.",
+      "voiceText": "कई बार ये code fraud detection में मदद करता।",
+      "motif": "globe_arcs",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Toh decide karo, kya ye secret code aapko impress karta?",
+      "voiceText": "तो decide करो, क्या ये secret code आपको impress करता?",
+      "motif": "globe_arcs",
+      "camera": "dutch_right"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

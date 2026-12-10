@@ -1,0 +1,122 @@
+{
+  "id": "76_chola_kallanai_dam",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Chola Engineers Built a 1,900-Year-Old Stone Dam That Still Works Today",
+  "youtubeTitle": "The 1900-Year-Old Dam Still Working Today!",
+  "instagramCaption": "British engineers were stunned by this Chola era masterclass. Is modern engineering actually getting worse? 🌊🤔",
+  "hashtags": [
+    "#KallanaiDam",
+    "#AncientIndia",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "history",
+    "engineering",
+    "ancient-india",
+    "chola-empire"
+  ],
+  "topic": "Ancient Indian Engineering Marvels",
+  "corePremise": "Karikala Chola's Kallanai Grand Anicut locked unmortared rough stones into shifting river silt to split and control the Kaveri delta.",
+  "hook": "British engineers couldn't believe this two thousand year dam works.",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 596777,
+  "source": "Archaeological Survey of India and British colonial engineering reports on the Grand Anicut.",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 1: claim \"two thousand year dam works\" exaggerates durability; dam is ~2,000 years old but still functional, not \"couldn't believe\" engineers.",
+    "Sentence 2: Kallanai built by King Karikala is historically accepted but exact dating debated.",
+    "Sentence 3: \"without cement and mortar\" oversimplifies; stones were set with dry masonry.",
+    "Sentence 4: \"River Kaveri ki ret par bade rough stones lock\" unclear and exaggerated.",
+    "Sentence 5: Silt pressure strengthening claim not scientifically proven.",
+    "Sentence 6: \"Logon ne socha pani ka flow isse destroy\" overstated fear.",
+    "Sentence 7: \"Raja ne delta region ko flood se safe\" implies sole cause, disputed.",
+    "Sentence 8: \"efficiently divide\" vague; dam regulates flow but not perfectly.",
+    "Sentence 9: \"twist modern science ka fail hona\" misleading; modern studies explain durability."
+  ],
+  "script": [
+    "British engineers amazed at Kallanai's 2,000-year resilience.",
+    "Yeh Kallanai dam hai, King Karikala ne banwaya tha.",
+    "Unhone cement bina, sirf dry stone masonry use ki.",
+    "Kaveri ke balon par bade pathar tightly fit kiye.",
+    "Silt pressure se structure thoda aur mazboot hota hai.",
+    "Log sochte the, flood dam ko damage kar dega.",
+    "Raja ne flood se delta region ko kuch had tak बचाया.",
+    "Aaj bhi dam Kaveri ka water regulate karta hai.",
+    "Science ab bhi is ancient engineering ko study karta.",
+    "Kya hum aaj bhi purane tech se peeche hain?"
+  ],
+  "beats": [
+    {
+      "text": "British engineers amazed at Kallanai's 2,000-year resilience.",
+      "voiceText": "British engineers को Kallanai की दो हजार साल की resilience देखकर हैरानी हुई।",
+      "motif": "dam_water",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Yeh Kallanai dam hai, King Karikala ne banwaya tha.",
+      "voiceText": "ये Kallanai डैम है, King Karikala ने बनवाया था।",
+      "motif": "stone_arch",
+      "camera": "push_in"
+    },
+    {
+      "text": "Unhone cement bina, sirf dry stone masonry use ki.",
+      "voiceText": "उनहोंने cement बिना, सिर्फ dry stone masonry इस्तेमाल की।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kaveri ke balon par bade pathar tightly fit kiye.",
+      "voiceText": "Kaveri के बालों पर बड़े पत्थर tightly fit किए।",
+      "motif": "dam_water",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Silt pressure se structure thoda aur mazboot hota hai.",
+      "voiceText": "सिल्ट pressure से structure थोड़ा और मज़बूत हो जाता है।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Log sochte the, flood dam ko damage kar dega.",
+      "voiceText": "लोग सोचते थे, flood डैम को damage कर देगा।",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Raja ne flood se delta region ko kuch had tak बचाया.",
+      "voiceText": "राजा ने flood से delta region को कुछ हद तक बचाया।",
+      "motif": "shield_lock",
+      "camera": "push_in"
+    },
+    {
+      "text": "Aaj bhi dam Kaveri ka water regulate karta hai.",
+      "voiceText": "आज भी डैम Kaveri का water regulate करता है।",
+      "motif": "dam_water",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Science ab bhi is ancient engineering ko study karta.",
+      "voiceText": "Science अब भी इस ancient engineering को study करता है।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Kya hum aaj bhi purane tech se peeche hain?",
+      "voiceText": "क्या हम आज भी पुराने tech से पीछे हैं?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

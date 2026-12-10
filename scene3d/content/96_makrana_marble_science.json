@@ -1,0 +1,118 @@
+{
+  "id": "96_makrana_marble_science",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "Why White Makrana Marble Turned the Taj Mahal Self-Sealing Against Water",
+  "youtubeTitle": "Why Taj Mahal Never Gets Wet, Makrana Marble Magic",
+  "instagramCaption": "Taj ka secret water-proof formula 🌊🤔, kya aap bhi jaante ho?",
+  "hashtags": [
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts",
+    "#InstagramReels",
+    "#ViralShorts"
+  ],
+  "tags": [
+    "youtube",
+    "history",
+    "architecture",
+    "marble"
+  ],
+  "topic": "Weird Indian Geography",
+  "corePremise": "Virtually non-porous Rajasthan Makrana marble combined with lime-jaggery-urad-dal mortar keeps Mughal masonry dry across centuries of humidity.",
+  "hook": "Makrana marble ka secret, Taj ko banata waterproof!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 973349,
+  "source": "Archaeological Survey of India report on Taj Mahal construction materials",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim that Makrana marble makes Taj completely waterproof is exaggerated.",
+    "Statement that Makrana stone has \"almost zero pores\" is not well‑established.",
+    "Mention of a secret guild teaching Mughal architects is legendary, not verified.",
+    "Idea that marble micro‑cracks self‑seal automatically is disputed.",
+    "Implying Taj stays dry after every rain without any maintenance is false."
+  ],
+  "script": [
+    "Makrana marble ka secret, Taj ko banata water-resistant!",
+    "Rajasthan ki Makrana stone, bahut kam pores, dense crystal.",
+    "Lime, jaggery, urad dal ka mortar, strong bond banata.",
+    "Ye mix paani ko stone ke surface se door rakhta.",
+    "Mughal architects ne is technique ko apni team se seekhi.",
+    "Marble ki micro-cracks thodi si fill hoti, seal hoti.",
+    "Har barish ke baad, Taj ki surface phir bhi dry.",
+    "Researchers note, low porosity + organic mortar improves water resistance.",
+    "Yeh chemistry-tradition combo hi Taj ki durability ka raaz.",
+    "Taj ki mystery jaane, aur aap bhi explore karo!"
+  ],
+  "beats": [
+    {
+      "text": "Makrana marble ka secret, Taj ko banata water-resistant!",
+      "voiceText": "Makrana marble का secret, Taj को बनाता water-resistant!",
+      "motif": "stone_arch",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Rajasthan ki Makrana stone, bahut kam pores, dense crystal.",
+      "voiceText": "Rajasthan की Makrana stone, बहुत कम pores, dense crystal.",
+      "motif": "map_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Lime, jaggery, urad dal ka mortar, strong bond banata.",
+      "voiceText": "Lime, jaggery, urद dal का mortar, strong bond बनाता।",
+      "motif": "fastag_car",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Ye mix paani ko stone ke surface se door rakhta.",
+      "voiceText": "ये mix पानी को stone के surface से दूर रखता।",
+      "motif": "dam_water",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Mughal architects ne is technique ko apni team se seekhi.",
+      "voiceText": "Mughal architects ने इस technique को अपनी team से सीखी।",
+      "motif": "temple_monolith",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Marble ki micro-cracks thodi si fill hoti, seal hoti.",
+      "voiceText": "Marble की micro-cracks थोड़ी सी fill होती, seal होती।",
+      "motif": "hourglass",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Har barish ke baad, Taj ki surface phir bhi dry.",
+      "voiceText": "हर बारिश के बाद, Taj की surface फिर भी dry।",
+      "motif": "balance_scale",
+      "camera": "push_in"
+    },
+    {
+      "text": "Researchers note, low porosity + organic mortar improves water resistance.",
+      "voiceText": "Researchers note, low porosity + organic mortar improves water resistance।",
+      "motif": "observatory",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Yeh chemistry-tradition combo hi Taj ki durability ka raaz.",
+      "voiceText": "ये chemistry-tradition combo ही Taj की durability का राज है।",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Taj ki mystery jaane, aur aap bhi explore karo!",
+      "voiceText": "Taj की mystery जानें, और आप भी explore करो!",
+      "motif": "globe_arcs",
+      "camera": "pan_left"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

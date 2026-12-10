@@ -1,0 +1,123 @@
+{
+  "id": "57_traffic_inductive_loops",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Everyday Indian Tech",
+  "lang": "hinglish",
+  "title": "How Automated Traffic Lights Sense Waiting Cars Without Cameras",
+  "youtubeTitle": "Kaise Copper Loops Se Traffic Lights Green Bante Hai?",
+  "instagramCaption": "🚦Tech ka magic! Kaun sochta tha loops se green milta? 🤔",
+  "hashtags": [
+    "#TrafficTech",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#EverydayIndianTech",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "tech",
+    "traffic",
+    "india"
+  ],
+  "topic": "Automated Traffic Lights",
+  "corePremise": "Inductive copper wire loops buried in shallow asphalt cuts detect the metal chassis of waiting vehicles via magnetic inductance shifts to trigger green signals.",
+  "hook": "Traffic light ko green kab milega, pata nahi?",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 779324,
+  "source": "National Highway Traffic Safety Administration (NHTSA) technical report on inductive loop detectors",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2 is mostly correct, but the loop is actually cut into the asphalt, not strictly underneath it in all cases.",
+    "Sentence 9 claims this technology directly reduces accidents, which is disputed or unproven (traffic lights manage flow, but reduced accidents is a secondary/indirect claim).",
+    "Sentence 10 is completely false; these inductive loops do not charge vehicle batteries."
+  ],
+  "script": [
+    "Traffic light ko green kab milega, pata nahi?",
+    "Asphalt ke andar copper loop, gaadi detect karta hai.",
+    "Metal chassis se magnetic field change ho jati hai.",
+    "Signal controller ko turant green light ka message milta.",
+    "Koi camera nahi, sirf magnetic field ka simple math.",
+    "Har intersection pe ye loop traffic flow smooth karta.",
+    "Maintenance crew bas ye hidden wire check karti hai.",
+    "Rain ya dust se sensor par koi asar nahi.",
+    "Ye simple tech traffic control ko fast bana deti hai.",
+    "Magar kya aapko pata hai ye kaise kaam karta?",
+    "Aapko lagta kya, future mein sensors traffic control karenge?"
+  ],
+  "beats": [
+    {
+      "text": "Traffic light ko green kab milega, pata nahi?",
+      "voiceText": "ट्रैफिक लाइट को ग्रीन कब मिलेगा, पता नहीं?",
+      "motif": "plug_pin",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Asphalt ke andar copper loop, gaadi detect karta hai.",
+      "voiceText": "ऐसफ़ॉल्ट के अंदर कॉपर लूप, गाड़ी डिटेक्ट करता है।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "Metal chassis se magnetic field change ho jati hai.",
+      "voiceText": "मेटल चैसिस से मैग्नेटिक फील्ड चेंज हो जाती है।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Signal controller ko turant green light ka message milta.",
+      "voiceText": "सिग्नल कंट्रोलर को तुरंत ग्रीन लाइट का मैसेज मिलता।",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Koi camera nahi, sirf magnetic field ka simple math.",
+      "voiceText": "कोई कैमरा नहीं, सिर्फ मैग्नेटिक फील्ड का सिंपल मैथ।",
+      "motif": "plug_pin",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Har intersection pe ye loop traffic flow smooth karta.",
+      "voiceText": "हर इंटरसेक्शन पे ये लूप ट्रैफिक फ्लो स्मूथ करता।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Maintenance crew bas ye hidden wire check karti hai.",
+      "voiceText": "रखरखाव क्रू बस ये छिपे हुए तार चेक करती है।",
+      "motif": "plug_pin",
+      "camera": "push_in"
+    },
+    {
+      "text": "Rain ya dust se sensor par koi asar nahi.",
+      "voiceText": "बारिश या धूल से सेंसर पर कोई असर नहीं।",
+      "motif": "cutaway_slab",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ye simple tech traffic control ko fast bana deti hai.",
+      "voiceText": "ये सिंपल टेक ट्रैफिक कंट्रोल को फास्ट बना देती है।",
+      "motif": "plug_pin",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Magar kya aapko pata hai ye kaise kaam karta?",
+      "voiceText": "मगर क्या आपको पता है ये कैसे काम करता?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Aapko lagta kya, future mein sensors traffic control karenge?",
+      "voiceText": "आपको लगता क्या, भविष्य में सेंसर ट्रैफिक कंट्रोल करेंगे?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Everyday Indian Tech"
+}

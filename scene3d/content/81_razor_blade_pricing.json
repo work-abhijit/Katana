@@ -1,0 +1,128 @@
+{
+  "id": "81_razor_blade_pricing",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Ink Cartridges Cost More Per Litre Than Luxury Perfume",
+  "youtubeTitle": "Printer Ink Scam Exposed: Why It Costs A Fortune!",
+  "instagramCaption": "Printer ink is literally liquid gold! 💸 Would you rather buy a new printer than refill the ink? Let's talk below. 👇",
+  "hashtags": [
+    "#PrinterInk",
+    "#ConsumerPsychology",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "printer ink",
+    "business strategy",
+    "razor and blades",
+    "india money",
+    "tech facts"
+  ],
+  "topic": "The hidden psychology of printer ink pricing",
+  "corePremise": "The razor-and-blades model sells printers at near cost so brands can lock buyers into high-margin proprietary ink refills for years.",
+  "hook": "Printer ki ink perfume se mehengi kyun hoti hai?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+5%",
+  "pitch": "+0Hz",
+  "seed": 813801,
+  "source": "Harvard Business Review - The Razor-and-Blades Strategy",
+  "trend": "",
+  "factCheckIssues": [
+    "Sentence 2: price of a litre of ink is exaggerated or unverified.",
+    "Sentence 3: claim that ink sells for more than luxury perfume may be overstated.",
+    "Sentence 4: statement that companies sell printers at a loss is likely false.",
+    "Sentence 5: implies profit only starts after purchase, oversimplifies business model.",
+    "Sentence 7: suggests printer is a one‑time investment, ignoring ongoing costs.",
+    "Sentence 9: implies users are permanently locked, which is exaggerated.",
+    "Sentence 10: poses the idea as a scam without evidence."
+  ],
+  "script": [
+    "Printer ki ink perfume se mehengi kyun lagti hai?",
+    "Ek litre ink ki keemat sunke aap hairaan ho jaoge.",
+    "Kabhi yeh ink luxury perfume se bhi mehenga bikta hai.",
+    "Companies printers ko profit margin par, loss nahi bechti.",
+    "Real profit printer kharid ke baad, ink sales se aata.",
+    "Unka business model razor-blade jaisa, consumables se kamaate.",
+    "Printer ek baar ka investment, baar-baar refill zaroori.",
+    "Proprietary ink refills par companies ka profit kaafi high hota.",
+    "Users lambe samay tak is proprietary system mein band rehte.",
+    "Kya yeh model thoda exploitative hai, socho thoda.",
+    "Naya printer ya ink refill, aapka kya choice?"
+  ],
+  "beats": [
+    {
+      "text": "Printer ki ink perfume se mehengi kyun lagti hai?",
+      "voiceText": "Printer की इंक perfume से महँगी क्यों लगती है?",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ek litre ink ki keemat sunke aap hairaan ho jaoge.",
+      "voiceText": "एक litre इंक की कीमत सुनके आप हैरान हो जाओगे।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Kabhi yeh ink luxury perfume se bhi mehenga bikta hai.",
+      "voiceText": "कभी ये इंक luxury perfume से भी महँगा बिकता है।",
+      "motif": "balance_scale",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Companies printers ko profit margin par, loss nahi bechti.",
+      "voiceText": "Companies printers को profit margin पर, loss नहीं बेचती।",
+      "motif": "cutaway_slab",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Real profit printer kharid ke baad, ink sales se aata.",
+      "voiceText": "Real profit printer खरीद के बाद, इंक sales से आता है।",
+      "motif": "shield_lock",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Unka business model razor-blade jaisa, consumables se kamaate.",
+      "voiceText": "उनका business model razor-blade जैसा, consumables से कमाते हैं।",
+      "motif": "brass_loupe",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Printer ek baar ka investment, baar-baar refill zaroori.",
+      "voiceText": "Printer एक बार का investment, बार-बार refill ज़रूरी है।",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Proprietary ink refills par companies ka profit kaafi high hota.",
+      "voiceText": "Proprietary इंक refills पर Companies का profit काफी high होता है।",
+      "motif": "gold_bars",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Users lambe samay tak is proprietary system mein band rehte.",
+      "voiceText": "Users लंबे समय तक इस proprietary system में बंद रहते हैं।",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Kya yeh model thoda exploitative hai, socho thoda.",
+      "voiceText": "क्या ये model थोड़ा exploitative है, सोचो थोड़ा।",
+      "motif": "brain_spotlight",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Naya printer ya ink refill, aapka kya choice?",
+      "voiceText": "नया printer या इंक refill, आपका क्या choice?",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}

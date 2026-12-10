@@ -1,0 +1,110 @@
+{
+  "id": "71_kailasa_temple_top_down",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Forgotten Indian History",
+  "lang": "hinglish",
+  "title": "How Ancient Artisans Carved Ellora's Massive Kailasa Temple From the Roof Down",
+  "youtubeTitle": "How They Carved A Mountain From The Top Down!",
+  "instagramCaption": "Ek galati aur poora mandir reject? Bina mortar ke banaya yeh miracle! 🤯 Socho kaise kiya hoga? #ElloraCaves #AncientIndia #HistoryFacts",
+  "hashtags": [
+    "#ElloraCaves",
+    "#AncientIndia",
+    "#HistoryFacts",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#ForgottenIndianHistory",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "ellora caves",
+    "kailasa temple",
+    "ancient engineering",
+    "indian history",
+    "rock cut architecture"
+  ],
+  "topic": "Ancient Ellora Kailasa Temple Engineering",
+  "corePremise": "Rock-cut engineers excavated over 200,000 tons of volcanic basalt from the cliff top downward without mortar—one mistake could never be patched.",
+  "hook": "Duniya ka sabse bada monolithic mandir upar se neeche khoda gaya tha!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 30666,
+  "source": "Archaeological Survey of India & UNESCO World Heritage Records",
+  "trend": "",
+  "factCheckIssues": [
+    "Claim that temple is the world's biggest monolithic temple is unverified.",
+    "Exact weight \"do lakh ton\" and \"without any mistake\" are exaggerated.",
+    "Construction time \"only fifteen years\" is disputed; estimates are 15‑20 years."
+  ],
+  "script": [
+    "Duniya ka sabse bada monolithic mandir upar se khoda gaya!",
+    "Lagbhag do lakh ton pathar, thodi galtiyon ke saath.",
+    "Mazdooron ne pahad ki choti se chisel chalana shuru kiya.",
+    "Ek bhi hathoda slip hua, design turant bigad jata.",
+    "Yahan joote ya mortar lagane ka koi option nahi tha.",
+    "Pahad ko khokhla karke bade pillars aur halls banaye.",
+    "Aaj ke engineers bhi sochte hain, bina blueprint kaise possible?",
+    "Is project ko lagbhag pandrah se bees saal lage.",
+    "Kya aaj ki technology bina galti ke itna perfection de sakti?"
+  ],
+  "beats": [
+    {
+      "text": "Duniya ka sabse bada monolithic mandir upar se khoda gaya!",
+      "voiceText": "दुनिया का सबसे बड़ा monolithic मंदिर ऊपर से खोदा गया!",
+      "motif": "temple_monolith",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Lagbhag do lakh ton pathar, thodi galtiyon ke saath.",
+      "voiceText": "लगभग दो लाख टन पत्थर, थोड़ी ग़लतियों के साथ।",
+      "motif": "cutaway_slab",
+      "camera": "push_in"
+    },
+    {
+      "text": "Mazdooron ne pahad ki choti se chisel chalana shuru kiya.",
+      "voiceText": "मजदूरों ने पहाड़ की चोटी से चिसेल चलाना शुरू किया।",
+      "motif": "brass_loupe",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ek bhi hathoda slip hua, design turant bigad jata.",
+      "voiceText": "एक भी हथौड़ा स्लिप हुआ, डिजाइन तुरंत बिगड़ जाता।",
+      "motif": "stone_arch",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Yahan joote ya mortar lagane ka koi option nahi tha.",
+      "voiceText": "यहाँ जूते या मोर्टार लगाने का कोई ऑप्शन नहीं था।",
+      "motif": "shield_lock",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Pahad ko khokhla karke bade pillars aur halls banaye.",
+      "voiceText": "पहाड़ को खोखला करके बड़े pillars और halls बनाए।",
+      "motif": "temple_monolith",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Aaj ke engineers bhi sochte hain, bina blueprint kaise possible?",
+      "voiceText": "आज के engineers भी सोचते हैं, बिना blueprint कैसे possible?",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Is project ko lagbhag pandrah se bees saal lage.",
+      "voiceText": "इस प्रोजेक्ट को लगभग पंद्रह से बीस साल लगे।",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Kya aaj ki technology bina galti ke itna perfection de sakti?",
+      "voiceText": "क्या आज की technology बिना ग़लती के इतना perfection दे सकती?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Forgotten Indian History"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "93_living_root_bridges",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Weird Indian Geography",
+  "lang": "hinglish",
+  "title": "How Meghalaya Villagers Grow Living Bridges That Get Stronger Each Monsoon",
+  "youtubeTitle": "Yeh Bridge 500 Saal Se Zinda Hai aur Khud Banta Hai!",
+  "instagramCaption": "Nature ka sabse bada engineering hack Meghalaya mein hai! Kya aap is par chalna chahoge? 🌿🌉",
+  "hashtags": [
+    "#Meghalaya",
+    "#IndianGeography",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#WeirdIndianGeography",
+    "#IndianFacts"
+  ],
+  "tags": [
+    "meghalaya root bridges",
+    "khasi tribe",
+    "indian geography",
+    "weird india facts"
+  ],
+  "topic": "Weird Indian Geography",
+  "corePremise": "Khasi builders weave aerial roots of Ficus elastica trees over bamboo guides across streams until living timber bridges support full crossings for centuries.",
+  "hook": "Meghalaya ke ye bridges plastic ya lohe se nahi bane!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "seed": 17285,
+  "source": "Botanical and anthropological documentations of Khasi living root bridges",
+  "trend": "",
+  "factCheckIssues": [
+    "Bridges made entirely from living tree roots (sentences 2‑5) are exaggerated; roots are used for reinforcement, not primary structure.",
+    "Claim that centuries‑old bridges handle heavy modern traffic without damage (sentence 6) is overstated.",
+    "Statement that no cement or iron is ever used (sentence 7) ignores occasional reinforcement.",
+    "Idea that older trees make bridges indestructible (sentence 9) is not scientifically proven.",
+    "Question implying modern concrete bridges can't last centuries (sentence 10) is speculative."
+  ],
+  "script": [
+    "Meghalaya ke bridges plastic ya lohe se nahi bante!",
+    "Ye bridges zinda ped ki jadon se banaye jaate hain.",
+    "Khasi log rubber tree ki jadon ko pakad kar banate.",
+    "Bamboo ke frames par lambi jadon aaram se failti hain.",
+    "Har monsoon ke baad ye jadon aur majboot ho jaati hain.",
+    "Purane raaste aaj bhi kuch gaadiyon ka traffic jhelte.",
+    "In bridges mein cement ya loha kabhi istemal nahi hota.",
+    "Science yeh batati hai ki jadon ka natural binding kaam karta.",
+    "Jitna purana ped, bridge utna hi zyada tikau.",
+    "Kya modern concrete bridges itne lambe samay tak tikenge?"
+  ],
+  "beats": [
+    {
+      "text": "Meghalaya ke bridges plastic ya lohe se nahi bante!",
+      "voiceText": "Meghalaya ke bridges plastic ya lohe se nahi bante!",
+      "motif": "stone_arch",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Ye bridges zinda ped ki jadon se banaye jaate hain.",
+      "voiceText": "Ye bridges zinda ped ki jadon se banaye jaate hain.",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    },
+    {
+      "text": "Khasi log rubber tree ki jadon ko pakad kar banate.",
+      "voiceText": "Khasi log rubber tree ki jadon ko pakad kar banate.",
+      "motif": "map_pin",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Bamboo ke frames par lambi jadon aaram se failti hain.",
+      "voiceText": "Bamboo ke frames par lambi jadon aaram se failti hain.",
+      "motif": "train_wire",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Har monsoon ke baad ye jadon aur majboot ho jaati hain.",
+      "voiceText": "Har monsoon ke baad ye jadon aur majboot ho jaati hain.",
+      "motif": "dam_water",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Purane raaste aaj bhi kuch gaadiyon ka traffic jhelte.",
+      "voiceText": "Purane raaste aaj bhi kuch gaadiyon ka traffic jhelte.",
+      "motif": "balance_scale",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "In bridges mein cement ya loha kabhi istemal nahi hota.",
+      "voiceText": "In bridges mein cement ya loha kabhi istemal nahi hota.",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Science yeh batati hai ki jadon ka natural binding kaam karta.",
+      "voiceText": "Science yeh batati hai ki jadon ka natural binding kaam karta.",
+      "motif": "observatory",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Jitna purana ped, bridge utna hi zyada tikau.",
+      "voiceText": "Jitna purana ped, bridge utna hi zyada tikau.",
+      "motif": "hourglass",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Kya modern concrete bridges itne lambe samay tak tikenge?",
+      "voiceText": "Kya modern concrete bridges itne lambe samay tak tikenge?",
+      "motif": "globe_arcs",
+      "camera": "push_in"
+    }
+  ],
+  "category": "Weird Indian Geography"
+}

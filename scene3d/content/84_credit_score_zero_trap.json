@@ -1,0 +1,123 @@
+{
+  "id": "84_credit_score_zero_trap",
+  "scene": "reel.html",
+  "format": "reel",
+  "preset": "indian-reel",
+  "niche": "Indian Money & Psychology",
+  "lang": "hinglish",
+  "title": "Why Having Zero Loans Can Hurt Your Home Loan Interest Rate",
+  "youtubeTitle": "Zero Loans = Higher Home Loan Rates? Real Reason Explained!",
+  "instagramCaption": "Zero loan ka secret? 🤔 Apne credit ko activate karo! 🔥 #Debate",
+  "hashtags": [
+    "#HomeLoanTips",
+    "#ReelsIndia",
+    "#YouTubeShorts",
+    "#HindiFacts",
+    "#India",
+    "#IndianMoneyPsychology",
+    "#IndianFacts",
+    "#InstagramReels"
+  ],
+  "tags": [
+    "youtube",
+    "finance",
+    "CIBIL",
+    "home loan",
+    "credit"
+  ],
+  "topic": "Home Loan Interest",
+  "corePremise": "Being credit-invisible leaves banks with no repayment history score, whereas disciplined small-limit card usage builds top-tier CIBIL pricing power.",
+  "hook": "Bank ke interest rate ko low karne ka secret yahan!",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz",
+  "seed": 644792,
+  "source": "Reserve Bank of India (RBI) – Credit Information and Credit Scoring Guidelines",
+  "trend": "",
+  "factCheckIssues": [
+    "Having zero loans does not automatically mean banks force you into high interest slabs; risk-based pricing depends on multiple income and stability factors.",
+    "Top-tier borrowers get better rates, but framing zero credit as a direct cause of high home loan costs is an oversimplification and slightly exaggerated."
+  ],
+  "script": [
+    "Bank ke interest rate ko low karne ka secret yahan!",
+    "Zero loan ka matlab, credit history ka invisible card.",
+    "Bank ko aapka repayment habit dikhane ke liye data nahi.",
+    "Isliye shayad wo aapko high interest slab par rakhte hain.",
+    "Chhota credit card limit leke, timely pay karo, score boost hota.",
+    "Har month ka full payment CIBIL ko positive signal deta.",
+    "Top tier borrowers ko banks dete extra discount interest rate.",
+    "Zero loans wale log ko milta shayad average ya higher slab.",
+    "Isliye credit invisible hone se aapki home loan cost badhti.",
+    "Samjho iske peeche ka twist: small usage, big saving!",
+    "Ab tumhara next step kya hoga, socho aur share karo!"
+  ],
+  "beats": [
+    {
+      "text": "Bank ke interest rate ko low karne ka secret yahan!",
+      "voiceText": "बैंक के इंटरेस्ट रेट को लो करने का secret यहाँ!",
+      "motif": "price_tag",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Zero loan ka matlab, credit history ka invisible card.",
+      "voiceText": "zero loan का मतलब, credit history का invisible card.",
+      "motif": "coin_note",
+      "camera": "push_in"
+    },
+    {
+      "text": "Bank ko aapka repayment habit dikhane ke liye data nahi.",
+      "voiceText": "बैंक को आपका repayment habit दिखाने के लिए data नहीं.",
+      "motif": "gold_bars",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Isliye shayad wo aapko high interest slab par rakhte hain.",
+      "voiceText": "इसलिए शायद वो आपको high interest slab पर रखते हैं.",
+      "motif": "coffee_cups",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Chhota credit card limit leke, timely pay karo, score boost hota.",
+      "voiceText": "छोटा credit card limit लेके, timely pay करो, score boost होता.",
+      "motif": "balance_scale",
+      "camera": "dutch_right"
+    },
+    {
+      "text": "Har month ka full payment CIBIL ko positive signal deta.",
+      "voiceText": "हर month का full payment CIBIL को positive signal देता.",
+      "motif": "shield_lock",
+      "camera": "dutch_left"
+    },
+    {
+      "text": "Top tier borrowers ko banks dete extra discount interest rate.",
+      "voiceText": "top tier borrowers को banks देते extra discount interest rate.",
+      "motif": "hourglass",
+      "camera": "whip_zoom"
+    },
+    {
+      "text": "Zero loans wale log ko milta shayad average ya higher slab.",
+      "voiceText": "zero loans वाले लोग को मिलता शायद average या हायर slab.",
+      "motif": "brass_loupe",
+      "camera": "push_in"
+    },
+    {
+      "text": "Isliye credit invisible hone se aapki home loan cost badhti.",
+      "voiceText": "इसलिए credit invisible होने से आपकी home loan cost बढ़ती.",
+      "motif": "cutaway_slab",
+      "camera": "pan_right"
+    },
+    {
+      "text": "Samjho iske peeche ka twist: small usage, big saving!",
+      "voiceText": "समझो इसके पीछे का twist: small usage, big saving!",
+      "motif": "brain_spotlight",
+      "camera": "pan_left"
+    },
+    {
+      "text": "Ab tumhara next step kya hoga, socho aur share karo!",
+      "voiceText": "अब तुम्हारा next step क्या होगा, सोचो और share करो!",
+      "motif": "globe_arcs",
+      "camera": "whip_zoom"
+    }
+  ],
+  "category": "Indian Money & Psychology"
+}
